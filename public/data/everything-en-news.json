@@ -1,7 +1,1307 @@
 {
     "status": "ok",
-    "totalResults": 886,
+    "totalResults": 956,
     "articles": [
+        {
+            "source": {
+                "id": "cbc-news",
+                "name": "CBC News"
+            },
+            "author": "Dave Seglins",
+            "title": "Pro sports has a gambling problem",
+            "description": "Two major league baseball pitchers are found guilty of a game-rigging and money laundering conspiracy, in just the latest scandal involving athletes conspiring with bettors, fixing matches and cashing in with bogus online sports bets. CBC News tracks cases in…",
+            "url": "https://www.cbc.ca/news/investigates/pro-sports-gambling-bet-fixing-problem-9.7444960",
+            "urlToImage": "https://i.cbc.ca/ais/e425fde8-a337-484a-9606-fbed520d98ca,1796235419803/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B",
+            "publishedAt": "2026-12-07T18:01:36Z",
+            "content": "This story is part of a CBC News series examining the public health impacts of online gambling.\r\nA jury in New York today found two Major League Baseball pitchers guilty of pitch-rigging between 2023… [+9313 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Detroit Sports Nation"
+            },
+            "author": "Richard Knight",
+            "title": "Adam Schefter Gives Jahmyr Gibbs Injury Update",
+            "description": "The Detroit Lions received fantastic news Monday afternoon regarding the ankle injury suffered by superstar running back Jahmyr Gibbs.",
+            "url": "https://detroitsportsnation.com/jahmyr-gibbs-low-ankle-sprain-injury-update/richardknight/detroit-lions/12/07/2026/513214/",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/3c2175609701e5cab5b69c88fda0687f8450087fa0645ccaaba668c5fe6ad869/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit_sports_nation_articles_492%2F8837cd20f3fd36449d6c7ec4e8cb74c8.jpg",
+            "publishedAt": "2026-12-07T18:01:34Z",
+            "content": "Detroit Lions fans can breathe a collective sigh of relief. On Monday afternoon, NFL insiders Adam Schefter and Ian Rapoport provided an extremely encouraging update regarding the ankle injury suffer… [+1792 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Windows Central"
+            },
+            "author": "Jennifer Young",
+            "title": "Blizzard confirms there won't be a BlizzCon in 2027, sets November 2028 dates instead",
+            "description": "Blizzard Entertainment has announced that BlizzCon will return to the Anaheim Convention Center on November 18–19, 2028, while celebrating a massive 2026 with new \"By the Numbers\" player statistics.",
+            "url": "https://www.windowscentral.com/gaming/blizzard-skips-2027-as-blizzcon-officially-locks-in-november-2028-return-dates",
+            "urlToImage": "https://cdn.mos.cms.futurecdn.net/9rcKaVSBXLKTHCEyLsco7n-1280-80.jpg",
+            "publishedAt": "2026-12-07T18:01:25Z",
+            "content": "It turns out our collective hunch was right on the money. After bringing the show back with a bang this past September, Blizzard has officially announced that BlizzCon will return to the Anaheim Conv… [+4299 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Medical Daily"
+            },
+            "author": "Ella Wynn",
+            "title": "Cambridge AI Spotted All 13 Kidney Cancers on Low-Dose Lung Screening Scans Without Contrast Dye in Yorkshire Trial",
+            "description": "A Cambridge-developed AI identified all 13 kidney cancers in nearly 4,000 low-dose lung screening scans, but researchers say larger studies are needed before clinical use.",
+            "url": "https://www.medicaldaily.com/cambridge-ai-detected-kidney-cancers-lung-screening-scans-482102",
+            "urlToImage": "https://d.medicaldaily.com/en/full/489512/reviewing-scans.jpg?w=1600&h=900&q=88&f=3b22e0d2cc0e9c48f0a1e39dbadd4e3b",
+            "publishedAt": "2026-12-07T18:01:03Z",
+            "content": "An artificial intelligence tool built at the University of Cambridge identified all 13 kidney cancers in scans from a screening trial of almost 4,000 people, using low-dose CT scans taken without con… [+6150 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": null,
+            "title": "Российский фондовый рынок приуныл - Lenta News",
+            "description": "<ol><li>Российский фондовый рынок приуныл  Lenta News\r\n</li><li>Российский рынок вновь окрасился в красный  Финам\r\n</li><li>Итоги торгов на Мосбирже 7 декабря  Ведомости\r\n</li><li>Российский рынок снизился с начала недели  Сбербанк\r\n</li><li>Рынок акций РФ на…",
+            "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiXkFVX3lxTFBRZ3JUSi1adlBIVXRNb0hvbGJPXzJWTmxMbldsbElPRUV6b3EtdlR2bDZkMDJvZlVwRjRYVEFBWlJLYXdNLWxia2IxZWIycEk0WWRlVzNQZzBwRExVRmfSAWNBVV95cUxPRzBuZVFsY2JWRy1adnAzRWVNazZoT09ILWt0M3M0QkFjaGZDN0Y5aHh2ekNmcWxFQ1FIQWNKSXk2bjVwRHliX0RaWURjMmp4T2toZnBjc1Y2NUd0OUIyQVFyc3c?oc%3D5%26hl%3Den-CA%26gl%3DCA%26ceid%3DCA:en&gl=FR&hl=en-CA&cm=2&pc=n&src=1&escs=AdYY5jC4GC7K8Lb2vM6-qMGNLNqDJuQ_bD-QS9ddyvPl0iw63RT3aeOcxhxAaJ_yvdMD3GaHHD-xAgLI0FQz6xG7ViF927xZBvqO",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T18:01:00Z",
+            "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": null,
+            "title": "Autovelox mobili, controlli Immacolata: dove sono fino al 13 dicembre - Auto",
+            "description": "Autovelox mobili, controlli Immacolata: dove sono fino al 13 dicembre  AutoVisualizza altri titoli e punti di vista su Google News",
+            "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOEJMak0xS2h6NkZTYXVtZFJpX2dPaUxJMjdTWGlGWFQyRlg4b3pZOU9WMFh0TTYxRmZXMy1qQVVJWWhVelBKUVFReEZsWE0yRE1INFpKWngwN0wxYmxUdEhoUXVESmxRVFMyZWVOa3pvXzlKeXhYRG1neFk2eUhNTnNBNnNpUE1HY25YeXdhbWFMbjM1OFJWd3RlZXVuTE4xVzkzWk9OV0tQYnNMc3NhSi1EbFFBWHY0dlJkZVJqM2XSAcMBQVVfeXFMTzZyRUNxQlBoblNRQW1kMnVPZ05Cbm5fNHVwYURQWkdKYmRiZFpNdHFTYnJUc0Vtclo1WlpZdDBLN3RjRmFZNGU5bEVfQ21zS0N1V3lXUXM4UklBT2pLOUpaZ0pRRm9RUnRrUEpmeFFHWEUzUm4zcWJYR2FyXzljUUhvRDg0QmZnVHFSRWpXQm5iZDJVamozQ2xJbjMyVEJ2dVpRcVQzaGVLU1NEYTMwbXlpQlFuRlNCS0V1eXM3Y04tTlVJ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCOolVSc8oMXAgtK_B6RB9PBHRgopnNcPYliq8dJ3oj8RJphcXJkPwCRpLFm46AyOybLiec3bisSsjDPEvwLUU058-pEkgs",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T18:01:00Z",
+            "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Mediaite"
+            },
+            "author": "Ahmad Jr Austin",
+            "title": "Stephen A. Smith and Dan Orlovsky Bicker Over Fashion in Utterly Absurd First Take Segment",
+            "description": "Stephen A. Smith and Dan Orlovsky got into a heated exchange on Monday's episode of First Take when the conversation shifted to... fashion.\nThe post Stephen A. Smith and Dan Orlovsky Bicker Over Fashion in Utterly Absurd First Take Segment first appeared on M…",
+            "url": "https://www.mediaite.com/media/sports/stephen-a-smith-and-dan-orlovsky-bicker-over-fashion-in-utterly-absurd-first-take-segment/",
+            "urlToImage": "https://www.mediaite.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-12-50-16-PM.jpg",
+            "publishedAt": "2026-12-07T18:00:50Z",
+            "content": "Screenshot\r\nStephen A. Smith and Dan Orlovsky got into a heated exchange on Monday’s episode of First Take when the conversation shifted to… fashion.\r\nThe segment initially started as a fashion discu… [+1434 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Théo MARIE-COURTOIS, Nina ISENI",
+            "title": "Wall Street's 23-hr Trading Day Opens To Limited Enthusiasm...",
+            "description": "The New York Stock Exchange and Nasdaq began a new 23-hour trading day on Monday, allowing for near-continuous commerce in US shares, a move analysts say is...",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/wall-streets-23-hr-trading-160348373.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/265ed244dfef839e49049b181ad8711832d15e8b3fbf3ffc191ce0a6e3142c0b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2F8ec0b2e7dbe86f8ba804100d102ccab4.jpg_up.jpg",
+            "publishedAt": "2026-12-07T18:00:14Z",
+            "content": "The new trading hours began on Monday, but regulators and analysts say there is limited demand for the expansion (Leonardo MUNOZ)\r\nThe New York Stock Exchange and Nasdaq began a new 23-hour trading d… [+3420 chars]"
+        },
+        {
+            "source": {
+                "id": "fox-news",
+                "name": "Fox News"
+            },
+            "author": "Efrat Lachter",
+            "title": "Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war",
+            "description": "Hezbollah supporters block Beirut roads as 115 soldiers and police are hurt in a week of unrest over an explosives case sent to the Judicial Council.",
+            "url": "https://www.foxnews.com/world/iran-backed-hezbollah-protests-unleash-chaos-middle-east-nation-fears-return-civil-war",
+            "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/hezbollah-supporters-protest.jpg",
+            "publishedAt": "2026-12-07T18:00:11Z",
+            "content": "Lebanon is facing a growing threat of internal conflict as Hezbollah supporters escalate violent anti-government protests, testing the country's leadership and its ability to confront the Iran-backed… [+10116 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Thoughtcatalog.com"
+            },
+            "author": "Nicole Stawiarski",
+            "title": "Why Life Feels So Boring Right Now, Based On Your Birth Month",
+            "description": "Boredom has a strange way of sneaking in, even when life on the surface looks perfectly fine. Research in psychology suggests that feelings of boredom are often linked to a lack of novelty, challen…",
+            "url": "https://thoughtcatalog.com/nicole-stawiarski/2026/12/why-life-feels-so-boring-right-now-based-on-your-birth-month/",
+            "urlToImage": "https://thoughtcatalog.com/wp-content/uploads/2026/05/pexels-cottonbro-4114908.jpg?w=768&h=768&crop=1",
+            "publishedAt": "2026-12-07T18:00:00Z",
+            "content": "Boredom has a strange way of sneaking in, even when life on the surface looks perfectly fine.\r\nResearch in psychology suggests that feelings of boredom are often linked to a lack of novelty, challeng… [+6997 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Mcsweeneys.net"
+            },
+            "author": "Chris Vandersall",
+            "title": "Our Family’s Code Word Is Norm Macdonald’s Three-Minute Long Moth Joke",
+            "description": "“Anthropic released news that AI has cracked advanced data protection encryption, and tech leaders have gotten together to give an urgent warning to the world.” — NBC - - -All right, everybody. As you know, there are a ton of frauds going around, and they’re …",
+            "url": "https://www.mcsweeneys.net/articles/our-familys-code-word-is-norm-macdonalds-three-minute-long-moth-joke",
+            "urlToImage": "https://tendency-prod.nyc3.cdn.digitaloceanspaces.com/oub3njhr3cfyalhx7j9lejgx42og",
+            "publishedAt": "2026-12-07T18:00:00Z",
+            "content": "“Anthropic released news that AI has cracked advanced data protection encryption, and tech leaders have gotten together to give an urgent warning to the world.” — NBC\r\nAll right, everybody. As you kn… [+3077 chars]"
+        },
+        {
+            "source": {
+                "id": "abc-news-au",
+                "name": "ABC News (AU)"
+            },
+            "author": "Karishma Vyas",
+            "title": "Australian man goes on trial in Pattaya suitcase murder case",
+            "description": "The trial of the Australian 45-year-old, who is accused of murdering a Thai girl aged 17 and hiding her body in a suitcase earlier this year, will begin today.",
+            "url": "https://www.abc.net.au/news/2026-12-08/murder-trial-of-simon-carman-begins-in-thailand/107469402",
+            "urlToImage": "https://live-production.wcms.abc-cdn.net.au/f80a99c2ba422d6081070fa545de9e7c?impolicy=wcms_crop_resize&cropH=446&cropW=792&xPos=0&yPos=15&width=862&height=485",
+            "publishedAt": "2026-12-07T18:00:00Z",
+            "content": "An Australian man accused of murdering a Thai teenager and hiding her body inside a suitcase in the popular holiday destination of Pattaya will stand trial in Thailand today.\r\nSimon Carman, 45, is ex… [+5259 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Den of Geek US"
+            },
+            "author": "Joe George",
+            "title": "Letterboxd Created a Generation of Cinephiles; Will the New York Times Change That?",
+            "description": "Ten years ago, internet commenters declared that cinephilia had died. The MCU and other IP-driven franchises had reinvented the artform, replacing movie stars with recognizable characters and turning stand-alone films into TV-style episodes in an ongoing shar…",
+            "url": "https://www.denofgeek.com/movies/letterboxd-generation-cinephiles-will-new-york-times-change-that/",
+            "urlToImage": "https://www.denofgeek.com/wp-content/uploads/2026/12/Dune_-Part-Three.jpg?fit=1200%2C675",
+            "publishedAt": "2026-12-07T18:00:00Z",
+            "content": "And, of course, users can review the films, via star ratings or written reviews. Sometimes the reviews are thoughtful and in-depth, like you’d find in traditional media. But the most popular tend to … [+2912 chars]"
+        },
+        {
+            "source": {
+                "id": "abc-news-au",
+                "name": "ABC News (AU)"
+            },
+            "author": "Hanan Dervisevic, Adelaide Miller",
+            "title": "Mortgage pain, rent rises and falling prices define 2026 housing market",
+            "description": "The 2026 housing market has been a wild ride. Here's how different households fared at the end of the year.",
+            "url": "https://www.abc.net.au/news/2026-12-08/2026-australia-housing-market-wrap-mortgage-rental-pain/107442332",
+            "urlToImage": "https://live-production.wcms.abc-cdn.net.au/fd3b70537ad7dc6744a0ca431d57bfac?impolicy=wcms_crop_resize&cropH=1688&cropW=3000&xPos=0&yPos=86&width=862&height=485",
+            "publishedAt": "2026-12-07T18:00:00Z",
+            "content": "For millions of Australians, housing was the financial story of 2026.\r\nMortgage repayments climbed, rents chewed up a growing share of incomes and home prices fell sharply across much of the country.… [+6992 chars]"
+        },
+        {
+            "source": {
+                "id": "abc-news-au",
+                "name": "ABC News (AU)"
+            },
+            "author": "Dana Morse",
+            "title": "'How dare someone do that?' National racism inquiry to release findings",
+            "description": "A national inquiry into racism, hatred and violence towards First Nations people launched in the wake of an attempted terror attack at an Invasion Day rally in Perth this year will deliver its final report later today.",
+            "url": "https://www.abc.net.au/news/2026-12-08/national-inquiry-racism-violence-targeting-first-nations-report/107460072",
+            "urlToImage": "https://live-production.wcms.abc-cdn.net.au/763895a3322973ad19dbbe6155eee682?impolicy=wcms_crop_resize&cropH=2592&cropW=4608&xPos=0&yPos=61&width=862&height=485",
+            "publishedAt": "2026-12-07T18:00:00Z",
+            "content": "When a smoking sock landed metres from Lyn Isaacs Phillis, she didn't think she was looking at a deadly weapon.\r\nShe was standing with her daughter and granddaughter, three generations of a Noongar, … [+9101 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Just Arsenal News"
+            },
+            "author": "Michelle",
+            "title": "Arteta told to copy Roberto De Zerbi and give Dowman more first team chances",
+            "description": "Pundit Alex Crook believes Mikel Arteta should follow Roberto De Zerbi’s example and give Max Dowman more opportunities in Arsenal’s first team after seeing how Tottenham have trusted Luca Williams-Barnett. Williams-Barnett started the north London derby agai…",
+            "url": "https://www.justarsenal.com/arteta-told-to-copy-roberto-de-zerbi-and-give-dowman-more-first-team-chances/427294",
+            "urlToImage": "https://icdn.justarsenal.com/wp-content/uploads/2022/10/crook-110x66.jpg",
+            "publishedAt": "2026-12-07T18:00:00Z",
+            "content": "Pundit Alex Crook believes Mikel Arteta should follow Roberto De Zerbis example and give Max Dowman more opportunities in Arsenals first team after seeing how Tottenham have trusted Luca Williams-Bar… [+2725 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Entrepreneur"
+            },
+            "author": "Stephan Airapetian",
+            "title": "Promoting Your Best Employee to Manager Could Be the Wrong Move. Consider This First.",
+            "description": "Your best performer isn’t always your best manager. Here’s how to avoid the promotion trap and choose leaders who actually help your business grow.",
+            "url": "https://www.entrepreneur.com/leadership/promoting-your-best-employee-to-manager-could-be-the-wrong-move-heres-what-to-consider-first",
+            "urlToImage": "https://www.entrepreneur.com/wp-content/uploads/sites/2/2026/12/promoting-best-employee-to-manager-1226-g-2256279549.jpg?resize=1200,675",
+            "publishedAt": "2026-12-07T18:00:00Z",
+            "content": "Opinions expressed by Entrepreneur contributors are their own.Key Takeaways\r\n<ul><li>Strong individual performance doesn’t guarantee strong leadership. Top employees may excel at their technical role… [+6270 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": null,
+            "title": "Supreme Court case could let states tighten voter proof-of-citizenship laws - The Washington Post",
+            "description": "<ol><li>Supreme Court case could let states tighten voter proof-of-citizenship laws  The Washington Post\r\n</li><li>Proof of citizenship case puts Thomas and Alito’s influence to the test  CNN\r\n</li><li>Supreme Court to hear fight over Arizona voting laws  CBS…",
+            "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMixgFBVV95cUxNRjBaN2dvVUV6d2V0RzB5SU04d1p6TGlwTFFCaTJtSUlTdk9oU1dfREJVekM3QXJqN1QxbjZVek9IX1pZWEpjdHFGUS1ZWVFaTzdodDkwcDBOTHdaYWVyNVQ1YUo2cUxyZHBkeUpmUUxhNnVzbzBfZjlCaEpHNU5PTW5UMloyT0FSOS1jcG9TVFh2Rm1NSXE4SWRDNzZYRGNVUGFRbWJrTkpDRUYxSmhZYWh3WEZySFl5b0VEbEstdXpieHZDUVE?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDJymXNosKm4sPHX1HhszatOqqk2tXuSPG3RhvmbYXeQ53QAjez0KfOEzoHh0cZFHOXhi-5PKuEMRmipW7rVhWIdpcvSfvH",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T18:00:00Z",
+            "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Dailyreckoning.com"
+            },
+            "author": "Bill Bonner",
+            "title": "Western Testudo",
+            "description": "On the benefits of negative feedback for kids, and empires...",
+            "url": "https://dailyreckoning.com/post/western-testudo",
+            "urlToImage": "https://images.ctfassets.net/vha3zb1lo47k/72WIGAPB8TCY5bWNskUPVD/bc8b917662fcf13073bf657196d5ce1d/dr-hero-img-12-07-26-1.jpg",
+            "publishedAt": "2026-12-07T18:00:00Z",
+            "content": "Isnt it the same for everyone?\r\nDepriving children of negative feedback doesnt really help them, does it? Give them As in school, even when they havent done their schoolwork. Give them a trophy, even… [+4151 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Variety"
+            },
+            "author": "Jennifer Maas",
+            "title": "Xbox’s Blizzard Sets Next BlizzCon Fan Convention for 2028",
+            "description": "Good news for “Diablo,” “World of Warcraft,” “Overwatch” and “StarCraft” fans: BlizzCon will return — but not for a couple years. On Monday, Xbox’s Blizzard Entertainment announced that its next BlizzCon fan convention will take place Nov. 18-19, 2028 at the …",
+            "url": "https://variety.com/2026/gaming/news/blizzcon-2028-dates-skip-2027-convention-1236967764/",
+            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/BlizzCon.jpg",
+            "publishedAt": "2026-12-07T18:00:00Z",
+            "content": "Good news for “Diablo,” “World of Warcraft,” “Overwatch” and “StarCraft” fans: BlizzCon will return — but not for a couple years.\r\nOn Monday, Xbox‘s Blizzard Entertainment announced that its next Bli… [+2451 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "New Zealand Herald"
+            },
+            "author": "John Weekes",
+            "title": "NZAero seeks $12m deal to supply Papua New Guinea with SuperPac aircraft",
+            "description": "Made in NZ, this ute of the skies could help move more coffee from remote highlands.",
+            "url": "https://www.nzherald.co.nz/business/companies/airlines/nzaero-seeks-12m-deal-to-supply-papua-new-guinea-with-superpac-aircraft/premium/GMBU2MQTXRGJNPNRRFNTKNQ4FI/",
+            "urlToImage": "https://www.nzherald.co.nz/resizer/v2/U2ILDEPRTZCU3MN7J525644M6Q.png?auth=f52866cb0ea32b4c48f0f205a88d0b17c8d0b46385d4557c7afcf92bc6c5e311",
+            "publishedAt": "2026-12-07T18:00:00Z",
+            "content": "That might help PNGs remote coffee growers reduce crop losses.\r\nAnd NZAero said the new deal could make New Zealand coffee roasters less reliant on supplies from more distant producers such as Brazil… [+3703 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Thephoblographer.com"
+            },
+            "author": "Thursten Kent",
+            "title": "Why Presets Make a Whole Shoot Look Consistent",
+            "description": "Ask any photographer what takes the most time after a shoot, and editing will be near the top of the list. It isn't the first photo that takes so long. It's the next hundred, because each one needs to look like it belongs with the rest. Lightroom presets are …",
+            "url": "https://www.thephoblographer.com/2026/12/07/lightroom-presets-consistent-shoot/",
+            "urlToImage": "https://www.thephoblographer.com/wp-content/uploads/2026/10/Chris-Gampat-The-Phoblographer-Sigma-FP2-review-sample-images-edited-Sigma-FP2LUMIX-S-40-F2-41-1250s400.jpg",
+            "publishedAt": "2026-12-07T18:00:00Z",
+            "content": "Ask any photographer what takes the most time after a shoot, and editing will be near the top of the list. It isn’t the first photo that takes so long. It’s the next hundred, because each one needs t… [+3869 chars]"
+        },
+        {
+            "source": {
+                "id": "fox-news",
+                "name": "Fox News"
+            },
+            "author": "Jon Root",
+            "title": "Brock Purdy should be considered greatest NFL success story since Kurt Warner not a \"system QB\"",
+            "description": "Brock Purdy's four-TD night over the Giants made him the MVP favorite over Joe Burrow, but critics like Ran Carthon still call him a system quarterback.",
+            "url": "https://www.foxnews.com/outkick-sports/brock-purdy-greatest-nfl-success-story-since-kurt-warner-still-called-system-qb",
+            "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/BROCK-PURDY-FOX-NEWS.png",
+            "publishedAt": "2026-12-07T17:59:32Z",
+            "content": "Brock Purdy has arguably been the most consistent quarterback in the NFL since replacing an injured Jimmy Garoppolo in 2022, yet he has routinely been subjected to analysts and talking heads devaluin… [+9591 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Android Central"
+            },
+            "author": "nickodiaz@sbcglobal.net (Nickolas Diaz) , Nickolas Diaz",
+            "title": "Had a memorable year? Google Photos Recap 2026 rolls out with your best moments",
+            "description": "Google Photos Recap is rolling out on Android for 2026. Gemini gets a little quirky with your photos for fun stories and highlights.",
+            "url": "https://www.androidcentral.com/apps-software/had-a-memorable-year-google-photos-recap-2026-rolls-out-with-your-best-moments",
+            "urlToImage": "https://cdn.mos.cms.futurecdn.net/Tw4TRkBjAM6jzYBQ3u4f4a-1904-80.jpg",
+            "publishedAt": "2026-12-07T17:58:55Z",
+            "content": ":first-child]:mt-0 [&amp;&gt;:last-child]:mb-0 [&amp;_p]:m-0 [&amp;_p]:text-sm [&amp;_p]:mb-6 [&amp;_ul]:m-0 [&amp;_ul]:mb-6 [&amp;_ul]:list-outside [&amp;_ul]:list-disc [&amp;_ul]:ps-4 [&amp;_ol]:m-… [+3141 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": null,
+            "title": "Parks Canada gets $40M funding boost from Ottawa, pledge to keep all park wardens - CBC",
+            "description": "<ol><li>Parks Canada gets $40M funding boost from Ottawa, pledge to keep all park wardens  CBC\r\n</li><li>Federal government to give Parks Canada extra $40M, impact on jobs unknown  CBC\r\n</li><li>Alberta MP calls on feds to reverse planned Parks Canada cuts  C…",
+            "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiogFBVV95cUxNT3ZLeDZTdnB6MG8tMHZNQkQ2S2dlTmU5d2ZGLUEtbVZ5b2JzQkJ5a2s2TzVCV3JoUkd2V09COUpnV3l1bUFhM3BhbXJNNklLSDREWWhPbE1ITW1lOWpFc1E2YkQ0b1JJS2dZTUZJTVotcEk3c2ZEbTZuc2g4NFBqU0Y1MTQzZW9Pc2c5REh5QWhTWkxabUFfNDd5M28zZmo0b0E?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jC7c7MGVU3IWrMwci27MjxJ7_bys2Ke3kg3JtAq58o-eJjgH14iAh0-8q6qeaGKqVn8Jh6YEEFe4zNxBF5_lbOgBy27ftZM",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T17:58:16Z",
+            "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+        },
+        {
+            "source": {
+                "id": "cbc-news",
+                "name": "CBC News"
+            },
+            "author": "Viktor Elias",
+            "title": "Parks Canada gets $40M funding boost from Ottawa, pledge to keep all park wardens",
+            "description": "The federal government is committing an additional $40 million annually to Parks Canada and pledging to retain all park wardens. It's unclear whether previously announced warden detachment closures in the North will go ahead.",
+            "url": "https://www.cbc.ca/news/canada/north/parks-canada-warden-jobs-funding-northern-detachments-9.7451096",
+            "urlToImage": "https://i.cbc.ca/ais/1.3619087,1465245173000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C101%2C1558%2C876%29%3B",
+            "publishedAt": "2026-12-07T17:58:16Z",
+            "content": "The federal government is committing an additional $40 million a year to Parks Canada and pledging to retain all park wardens, following weeks of concern over planned job cuts and the closure of ward… [+2285 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "Manvir Saini",
+            "title": "Haryana House session on Dec 11, set to ratify delimitation bill",
+            "description": "Haryana Assembly to reconvene Dec 11 to ratify Constitution (132nd Amendment) Bill on delimitation and women’s reservation; cabinet to finalise agenda.",
+            "url": "https://timesofindia.indiatimes.com/city/chandigarh/haryana-house-session-on-dec-11-set-to-ratify-delimitation-bill/articleshow/136539129.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136539127/136539127.jpg",
+            "publishedAt": "2026-12-07T17:58:02Z",
+            "content": "Chandigarh: The Haryana govt has called an assembly session on Dec 11, likely to ratify the Constitution (132nd Amendment) Bill, linked to the proposed delimitation and women’s reservation laws.Speak… [+2579 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Notebookcheck.net"
+            },
+            "author": "Vineet Washington",
+            "title": "First look at Samsung’s Dynamic Island ahead of Galaxy S27 launch",
+            "description": "Samsung has been working on its own version of Dynamic Island, and its final form is present in the One UI 9.5 beta. It’s just as you’d expect, offering similar design and functionality to Apple’s Dynamic Island.",
+            "url": "https://www.notebookcheck.net/First-look-at-Samsung-s-Dynamic-Island-ahead-of-Galaxy-S27-launch.1470963.0.html",
+            "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/oneui9-dynamic-island.jpg",
+            "publishedAt": "2026-12-07T17:58:00Z",
+            "content": "Samsung introduced its Now Bar with One UI 7 back with the Galaxy S25 series. More recently, it was discovered that the company is putting its own Dynamic Island-style spin on it with One UI 9.5. Now… [+1313 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": null,
+            "title": "First look at Samsung’s Dynamic Island ahead of Galaxy S27 launch - Notebookcheck",
+            "description": "<ol><li>First look at Samsung’s Dynamic Island ahead of Galaxy S27 launch  Notebookcheck\r\n</li><li>Galaxy S27 series could debut with two exciting iPhone-inspired upgrades, and here's your first look  PhoneArena\r\n</li><li>Here's a look at Samsung's upcoming D…",
+            "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMirwFBVV95cUxQN1pfX2xJb0JNbHRvcDVpLVpRNkdLdjVUcHpFODZfNzd5Y1dKcnVIMWVWcEpTU1pma3JqZzRKT1JKR3ZoU0RoZDE5NDJjdHBKbkJKa09PeEVBbmVBTGo5cF9INXdSV0pmVGZYT0RnZ1RDaElOU2tjeENFYXI5UkJUX2xNM2k4N1o2MGZ1ZTlLSjV4dENhWGpEV1FXMlVoWlh3OFVlYkRYd3ZDNTc0RWZz?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAgIffZww7Yx18oIj351qrcw_bSgmvZDAGeON1cdR1xeJVHaWhjvBP9syQ_R9xe585V9IG-aKpIldzn-k3ZS44c2YQk6opB",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T17:58:00Z",
+            "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": null,
+            "title": "Xbox now lets you sign in with a Google or Apple account - The Verge",
+            "description": "<ol><li>Xbox now lets you sign in with a Google or Apple account  The Verge\r\n</li><li>Faster, Simpler Ways to Sign In with XBOX  XBOX Wire\r\n</li><li>Xbox Announces Two New Ways To Create And Sign Into Accounts  Pure Xbox\r\n</li><li>Xbox says Apple and Google s…",
+            "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMihgFBVV95cUxOQXJONFpGaG1JYzJWV2prY01sczl5UDFQS1hvV19jSDVkX2oyVlNpTWRIb3dFY1ZKOFM5NHdHVFVZRlAtajAtRjJMa0dVSXdjRnRPV1RpVXQ1ckZXYUJPX2podHQzY0pLNnNMR3lfemRCRlNSYXQ3UE1iVzF6c3pZZ3NzbEkzUQ?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jA3y7vZWxJgnGnAY74EegR8VEVGwceQLpU_WP51fuIN3m0uBZD7bwzJjASEA5pD2fXfAObqr0hPQ06rWW96UhWhTt-dD0AF",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T17:57:56Z",
+            "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "The Big Lead"
+            },
+            "author": "Matt Larter",
+            "title": "Former MLB saves leader Emmanuel Clase found guilty on multiple charges in pitch-rigging scheme",
+            "description": "Guardians pitchers face serious consequences after pitch-rigging convictions.",
+            "url": "https://www.thebiglead.com/guardians-pitchers-clase-ortiz-guilty-charges-pitch-rigging-scheme-mlb/",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/5b1dab4285f714dbeca541277db397e76a987836dc09cb0f0939283e990dcdb8/lightyear_networkapi/resizefill_w1024_h683%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2Fb2320a0435aae8e621653187e5d04f9c.jpg",
+            "publishedAt": "2026-12-07T17:57:22Z",
+            "content": "A major MLB gambling scandal has reached a significant turning point after former Cleveland Guardians closer Emmanuel Clase was found guilty on multiple charges connected to an alleged pitch-rigging … [+2990 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "The Hollywood Gossip"
+            },
+            "author": "Tyler Johnson",
+            "title": "Kelsey Grammer Got ‘Heartbreaking’ Intervention From ‘Frasier’ Cast at Height of Fame",
+            "description": "Reading Time: 3 minutes'Frasier' star Jane Leeves is opening up about Kelsey Grammer's struggles.\nKelsey Grammer Got ‘Heartbreaking’ Intervention From ‘Frasier’ Cast at Height of Fame was originally published on The Hollywood Gossip.",
+            "url": "https://www.thehollywoodgossip.com/kelsey-grammer-got-heartbreaking-intervention-from-frasier-cast-at-height-of-fame/",
+            "urlToImage": "https://cdn.thehollywoodgossip.com/uploads/2026/12/GettyImages-2290510130-1-scaled.jpg",
+            "publishedAt": "2026-12-07T17:57:16Z",
+            "content": "Reading Time: 3minutesJane Leeves is opening up about the moment the Frasier cast staged an intervention for Kelsey Grammer, writing in her new memoir that watching her co-star struggle with addictio… [+4254 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "Times News Network",
+            "title": "‘Paschimbanga’ proposal in assembly on Dec 10",
+            "description": "West Bengal Assembly to debate renaming the state “Paschimbanga” on Dec 10; after cabinet nod, resolution must go to Centre and Parliament under Article 3.",
+            "url": "https://timesofindia.indiatimes.com/city/kolkata/paschimbanga-proposal-in-assembly-on-dec-10/articleshow/136539077.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136539060/136539060.jpg",
+            "publishedAt": "2026-12-07T17:56:59Z",
+            "content": "Kolkata: The West Bengal Assembly is set to take up a proposal to rename the state ‘Paschimbanga’ in English—aligning it with its existing Bengali and Hindi usage—on Dec 10 during the ongoing Winter … [+2335 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "NBCSports.com"
+            },
+            "author": "Brian Hamilton",
+            "title": "Heat vs. Pacers predictions: Odds, recent stats, trends and best bets for December 7",
+            "description": "Miami Heat vs. Indiana Pacers Betting Preview for December 7, 2026",
+            "url": "https://www.nbcsports.com/nba/news/heat-vs-pacers-predictions-odds-recent-stats-trends-and-best-bets-for-december-7",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/df77aa1b0ddfe1c66a10fbe50cc03426653ebc3a02ab321414b65c3aacd40527/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2F8fcd8e02861b865d95ebf9fc23e1ec33.jpg",
+            "publishedAt": "2026-12-07T17:56:38Z",
+            "content": "It took a beat, but Giannis Antetokounmpo and the Miami Heat (14-7) are currently amongst the elite in the Eastern Conference as they get set to take on Indiana Pacers (8-14) tonight at Gainbridge Fi… [+6048 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "TheJournal.ie"
+            },
+            "author": "Andrew Walsh",
+            "title": "‘My God, PJ was a villager’: Dublin bids farewell to PJ Gallagher with tears, memories and bikers",
+            "description": "Bikers, neighbours and lifelong friends gathered in Donnycarney to remember the many sides of PJ Gallagher, and the kindness that brought them together.",
+            "url": "https://www.thejournal.ie/pj-gallagher-tributes-funeral-stephanie-preissner-7250830-Dec2026/",
+            "urlToImage": "https://img2.thejournal.ie/article/7250830/river/?height=400&version=7250949",
+            "publishedAt": "2026-12-07T17:55:45Z",
+            "content": "LONG BEFORE THE motorcycles gathered to escort his coffin through Dublin, PJ Gallagher wrote about keeping his phone beside him overnight, waiting for a hospital to need a delivery.\r\nIn a 2014 articl… [+4414 chars]"
+        },
+        {
+            "source": {
+                "id": "fortune",
+                "name": "Fortune"
+            },
+            "author": "Camila Grigera Naón",
+            "title": "Bitcoin rises on report of push to address quantum concerns backed by BlackRock and Fidelity",
+            "description": "A nine-firm consortium said it will back Bitcoin developers' upgrade plans as Coinbase and Binance harden defenses.",
+            "url": "https://fortune.com/2026/12/07/bitcoin-report-push-quantum-concerns-blackrock-fidelity/",
+            "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2307590048-e1796666008454.jpg",
+            "publishedAt": "2026-12-07T17:55:30Z",
+            "content": "Bitcoin, which has taken a beating in recent weeks over AI and quantum fears, finally got a bit of good news. The cryptocurrencys price rose 3% on Monday to about $47,700 after hitting a weekend low … [+2922 chars]"
+        },
+        {
+            "source": {
+                "id": "usa-today",
+                "name": "USA Today"
+            },
+            "author": "Garrett Burroughs, Vikings Wire",
+            "title": "ESPN discusses the potential free agency of Kirk Cousins",
+            "description": "What could the free agency look like for Kirk Cousins this offseason?",
+            "url": "https://vikingswire.usatoday.com/story/sports/nfl/vikings/2026/12/07/espn-discusses-the-potential-free-agency-of-kirk-cousins/93112556007/",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/b35c7092ce109336d475f720d0413e91ee9ca741071c1d38bff2d474c0c39f4b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fminnesota_vikings_wire_usa_today_sports_articles_625%2F7891599f088196716a4794bf5b57582a.jpg",
+            "publishedAt": "2026-12-07T17:55:29Z",
+            "content": "Since returning to the Minnesota Vikings via trade, quarterback Kirk Cousins has raised the floor of this offense, keeping them much more competitive and reducing their reliance on the defense. Howev… [+1106 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Disneytouristblog.com"
+            },
+            "author": "Tom Bricker",
+            "title": "Lightning Lane Multi Pass Returns to Record High, But No Increase Following $50 Premier Pass Price Hike",
+            "description": "Following a $50 price hike for Lightning Lane Premier Pass on Christmas Day, Walt Disney World has now released Lightning Lane Multi-Pass pricing through New Year’s Eve. Although prices return to their record highs on the mass market paid FastPass replacement…",
+            "url": "https://www.disneytouristblog.com/lightning-lane-multi-pass-returns-to-record-high-but-no-increase-following-50-premier-pass-price-hike/",
+            "urlToImage": "https://www.disneytouristblog.com/wp-content/uploads/2026/12/lightning-lane-paid-fastpass-magic-kingdom-disney-world-258.jpg",
+            "publishedAt": "2026-12-07T17:55:24Z",
+            "content": "Following a $50 price hike for Lightning Lane Premier Pass on Christmas Day, Walt Disney World has now released Lightning Lane Multi-Pass pricing through New Year’s Eve. Although prices return to the… [+11858 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Kate Murphy",
+            "title": "Thousands march in cities across U.S. to demand justice for NYC chef Jacky Jie Cai Liang",
+            "description": "Thousands of demonstrators took to the streets of New York City, San Francisco and Chicago on Saturday to demand justice for Jacky Jie Cai Liang, a 42-year-old chef who died following an attack allegedly carried out by three teenagers on the subway in Brookly…",
+            "url": "https://www.yahoo.com/news/us/article/thousands-march-in-cities-across-the-us-to-demand-justice-for-brooklyn-chef-jacky-jie-cai-liang-175503742.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/fd6a5887730286c808203e45823879f410548e05b4faf3a3816949e4671133b3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-jacky-jie-cai-liang-protest_6252.jpg",
+            "publishedAt": "2026-12-07T17:55:03Z",
+            "content": "Thousands of demonstrators took to the streets of New York City, San Francisco and Chicago on Saturday to demand justice for Jacky Jie Cai Liang, a 42-year-old chef who died following an attack alleg… [+4216 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Biztoc.com"
+            },
+            "author": null,
+            "title": "Grove Collaborative at risk of NYSE delisting, again",
+            "description": "This story was originally published on Retail Dive. To receive daily news and insights, subscribe to our free daily Retail Dive newsletter.\nGrove Collaborative received notice from the New York Stock Exchange that its common stock was trading below the contin…",
+            "url": "https://biztoc.com/x/abda7facb181c531",
+            "urlToImage": "https://cdn.biztoc.com/abda7facb181c531_s.webp",
+            "publishedAt": "2026-12-07T17:54:41Z",
+            "content": "This story was originally published on Retail Dive. To receive daily news and insights, subscribe to our free daily Retail Dive newsletter.Grove Collaborative received notice from the New York Stock … [+149 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "The Journal News | LoHud.com"
+            },
+            "author": "Phil Strum, Stephen Haynes",
+            "title": "Wrestling schedule, scoreboard as Section 1 duals kick off",
+            "description": "The Section 1 dual meet wrestling tournament kicks off this week, a highlight on this week's schedule",
+            "url": "https://www.lohud.com/story/sports/high-school/wrestling/2026/12/07/section-1-ny-wrestling-chsaa-ais-schedule-scoreboard-as-section-1-duals-kick-off/93130149007/",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/abb94b73192f40b8d5e8916749ae2291567a153493a1c593cae5f618a4fc0374/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flohud-the-journal-news%2Fbdb245c6a67d0e644f204b7814d8566a.jpg",
+            "publishedAt": "2026-12-07T17:54:28Z",
+            "content": "Wrestling season in the Lower Hudson Valley is very much underway and the Section 1 dual meet tournament begins this week.\r\nHere's a look at the upcoming wrestling schedule. The first rankings of the… [+3339 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Slashdot.org"
+            },
+            "author": "feedfeeder",
+            "title": "Supreme Court weighs whether parents can challenge Washington law intended to help transgender youth - AP News",
+            "description": "Supreme Court weighs whether parents can challenge Washington law intended to help transgender youthAP News Supreme court to hear arguments on parental rights in trans youth cases – US politics liveThe Guardian Supreme Court hears case about Washington law on…",
+            "url": "https://slashdot.org/firehose.pl?op=view&id=186994459",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T17:54:01Z",
+            "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Slashdot.org"
+            },
+            "author": "feedfeeder",
+            "title": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social - The New York Times",
+            "description": "Trump Posts Renderings of a Transformed Kennedy Center to Truth SocialThe New York Times Kennedy Center Honors move across town on Monday as the venue itself is closed for repairsNBC4 Washington Trump shares rendering of transformed, neoclassical Kennedy Cent…",
+            "url": "https://slashdot.org/firehose.pl?op=view&id=186994453",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T17:53:41Z",
+            "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Dailymail.com"
+            },
+            "author": "Eve Buckland",
+            "title": "Amanda Seyfried is spitting image of fraudster Elizabeth Holmes as she quips 'I'm high right now!' in wild video",
+            "description": "Amanda Seyfried put on an extremely animated display as she hit up her after party after hosting Saturday Night Live recently.",
+            "url": "https://www.dailymail.com/tvshowbiz/article-16351589/Amanda-Seyfried-Elizabeth-Holmes-high-wild-video-snl.html",
+            "urlToImage": "https://i.dailymail.com/1s/2026/12/07/17/112950801-0-image-m-16_1796665452671.jpg",
+            "publishedAt": "2026-12-07T17:53:25Z",
+            "content": "Amanda Seyfried put on an extremely animated display as she hit up her after party after hosting Saturday Night Live recently.\r\nThe You Can See Everything star, who is gearing up for a busy awards se… [+5639 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Slashdot.org"
+            },
+            "author": "feedfeeder",
+            "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing - NPR",
+            "description": "As Germany's far-right AfD prepares to govern its first state, resistance is growingNPR See more headlines &amp; perspectives on Google News ...",
+            "url": "https://slashdot.org/firehose.pl?op=view&id=186994447",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T17:53:19Z",
+            "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Slashdot.org"
+            },
+            "author": "feedfeeder",
+            "title": "Trump demands giant Fed rate cuts as Warsh faces another hike - TheStreet",
+            "description": "Trump demands giant Fed rate cuts as Warsh faces another hikeTheStreet Trump demands ‘giant’ Fed rate cut, days before an expected hikeNBC News Fact-checking Trump's claims that there 'is no real inflation'PBS Trump lashes out at Federal Reserve over interest…",
+            "url": "https://slashdot.org/firehose.pl?op=view&id=186994445",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T17:53:08Z",
+            "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Pew Research Center"
+            },
+            "author": "Beshay Sakla",
+            "title": "Americans Increasingly Say They See AI Summaries in Search Results",
+            "description": "About three-quarters of U.S. adults (77%) come across AI summaries in search results at least sometimes.",
+            "url": "https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/",
+            "urlToImage": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.07_ai-summary_featured.png",
+            "publishedAt": "2026-12-07T17:53:06Z",
+            "content": "Many search engines like Google or Bing now use artificial intelligence (AI) to provide users with short answers or overviews that are separate from traditional search results.\r\nAbout three-quarters … [+4008 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": null,
+            "title": "California Lawmakers Seek to Embed Safety Auditors in AI Companies - WSJ",
+            "description": "<ol><li>California Lawmakers Seek to Embed Safety Auditors in AI Companies  WSJ\r\n</li><li>'AI is not the 4th branch of government': A lawmaker wants to set limits  NPR\r\n</li><li>California Lawmakers to Unveil Pacing Bills; NSA May Restrict Cryptography Resear…",
+            "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMifEFVX3lxTE9qX2UxdDR3SXRiUWRmUUJ3eGpIbkJ6RnhvRzA2UzV2ODBiN1hkb0JLSTRoQ0o1NmNOWFk3ZUtvSUp1RmZNam9YYzBkVUMwOVFZUTBuVkR6aUJYUGc4bGVBQWRLNnJERTdhMmRqYm12WkJ6dWMxUGF1M0VzSHc?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBDdnJmKfxvSzglnDgwhgUvb972TcCpoBx_oSdpKAkzAMXNK3lgx2pbEsOBB-UOiYFvJ36c1jPACrqPMvUTHBrXW2JCq25p",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T17:53:00Z",
+            "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Slashdot.org"
+            },
+            "author": "feedfeeder",
+            "title": "12 things to know about the final 12-team College Football Playoff - The New York Times",
+            "description": "12 things to know about the final 12-team College Football PlayoffThe New York Times Key for each team to win the CFP title and what could stop themESPN Texas football, Texas Tech made 2026 CFP. Here are odds to win it allUSA Today College Football Playoff br…",
+            "url": "https://slashdot.org/firehose.pl?op=view&id=186994443",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T17:52:58Z",
+            "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Slashdot.org"
+            },
+            "author": "feedfeeder",
+            "title": "Week 13 losses for AFC 1-seed contenders: What now for Bills, Bengals, Jaguars? - ESPN",
+            "description": "Week 13 losses for AFC 1-seed contenders: What now for Bills, Bengals, Jaguars?ESPN 2026 NFL season, Week 13: What We Learned from Sunday's gamesNFL.com Week 13 grades for every team: Bengals get failing grade, 49ers and Bears both earn 'A-'CBS Sports Week 13…",
+            "url": "https://slashdot.org/firehose.pl?op=view&id=186994439",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T17:52:48Z",
+            "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "The Detroit News"
+            },
+            "author": "Angelique S. Chengelis",
+            "title": "Michigan recruit said he plans to stick with school regardless of next coach",
+            "description": "Defensive lineman from Texas says he trusts that the school will bring a quality coach to replace Whittingham.",
+            "url": "https://www.detroitnews.com/story/sports/college/university-michigan/2026/12/07/michigan-recruit-said-he-plans-to-stick-with-school-regardless-of-next-coach/93130831007/",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/78674786edabe6e2315d493e16ce00604556f43f080a4406ae29ca636af0d93c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit_news_articles_230%2F49c841cccb271506692202e4d0ecf628.jpg",
+            "publishedAt": "2026-12-07T17:52:42Z",
+            "content": "At least one incoming Michigan football freshman, who signed with the program last week during the early signing period, said he's unfazed by the coaching staff transition and the uncertainty regardi… [+3024 chars]"
+        },
+        {
+            "source": {
+                "id": "cbc-news",
+                "name": "CBC News"
+            },
+            "author": "Last Updated: 35 minutes ago",
+            "title": "Sask. town officials encourage compassion after child fatally shot by young relative",
+            "description": "Town officials in Esterhazy, Sask., are offering their support and condolences to community members after a child died in a fatal shooting incident. RCMP say another child, who was related to the victim, was responsible for causing the fatal injury.",
+            "url": "https://www.cbc.ca/news/canada/saskatchewan/esterhazy-child-shot-statement-9.7451136",
+            "urlToImage": "https://i.cbc.ca/ais/09e80d03-e7f1-4286-9a2d-a85e2d26ea64,1796664467529/full/max/0/default.jpg?im=Crop%2Crect%3D%281379%2C1170%2C4478%2C2518%29%3B",
+            "publishedAt": "2026-12-07T17:52:42Z",
+            "content": "Town officials in Esterhazy, Sask., are offering support and condolences to community members after a child killed another child in a fatal shooting incident on Friday night.\r\n\"Our hearts are with ev… [+1646 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Pew Research Center"
+            },
+            "author": "Beshay Sakla",
+            "title": "The Share of Americans Who Get News From AI Chatbots Has Ticked Up Since 2025",
+            "description": "More than half of Americans who ever get news from AI chatbots say they encounter information that’s inaccurate at least sometimes (57%).",
+            "url": "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/",
+            "urlToImage": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.07_ai-chatbot_featured.png",
+            "publishedAt": "2026-12-07T17:52:31Z",
+            "content": "Pew Research Center illustration. (Yuliya Hrelik via Getty Images)\r\nAmericans have become more likely to use artificial intelligence (AI) chatbots, and the share who say they get news this way has al… [+2920 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": null,
+            "title": "Uncle Nearest co-founder arrested at DFW Airport in $250M whiskey fraud case - FOX 4 News Dallas-Fort Worth",
+            "description": "<ol><li>Uncle Nearest co-founder arrested at DFW Airport in $250M whiskey fraud case  FOX 4 News Dallas-Fort Worth\r\n</li><li>Founder of Uncle Nearest, an Embattled Whiskey Company, Is Arrested  The New York Times\r\n</li><li>Federal charges against Uncle Neares…",
+            "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMioAFBVV95cUxNd1ZKS21ndV9rUnpzMDZBUEVEM3FXTjdBdmFFWUhHWFBzN1A2dnJYWEFYNHBiNl9FOVVubllwSHE4YUhBWTRBYnltZEdpTFhpQTlqa1ktR21wbzY2d3A1Y3hEUExGRnNiX2Z6a0s5YzE5UDVETVlydjhIQUhRMGFCeDZwZnNQU1Q5WDEyU3BlaklUcnlneEhwaU1HR0hSYmZC?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCb-T4PyOfoaOZkjZDydAznqiIGytrYxt-aGkshOY-gMqtRktmvwiJIY-ENGsjPUYkKU2NprfRUj_Bj4XXknFNgviZSA_AZ",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T17:52:27Z",
+            "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "NBC Chicago"
+            },
+            "author": "Danielle Abreu",
+            "title": "Missouri man dies of tick-borne meat allergy after eating a cheesesteak",
+            "description": "Tyler Beasley became the second documented U.S. death linked to alpha-gal syndrome after suffering a severe allergic reaction hours after eating a cheesesteak…",
+            "url": "https://www.nbcchicago.com/news/national-international/missouri-man-dies-of-tick-borne-meat-allergy-after-eating-a-cheesesteak/4025802/",
+            "urlToImage": "https://media.nbcchicago.com/2022/05/GettyImages-1296572697.jpg?quality=85&strip=all&resize=1200%2C675",
+            "publishedAt": "2026-12-07T17:52:16Z",
+            "content": "A 36-year-old Missouri man died from an undiagnosed alpha-gal syndrome, the tick-borne illness that triggers an allergy to red meat, hours after eating a cheesesteak.\r\nTyler Beasley's death on May 1 … [+5050 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Windows Central"
+            },
+            "author": "richard.devine@futurenet.com (Richard Devine) , Richard Devine",
+            "title": "GTA 6's NPCs and their anger are merely a parody of today's society",
+            "description": "Wondering why the NPCs in GTA 6 are so angry all the time? It turns out there's a pretty solid reason, and it's down to society. Not Florida.",
+            "url": "https://www.windowscentral.com/gaming/gta-6-npcs-are-mostly-always-angry-but-thats-because-theyre-a-parody-of-todays-society",
+            "urlToImage": "https://cdn.mos.cms.futurecdn.net/KhTMHsQuR73npSK2sLQBGS-1683-80.png",
+            "publishedAt": "2026-12-07T17:52:05Z",
+            "content": "The world that Rockstar Games created for GTA 6 is simply unmatched in terms of its size, immersion, and its interactivity. Environments feel alive, and a big part of that is the NPC behavior.\r\nBut a… [+2385 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "menshealth.com"
+            },
+            "author": "Cassidy Randall",
+            "title": "Lyme Disease Is Scary Enough. Then Came the Conspiracy Theories.",
+            "description": "As tick populations explode, misinformation is threatening to derail the fight against Lyme.",
+            "url": "https://www.menshealth.com/health/a74411753/lyme-disease-vaccine-misinformation/",
+            "urlToImage": "https://hips.hearstapps.com/hmg-prod/images/7f355d6d-a319-4dae-a757-6001a3b22708.jpg?crop=0.529756398397xw:1xh;center,top&resize=1200:*",
+            "publishedAt": "2026-12-07T17:51:20Z",
+            "content": "EARLIER THIS SUMMER, Edward Group, a chiropractor, and David Avocado Wolfe, a nutritionist, hosted a two-hour streaming event called the Tick Invasion Solutions Summit. Both men have amassed hundreds… [+21202 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "CinemaBlend"
+            },
+            "author": "mick.joest@CinemaBlend.com (Mick Joest) , Mick Joest",
+            "title": "The 90 Day Fiancé Cast’s New Christmas Song Feels Like A Disaster I Can’t Look Away From",
+            "description": "This is quite an unexpected gift.",
+            "url": "https://www.cinemablend.com/television/the-90-day-fiance-cast-christmas-song-music-video-disaster",
+            "urlToImage": "https://cdn.mos.cms.futurecdn.net/EPaWrQrjrgBdua2NZzZPx6-2000-80.jpg",
+            "publishedAt": "2026-12-07T17:51:03Z",
+            "content": "The holiday season is upon us, and TLC has something for those needing a break from the best Christmas movies. Granted, I'm not sure Big Ed Santa is blessing us or punishing us for tuning in during t… [+2972 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Courtney Martinez",
+            "title": "Falcons QB Michael Penix Jr. ruled out for next game with shoulder injury",
+            "description": "Atlanta Falcons quarterback Michael Penix Jr. will miss the team’s next game against the Cleveland Browns.",
+            "url": "https://sports.yahoo.com/nfl/articles/falcons-qb-michael-penix-jr-175101470.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/108b67e03e8d5adff6fea3811bab8f9da1e18b4c6be790e41306511588ccf3b5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwsb_cox_articles_232%2F3a55bfbd506a05b78b2f1dbb1c891dee.jpg",
+            "publishedAt": "2026-12-07T17:51:01Z",
+            "content": "Atlanta Falcons quarterback Michael Penix Jr. will miss the team's next game against the Cleveland Browns.\r\nPenix Jr. left Sunday's game with a left shoulder injury and did not return. Falcons head c… [+385 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Pew Research Center"
+            },
+            "author": "Beshay Sakla",
+            "title": "Acknowledgments",
+            "description": "Pew Research Center is a subsidiary of The Pew Charitable Trusts, its primary funder. This is the latest report in Pew Research Center’s ongoing investigation of the state of news, information and journalism in the digital age, a research program funded by Th…",
+            "url": "https://www.pewresearch.org/journalism/2026/12/07/search-news-acknowledgments/",
+            "urlToImage": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/PJ_26.12.07_search-news_featured.jpg",
+            "publishedAt": "2026-12-07T17:50:41Z",
+            "content": "Pew Research Center is a subsidiary of The Pew Charitable Trusts, its primary funder. This is the latest report in Pew Research Centers ongoing investigation of the state of news, information and jou… [+827 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Pew Research Center"
+            },
+            "author": "Beshay Sakla",
+            "title": "How Americans Use Search Engines to Get News",
+            "description": "Seven-in-ten U.S. adults say they get news from Google or other search engines at least sometimes, often to learn more about a story or check whether it's true.",
+            "url": "https://www.pewresearch.org/journalism/2026/12/07/how-americans-use-search-engines-to-get-news/",
+            "urlToImage": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/PJ_26.12.07_search-news_featured.jpg",
+            "publishedAt": "2026-12-07T17:50:40Z",
+            "content": "(bigtunaonline via Getty Images)\r\nAbout this research\r\nSearch engines have long been an important way Americans get news. This Pew Research Center report takes a closer look at how search fits into U… [+6006 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "Yudhvir Rana",
+            "title": "Amarinder’s return puts lens on Congress equations in Majha",
+            "description": "Captain Amarinder Singh returns to Congress ahead of Punjab 2027 polls, spotlighting Majha power equations and whether he can regain influence amid new leaders.",
+            "url": "https://timesofindia.indiatimes.com/city/chandigarh/amarinders-return-puts-lens-on-congress-equations-in-majha/articleshow/136538783.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136538773/136538773.jpg",
+            "publishedAt": "2026-12-07T17:50:20Z",
+            "content": "Amritsar: Capt Amarinder Singh’s return to the Congress ahead of the 2027 assembly elections has put his political standing in Majha and the party’s changed leadership equations in the region under s… [+2225 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "Yudhvir Rana",
+            "title": "‘Wanted only for votes’: Punjab migrant workers seek assembly representation",
+            "description": "Punjab migrant workers from UP, Bihar and Himachal seek dignity, equal status and assembly representation ahead of 2027 polls, alleging parties want only votes.",
+            "url": "https://timesofindia.indiatimes.com/city/chandigarh/wanted-only-for-votes-punjab-migrant-workers-seek-assembly-representation/articleshow/136538728.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136538727/136538727.jpg",
+            "publishedAt": "2026-12-07T17:50:18Z",
+            "content": "Amritsar: Ahead of the 2027 Punjab assembly elections, migrants from Uttar Pradesh, Bihar, and Himachal Pradesh have demanded political representation, social dignity, and equal status, alleging that… [+2995 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "Times News Network",
+            "title": "K’taka icons to get legal cover as cabinet clears heritage bill",
+            "description": "Karnataka cabinet clears Asmita and Cultural Symbols Protection Bill, 2026, with up to 3 years jail for damaging icons, memorials or insulting symbols.",
+            "url": "https://timesofindia.indiatimes.com/city/bengaluru/ktaka-icons-to-get-legal-cover-as-cabinet-clears-heritage-bill/articleshow/136538788.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136538787/136538787.jpg",
+            "publishedAt": "2026-12-07T17:50:14Z",
+            "content": "Bengaluru: Damaging Karnataka’s cultural icons and memorials could attract up to three years in jail, while insulting state symbols with the intent to incite violence or trigger public disorder could… [+3466 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Knoxville News Sentinel"
+            },
+            "author": "Stephen Thompson",
+            "title": "Where is Tennessee basketball in top 25 polls, NET rankings after NC State?",
+            "description": "See where Tennessee basketball is ranked in the new top 25 polls after a stunning loss to NC State.",
+            "url": "https://www.knoxnews.com/story/sports/college/university-of-tennessee/mens-basketball/2026/12/07/tennessee-basketball-rankings-vols-drop-in-coaches-poll/93093064007/",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/7874a9c23f9f8ef15f19130cbc360c4774bdf906da09c93bd3cd1c741cb7d79b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fknox-news-the-knoxville-news-sentinel%2F4c02fffb6bc32c5b8f4662c39e52f4af.jpg",
+            "publishedAt": "2026-12-07T17:50:04Z",
+            "content": "Tennessee basketball's stunning loss to NC State in Nashville sent them falling down the USA TODAY Sports Coaches Poll.\r\nVoters dropped the Vols (8-2) to No. 17 in the latest rankings released on Dec… [+3397 chars]"
+        },
+        {
+            "source": {
+                "id": "fox-news",
+                "name": "Fox News"
+            },
+            "author": "Sadie Chafe",
+            "title": "Retro Wendy's design comes to nostalgic Ohio restaurant thanks to Dave Thomas' daughter",
+            "description": "The daughter of Wendy's founder Dave Thomas opens a retro location in Columbus, Ohio, honoring her father with newspaper-print tables, blue pinstriped tile and Tiffany-style lamps.",
+            "url": "https://www.foxnews.com/food-drink/retro-wendys-design-comes-nostalgic-ohio-restaurant-thanks-dave-thomas-daughter",
+            "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Wendy_s-retro-restaurant.png",
+            "publishedAt": "2026-12-07T17:49:45Z",
+            "content": "Fans of fast-food chain Wendy's can now take a trip down memory lane with a restaurant inspired by the brand's early years, created by Wendy Thomas, the brand's namesake and daughter of founder Dave … [+3437 chars]"
+        },
+        {
+            "source": {
+                "id": "fox-news",
+                "name": "Fox News"
+            },
+            "author": "Ryan Gaydos",
+            "title": "MLB pitchers convicted on charges in gambling scheme",
+            "description": "Cleveland Guardians pitchers Emmanuel Clase and Luis Ortiz were both convicted on charges in relation to a gambling scheme that came to light last year.",
+            "url": "https://www.foxnews.com/outkick-sports/mlb-pitchers-convicted-charges-gambling-scheme",
+            "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2025/10/emmanuel-clase-luis-ortiz-102225.jpg",
+            "publishedAt": "2026-12-07T17:49:44Z",
+            "content": "This material may not be published, broadcast, rewritten, or redistributed. ©2026 FOX News Network, LLC. All rights reserved. Quotes displayed in real-time or delayed by at least 15 minutes. Market d… [+145 chars]"
+        },
+        {
+            "source": {
+                "id": "fox-sports",
+                "name": "Fox Sports"
+            },
+            "author": "The Associated Press",
+            "title": "Manchester City's Enzo Maresca Won't Let Scandal 'Noise' Affect His Team",
+            "description": "Manchester City manager Enzo Maresca insists he still has faith in the club’s leadership amid the the financial scandal engulfing the team.",
+            "url": "https://www.foxsports.com/stories/soccer/man-city-manager-maresca-says-he-still-trusts-the-clubs-leadership-after-latest-ruling-in-scandal",
+            "urlToImage": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/enzo-scaled.jpg?ve=1&tl=1",
+            "publishedAt": "2026-12-07T17:49:25Z",
+            "content": "Manchester City manager Enzo Maresca insisted Monday he still has faith in the club's leadership, a day after key executives were implicated in a ruling in the financial scandal engulfing the English… [+2294 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "ComingSoon.net"
+            },
+            "author": "Rahul Majumdar",
+            "title": "HBO Boss Stands Firm on J.K. Rowling Amid Harry Potter Backlash",
+            "description": "HBO's boss stands by J.K. Rowling despite controversy surrounding her views and the upcoming Harry Potter TV series.\nThe post HBO Boss Stands Firm on J.K. Rowling Amid Harry Potter Backlash appeared first on ComingSoon.net - Movie Trailers, TV & Streaming New…",
+            "url": "https://www.comingsoon.net/tv/news/2239282-hbo-boss-jk-rowling-harry-potter-backlash",
+            "urlToImage": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/5_372778.jpg?resize=1200,630",
+            "publishedAt": "2026-12-07T17:49:23Z",
+            "content": "HBOs upcoming Harry Potter series has faced controversy over J.K. Rowlings views, but the network has no intention of distancing itself from the author. The update on HBOs stance comes from Casey Blo… [+1560 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "Meghna Dhulia",
+            "title": "Young quizzers make waves as ocean trivia tests their mettle",
+            "description": "WWF-India’s Wild Wisdom Global Challenge 2026 ocean quiz drew 7 lakh students; Sunbeam English School, Varanasi won and will compete globally Dec 16.",
+            "url": "https://timesofindia.indiatimes.com/city/delhi/young-quizzers-make-waves-as-ocean-trivia-tests-their-mettle/articleshow/136538762.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136538761/136538761.jpg",
+            "publishedAt": "2026-12-07T17:49:18Z",
+            "content": "New Delhi: Which coastal ecosystem forms where freshwater meets seawater? What inspired the design of a competitive swimsuit? From identifying colourful marine molluscs to decoding five-letter words … [+3021 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Sports Illustrated"
+            },
+            "author": "Thomas Carelli",
+            "title": "Will Fantasy Football Owners Have Tee Higgins Back from Injury Against Chiefs in Week 14?",
+            "description": "Tee Higgins works back from a two-game absence due to a hamstring injury.",
+            "url": "https://www.si.com/onsi/fantasy/injuries/tee-higgins-injury-update-hamstring-week-14-chiefs-fantasy-football",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/372046e5d26125e256379e95d37f339f4ef5c60b80880e9317e1b8da41a12c4f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffantasy_sports_on_si_football_456%2F1978c988fba97ca5659b5c78435994a4.jpg_up.jpg",
+            "publishedAt": "2026-12-07T17:49:17Z",
+            "content": "Tee Higgins was ruled inactive at the last minute in Week 13, causing fantasy managers to scramble. It wasn't ideal, but that is the game of football. Players get hurt; it happens. As we head into We… [+2589 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "TNN",
+            "title": "HC says husband liable to maintain non working wife at same standard as him",
+            "description": "Delhi High Court raised interim maintenance from Rs 75,000 to Rs 2 lakh, ruling a non-earning wife is entitled to her estranged husband’s living standard.",
+            "url": "https://timesofindia.indiatimes.com/city/delhi/hc-says-husband-liable-to-maintain-non-working-wife-at-same-standard-as-him/articleshow/136538760.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136538759/136538759.jpg",
+            "publishedAt": "2026-12-07T17:49:05Z",
+            "content": "New Delhi: A wife is entitled to the same standard of living commensurable with the status and lifestyle of her estranged husband, Delhi High Court has stressed, enhancing the interim monthly mainten… [+2404 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Drunkenstepfather.com"
+            },
+            "author": "Jesus Martinez",
+            "title": "Natalie Lind Titty Cleavage of the Day",
+            "description": "I guess I should update the site with very important HOLLYWOOD TITTY NEWS, since anyone who gives a shit about HOLLYWOOD TITTY news has already fully absorbed the HOLLYWOOD TITTY before it was news, but when it was in real time becoming news…. HOLLYWOOD has a…",
+            "url": "https://drunkenstepfather.com/2026/12/07/natalie-lind-titty-cleavage-of-the-day",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T17:49:01Z",
+            "content": "I guess I should update the site with very important HOLLYWOOD TITTY NEWS, since anyone who gives a shit about HOLLYWOOD TITTY news has already fully absorbed the HOLLYWOOD TITTY before it was news, … [+1753 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "AlokKNMishra",
+            "title": "Delhi may ratify 132 Constitution Amendment Bill on Dec 11",
+            "description": "Delhi Assembly to hold special session Dec 11 to ratify Constitution (132nd Amendment) Bill 2026 on delimitation and 33% women’s reservation.",
+            "url": "https://timesofindia.indiatimes.com/city/delhi/delhi-may-ratify-132-constitution-amendment-bill-on-dec-11/articleshow/136538751.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136538750/136538750.jpg",
+            "publishedAt": "2026-12-07T17:48:45Z",
+            "content": "New Delhi: Delhi Assembly will hold a special session on Dec 11 to take forward the process of approving legislative provisions related to delimitation and women’s reservation. The Constitution (132n… [+2141 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Dailymail.com"
+            },
+            "author": "Noor Qurashi",
+            "title": "Two more 'suspicious' items found in Oxfordshire barracks being examined, counter-terror cops reveal",
+            "description": "Two 'suspicious' items are being examined by counter-terror police after they were discovered at a barracks in Oxfordshire.",
+            "url": "https://www.dailymail.com/news/article-16351883/counter-terror-police-two-suspicious-items-barracks-Oxfordshire.html",
+            "urlToImage": "https://i.dailymail.com/1s/2026/12/07/17/112934973-0-image-m-15_1796666043526.jpg",
+            "publishedAt": "2026-12-07T17:48:23Z",
+            "content": "Two more 'suspicious' items are being examined by counter-terror police after they were discovered at a barracks in Oxfordshire.\r\nOfficers were called to Vauxhall Barracks in Didcot at around 3pm tod… [+1795 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": null,
+            "title": "Ucciso davanti al figlio, condannati i due imputati maggiorenni - ANSA",
+            "description": "Ucciso davanti al figlio, condannati i due imputati maggiorenni  ANSAVisualizza altri titoli e punti di vista su Google News",
+            "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQjh2Q2FSUEFlelhya2ROdFFwbGJTT1FXTTlDZmxFNTg0b3RkSWUzY1dDblpOU3pndjRNeXhwSGpHMXlmVmlEMnNPX3hjZjN2UFZJNWFwZXA3Q3hGUzhWQTNScnZ0NFpnRXVrdVVYZHhEU3g1UFlBWnZaS1hrNTNkRG14anFEVHRKazEybWJMN1R4R094M00tRlZENWNhTDE1RDl6UG44aFlYcWplN21EYWxHWjJMSXlEa21DYmdidUgwUFVlNExBcnE3VWRrdGQ1M0tuQUtIQ1pZTFl0ZU0zZjBrOGtWODg4bnEwTw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDUEJwhx6bziZ45UXZ7Zv0fINLcmBfwmoeRxWcOuH5F3YiHPZ_qVQ4M4DyFrfVTcu6Zy2lxlB00DLqVvyNNQyq1Q1VfS3tb",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T17:48:00Z",
+            "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "Times News Network",
+            "title": "Amritsar man held with 116g heroin near Shimla",
+            "description": "Shimla police arrested a 34-year-old Amritsar man with 116g heroin during a bus check in Shoghi; booked under NDPS Act, remanded to 5 days’ custody.",
+            "url": "https://timesofindia.indiatimes.com/city/chandigarh/amritsar-man-held-with-116g-heroin-near-shimla/articleshow/136538700.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136035801/136035801.jpg",
+            "publishedAt": "2026-12-07T17:47:57Z",
+            "content": "Shimla: Shimla police have arrested a 34-year-old man from Amritsar after recovering 116 grams of heroin (chitta) from him during a bus inspection in the Shoghi area on Sunday.The accused, identified… [+982 chars]"
+        },
+        {
+            "source": {
+                "id": "business-insider",
+                "name": "Business Insider"
+            },
+            "author": "Natalie Musumeci",
+            "title": "What smart people are saying about the Tesla-SpaceX merger talks falling apart",
+            "description": "Analysts and industry watchers are weighing in after Tesla and SpaceX officially called off merger talks.",
+            "url": "https://www.businessinsider.com/tesla-spacex-merger-talks-fail-reactions-2026-12",
+            "urlToImage": "https://i.insider.com/6b16da8ad21ca442db6d0ee0?width=1200&format=jpeg",
+            "publishedAt": "2026-12-07T17:47:48Z",
+            "content": "Houston, we do not have liftoff.\r\nAnalysts and industry watchers are weighing in after the two companies officially called off merger talks. The two Elon Musk-run companies said in separate regulator… [+3756 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Stackoverflow.blog"
+            },
+            "author": "Muhammad Rizwan",
+            "title": "Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right",
+            "description": "Founded in 2008, Stack Overflow’s public platform is used by nearly everyone who codes to learn, share their knowledge, collaborate, and build their careers.",
+            "url": "https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/",
+            "urlToImage": "https://stackoverflow.blog/apple-touch-icon.png",
+            "publishedAt": "2026-12-07T17:47:39Z",
+            "content": "Most people working in security have participated in a tabletop exercise that seemed to be little more than a performance. Someone reads a script, participants who already know the expected answers p… [+12374 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Fangraphs.com"
+            },
+            "author": "Davy Andrews",
+            "title": "We Tried Update: Lockout Feeding Frenzy Edition",
+            "description": "Are the Red Sox finally going to lose their crown? Does A.J. Preller control the baseball media with an iron fist? And what is up with Bob Nightengale?\nSource",
+            "url": "https://blogs.fangraphs.com/we-tried-update-lockout-feeding-frenzy-edition/",
+            "urlToImage": "https://blogs.fangraphs.com/wp-content/uploads/2026/12/We-Tried-Header-Marte-Arianna-Grainey-IMAGN-IMAGES-via-Reuters-Connect1.png",
+            "publishedAt": "2026-12-07T17:47:30Z",
+            "content": "Arianna Grainey-IMAGN IMAGES via Reuters Connect\r\n\nWith the MLB lockout in whatever the opposite of full swing is, it will be a few months at the very least before we get news of any new signings. Be… [+15998 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Dcforecasts.com"
+            },
+            "author": "Andrew",
+            "title": "Strive’s Cheapest Bitcoin Buy of 2026 Came as the ASST Stock Price Slid 33%",
+            "description": "Strive bought 667.85 bitcoin at $44,920 after the Dec. 4 close, its lowest average price of 2026, taking its holdings to 44,210.2 BTC as the ASST stock price fell 33% in three sessions.",
+            "url": "https://www.dcforecasts.com/bitcoin-news/asst-stock-price-strive-bitcoin-667-btc-44920/",
+            "urlToImage": "https://www.dcforecasts.com/wp-content/uploads/2026/12/asst-stock-price-strive-bitcoin-667-btc-44920.webp",
+            "publishedAt": "2026-12-07T17:46:52Z",
+            "content": "The ASST stock price fell 33% in three sessions last week, and Strive answered by making its cheapest bitcoin purchase of the year.\r\nIn a Form 8-K filed with the SEC on Monday, Dec. 7, Strive said it… [+5486 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Mediaite"
+            },
+            "author": "Jennifer Bowers Bahney",
+            "title": "Joe Biden’s Presidential Center Set to Be Housed in Delaware Public Library",
+            "description": "Joe Biden's presidential center will be housed at the Wilmington Public Library in Wilmington, Delaware., the city's mayor announced Monday.\nThe post Joe Biden’s Presidential Center Set to Be Housed in Delaware Public Library first appeared on Mediaite.",
+            "url": "https://www.mediaite.com/media/news/joe-bidens-presidential-center-set-to-be-housed-in-delaware-public-library/",
+            "urlToImage": "https://www.mediaite.com/wp-content/uploads/2025/07/File-President-Joe-Biden-AP25138794631382-768x432-1-1200x675.jpg",
+            "publishedAt": "2026-12-07T17:46:12Z",
+            "content": "Stephanie Scarbrough/AP Photo\r\nFormer President Joe Biden’s presidential center will be housed at the Wilmington Public Library in Wilmington, Delaware, the city’s mayor announced on Monday.\r\nInstead… [+2010 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Decrypt"
+            },
+            "author": "Decrypt Staff",
+            "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
+            "description": "The Bitcoin Security Consortium pledged to fund, review and test developers' plan to add post-quantum signatures, while respecting Bitcoin's open development process.",
+            "url": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+            "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/BlackRock-Larry-Fink-decrypt-style-02-gID_7.png",
+            "publishedAt": "2026-12-07T17:46:04Z",
+            "content": "In brief\r\n<ul><li>The Bitcoin Security Consortium, whose members include BlackRock, Coinbase, Fidelity and Galaxy, is backing Bitcoin developers' Dec. 3 commitment to prioritize post-quantum signatur… [+3662 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "CinemaBlend"
+            },
+            "author": "Mack Rawden",
+            "title": "I Think Producers Told One Survivor 51 Player Not To Be Fully Honest In Exit Interviews",
+            "description": "At minimum, he lied by omission, and I'm okay with it.",
+            "url": "https://www.cinemablend.com/television/survivor-producers-lie-exit-press-carter-krull",
+            "urlToImage": "https://cdn.mos.cms.futurecdn.net/FQ9KhuBgHFAKJ4eZVZSMbC-2000-80.jpg",
+            "publishedAt": "2026-12-07T17:45:48Z",
+            "content": "After every Survivor player is eliminated, they do a series of interviews with various outlets and podcasts to answer questions about their time on the show. Typically these conversations focus on th… [+3047 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "Rohit Mullick",
+            "title": "Unregulated trekking raises a stink in Parvati Valley",
+            "description": "Unregulated trekking and camping in Kullu’s Parvati Valley leaves waste, strains sanitation, and threatens fragile ecology; operators seek permits, monitoring, waste systems.",
+            "url": "https://timesofindia.indiatimes.com/city/chandigarh/unregulated-trekking-raises-a-stink-in-parvati-valley/articleshow/136538680.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136538678/136538678.jpg",
+            "publishedAt": "2026-12-07T17:45:43Z",
+            "content": "Kullu: Unregulated trekking and camping are piling on the pressure on the fragile ecology of Parvati Valley in Kullu district, where hundreds of visitors enter popular high-altitude routes daily duri… [+3682 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": null,
+            "title": "Golden Globes 2027 Nominations: Full List of Nominees - The New York Times",
+            "description": "<ol><li>Golden Globes 2027 Nominations: Full List of Nominees  The New York Times\r\n</li><li>Golden Globes Snubs and Surprises: ‘Dune: Part Three,’ ‘You Can See Everything’ and More  The New York Times\r\n</li><li>2027 Golden Globes Nominations: Complete List of…",
+            "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMihgFBVV95cUxNNUFzNmxWVUxPZE9xX0lXV19ueDUtcHRvdkR6cld1VDhfdnRVOERKUWM2WTQ0My1kVHRKUXY3aHhDeEN3LXFEUUQ4M2JrOHVESnNLR0t5cjU5aDk1YjFrcDBVR05XNmVDdW56eHVfSW4yVUtQYlp2MlNLdmlNRi1ibU9FRERrZw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAwD6Ka-gf-J6f_znEbMheAkvFWFd8cW__o74KZ81d4gLF642EdMpLl4fwpBavLixrRieFD3hncx4KiyRoLhM9IduLj-_2V",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T17:45:43Z",
+            "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Sanfordhealth.org"
+            },
+            "author": "Paul Heinert",
+            "title": "Sanford CEO is among 100 Most Influential People in Health",
+            "description": "Modern Healthcare has named Sanford Health President and CEO Bill Gassen as one of the 100 Most Influential People in Healthcare of 2026.",
+            "url": "https://news.sanfordhealth.org/thought-leadership/health-care-leadership/sanford-ceo-is-among-100-most-influential-people-in-health/",
+            "urlToImage": "https://news.sanfordhealth.org/wp-content/uploads/2026/12/010006-00846P-Photoshoot-GSS-Ever-Forward-Ceremony-6-18-2024.jpg",
+            "publishedAt": "2026-12-07T17:45:38Z",
+            "content": "Sanford Health President and CEO Bill Gassen has been recognized by Modern Healthcare as one of the 100 Most Influential People in Healthcare of 2026. This marks five consecutive years Gassen has bee… [+3307 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "Jagpreet Singh",
+            "title": "Haryana identifies 367 pilgrimage sites for 48-Kos Kurukshetra region",
+            "description": "Haryana identifies 367 pilgrimage sites in 48-Kos Kurukshetra; 182 documented. CM Saini plans to develop region as global spiritual tourism destination.",
+            "url": "https://timesofindia.indiatimes.com/city/chandigarh/haryana-identifies-367-pilgrimage-sites-for-48-kos-kurukshetra-region/articleshow/136538620.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136538618/136538618.jpg",
+            "publishedAt": "2026-12-07T17:45:37Z",
+            "content": "Chandigarh: The Haryana govt has identified 367 pilgrimage sites in the 48-Kos Kurukshetra region, of which documentation for 182 sites has been completed, chief minister Nayab Singh Saini said on Mo… [+3255 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "TOI Lifestyle Desk",
+            "title": "Are you healthy or just symptom-free? 5 health markers you should check",
+            "description": "Health check-ups are vital for proactive disease management in India, where many health issues often show no symptoms. Regular assessments of blood sugar, cholesterol levels, waist size, kidney function, and blood pressure are key to maintaining good health. …",
+            "url": "https://timesofindia.indiatimes.com/etimes/wellness/are-you-healthy-or-just-symptom-free-5-health-markers-you-should-check/articleshow/136538514.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136538661/136538661.jpg",
+            "publishedAt": "2026-12-07T17:45:18Z",
+            "content": "You might feel fit, with no signs of tiredness, pain or other health problems. But when was the last time you went for a health check-up? Exercising daily, eating good meal and going to bed on time a… [+3482 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "CBS Sports"
+            },
+            "author": "John Breech",
+            "title": "Pick Six: Breaking down NFL playoff picture, plus Week 13 grades and Cowboys-Seahawks picks for Monday night",
+            "description": "Here's everything you need to know about the NFL for Dec. 7 in our latest Pick Six newsletter",
+            "url": "https://www.cbssports.com/nfl/news/pick-six-nfl-playoff-picture-week-13-grades-cowboys-seahawks-picks-monday-night/",
+            "urlToImage": "https://sportshub.cbsistatic.com/i/2026/12/07/2cf2e94e-6c49-45e0-baba-5511d815109b/mason-rudolph-crowd.jpg",
+            "publishedAt": "2026-12-07T17:44:44Z",
+            "content": "Hello football friends, and welcome to the Monday edition of the Pick Six newsletter!\r\nI want everyone to know the NFL has officially gone off the rails. I started to think that when Shedeur Sanders … [+21835 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "The Big Lead"
+            },
+            "author": "Daniel Sanya",
+            "title": "Michael Penix Jr. injury update: Falcons QB’s status confirmed for Week 14",
+            "description": "The Atlanta Falcons have provided another update on their quarterback situation following his latest injury concern.",
+            "url": "https://www.thebiglead.com/michael-penix-jr-injury-update-falcons-qb-status-confirmed-week-14/",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/8457acacb397d983c4d88c40ac23565e4a31886770747386c49a3b5c000abfb2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2F36f7b9293fcbdb32e524cf23f3875192.jpg",
+            "publishedAt": "2026-12-07T17:44:29Z",
+            "content": "Michael Penix Jr. will miss the Atlanta Falcons' NFL Week 14 matchup against the Cleveland Browns after suffering a left shoulder injury in Sunday's loss to the Detroit Lions.\r\nThe quarterback exited… [+1143 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": null,
+            "title": "Werder Bremen: Jahr gelaufen – Bittere Weiser-News - BILD",
+            "description": "<ol><li>Werder Bremen: Jahr gelaufen – Bittere Weiser-News  BILD\r\n</li><li>Mitchell Weiser fällt bis zur Winterpause aus  Bundesliga | official website\r\n</li><li>Werder und die vielen Muskelprobleme: Thioune hinterfragt neue Regeln  Weser Kurier\r\n</li><li>Wer…",
+            "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVk1Na2FSSWZiYlZlSERqLVF2Y3ByOXdtcEdZREpKWmlJV2gtQXNqZUhMbFVvdnE2RDU5Sk16MGIzcGlGdUlBZmFKbl9admpMcnpETkZmb3FqTDNmTkpEVHkzSjU3YzdWZEJwSGxLZVhSM2hjRk1RakJ6ZUNVQ3NHWVh5MVR4ZmppVVFZemk3dEFqZUxxazBwcjd0UTVlTEIzY1NLZDBoLUNwc3M?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAFincImqgTpxMYb4s4jv90U8pMcwx4XLmv1SK42B-0MDND7JbXMtfZPLtX9DuuJft8myAdZGf_EHUEFo7Ee4EngjojKJwi",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T17:44:26Z",
+            "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "Save Comments Share Aa + Text Size Small Medium Large Print",
+            "title": "UP has shed Bimaru tag, but must do more to attract entrepreneurs: Silicon Valley investor",
+            "description": "Uttar Pradesh sheds ‘Bimaru’ tag with better roads, defence manufacturing and startups, says investor Kanwal Rekhi; urges cutting red tape to attract entrepreneurs.",
+            "url": "https://timesofindia.indiatimes.com/city/kanpur/up-has-shed-bimaru-tag-but-must-do-more-to-attract-entrepreneurs-silicon-valley-investor/articleshow/136538664.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136538663/136538663.jpg",
+            "publishedAt": "2026-12-07T17:44:25Z",
+            "content": "Kanpur: Uttar Pradesh, once counted among India's ‘Bimaru’ states, is shedding that tag and emerging as a promising destination for investment, entrepreneurship and industrial growth, with improved r… [+3095 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "Times News Network",
+            "title": "Genetic research highlights why disease risk differs among individuals, populations",
+            "description": "Genetic research explains differing disease risk and severity, highlighting genetic modifiers, epigenetics, and limits of current Indian genetic risk scores, says Dr Chandak.",
+            "url": "https://timesofindia.indiatimes.com/city/mangaluru/genetic-research-highlights-why-disease-risk-differs-among-individuals-populations/articleshow/136538662.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136538662/136538662.jpg",
+            "publishedAt": "2026-12-07T17:44:16Z",
+            "content": "Mangaluru: The same genetic mutation can cause varying degrees of disease severity among individuals, while environmental factors such as diet, nutrition and lifestyle can influence how genetic condi… [+2299 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "Global Sports Desk",
+            "title": "When does Minecraft Deep Freeze update release? Timings for all regions",
+            "description": "Minecraft enthusiasts can look forward to the Deep Freeze update launching on December 8, 2026, at 8 AM PT. Adventurers will dive into newly crafted Ice Caves, filled with unique icy mobs, including the Frostbite zombies. With fresh building blocks, players c…",
+            "url": "https://timesofindia.indiatimes.com/sports/esports/minecraft/when-does-minecraft-deep-freeze-update-release-timings-for-all-regions/articleshow/136538384.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136538640/136538640.jpg",
+            "publishedAt": "2026-12-07T17:44:08Z",
+            "content": "Minecraft's winter game drop is almost here. The Deep Freeze update arrives on December 8, 2026, as Java Edition 26.4 and Bedrock Edition 26.70. It's the last major drop of the year, and it brings a … [+2767 chars]"
+        },
+        {
+            "source": {
+                "id": "the-times-of-india",
+                "name": "The Times of India"
+            },
+            "author": "Times News Network",
+            "title": "Doctors remove rare 6kg giant mesenteric cyst from 43-year-old woman at Kasturba Hospital in Manipal; tests show no evidence of cancer",
+            "description": "The 30x40cm cyst occupied almost the entire left side of her abdomen, compressing the kidney and spleen; doctors say such growths often go undetected as they cause no pain",
+            "url": "https://timesofindia.indiatimes.com/city/mangaluru/doctors-remove-rare-6kg-giant-mesenteric-cyst-from-43-year-old-woman-at-kasturba-hospital-in-manipal-tests-show-no-evidence-of-cancer/articleshow/136538659.cms",
+            "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136538658/136538658.jpg",
+            "publishedAt": "2026-12-07T17:44:04Z",
+            "content": "<ul><li>News</li>\r\n<li>City News</li>\r\n<li>mangaluru News</li>\r\n<li>Doctors remove rare 6kg giant mesenteric cyst from 43-year-old woman at Kasturba Hospital in Manipal; tests show no evidence of can… [+2330 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": null,
+            "title": "Toronto police officer charged in Scarborough collision in May: SIU - CityNews Toronto",
+            "description": "Toronto police officer charged in Scarborough collision in May: SIU  CityNews TorontoSee more headlines & perspectives on Google News",
+            "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUpZNWZwT096cFJSZGJVUFI2WHJtVFVZeUlpbDhlLUxrZ21XdDFqbTNWZWI2MUlsOG5BWjRMZHR5TGtVQXcwZjhxUUUwUG43b1A5ZTVSSXdVcFU4UDJtLW15ajd1bm9aWGM0VkVrUy1sUnRSYmRDZmE1eTltQ0YtT0FyTGhocmpPVjBSWjItZ2VYRGhkbGVLdnNsRmY?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBGmA8xlmXyq9ZWVimvKTK8qLe35so7wBoSbpByojuTic0FnesstCvlyjfQTHtmzL6O8_DRNM9Fd7TMtDTjY41tnrqflcYL",
+            "urlToImage": null,
+            "publishedAt": "2026-12-07T17:44:00Z",
+            "content": "We use cookies\r\nand data, including IP addresses, to\r\n<ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Provideocoalition.com"
+            },
+            "author": "Scott Simmons",
+            "title": "Canopy – a new drive cataloging software from Hedge",
+            "description": "Canopy is new drive cataloging software from Hedge. It’s made for cataloging and searching drives, either when the drives are online and plugged in, or offline and unplugged. It joins a new category of modern applications that are AI-forward, with AI natural …",
+            "url": "https://www.provideocoalition.com/canopy-a-new-drive-cataloging-software-from-hedge/",
+            "urlToImage": "https://www.provideocoalition.com/wp-content/uploads/Canopy-00.jpg",
+            "publishedAt": "2026-12-07T17:43:30Z",
+            "content": "Canopy is new drive cataloging software from Hedge. It’s made for cataloging and searching drives, either when the drives are online and plugged in, or offline and unplugged. It joins a new category … [+8270 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "WWD"
+            },
+            "author": "Karla Rodriguez",
+            "title": "Cara Delevingne Made Sure to Show Off Her Giuseppe Heels While Announcing the 2027 Golden Globe Nominees",
+            "description": "Cara Delevingne went for a popular sandal style to announce the 84th Annual Golden Globe Awards Nominations held at The Beverly Hilton on Monday.",
+            "url": "https://wwd.com/footwear-news/shoe-trends/cara-delevingne-giuseppe-zanotti-sandals-golden-globes-1239483486/",
+            "urlToImage": "https://wwd.com/wp-content/uploads/2026/12/cara-delevigne-giuseppezanotti.jpg",
+            "publishedAt": "2026-12-07T17:43:23Z",
+            "content": "Cara Delevingne had to show off her Giuseppe Zanotti heels while announcing the 84th Annual Golden Globe Awards nominations, which took place at The Beverly Hilton on Monday in Beverly Hills.\r\nDelevi… [+1721 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Exclaim!"
+            },
+            "author": "Alex Hudson",
+            "title": "'The New York Times' to Buy Letterboxd",
+            "description": "'The New York Times' is buying Letterboxd for $330 million USD. The deal hasn't yet been finalized, but it's expected to close in the first",
+            "url": "https://exclaim.ca/film/article/the-new-york-times-to-buy-letterboxd",
+            "urlToImage": "https://assets.exclaim.ca/image/upload/v1796665372/Letterboxd_logo_365217c14d.jpg",
+            "publishedAt": "2026-12-07T17:43:11Z",
+            "content": "The New York Times is buying Letterboxd for $330 million USD. The deal hasn't yet been finalized, but it's expected to close in the first quarter of 2027.\r\n\"Our strategy is to have world-class news c… [+1178 chars]"
+        },
         {
             "source": {
                 "id": null,
@@ -11129,396 +12429,6 @@
             "urlToImage": "https://s.yimg.com/lo/mysterio/api/33c7e71fc6930c15c5bd3d49c964dccc80e9654dab8767054c59fe70e496ba10/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffsview_florida_flambeau_articles_175%2Fc985cdf48f726f4d82120c93e445cecd.jpg",
             "publishedAt": "2026-12-02T06:06:38Z",
             "content": "Florida State men's basketball traveled to Knoxville, Tenn. on Dec. 1, to face the No. 11 University of Tennessee Volunteers in their second Power Four matchup of the season and first road game. The … [+4213 chars]"
-        },
-        {
-            "source": {
-                "id": "the-times-of-india",
-                "name": "The Times of India"
-            },
-            "author": "CHAITHRA CHIDANANDA M",
-            "title": "Yamuna Srinidhi turns sorceress Indrani in Kalyani, Says, the role is beyond her expectations",
-            "description": "Yamuna Srinidhi portrays the character Indrani, a sorceress in the upcoming Kannada film Kalyani directed by Giriraj BM. This role allows her to explore a powerful antagonist's character that goes beyond her expectations. Her dialogues in the film are in Hind…",
-            "url": "https://timesofindia.indiatimes.com/tv/news/kannada/yamuna-srinidhi-turns-sorceress-indrani-in-kalyani-says-the-role-is-beyond-her-expectations/articleshow/136311096.cms",
-            "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136311223/136311223.jpg",
-            "publishedAt": "2026-12-01T01:57:42Z",
-            "content": "Actress Yamuna Srinidhi is set to portray a powerful antagonist in director Giriraj BM’s upcoming Kannada film Kalyani. Playing Indrani, a sorceress from the northern lands, the actress takes on a ch… [+2395 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Seccountry.com"
-            },
-            "author": "Jackson Fryburger",
-            "title": "Clay Travis Raises Questions About Kalen DeBoer After Alabama’s Iron Bowl Loss",
-            "description": "TUSCALOOSA, Ala. — Alabama’s loss to Auburn has renewed scrutiny of Kalen DeBoer’s tenure, and OutKick founder Clay Travis has highlighted a statistic that underscores the Crimson Tide’s struggles. Following Saturday’s 30-23 Iron Bowl defeat, Travis compared …",
-            "url": "https://www.seccountry.com/clay-travis-kalen-deboer-alabama-iron-bowl-criticism-2026/",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/60713eb2ffe46979329df23439b25b52b2e1f140e9c813c734068d42f7af8da0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsec_country_157%2Ffa3cf38057c46c5c866c5242401bf93d.jpg",
-            "publishedAt": "2026-12-01T01:57:37Z",
-            "content": "TUSCALOOSA, Ala. Alabama's loss to Auburn has renewed scrutiny of Kalen DeBoer's tenure, and OutKick founder Clay Travis has highlighted a statistic that underscores the Crimson Tide's struggles.\r\nFo… [+3143 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Bleeding Cool News"
-            },
-            "author": "Rich Johnston",
-            "title": "Creature Corps #1 Variant Withdrawn As Trading Cards Are Just Too Big",
-            "description": "Creature Corps #1 by Curt Pires and Jok is published by Image Comics this week. Or at least some of it. Lunar Distribution tells retailers \"Copies of CREATURE CORPS #1 CVR B JOK BOOSTER BUNDLE VAR have a printer error and should be pulled from sale and destro…",
-            "url": "https://bleedingcool.com/comics/creature-corps-1-variant-withdrawn-as-trading-cards-are-just-too-big/",
-            "urlToImage": "https://bleedingcool.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-04-42-29-1200x675.jpeg",
-            "publishedAt": "2026-12-01T01:57:15Z",
-            "content": "Posted in: Comics, Image | Tagged: Creature Corps, misprint, recall, Reprint, Timmy Heague\r\nThis Wednesday's Creature Corps #1 trading card bagged variant cover has been withdrawn by Image Comics as … [+4722 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Dailymail.com"
-            },
-            "author": "Ben Nagle",
-            "title": "Super Bowl champion and Baltimore Ravens legend Haloti Ngata dead at 42 as tributes pour in from across the NFL",
-            "description": "Ngata is a Super Bowl champion who led the Ravens' defensive line for nine years, before moving on to the Detroit Lions and the Philadelphia Eagles.",
-            "url": "https://www.dailymail.com/sport/nfl/article-16334671/haloti-ngata-baltimore-ravens-death.html",
-            "urlToImage": "https://i.dailymail.com/1s/2026/12/01/01/112822491-0-image-a-25_1796090201035.jpg",
-            "publishedAt": "2026-12-01T01:57:11Z",
-            "content": "Legendary Baltimore Ravens defensive tackle Haloti Ngata has died at the age of 42.\r\nNgata is a Super Bowl champion who led the Ravens' defensive line for nine years, before moving on to the Detroit … [+1516 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Eonline.com"
-            },
-            "author": "Marissa Dow",
-            "title": "Why Maura Higgins Won’t Host Love Island UK After Getting Offered Role",
-            "description": "Maura Higgins didn't put all of her eggs in Love Island's basket.\nThough fans hoped the Love Island UK alum would take over as the series' host following the bombshell news that Maya Jama was...",
-            "url": "https://www.eonline.com/news/1438508/maura-higgins-not-hosting-love-island-uk-said-no-for-disneys-blind-date",
-            "urlToImage": "https://akns-images.eonline.com/eol_images/Entire_Site/20261130/26eab9e4-392b-41e5-a22e-68a735845bd8_1796089869.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
-            "publishedAt": "2026-12-01T01:56:54Z",
-            "content": "The delivered one of the U.S. version's most unexpected couplings, with Kyra choosing to leave the show during the inaugural season to see if she still had a shot with Cashel after sending him homeon… [+1256 chars]"
-        },
-        {
-            "source": {
-                "id": "the-times-of-india",
-                "name": "The Times of India"
-            },
-            "author": "Anurag Bende",
-            "title": "Rift in NCP-SP on Lok Sabha vote eve? 4 of 8 MPs voice reservations",
-            "description": "Internal conflicts within the NCP have become evident as members debate the party’s approach to the delimitation bill currently in the Lok Sabha. Discontent among several Lok Sabha MPs has resulted in resignations from party roles. Leaders such as Supriya Sul…",
-            "url": "https://timesofindia.indiatimes.com/city/pune/differences-within-sharad-pawars-ncp-sp-over-delimitation-bill-widen-4-of-its-8-mps-express-discomfort-state-general-secretary-quits-party/articleshow/136307093.cms",
-            "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136307093/136307093.jpg",
-            "publishedAt": "2026-12-01T01:56:45Z",
-            "content": "PUNE: Differences within Sharad Pawar-led NCP (SP) have widened over the party’s inclination to support the delimitation bill tabled in Lok Sabha on Monday, with at least four of its eight Lok Sabha … [+5080 chars]"
-        },
-        {
-            "source": {
-                "id": "cbc-news",
-                "name": "CBC News"
-            },
-            "author": "Akshay Kulkarni",
-            "title": "B.C. finance minister announces independent panel to review province's fiscals",
-            "description": "B.C. Finance Minister Peter Milobar criticized the former B.C. NDP government as he announced the members of an independent panel set to review the province's fiscal situation, with their work expected to conclude in February.",
-            "url": "https://www.cbc.ca/news/canada/british-columbia/peter-milobar-independent-panel-fiscal-situation-9.7442570",
-            "urlToImage": "https://i.cbc.ca/ais/d7785849-f937-4e9e-9529-11797d3de5b6,1796081476077/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C45%2C6143%2C3455%29%3B",
-            "publishedAt": "2026-12-01T01:55:54Z",
-            "content": "British Columbia Finance Minister Peter Milobar criticized the former B.C. NDP government as he announced the members of an independent panel set to review the province's fiscal situation, with their… [+3118 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "PCMag.com"
-            },
-            "author": "Kelsey Fogarty",
-            "title": "Time Is Running Out: We Picked the 197+ Best Cyber Monday Tech Deals From Amazon, Apple, Bose, Dyson, Samsung, and More",
-            "description": "Cyber Monday is almost over, and there are only a few hours left to save. But have no fear; PCMag is here to find the best last-minute doorbusters on big-name tech, just for you.\nBreak out your laptop and put the last of the Thanksgiving leftovers away, becau…",
-            "url": "https://uk.pcmag.com/cyber-monday/168814/time-is-running-out-we-picked-the-197-best-cyber-monday-tech-deals-from-amazon-apple-bose-dyson-sams",
-            "urlToImage": "https://sm.pcmag.com/pcmag_uk/news/t/time-is-ru/time-is-running-out-we-picked-the-197-best-cyber-monday-tech_3d4q.png",
-            "publishedAt": "2026-12-01T01:55:45Z",
-            "content": "Break out your laptop and put the last of the Thanksgiving leftovers away, because the biggest shopping event of 2026 is almost over! Cyber Monday is delivering some of the best sales we've seen all … [+92165 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Investorwire.com"
-            },
-            "author": null,
-            "title": "Adaptogenics Health Corp. (CSE: ADPT) Targets the Hidden Cost of GLP-1 Weight Loss, Builds Muscle-Preservation Program as GLP-1 Use Climbs",
-            "description": "Disseminated on behalf of Adaptogenics Health Corp. and may include paid advertising. U.S. health authorities have proposed an interim access policy for compounding using certain peptides; the proposal remains under review. Adaptogenics intends to evaluate pe…",
-            "url": "https://www.investorwire.com/news-articles/adaptogenics-health-corp-cse-adpt-targets-the-hidden-cost-of-glp-1-weight-loss-builds-muscle-preservation-program-as-glp-1-use-climbs/",
-            "urlToImage": "https://www.investorwire.com/wp-content/uploads/fb-og.png",
-            "publishedAt": "2026-12-01T01:55:33Z",
-            "content": "Disseminated on behalf ofAdaptogenics Health Corp.and may include paid advertising.\r\n<ul><li>U.S. health authorities have proposed an interim access policy for compounding using certain peptides; the… [+6605 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Baltimore Beatdown"
-            },
-            "author": "Nikhil Mehta",
-            "title": "Ravens legend Haloti Ngata dies at 42",
-            "description": "Former Baltimore Ravens defensive tackle Haloti Ngata has passed away at the age of 42",
-            "url": "https://www.baltimorebeatdown.com/baltimore-ravens-news/88366/ravens-legend-haloti-ngata-dies-at-42",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/e2b4179ae3008a7086f64ed557db1a5919591463852a3d37f67b0f67a4948f38/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F808289048570372f08652c2a995be7e9.jpg",
-            "publishedAt": "2026-12-01T01:55:31Z",
-            "content": "We are stunned and heartbroken by the devastating news of Haloti Ngata's sudden passing. Words cannot adequately express the love and respect we have for Haloti, who was one of the greatest men to ev… [+778 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Tubefilter"
-            },
-            "author": "James Hale",
-            "title": "Top 50 Most Viewed YouTube Channels Worldwide • Week Of 11/29/2026",
-            "description": "We have a new #1 channel in the Global Top 50. Fitu K Kitu picked up 1.19 billion weekly views, a sum that accounts for nearly two-thirds of the channel's lifetime traffic. Talk about a hot start! Not even chart regulars like T-Series and MrBeast could keep u…",
-            "url": "https://www.tubefilter.com/2026/11/30/top-50-most-viewed-youtube-channels-worldwide-week-of-11-29-2026/",
-            "urlToImage": "https://www.tubefilter.com/wp-content/uploads/2026/11/lisa.jpg",
-            "publishedAt": "2026-12-01T01:54:12Z",
-            "content": "[Editors Note: Tubefilter Charts is a weekly rankings column from Tubefilter with data provided by GospelStats. Its exactly what it sounds like; a top number ranking of YouTube channels based on stat… [+3478 chars]"
-        },
-        {
-            "source": {
-                "id": "the-times-of-india",
-                "name": "The Times of India"
-            },
-            "author": "Global Sports Desk",
-            "title": "“That was what I saw and they disagreed”: Kyle Shanahan pushes back on officials’ explanation after controversial San Francisco 49ers call",
-            "description": "In a closely contested game, the San Francisco 49ers triumphed over the Seattle Seahawks with a score of 20-17. Head coach Kyle Shanahan expressed his dissatisfaction with the officials' ruling on a hit involving punter Corliss Waitman. Shanahan felt that the…",
-            "url": "https://timesofindia.indiatimes.com/sports/nfl/news/that-was-what-i-saw-and-they-disagreed-kyle-shanahan-pushes-back-on-officials-explanation-after-controversial-san-francisco-49ers-call/articleshow/136311176.cms",
-            "urlToImage": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136311211/136311211.jpg",
-            "publishedAt": "2026-12-01T01:54:02Z",
-            "content": "San Francisco 49ers head coach Kyle Shanahan wasn't happy with the officials' decision during Sunday's win over the Seattle Seahawks on November 30, 2026. The 49ers came away with a 20-17 victory, bu… [+3222 chars]"
-        },
-        {
-            "source": {
-                "id": "next-big-future",
-                "name": "Next Big Future"
-            },
-            "author": "Brian Wang",
-            "title": "SpaceX Starship Flight 16 and 17",
-            "description": "Flight 16 (Starlink 30-1) is an upcoming Starship flight. The unconfirmed target is no earlier than 10 December 2026. Hardware recorded for it will be Ship 43 (S43) and Booster 23 (B23). Starship flight 16 good case is to launch around December 20–31 if stati…",
-            "url": "https://www.nextbigfuture.com/2026/11/spacex-starship-flight-16-and-17.html",
-            "urlToImage": null,
-            "publishedAt": "2026-12-01T01:53:34Z",
-            "content": "Brian Wang is a Futurist Thought Leader and a popular Science blogger with 1 million readers per month. His blog Nextbigfuture.com is ranked #1 Science News Blog. It covers many disruptive technology… [+593 chars]"
-        },
-        {
-            "source": {
-                "id": "usa-today",
-                "name": "USA Today"
-            },
-            "author": "Phil Harrison, Buckeyes Wire",
-            "title": "Ohio State wrestling 2026-27 schedule: every dual, date and time",
-            "description": "Ohio State's 2026-27 wrestling schedule: Every dual, date, time and result, through Big Ten play to the NCAA Championships in St. Louis.",
-            "url": "https://buckeyeswire.usatoday.com/story/sports/college/buckeyes/2026/11/30/ohio-state-wrestling-schedule-2026-27-dates-times-results/93026647007/",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/97093dd63afc8b72e8477a4945daf85ebaa84e0ada9d43168915962cb4df0a0a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuckeyes_wire_usa_today_articles_592%2F3ddc5e753561aa449241668fe53d3b7c.jpg",
-            "publishedAt": "2026-12-01T01:53:33Z",
-            "content": "The Ohio State wrestling team may not be at Penn State's level (who is?), but the Buckeyes have had a strong program under Tom Ryan, including a national championship in 2015. It could be argued that… [+2904 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Slashdot.org"
-            },
-            "author": "feedfeeder",
-            "title": "Santa Rosa deputies identify people involved in Carey Vinson shooting, expect arrests soon - WEAR-TV",
-            "description": "Santa Rosa deputies identify people involved in Carey Vinson shooting, expect arrests soonWEAR-TV 'Subjects' identified in fatal shooting of teenage camper: Sheriff's officeABC News - Breaking News, Latest News and Videos Persons of interest identified in sho…",
-            "url": "https://slashdot.org/firehose.pl?op=view&id=186919537",
-            "urlToImage": null,
-            "publishedAt": "2026-12-01T01:53:19Z",
-            "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "New York Post"
-            },
-            "author": "Christian Arnold",
-            "title": "Haloti Ngata, Ravens Super Bowl champion, dead at 42",
-            "description": "No cause of death has been reported.",
-            "url": "https://nypost.com/2026/11/30/sports/haloti-ngata-ravens-super-bowl-champion-dead-at-42/",
-            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/11/newspress-collage-cz5114w5a-1796089901933.jpg?quality=75&strip=all&1796071934&w=1200",
-            "publishedAt": "2026-12-01T01:52:29Z",
-            "content": "Ravens legend and Super Bowl winner Haloti Ngata has died at the age of 42, according to multiple reports late Monday night. \r\nNo cause of death has been reported.\r\nHaloti Ngata #92 of the Baltimore … [+548 chars]"
-        },
-        {
-            "source": {
-                "id": "business-insider",
-                "name": "Business Insider"
-            },
-            "author": "Sarah Saril",
-            "title": "Bluehost AI All Access gives you ChatGPT, Gemini, Claude, and Grok at a huge discount",
-            "description": "Rather than paying for the power of the best AI models individually, check out Bluehost's bundle to save over $80 on ChatGPT, Gemini, and more.",
-            "url": "https://www.businessinsider.com/guides/deals/bluehost-ai-all-access-subscription-deal-sale-2026-11-30",
-            "urlToImage": "https://i.insider.com/6b0e27ddd6c5d341c9b4eb6f?width=1200&format=jpeg",
-            "publishedAt": "2026-12-01T01:52:22Z",
-            "content": "Small business owners and website-creation enthusiasts may know Bluehost as a web host for getting sites online. However, whether as an add-on for existing clients or a service for newcomers, the pro… [+2584 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Slashdot.org"
-            },
-            "author": "feedfeeder",
-            "title": "Kristin Juszczyk responds after husband Kyle says Seahawks' Nick Emmanwori made vulgar remarks about her - Fox News",
-            "description": "Kristin Juszczyk responds after husband Kyle says Seahawks' Nick Emmanwori made vulgar remarks about herFox News Fed up with 'unnecessary talk,' Juszczyk, 49ers confront Seahawks after gameESPN Kyle Juszczyk’s Wife Kristin Seemingly Addresses Her Husband’s Sc…",
-            "url": "https://slashdot.org/firehose.pl?op=view&id=186919517",
-            "urlToImage": null,
-            "publishedAt": "2026-12-01T01:52:17Z",
-            "content": "The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way."
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "The Detroit News"
-            },
-            "author": "Connor Earegood",
-            "title": "Big Ten opener against Minnesota a wake-up call for MSU bigs",
-            "description": "Starting Big Ten play Wednesday against Minnesota, Tom Izzo hopes his big men improve on the glass.",
-            "url": "https://www.detroitnews.com/story/sports/college/michigan-state-university/2026/11/30/michigan-state-msu-minnesota-big-ten-opener-rebounding-freshmen/93026687007/",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/2cd590fd9cf29f941e137ca72704821b0a9fe41b9464d4f627a18f505be7347a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit_news_articles_230%2Ff87ea44682c5454917e9bdea90335c90.jpg",
-            "publishedAt": "2026-12-01T01:51:54Z",
-            "content": "EAST LANSING In three games against power conference opponents this season, Michigan State has been outrebounded in every single one. Tom Izzo calls that un-American. Others may call it a warning sig… [+4362 chars]"
-        },
-        {
-            "source": {
-                "id": "usa-today",
-                "name": "USA Today"
-            },
-            "author": "Robert Bondy, Spartans Wire",
-            "title": "MSU football players of the game in win vs. Rutgers",
-            "description": "See who was named a player of the game for the Spartans in their victory against Rutgers",
-            "url": "https://spartanswire.usatoday.com/story/sports/college/spartans/football/2026/11/30/michigan-state-football-players-of-the-game-rutgers/93026781007/",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/e452b4e7567452ff43fe59aafecd21346a9f4d5fffa0b3c0790c4e6c795f8f2a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fspartans_wire_usa_today_articles_977%2Fb5e5141e8a12cacfbe3dcdec16f92f2e.jpg",
-            "publishedAt": "2026-12-01T01:51:15Z",
-            "content": "Michigan State football wrapped up the regular season with a victory over Rutgers this past weekend, and on Monday the Spartans revealed their players of the game.\r\nThe Spartans rallied in the second… [+1255 chars]"
-        },
-        {
-            "source": {
-                "id": "the-times-of-india",
-                "name": "The Times of India"
-            },
-            "author": "TNN",
-            "title": "BSNL employee dismissed after cable theft conviction in 2001, acquitted in 2004 but reinstated only in 2013, dies during legal battle; Andhra Pradesh high court orders company to pay back wages from acquittal till reinstatement to his widow within 4 weeks",
-            "description": "B Pethuru, a BSNL employee, was dismissed after a criminal conviction which was later overturned. Following his acquittal, Pethuru fought for service benefits but passed away before resolution. The AP high court dismissed BSNL's challenge to a tribunal's orde…",
-            "url": "https://timesofindia.indiatimes.com/city/vijayawada/bsnl-employee-dismissed-after-cable-theft-conviction-in-2001-acquitted-in-2004-but-reinstated-only-in-2013-dies-during-legal-battle-andhra-pradesh-high-court-orders-company-to-pay-back-wages-from-acquittal-till-reinstatement-to-his-widow-within-4-weeks/articleshow/136311031.cms",
-            "urlToImage": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136311190/136311190.jpg",
-            "publishedAt": "2026-12-01T01:51:03Z",
-            "content": "VIJAYAWADA: A legal battle that began more than two decades ago over the dismissal of a BSNL employee has finally ended in relief for his family, but too late for the man who fought it. B Pethuru, wh… [+2952 chars]"
-        },
-        {
-            "source": {
-                "id": "fox-news",
-                "name": "Fox News"
-            },
-            "author": "Trey Wallace",
-            "title": "Former Colorado State football players' letter triggers administrative leave for coach Jim Mora and others",
-            "description": "Current Colorado State players publicly backed Jim Mora, calling allegations false, as the university investigates claims raised by former Rams players.",
-            "url": "https://www.foxnews.com/outkick-sports/former-colorado-state-football-players-letter-triggers-administrative-leave-coach-jim-mora",
-            "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/jim-mora-colorado-state-rams-fox-news_.jpg",
-            "publishedAt": "2026-12-01T01:49:10Z",
-            "content": "Last week, nearly two dozen former Colorado State football players submitted a letter to the school's board of governors that accused head coach Jim Mora and his staff of \"inappropriate behaviors\" ar… [+5095 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "HuffPost"
-            },
-            "author": "AP",
-            "title": "Warning Letters To Democrats Thrust Texas Prosecutor Into Spotlight",
-            "description": "Aaron Reitz’s warnings represent the latest provocative gesture by a Justice Department bracing for uncomfortable congressional oversight.",
-            "url": "https://www.huffpost.com/entry/congress-prosecutors-warnings-aaron-reitz_n_6b0e26a6e4b075a289b51eb7",
-            "urlToImage": "https://img.huffingtonpost.com/asset/6b0e271c160000b06cba1df1.jpeg?cache=UUzenDimjH&ops=1778_1000",
-            "publishedAt": "2026-12-01T01:48:20Z",
-            "content": "WASHINGTON, DC - FEBRUARY 26: Aaron Reitz, President Donald Trump's nominee for assistant attorney general for the Justice Department's Office of Legal Policy, testifies during his confirmation heari… [+8314 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "MacRumors"
-            },
-            "author": "Juli Clover",
-            "title": "Google Adding AI Training Opt-Out for Search History",
-            "description": "Google today said users can leave Search Services History turned on while also opting out of having their search activity used to train generative AI models.\n\n\n\n\n\nGoogle says the change is rolling out to the Search Services History page globally \"over the com…",
-            "url": "https://www.macrumors.com/2026/11/30/google-search-history-ai-opt-out/",
-            "urlToImage": "https://images.macrumors.com/t/WB2jG-dQOPbZGbqz8tThvWnK5mM=/1600x0/article-new/2022/02/Google-Logo-Feature-Slack.jpg",
-            "publishedAt": "2026-12-01T01:48:09Z",
-            "content": "Google today said users can leave Search Services History turned on while also opting out of having their search activity used to train generative AI models.\r\nGoogle says the change is rolling out to… [+1516 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Regionalmedianews.com"
-            },
-            "author": "Srn News",
-            "title": "India’s Dr Reddy’s resumes commercial supplies of semaglutide - Regional Media News",
-            "description": "Nov 30 (Reuters) – India’s Dr Reddy’s Laboratories said on Monday it resumed commercial supplies of semaglutide after a nearly five-month disruption caused by an issue involving the drug’s active pharmaceutical ingredient. Dr Reddy’s had said in July that sup…",
-            "url": "https://www.regionalmedianews.com/news/national/health/indias-dr-reddys-resumes-commercial-supplies-of-semaglutide/",
-            "urlToImage": "https://www.regionalmedianews.com/wp-content/uploads/2023/11/rm-defaultimage.jpg",
-            "publishedAt": "2026-12-01T01:47:55Z",
-            "content": "Nov 30 (Reuters) – India’s Dr Reddy’s Laboratories said on Monday it resumed commercial supplies of semaglutide after a nearly five-month disruption caused by an issue involving the drug’s active pha… [+1609 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "NPR"
-            },
-            "author": "The Associated Press",
-            "title": "North Korea's Kim Jong Un heads to China for first state visit",
-            "description": "It's Kim's second visit to China in a month. Observers say Kim's train was expected to arrive in Beijing on Tuesday.",
-            "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
-            "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6788x4525+0+0/resize/6788x4525!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Fa8%2F9453c2384a00b2321ca8b8705f3c%2Fap26334596576162.jpg",
-            "publishedAt": "2026-12-01T01:47:24Z",
-            "content": "SEOUL, South Korea North Korean leader Kim Jong Un is traveling to China aboard his special train, North Korea's state media said Tuesday, his second visit to China in a month that will likely center… [+4326 chars]"
-        },
-        {
-            "source": {
-                "id": "fox-news",
-                "name": "Fox News"
-            },
-            "author": "Sophia Compton",
-            "title": "EPA reveals test results for Iowa soil after controlled Army blast sparks lead fears",
-            "description": "The agency said initial soil samples near the Middletown plant show no spike in lead following the Nov. 25 controlled detonation, though more lab results are still pending.",
-            "url": "https://www.foxnews.com/us/epa-reveals-test-results-iowa-soil-controlled-army-blast-sparks-lead-fears",
-            "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/lead-azide-iowa.jpg",
-            "publishedAt": "2026-12-01T01:47:12Z",
-            "content": "Federal officials announced Monday that the first batch of soil samples collected after the U.S. Armys controlled detonation of lead azide in Iowa came back within or below normal background levels.\r… [+3186 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Dailymail.com"
-            },
-            "author": "Jennifer Pearson",
-            "title": "Amanda Bynes shows off her dramatic two-tone hairstyle and fit physique amid Ozempic weight-loss journey",
-            "description": "The 40-year-old What a Girl Wants star sported the two-tone, split-dye hairstyle that she debuted mid-November along with a trimmed-down physique.",
-            "url": "https://www.dailymail.com/tvshowbiz/article-16334275/Amanda-Bynes-hair-Ozempic-weight-loss.html",
-            "urlToImage": "https://i.dailymail.com/1s/2026/11/30/23/112819545-0-image-m-93_1796082652396.jpg",
-            "publishedAt": "2026-12-01T01:47:01Z",
-            "content": "Amanda Bynes continued her ever-evolving fashion style as she stepped out in Los Angeles on Monday.\r\nThe 40-year-old What a Girl Wants star sported the two-tone, split-dye hairstyle that she debuted … [+4364 chars]"
-        },
-        {
-            "source": {
-                "id": "abc-news-au",
-                "name": "ABC News (AU)"
-            },
-            "author": "Laura Lavelle",
-            "title": "$187.6m Qld child safety system went live with 60 defects, audit finds",
-            "description": "A report finds that the bungled IT rollout of the Unify program, which took six years to develop, potentially put the children it was meant to help protect at risk.",
-            "url": "https://www.abc.net.au/news/2026-12-01/queensland-audit-report-unify-system-child-safety/107444248",
-            "urlToImage": "https://live-production.wcms.abc-cdn.net.au/1c00a6e0d4c67b61ccf1d68db5213ee1?impolicy=wcms_crop_resize&cropH=876&cropW=1558&xPos=0&yPos=82&width=862&height=485",
-            "publishedAt": "2026-12-01T01:46:53Z",
-            "content": "A bungled IT rollout for Queensland child safety workers failed at critical points and potentially put children at risk, a report has found.\r\nThe Queensland Audit Office's (QAO) report on the Unify s… [+3158 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Dailymail.com"
-            },
-            "author": "Shania Obrien",
-            "title": "Famous Italian restaurant with more than 900 stores in Japan opens in Australia - and prices start from just $4: 'Obsessed with Saizeriya'",
-            "description": "One of Japan's most popular budget restaurant chains has officially opened its first Australian location, with diners pleasantly surprised by its affordable menu prices.",
-            "url": "https://www.dailymail.com/lifestyle/food-drink/article-16331995/Famous-Italian-restaurant-900-stores-Japan-opens-Australia-prices-start-just-4-Obsessed-Saizeriya.html",
-            "urlToImage": "https://i.dailymail.com/1s/2026/11/30/23/112820699-0-image-m-16_1796080691197.jpg",
-            "publishedAt": "2026-12-01T01:46:50Z",
-            "content": "One of Japan's most popular budget restaurant chains has officially opened its first Australian location, with diners pleasantly surprised by its affordable menu prices.\r\nSaizeriya, famous for its Ja… [+4409 chars]"
         }
     ]
 }
