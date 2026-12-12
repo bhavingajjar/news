@@ -1,7 +1,358 @@
 {
     "status": "ok",
-    "totalResults": 353,
+    "totalResults": 329,
     "articles": [
+        {
+            "source": {
+                "id": null,
+                "name": "Internet"
+            },
+            "author": "The Hacker News",
+            "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability - The Hacker News",
+            "description": "Microsoft issues an emergency patch for actively exploited IIS flaw CVE-2026-105519, which could allow remote code execution in certain configurations",
+            "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+            "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1600/ms-iis.jpg",
+            "publishedAt": "2026-12-11T05:03:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": "ign",
+                "name": "IGN"
+            },
+            "author": "Jacqueline Thomas",
+            "title": "Resident Evil Fragments Announced, a New Animated Anthology Featuring Every Mainline Game From Zero to Village - IGN",
+            "description": "After debuting the trailer for Resident Evil Requiem's first story DLC at The Game Awards, Capcom showed a teaser for its upcoming animated anthology show, Resident Evil Fragments.",
+            "url": "https://www.ign.com/articles/capcom-announces-resident-evil-fragments-a-new-animated-anthology-series",
+            "urlToImage": "https://assets-prd.ignimgs.com/2023/02/15/residentevilvillagevrmodegameplaytrailer-ign-blogroll-1676423764687.jpg?width=1280&format=jpg&auto=webp&quality=80",
+            "publishedAt": "2026-12-11T04:45:00Z",
+            "content": "After debuting the trailer for Resident Evil Requiem's first story DLC, Echoes of Spencer at The Game Awards, Capcom showed a teaser for its upcoming animated anthology show, Resident Evil Fragments.… [+1944 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forza.net"
+            },
+            "author": "Forza",
+            "title": "Forza Horizon 6: Racers Paradise Coming January 21 - Forza.net",
+            "description": "Discover Okinawa, a tropical racer's paradise, in an exhilarating celebration of light and speed.",
+            "url": "https://forza.net/news/forza-horizon-6-racers-paradise",
+            "urlToImage": "https://cdn.forza.net/strapi-uploads/assets/FH_6_Exp1_Racers_Paradise_Key_Art_HORIZ_3840x2160_651d484b21.jpg",
+            "publishedAt": "2026-12-11T04:18:56Z",
+            "content": "Your Discover Japan journey continues in Forza Horizon 6: Racers Paradise with 18 distinct landmarks all found across the exotic island of Okinawa. Dust off your camera in 8 new Photography Challenge… [+1493 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Star Wars"
+            },
+            "author": null,
+            "title": "Star Wars: Knights of the Old Republic Remake Revealed with First Trailer - Exclusive Interview - StarWars.com",
+            "description": "At the 2026 Game Awards, the remake of a beloved RPG classic returns as Saber Interactive and Lucasfilm Games bring the legendary epic to a new generation.",
+            "url": "https://www.starwars.com/news/star-wars-knights-of-the-old-republic-remake-trailer",
+            "urlToImage": "https://lumiere-a.akamaihd.net/v1/images/star-wars-knights-of-the-old-republic-remake-announceme_8a09ce07.jpeg?region=0%2C0%2C1600%2C900",
+            "publishedAt": "2026-12-11T04:05:05Z",
+            "content": "Return to the era when the Jedi were guardians of peace and justice in the galaxy as the Star Wars: Knights of the Old Republic Remake delivers a vibrant high-definition update of a fan-favorite clas… [+9899 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Nintendo Life"
+            },
+            "author": "Liam Doolan",
+            "title": "Injustice 3 Brings DC Superhero Battles To Switch 2 Next April - Nintendo Life",
+            "description": "The leaks were real",
+            "url": "https://www.nintendolife.com/news/2026/12/injustice-3-brings-dc-superhero-battles-to-switch-2-next-april",
+            "urlToImage": "https://images.nintendolife.com/c72f538c653a4/1280x720.jpg",
+            "publishedAt": "2026-12-11T04:00:00Z",
+            "content": "Update [Fri 11th Dec 2026, 4am]: Well, the leaks were real! Injustice 3 is officially coming to the Switch 2 and other platforms on 27th April 2027. More details soon...\r\nOriginal Story:[Thu 10th Dec… [+1135 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gematsu"
+            },
+            "author": "Sal Romano",
+            "title": "Persona 6 protagonist appearance teased - Gematsu",
+            "description": "ATLUS teased the appearance of the Persona 6 protagonist during a The Game Awards 2026 performance celebrating the 30th anniversary of the Persona series.",
+            "url": "https://www.gematsu.com/2026/12/persona-6-protagonist-appearance-teased",
+            "urlToImage": "https://www.gematsu.com/wp-content/uploads/2026/11/P6-Protag_12-10-26.jpg",
+            "publishedAt": "2026-12-11T03:33:54Z",
+            "content": "ATLUS teased the appearance of the Persona 6 protagonist during a The Game Awards 2026 performance celebrating the 30th anniversary of the Persona series. About\r\nWith over 30 million copies sold worl… [+1729 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gematsu"
+            },
+            "author": "Sal Romano",
+            "title": "Armored Core: Prisoner’s Vigil announced for PS5, Xbox Series, and PC - Gematsu",
+            "description": "Publisher Bandai Namco and developer FromSotware have announced Armored Core: Prisoner’s Vigil. It will launch for PlayStation 5, Xbox Series, and PC via Steam in 2027.",
+            "url": "https://www.gematsu.com/2026/12/armored-core-prisoners-vigil-announced-for-ps5-xbox-series-and-pc",
+            "urlToImage": "https://www.gematsu.com/wp-content/uploads/2026/12/ACPV-Ann_12-10-26.jpg",
+            "publishedAt": "2026-12-11T03:22:15Z",
+            "content": "About\r\nArmored Core: Prisoner’s Vigil is the largest entry in the Armored Core franchise. Players assemble and customize their own unique mech from a vast selection of parts and pilot it through high… [+2326 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Xbox.com"
+            },
+            "author": "Mike Nelson, XBOX Wire Editor",
+            "title": "Spyro: A Realm Beyond Arrives April 2, 2027- Here’s How It Became a True Open World Game for the First Time - XBOX Wire",
+            "description": "During The Game Awards, Spyro fans got their first in-depth look at the world, characters and gameplay of the upcoming Spyro: A Realm Beyond, alongside",
+            "url": "https://news.xbox.com/en-us/2026/12/10/spyro-a-realm-beyond-arrives-april-2-2027/",
+            "urlToImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/XboxCom-Wallpaper-Console-KEY-ART-54e7213e436435529cc5-1024x576.png",
+            "publishedAt": "2026-12-11T03:10:29Z",
+            "content": "During The Game Awards, Spyro fans got their first in-depth look at the world, characters and gameplay of the upcoming Spyro: A Realm Beyond, alongside the news that the game will launch on April 2, … [+7533 chars]"
+        },
+        {
+            "source": {
+                "id": "the-verge",
+                "name": "The Verge"
+            },
+            "author": "Sean Hollister",
+            "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards - The Verge",
+            "description": "Big Walk studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd: “Free Palestine.”",
+            "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
+            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_V1kBCc0VT6.jpg?quality=90&strip=all&crop=0,3.5755524271998,100,92.8488951456",
+            "publishedAt": "2026-12-11T02:57:00Z",
+            "content": "<ul><li></li><li></li><li></li></ul>\r\nCancel your Game Pass subscription, boycott Xbox games, free Palestine.\r\nCancel your Game Pass subscription, boycott Xbox games, free Palestine.\r\nby\r\nSean Hollis… [+3551 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gematsu"
+            },
+            "author": "Sal Romano",
+            "title": "It Takes Another Two announced for PS5, Xbox Series, Switch 2, and PC - Gematsu",
+            "description": "Publisher Electronic Arts and developer Hazelight have announced It Takes Another Two, a sequel to It Takes Two. It will launch for PlayStation 5, Xbox Series, Switch 2, and PC via Steam in 2028.",
+            "url": "https://www.gematsu.com/2026/12/it-takes-another-two-announced-for-ps5-xbox-series-switch-2-and-pc",
+            "urlToImage": "https://www.gematsu.com/wp-content/uploads/2026/12/It-Takes-Another-Two-Ann_12-10-26.jpg",
+            "publishedAt": "2026-12-11T02:39:53Z",
+            "content": "Publisher Electronic Arts and developer Hazelight have announced It Takes Another Two, a sequel to It Takes Two. It will launch for PlayStation 5, Xbox Series, Switch 2, and PC via Steam in 2028. \r\nH… [+432 chars]"
+        },
+        {
+            "source": {
+                "id": "ign",
+                "name": "IGN"
+            },
+            "author": "Michael Cripe",
+            "title": "God of War Laufey Trailer Features More Kratos, New Characters, and Colorful Combat - IGN",
+            "description": "Sony's Santa Monica Studio made an appearance at The Game Awards 2026 to show off a new story trailer for God of War Laufey.",
+            "url": "https://www.ign.com/articles/god-of-war-laufey-trailer-features-more-kratos-new-characters-and-colorful-combat",
+            "urlToImage": "https://assets-prd.ignimgs.com/2026/12/11/god-of-war-laufey-1796956220348.png?width=1280&format=jpg&auto=webp&quality=80",
+            "publishedAt": "2026-12-11T02:31:00Z",
+            "content": "Sony's Santa Monica Studio made an appearance at The Game Awards 2026 to show off a new story trailer for God of War Laufey.\r\nWhile the previous look at this new perspective on the PlayStation 5 excl… [+1036 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gameinformer.com"
+            },
+            "author": "Brian Shea",
+            "title": "The Simpsons: Hit & Run Remaster Arrives Summer 2027 - Game Informer",
+            "description": "We'll learn more about the highly requested remaster project this April. - Game Informer",
+            "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/the-simpsons-hit-run-remaster-arrives-summer-2027",
+            "urlToImage": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/10/c70b86fd/house.jpg.webp",
+            "publishedAt": "2026-12-11T02:30:30Z",
+            "content": "The Simpsons: Hit &amp; Run is one of the most beloved games starring animation's first family and has been a frequent subject of remaster requests and rumors for years. Today, Activision confirmed t… [+1267 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gematsu"
+            },
+            "author": "Sal Romano",
+            "title": "Vindictus: Defying Fate beta test set for January 6 to 13, 2027 - Gematsu",
+            "description": "NEXON will host a beta test for medieval fantasy action RPG Vindictus: Defying Fate across both PlayStation 5 and PC from January 6 to 13, the company announced.",
+            "url": "https://www.gematsu.com/2026/12/vindictus-defying-fate-beta-test-set-for-january-6-to-13-2027",
+            "urlToImage": "https://www.gematsu.com/wp-content/uploads/2026/12/Vindictus-TGA_12-10-26.jpg",
+            "publishedAt": "2026-12-11T02:13:26Z",
+            "content": "About the Open Beta and Technical Tests\r\nThe test will feature six playable characters: Lann, Fiona, Delia, and Karok from the Alpha Test, plus Hurk and Noctia. Noctia is an original character who ma… [+1761 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Xbox.com"
+            },
+            "author": "Will Fulton, XBOX Wire Editor",
+            "title": "BioShock Memento Mori and BioShock (2028) Revealed - XBOX Wire",
+            "description": "BioShock: Memento Mori was revealed as the next definitive chapter in the BioShock universe, and return to the original with a rebuilt BioShock coming in 2028.",
+            "url": "https://news.xbox.com/en-us/2026/12/10/bioshock-memento-mori-and-bioshock-2028-revealed/",
+            "urlToImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Wire-Hero-Art-716c7e4593d489db9da4.jpg",
+            "publishedAt": "2026-12-11T02:00:29Z",
+            "content": "Step into the lighthouse and bear witness to the future of the BioShock series. As revealed during The Game Awards on December 10, BioShock Memento Mori brings the franchise into its next era, and yo… [+3378 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gematsu"
+            },
+            "author": "Sal Romano",
+            "title": "SHIFT UP and UNBOUND announce Shinji Mikami-led Project Sanguis - Gematsu",
+            "description": "Publisher SHIFT UP and developer UNBOUND have announced Project Sanguis, a new game led by Resident Evil creator Shinji Mikami. It is in early development.",
+            "url": "https://www.gematsu.com/2026/12/shift-up-and-unbound-announce-shinji-mikami-led-project-sanguis",
+            "urlToImage": "https://www.gematsu.com/wp-content/uploads/2026/12/Project-Sanguis-Ann_12-10-26.jpg",
+            "publishedAt": "2026-12-11T01:44:04Z",
+            "content": "Publisher SHIFT UP and developer UNBOUND have announced Project Sanguis, a new game led by Resident Evil creator Shinji Mikami. It is in early development. \r\nWatch the teaser trailer below."
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gameinformer.com"
+            },
+            "author": "Marcus Stewart",
+            "title": "Frank West Returns In Dead Rising: Wreckoning - Game Informer",
+            "description": "The latest Dead Rising game is coming in 2028. - Game Informer",
+            "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/frank-west-returns-in-dead-rising-wreckoning",
+            "urlToImage": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/10/26139911/dead_rising_01.jpg.webp",
+            "publishedAt": "2026-12-11T01:39:00Z",
+            "content": "Tonight's Game Awards saw the premiere of a new Dead Rising game. Titled Dead Rising: Wreckoning, it stars a returning Frank West to do what he does best: kill zombies and, maybe, do some journalism.… [+439 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Anime News Network"
+            },
+            "author": null,
+            "title": "Tales of the Abyss Reprise Game Announced for 2027 - Anime News Network",
+            "description": "Game will launch for PS5, Switch 2, Xbox Series X|S, PC via Steam",
+            "url": "https://www.animenewsnetwork.com/news/2026-12-10/tales-of-the-abyss-reprise-game-announced-for-2027/.244669",
+            "urlToImage": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLB/youtube/-5GezIKYEIs.jpg",
+            "publishedAt": "2026-12-11T01:22:03Z",
+            "content": "Bandai Namco Entertainment announced at The Game Awards 2026 on Thursday the Tales of the Abyss Reprise game. The game will launch in 2027 for PlayStation 5, Nintendo Switch 2, Xbox Series X|S, and P… [+2771 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Variety"
+            },
+            "author": "Clayton Davis",
+            "title": "The Game Awards 2026: Full Winners List (Updating Live) - Variety",
+            "description": "Record-breaking 'Grand Theft Auto VI' leads The Game Awards 2026 with nine nominations. Updating the winners live.",
+            "url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-8-1-1.jpg?w=1000&h=563&crop=1",
+            "publishedAt": "2026-12-10T23:30:00Z",
+            "content": "The 2026 Game Awards are underway in Los Angeles, with Rockstar Games’ “Grand Theft Auto VI” leading the field with nine nominations. The game has already made history, generating a reported $3.79 bi… [+10448 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gameinformer.com"
+            },
+            "author": "Wesley LeBlanc",
+            "title": "BioShock: Legacy Collection Shadowdrops For Free For Existing Owners, Features New Collectibles, 60 FPS On Switch 2, And More - Game Informer",
+            "description": "The Legacy Editions of each game also include various quality of life improvements. - Game Informer",
+            "url": "https://gameinformer.com/2026/12/10/bioshock-legacy-collection-shadowdrops-for-free-for-existing-owners-features-new",
+            "urlToImage": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/10/321b483b/bioshock.jpg.webp",
+            "publishedAt": "2026-12-10T22:00:53Z",
+            "content": "BioShock: Legacy Collection brings players back to Rapture and Columbia with new collectibles, 60 FPS and higher resolution on Switch 2, plenty of quality-of-life improvements, new weapon skins, and … [+3859 chars]"
+        },
+        {
+            "source": {
+                "id": "bloomberg",
+                "name": "Bloomberg"
+            },
+            "author": "Natasha Mascarenhas, Mark Gurman",
+            "title": "Popular AI Agent Instinct Expands from iMessage to Android and Own App - Bloomberg",
+            "description": "Instinct, a buzzy personal AI assistant company that works inside of Apple Inc.’s iMessage, is expanding to its own standalone app for the first time — along with adding the capacity to support DoorDash, Fandango and operate inside Google’s Android messaging …",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-10/popular-ai-agent-instinct-expands-from-imessage-to-android-and-own-app",
+            "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i0KuzUrMAUkE/v0/1200x800.jpg",
+            "publishedAt": "2026-12-10T20:00:00Z",
+            "content": "Instinct, a buzzy personal AI assistant company that works inside of Apple Inc.s iMessage, is expanding to its own standalone app for the first time along with adding the capacity to support DoorDash… [+560 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "9to5Mac"
+            },
+            "author": "Ryan Christoffel",
+            "title": "HomeView adds ChatGPT, Claude, Gemini apps with new update - 9to5Mac",
+            "description": "HomeView 27.3 released today as a new software update, and it introduces third-party AI chatbots to the HomeView including apps...",
+            "url": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/",
+            "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/homeview-hand-touch.jpg?quality=82&strip=all&resize=1200,628",
+            "publishedAt": "2026-12-10T18:44:00Z",
+            "content": "HomeView 27.3 released today as a new software update, and it introduces third-party AI chatbots to the HomeView including apps for ChatGPT, Claude, Gemini, and more. Here are the details.\r\nApple’s H… [+1003 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Kotaku"
+            },
+            "author": "Ethan Gach",
+            "title": "Marathon Comes Roaring Back To Life, At Least For A Day - Kotaku",
+            "description": "Symbiosis is giving players what they want so far",
+            "url": "https://kotaku.com/marathon-comes-roaring-back-to-life-at-least-for-a-day-2001006692",
+            "urlToImage": "https://kotaku.com/app/uploads/2026/12/MAR_Symbiosis-_Sporefall_03.jpg",
+            "publishedAt": "2026-12-10T18:00:16Z",
+            "content": "Can Bungie’s Marathon be saved? Is Symbiosis the start of the turnaround? It’s too soon to say, but early players mostly agree that the extraction shooter’s biggest free content drop to date is prett… [+4035 chars]"
+        },
+        {
+            "source": {
+                "id": "the-verge",
+                "name": "The Verge"
+            },
+            "author": "Brad Bourque",
+            "title": "Microsoft’s 25th anniversary Xbox Series X is available by invite again - The Verge",
+            "description": "Multiple retailers have restocked the 25th anniversary Xbox Series X console, which includes a see-through controller and a copy of Halo: Campaign Evolved.",
+            "url": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
+            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/XBOX-Series-X25-Limited-Edition_2-1bfdd2858ad74a2180ff-1900x1080-1.jpg?quality=90&strip=all&crop=0%2C3.9460926895482%2C100%2C92.107814620904&w=1200",
+            "publishedAt": "2026-12-10T17:55:08Z",
+            "content": "<ul><li></li><li></li><li></li></ul>\r\nA few lucky gamers will get the chance to buy the limited edition Xbox Series X console with translucent green styling.\r\nA few lucky gamers will get the chance t… [+2044 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "GSMArena.com"
+            },
+            "author": "Peter",
+            "title": "Samsung's Intelligent Eyewear glasses are available in the US and Korea again - GSMArena.com news - GSMArena.com",
+            "description": "Pre-orders started last month, but the initial batch sold out in a few days. Now Gentle Monster and Warby Parker have restocked.",
+            "url": "https://www.gsmarena.com/samsungs_intelligent_eyewear_glasses_are_available_in_the_us_and_korea_again-news-75847.php",
+            "urlToImage": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-intelligent-eyewear-pre-order-again/-952x498w6/gsmarena_000.jpg",
+            "publishedAt": "2026-12-10T17:51:02Z",
+            "content": "Samsungs Intelligent Eyewear glasses are now on sale in South Korea and are available for pre-order in the US. The Android XR smart glasses were originally announced in July, but Samsung cant keep up… [+1420 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "GamesIndustry.biz"
+            },
+            "author": "Sophie McEvoy",
+            "title": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch - GamesIndustry.biz",
+            "description": "Upgrade activations rose 70% compared to similar periods in 2024 and 2025, despite higher console prices",
+            "url": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
+            "urlToImage": "https://assetsio.gnwcdn.com/GTA-6-gaming-1200x675.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "publishedAt": "2026-12-10T14:03:00Z",
+            "content": "More than 350,000 PlayStation 4 owners upgraded to PlayStation 5 during Grand Theft Auto 6's 12-day launch period, according to Ampere Analysis data.\r\nOver the past year, more than 2.1 million GTA 6 … [+1741 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "TrueAchievements"
+            },
+            "author": null,
+            "title": "Stage Tour review — A fun game missing that Guitar Hero star power - TrueAchievements",
+            "description": "Stage Tour certainly has that Guitar Hero flair you'd want to see in a spiritual successor. But does it have the same star power? Find out in Sean's review.",
+            "url": "https://www.trueachievements.com/news/stage-tour-review",
+            "urlToImage": "https://www.trueachievements.com/imgs/181738/stage-tour.jpg",
+            "publishedAt": "2026-12-10T13:26:26Z",
+            "content": "Stage Tour does what it needs to do, and nothing more. Youve got a great tracklist to work through, solid Guitar Hero rhythm game gameplay, and thats about it. Stage Tour isnt a bad game, but it coul… [+11256 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "MacRumors"
+            },
+            "author": "Tim Hardwick",
+            "title": "Apple Could Sell Both Curved and Flat iPhone Pro Models in 2027 - MacRumors",
+            "description": "Apple is reportedly developing four high-end iPhone models for the second half of 2027, rather than simply replacing the existing iPhone Pro and Pro...",
+            "url": "https://www.macrumors.com/2026/12/10/apple-both-curved-flat-iphone-pro-models-2027/",
+            "urlToImage": "https://images.macrumors.com/t/28K8GzT_qW1bSru-H9LUBSEsEIQ=/2500x/article-new/2026/01/Mostly-Screen-iPhone-Purple-Feature-2027.jpg",
+            "publishedAt": "2026-12-10T11:55:00Z",
+            "content": "Apple is reportedly developing four high-end iPhone models for the second half of 2027, rather than simply replacing the existing iPhone Pro and Pro Max with radically redesigned 20th-anniversary mod… [+2512 chars]"
+        },
         {
             "source": {
                 "id": null,
@@ -135,6 +486,19 @@
         {
             "source": {
                 "id": null,
+                "name": "Nintendo Life"
+            },
+            "author": "Liam Doolan",
+            "title": "The Duskbloods Switch 2 Release Has Been Rated In Brazil - Nintendo Life",
+            "description": "It follows a game rating earlier this week",
+            "url": "https://www.nintendolife.com/news/2026/12/the-duskbloods-is-officially-arriving-on-switch-2-in-march-2027",
+            "urlToImage": "https://images.nintendolife.com/bee0337a3bb43/1280x720.jpg",
+            "publishedAt": "2026-12-10T01:30:00Z",
+            "content": "Image: FromSoftware\r\nUpdate [Fri 11th Dec 2026, 2:30am]:\r\nFollowing yesterday's rating, it's now been confirmed during The Game Awards that The Duskbloods will arrive exclusively for the Switch 2 on … [+1291 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "GameSpot"
             },
             "author": "Jason Rodriguez",
@@ -183,6 +547,19 @@
             "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261208-fortnite-sweeney-sjr-1600-adc72d.jpg",
             "publishedAt": "2026-12-09T22:38:39Z",
             "content": "Fortnite has become the latest flashpoint in gamers fight over generative AI, with Epic Games executives doubling down on the technology even as players revolt against its use in game development.\r\nS… [+4855 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Techpowerup.com"
+            },
+            "author": null,
+            "title": "Rockstar Updates Suggest GTA 6 Steam Launch Could Be Sooner Than Anticipated - TechPowerUp",
+            "description": "Rockstar hasn't provided any concrete launch date for the arrival of Grand Theft Auto VI on PC, but it has consistently taken down community efforts at repackaging or reverse-engineering the game for unofficial deployment on PC. Now, it's starting to look lik…",
+            "url": "https://www.techpowerup.com/355650/rockstar-updates-suggest-gta-6-steam-launch-could-be-sooner-than-anticipated",
+            "urlToImage": "https://www.techpowerup.com/img/pF2uw83gs4SS7gIE.jpg",
+            "publishedAt": "2026-12-09T21:40:59Z",
+            "content": "sam_86314Nah, we already got GTA 6 on PC before GTA 6 on PC.The most feature complete compatibility layer (LarpCity) is pretty impressive to be honest. Playable performance, PS and PC button prompts,… [+975 chars]"
         },
         {
             "source": {
@@ -508,6 +885,19 @@
             "urlToImage": "https://assets-prd.ignimgs.com/2026/12/09/gtavi-35-1796829013516.jpg?width=1280&format=jpg&auto=webp&quality=80",
             "publishedAt": "2026-12-09T15:10:26Z",
             "content": "Warning! Spoilers for the beginning of GTA 6's Chapter 2 follow.\r\nChapter 2 of GTA 6 turns the game on its head. The opening hours of Rockstars latest lulls you into a quiet ocean-side life in Key Le… [+3603 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "The Ringer"
+            },
+            "author": null,
+            "title": "The Best Video Games of 2026 - The Ringer",
+            "description": "Yes, ‘Grand Theft Auto VI’ finally came out—but we also got many great games before ‘GTA VI.’ Here are the best of a busy year.",
+            "url": "https://www.theringer.com/2026/12/09/video-games/best-video-games-2026-top-10-gta-vi-big-walk-star-wars-capcom-007",
+            "urlToImage": "https://wp.theringer.com/wp-content/uploads/2026/12/cropped-Bestvideogames2026_2_bandaiNamco_Annapurna-Interactive-scaled-1.jpg",
+            "publishedAt": "2026-12-09T14:47:52Z",
+            "content": "Ah, another year, anotheryear-endlist in which we ask the video game industry, Why cant you just be normal? Of course, upheaval has always beennormal in a medium thats constantly overturned by techno… [+22993 chars]"
         },
         {
             "source": {
@@ -3888,708 +4278,6 @@
             "urlToImage": "https://gamegpu.com/images/1_2026/NEWS/Q4/Dec/4/Image_hwk97zhwk97zhwk9_gpu.webp#joomlaImage://local-images/1_2026/NEWS/Q4/Dec/4/Image_hwk97zhwk97zhwk9_gpu.webp?width=1920&height=1080",
             "publishedAt": "2026-12-05T09:55:14Z",
             "content": "New details about Rockstar Games' GTA 6 Online multiplayer mode have surfaced online. According to recent insider reports, the multiplayer will be completely free for all purchasers of the base game … [+1605 chars]"
-        },
-        {
-            "source": {
-                "id": "mashable",
-                "name": "Mashable"
-            },
-            "author": "Mashable Team",
-            "title": "NYT Strands hints, answers for December 5, 2026 - Mashable",
-            "description": "Every hint, nudge and outright answer you need to complete today's NYT Strands puzzle.",
-            "url": "https://mashable.com/entertainment/strands-nyt-hint-december-5-2026",
-            "urlToImage": "https://helios-i.mashable.com/imagery/articles/074v8aKIyQwa9QC5GWxYamn/hero-image.fill.size_1200x675.v1796313022.jpg",
-            "publishedAt": "2026-12-05T08:51:15Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Nintendo Life"
-            },
-            "author": "Liam Doolan",
-            "title": "PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today - Nintendo Life",
-            "description": "Its online services shut down later this month",
-            "url": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today",
-            "urlToImage": "https://images.nintendolife.com/9de88e194254e/1280x720.jpg",
-            "publishedAt": "2026-12-05T06:05:00Z",
-            "content": "Image: nWay\r\nAfter more than seven years of battles, the fighting game Power Rangers: Battle for the Grid is getting delisted from the Switch eShop and every other digital storefront today. The game'… [+1071 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Nintendo Life"
-            },
-            "author": "Liam Doolan",
-            "title": "Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In - Nintendo Life",
-            "description": "Here's what the critics had to say",
-            "url": "https://www.nintendolife.com/news/2026/12/round-up-the-first-impressions-of-xenoblade-chronicles-3-switch-2-edition-are-in",
-            "urlToImage": "https://images.nintendolife.com/39e81fca7318b/1280x720.jpg",
-            "publishedAt": "2026-12-05T02:30:00Z",
-            "content": "Xenoblade Chronicles 3 officially arrived on the Switch 2 this week, and this paid upgrade comes loaded with a new mythical hero, new mode, improved resolution and performance, and additional voice d… [+2798 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Post Magazine"
-            },
-            "author": null,
-            "title": "Grand Theft Auto VI’s lessons for Chinese gaming giants NetEase, Tencent - South China Morning Post",
-            "description": "Rockstar Games took 13 years to develop GTA VI, a patient approach that has resulted in record-breaking sales.",
-            "url": "https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent",
-            "urlToImage": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/04/370cb600-2979-4f6d-adb2-2a13c37e75e0_bfbce581.jpg?itok=0e2lFCmE&v=1796375315",
-            "publishedAt": "2026-12-05T02:10:34Z",
-            "content": "A lot happened in tech this week. Famed investor Warren Buffett passed away. Jensen Huang, newly back in charge of Nvidia, was hauled in front of US lawmakers to testify.\r\nI wont lie to you. Neither … [+73 chars]"
-        },
-        {
-            "source": {
-                "id": "the-wall-street-journal",
-                "name": "The Wall Street Journal"
-            },
-            "author": "WSJ",
-            "title": "Exclusive | A James Bond-Themed Mansion Sets Delray Beach Price Record at Nearly $60 Million - WSJ",
-            "description": null,
-            "url": "https://www.wsj.com/real-estate/luxury-homes/james-bond-mansion-delray-beach-fl-17d631e7",
-            "urlToImage": null,
-            "publishedAt": "2026-12-05T01:30:57Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Nintendo.com"
-            },
-            "author": null,
-            "title": "Sound the hunting horns—Monster Hunter Wilds is approaching! - Nintendo",
-            "description": "Ready your hunting party and dive into the story and features of the Monster Hunter Wilds game, available now for Nintendo Switch 2.",
-            "url": "https://www.nintendo.com/us/whatsnew/sound-the-hunting-horns-monster-hunter-wilds-is-approaching/",
-            "urlToImage": "https://assets.nintendo.com/image/upload/v1643742733/ncom/global/social-share.jpg",
-            "publishedAt": "2026-12-05T01:04:32Z",
-            "content": "12/04/26Available now\r\nSound the hunting hornsMonster Hunter Wilds is approaching!\r\nGrab your weapon and gather your fellow Huntersits time to start accepting quests in Monster Hunter Wilds!\r\nSeveral… [+2060 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "PhoneArena"
-            },
-            "author": "PhoneArena",
-            "title": "Leak after leak, the Galaxy S27 Pro sounds less and less interesting - PhoneArena",
-            "description": null,
-            "url": "https://www.phonearena.com/news/leak-after-leak-the-galaxy-s27-pro-sounds-less-and-less-interesting_id185373",
-            "urlToImage": null,
-            "publishedAt": "2026-12-05T00:54:19Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Fujirumors.com"
-            },
-            "author": "Patrick",
-            "title": "Fujifilm X-T6 vs X-T5 – Specs Chart Comparison - Fuji Rumors",
-            "description": "BHphoto has now the complete Fujifilm X-T6 vs X-T5 specs comparison listed here. We can see dimensions are pretty much identical to the X-T5. In fact, if we take it to the millimeter, the X-T6 is even minimally smaller. See the specs comparison here. Below ar…",
-            "url": "https://www.fujirumors.com/fujifilm-x-t6-vs-x-t5-specs-chart-comparison/",
-            "urlToImage": "https://www.fujirumors.com/wp-content/uploads/2026/12/Fujifilm-X-T6-vs-X-T5-Comparison.jpg",
-            "publishedAt": "2026-12-05T00:51:36Z",
-            "content": "Disclaimer: Fujirumors has no affiliation with any of the equipment manufacturers mentioned on this site. Please visit their official websites by typing the specific brand name and adding .com after … [+769 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Nintendo Life"
-            },
-            "author": "Liam Doolan",
-            "title": "Ubisoft Won't Offer Rayman Origins: Enhanced Edition Separately - Nintendo Life",
-            "description": "\"For now we wanted to make it only available to Retold\"",
-            "url": "https://www.nintendolife.com/news/2026/12/ubisoft-wont-offer-rayman-origins-enhanced-edition-separately",
-            "urlToImage": "https://images.nintendolife.com/4ce5d6910a27d/1280x720.jpg",
-            "publishedAt": "2026-12-05T00:45:00Z",
-            "content": "Image: Ubisoft\r\nUbisoft revived Rayman this week with Rayman Legends Retold and it also came bundled with Rayman Origins: Enhanced Edition.\r\nIf you were hoping to pick up a standalone copy of the Enh… [+1273 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Push Square"
-            },
-            "author": "Sammy Barker",
-            "title": "Jak & Daxter's 25th Anniversary Celebrated with PS5 Theme, Free Avatars, More - Push Square",
-            "description": "Jak for good?",
-            "url": "https://www.pushsquare.com/news/2026/12/jak-and-daxters-25th-anniversary-celebrated-with-ps5-theme-free-avatars-more",
-            "urlToImage": "https://images.pushsquare.com/ccc8ebc58a85e/1280x720.jpg",
-            "publishedAt": "2026-12-05T00:30:00Z",
-            "content": "Image: Push Square\r\nWow, its been 25 years since Jak &amp; Daxter: The Precursor Legacy.\r\nNaughty Dogs classic PS2 platformer may not have had the cultural impact of Crash Bandicoot or the longevity … [+2048 chars]"
-        },
-        {
-            "source": {
-                "id": "ign",
-                "name": "IGN"
-            },
-            "author": "Virginia Glaze",
-            "title": "Brian's GTA 6 Voice Actor, Stephen Root, Says He Recorded 15,000 of Dialogue for the Game - IGN",
-            "description": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstar’s record-breaking game.",
-            "url": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
-            "urlToImage": "https://assets-prd.ignimgs.com/2026/12/05/stephen-root-brian-gta-6-voice-actor-1796429022223.jpg?width=1280&format=jpg&auto=webp&quality=80",
-            "publishedAt": "2026-12-05T00:06:00Z",
-            "content": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstars record-breaking game.\r\nGTA 6 is a massive… [+3112 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "New York Post"
-            },
-            "author": "Raven Saunt",
-            "title": "The unspoken social rules of LA life revealed – including the ultimate faux pas that judgy locals won’t forgive - New York Post",
-            "description": "Los Angeles can be tricky to navigate at the best of times.",
-            "url": "https://nypost.com/2026/12/04/lifestyle/viral-essay-breaks-down-los-angeles-unspoken-social-rules/",
-            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-ueiec851n-1796424725280.jpg?quality=75&strip=all&1796406757&w=1200",
-            "publishedAt": "2026-12-04T23:14:00Z",
-            "content": "Los Angeles can be tricky to navigate at the best of times.\r\nBut perhaps things are set to get easier after the “unspoken social rules” of the city were laid bare in a popular Substack essay.\r\nLifest… [+4403 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Stupiddope.com"
-            },
-            "author": "stupidDOPE",
-            "title": "Leatherman Skeletool CX Paradise Puts Island Color on the Featherweight Multi-Tool - stupidDOPE",
-            "description": null,
-            "url": "https://stupiddope.com/2026/12/leatherman-skeletool-cx-paradise-puts-island-color-on-the-featherweight-multi-tool/",
-            "urlToImage": null,
-            "publishedAt": "2026-12-04T23:07:48Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Kotaku"
-            },
-            "author": "Ash Parrish",
-            "title": "Crusader Kings 3 Game Director Used AI To Write Silk And Silver DLC Content And It Turned Out Badly - Kotaku",
-            "description": "'A portion of the events have writing that is significantly below our quality standards'",
-            "url": "https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250",
-            "urlToImage": "https://kotaku.com/app/uploads/2021/08/2ffa4c8330047f4325d1c492631ba02d.jpg",
-            "publishedAt": "2026-12-04T23:01:42Z",
-            "content": "Alexander Oltner, game director on Crusader Kings 3, has admitted to using AI in the process of writing the game’s latest DLC, Silk and Silver. In a post on the CK3 forums, Oltner said that the quali… [+2914 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "9to5google.com"
-            },
-            "author": "Ben Schoon",
-            "title": "Android 18 preps upgrades for Pixel lock screen shortcuts, notification badges, not live yet [Gallery] - 9to5Google",
-            "description": "Google’s first Android 18 Beta is here for Pixel phones and, while there’s very little new by default, there are...",
-            "url": "http://9to5google.com/2026/12/04/android-18-pixel-lock-screen-shortcut-notification-badge-prep/",
-            "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/android-18-notification-badge-1.jpg?quality=82&strip=all&resize=1200,628",
-            "publishedAt": "2026-12-04T22:55:00Z",
-            "content": "Googles first Android 18 Beta is here for Pixel phones and, while theres very little new by default, there are some features in the pipeline.\r\nAs has been the case for early beta releases of new Andr… [+1456 chars]"
-        },
-        {
-            "source": {
-                "id": "techcrunch",
-                "name": "TechCrunch"
-            },
-            "author": "Sarah Perez",
-            "title": "Yo is back to remind us of a time when the internet was fun - TechCrunch",
-            "description": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
-            "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-            "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/12/yo-logo-phone.jpg?resize=1200,800",
-            "publishedAt": "2026-12-04T22:22:13Z",
-            "content": "In simpler times, all the way back in 2014, a startup called Yo raised over a million dollars for its mobile messenger that sent a “yo” to your friends. That’s it. The app just sent your friend an al… [+2452 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "9to5google.com"
-            },
-            "author": "Ben Schoon",
-            "title": "How to install the Android 18 Beta on Google Pixel - 9to5Google",
-            "description": "Android 18’s first beta is here for Google Pixel devices! Here’s how to install the first Android 18 build and...",
-            "url": "http://9to5google.com/2026/12/04/how-to-install-android-18-beta-google-pixel/",
-            "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/android-maze-figure.jpg?quality=82&strip=all&resize=1200,628",
-            "publishedAt": "2026-12-04T21:50:00Z",
-            "content": "Android 18’s first beta is here for Google Pixel devices! Here’s how to install the first Android 18 build and what devices are compatible.\r\nFollowing its promised (and extended) five years of OS upd… [+7201 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "MacRumors"
-            },
-            "author": "Juli Clover",
-            "title": "Apple Raises AppleCare+ Prices for Several Macs - MacRumors",
-            "description": "Apple this week adjusted the price of some of its AppleCare+ for Mac plans, changing monthly, yearly, and fixed-term pricing options. While some...",
-            "url": "https://www.macrumors.com/2026/12/04/applecare-price-increase-macs/",
-            "urlToImage": "https://images.macrumors.com/t/24btvId0UenJvYVZj50yM63Loms=/1920x/article-new/2026/07/AppleCare-Bright-Red.jpg",
-            "publishedAt": "2026-12-04T21:48:28Z",
-            "content": "Apple this week adjusted the price of some of its AppleCare+ for Mac plans, changing monthly, yearly, and fixed-term pricing options. While some prices went up, others went down, though most decrease… [+3246 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "9to5google.com"
-            },
-            "author": "Ben Schoon",
-            "title": "Google Health 5.14 update rolling out with search function, ‘Today’ updates - 9to5Google",
-            "description": "Rolling out now, the latest Google Health update, v5.14, is bringing some overdue updates to the “Today” dashboard as well...",
-            "url": "http://9to5google.com/2026/12/04/google-health-5-14-update-search-today/",
-            "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/fitbit-edge-google-health-app.jpg?quality=82&strip=all&resize=1200,628",
-            "publishedAt": "2026-12-04T21:40:00Z",
-            "content": "Rolling out now, the latest Google Health update, v5.14, is bringing some overdue updates to the “Today” dashboard as well as the ability to easily search for parts of the app you want to use. \r\nDeta… [+3762 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "New York Post"
-            },
-            "author": "Raven Saunt",
-            "title": "‘Human Barbie’ reveals all after undergoing $35K designer vagina procedure — and her wild plans for future surgeries - New York Post",
-            "description": "Marcela Iglesias, the self-proclaimed “Queen of Hollywood,” made headlines back in June when she revealed her grand plans to undergo a groundbreaking designer vagina procedure.",
-            "url": "https://nypost.com/2026/12/04/lifestyle/socal-human-barbie-reveals-all-after-designer-vagina-procedure/",
-            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/COMP_1b8234.jpg?quality=75&strip=all&w=1200",
-            "publishedAt": "2026-12-04T21:25:00Z",
-            "content": "A true Malibu makeover.\r\nMarcela Iglesias, the self-proclaimed Queen of Hollywood, made headlines back in June when she revealed her grand plans to undergo a groundbreaking designer vagina procedure.… [+4744 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Gizmodo.com"
-            },
-            "author": "Raymond Wong",
-            "title": "Backbone’s Neo Controller Might Be the Best Way to Play ‘GTA VI’ on the Go - Gizmodo",
-            "description": "The $99.99 Backbone Neo phone controller makes playing PS5 games like 'GTA VI' on the go super easy thanks to PlayStation Link streaming.",
-            "url": "https://gizmodo.com/backbone-neo-playstation-edition-gta-6-2000849262",
-            "urlToImage": "https://gizmodo.com/app/uploads/2026/12/backbone-neo-playstation-edition-2-1200x675.jpeg",
-            "publishedAt": "2026-12-04T20:45:09Z",
-            "content": "Until Rockstar ports GTA VI to the Nintendo Switch 2 (if it ever does), the only way to play the game handheld is with a PlayStation Portal, which originally launched at $199 but now costs $249. Now … [+2295 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Android Authority"
-            },
-            "author": null,
-            "title": "Android 18 Beta 1 makes a surprise early debut for Pixel phones, and here's what's new - Android Authority",
-            "description": "Want to get started testing next year's big Android update? Today's your chance, with the release of Android 18 Beta 1.",
-            "url": "https://www.androidauthority.com/android-18-beta-1-3743142/",
-            "urlToImage": "https://www.androidauthority.com/wp-content/uploads/2024/02/Android-statue-at-MWC-2024.jpg",
-            "publishedAt": "2026-12-04T20:43:00Z",
-            "content": "<ul><li>Googles first Android 18 Beta release is now available for Pixel testers to install.</li><li>Android 18 Beta 1 supports Pixel 7 and newer handsets, leaving behind the Pixel 6a.</li><li>Google… [+3787 chars]"
-        },
-        {
-            "source": {
-                "id": "ign",
-                "name": "IGN"
-            },
-            "author": "Michael Cripe",
-            "title": "Fortnite Confirms Extended Treasure Hours After Fans Campaign for the Pirate Token at Season's End - IGN",
-            "description": "Epic Games has officially confirmed Extended Treasure Hours after Fortnite players begged for higher drop rates for the elusive Pirate Token.",
-            "url": "https://www.ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end",
-            "urlToImage": "https://assets-prd.ignimgs.com/2026/12/04/fortnite-extended-treasure-hours-1796413748466.png?width=1280&format=jpg&auto=webp&quality=80",
-            "publishedAt": "2026-12-04T20:17:05Z",
-            "content": "Epic Games has officially confirmed Extended Treasure Hours after Fortnite\r\n players begged for higher drop rates for the elusive Pirate Token.\r\nAfter fans got #ExtendTheTreasureHour trending on soci… [+3595 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Eurogamer.net"
-            },
-            "author": "Kaan Serin",
-            "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\" - Eurogamer.net",
-            "description": "Crusader Kings 3's Silk and Silver update went live with some events that were written with the help of AI, its game director says: \"This is my fault.\"",
-            "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
-            "urlToImage": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-            "publishedAt": "2026-12-04T20:08:50Z",
-            "content": "Crusader Kings 3's Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the acclaimed strategy game's playerbase. Game director Alexander… [+3112 chars]"
-        },
-        {
-            "source": {
-                "id": "polygon",
-                "name": "Polygon"
-            },
-            "author": "Jen Glennon",
-            "title": "GTA 6's Locked Casinos Are Frustrating Fans, but There's a Simple Explanation - Polygon.com",
-            "description": "There are many ways to be irresponsible in GTA 6, but gambling isn't one of them. For now, anyway.",
-            "url": "https://www.polygon.com/gta-6-locked-casino-reason/",
-            "urlToImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/5c93d77d-78b4-4b61-8eca-2f6083e8f1cf.png?w=1600&h=900&fit=crop",
-            "publishedAt": "2026-12-04T20:00:18Z",
-            "content": "There are many ways to be irresponsible in Grand Theft Auto 6, but gambling isn't one of them. Even though there are two large casinos in Leonida, Merlin's Palace and the swankier Vice City Casino, n… [+6141 chars]"
-        },
-        {
-            "source": {
-                "id": "cnn",
-                "name": "CNN"
-            },
-            "author": "Henry T. Casey",
-            "title": "Need a console for ‘GTA 6’? We’re tracking PS5 restocks - CNN",
-            "description": "Want a PS5 for playing “GTA 6”? Here’s the latest info on PS5 restocks, as well as our top tips for getting a console of your own.",
-            "url": "https://www.cnn.com/cnn-underscored/electronics/ps5-restock-updates",
-            "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/underscored-ps5-2025-9.jpg?c=16x9&q=w_800,c_fill",
-            "publishedAt": "2026-12-04T20:00:00Z",
-            "content": "The Grand Theft Auto 6 mania gripping the world just created a familiar problem, as the biggest video game in decades has led to renewed interest in PlayStation 5 (PS5) and Xbox restocks. Therefore, … [+10815 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "cleveland.com"
-            },
-            "author": "Cleveland.com",
-            "title": "GTA 6 came out. Then police noticed something unusual happening in their city - Cleveland.com",
-            "description": null,
-            "url": "https://www.cleveland.com/news/2026/12/gta-6-came-out-then-police-noticed-something-unusual-happening-in-their-city.html",
-            "urlToImage": null,
-            "publishedAt": "2026-12-04T20:00:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": "polygon",
-                "name": "Polygon"
-            },
-            "author": "Giovanni Colantonio",
-            "title": "6 Steam Games on the Horizon That Officially Earned a Spot on Our Wishlists - Polygon.com",
-            "description": "Finding new games on Steam is hard enough, but these upcoming Steam games all have demos you can play for free today.",
-            "url": "https://www.polygon.com/wishlister-dec-4/",
-            "urlToImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/haunted-paws-key-art.jpg?w=1600&h=900&fit=crop",
-            "publishedAt": "2026-12-04T19:50:07Z",
-            "content": "Finding great new games on Steam is harder than ever. The PC storefront has turned into a disaster over the past year, as AI-generated content made it difficult to sort the gems from the slop. Even S… [+2606 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "News-Medical.Net"
-            },
-            "author": null,
-            "title": "Blocking selenium pathway forces cancer cells into dual self-destruction - News-Medical",
-            "description": "Researchers at Helmholtz Munich, Tohoku University and partner institutions have found a way to make cancer cells die by two different mechanisms at once.",
-            "url": "https://www.news-medical.net/news/20261204/Blocking-selenium-pathway-forces-cancer-cells-into-dual-self-destruction.aspx",
-            "urlToImage": "https://www.news-medical.net/image-handler/picture/2014/7/174318220-620x480.jpg",
-            "publishedAt": "2026-12-04T19:50:00Z",
-            "content": "Researchers at Helmholtz Munich, Tohoku University and partner institutions have found a way to make cancer cells die by two different mechanisms at once. By switching off the cell's ability to use t… [+4877 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Aftermath.site"
-            },
-            "author": "Gita Jackson",
-            "title": "They Made The Whole Game Out Of Horse Balls - Aftermath",
-            "description": "It surprised us too",
-            "url": "https://aftermath.site/they-made-the-whole-game-out-of-horse-balls/",
-            "urlToImage": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/1a22f7796a238-screenshotUrl.jpg",
-            "publishedAt": "2026-12-04T19:49:11Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Gear Patrol"
-            },
-            "author": "Gear Patrol",
-            "title": "Luminox Drops a Lightweight Tactical Dive Watch for Under $500 - Gear Patrol",
-            "description": null,
-            "url": "https://www.gearpatrol.com/watches/luminox-green-sea-turtle-0320-series/",
-            "urlToImage": null,
-            "publishedAt": "2026-12-04T19:30:01Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Search Engine Land"
-            },
-            "author": "Search Engine Land",
-            "title": "Google AI clicks rise 1% as traditional search clicks fall 14%: Study - Search Engine Land",
-            "description": null,
-            "url": "https://searchengineland.com/google-ai-clicks-rise-traditional-search-clicks-fall-study-503770",
-            "urlToImage": null,
-            "publishedAt": "2026-12-04T19:09:20Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Android Authority"
-            },
-            "author": null,
-            "title": "Official YouTube app begins rolling out on Android Auto - Android Authority",
-            "description": "The official YouTube for Android Auto app has started showing up, though the background audio feature is missing.",
-            "url": "https://www.androidauthority.com/android-auto-youtube-app-3743098/",
-            "urlToImage": "https://www.androidauthority.com/wp-content/uploads/2025/12/carstream-android-auto-youtube-app-2.jpg",
-            "publishedAt": "2026-12-04T19:09:00Z",
-            "content": "Its been a long time coming, but YouTube for Android Auto is finally arriving, with the first reports from users getting access beginning to roll in.\r\nWhile there have been plenty of third-party solu… [+1873 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Elite Daily"
-            },
-            "author": null,
-            "title": "A Wellness Girl’s Gift Guide For Ultimate Self-Care This Holiday Season - Elite Daily",
-            "description": "Every recommendation you need for ultimate wellness luxury vibes this holiday season, from skin care devices to coordinated athleisure sets.",
-            "url": "https://www.elitedaily.com/wellness/self-care-gift-guide-holiday-season",
-            "urlToImage": "https://imgix.bustle.com/uploads/image/2026/12/4/368357c8/uvb2fy11j1171.jpg?w=1200&h=630&fit=crop&crop=faces&fm=jpg",
-            "publishedAt": "2026-12-04T18:56:55Z",
-            "content": "Tis the season for splurging and by that, I mean spending a little extra money on yourself. The holidays are often a whirlwind of traveling, end-of-year cramming, and attending social events galore. … [+4957 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Techpowerup.com"
-            },
-            "author": null,
-            "title": "Intel Reportedly Launching All Single-Tile Nova Lake-S Chips on the Same Day - TechPowerUp",
-            "description": "We have some more information about Intel's upcoming Nova Lake-S desktop CPUs, which are expected to be just around the corner. Reliable Intel leaker Jaykihn has dropped a number of leaks today, and some of them differ from what we expected previously. First,…",
-            "url": "https://www.techpowerup.com/355494/intel-reportedly-launching-all-single-tile-nova-lake-s-chips-on-the-same-day",
-            "urlToImage": "https://www.techpowerup.com/img/fn1c9H9DOpOWEK0k.jpg",
-            "publishedAt": "2026-12-04T18:35:24Z",
-            "content": "We have some more information about Intel's upcoming Nova Lake-S desktop CPUs, which are expected to be just around the corner. Reliable Intel leaker Jaykihn has dropped a number of leaks today, and … [+1578 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Neowin"
-            },
-            "author": "Neowin",
-            "title": "New Windows 11 builds bring improvements to File Explorer, Task Manager, and more - Neowin",
-            "description": null,
-            "url": "https://www.neowin.net/news/new-windows-11-builds-bring-improvements-to-file-explorer-task-manager-and-more/",
-            "urlToImage": null,
-            "publishedAt": "2026-12-04T18:18:36Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": "mashable",
-                "name": "Mashable"
-            },
-            "author": "Mashable Team",
-            "title": "Wordle today: The answer and hints for December 4, 2026 - Mashable",
-            "description": "Here are some tips and tricks to help you find the answer to \"Wordle\" #1994.",
-            "url": "https://mashable.com/entertainment/wordle-today-answer-december-4-2026",
-            "urlToImage": "https://helios-i.mashable.com/imagery/articles/02q52NLECY6vltFQD1phypS/hero-image.fill.size_1200x675.v1796309135.jpg",
-            "publishedAt": "2026-12-04T18:16:55Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Rock Paper Shotgun"
-            },
-            "author": "Edwin Evans-Thirlwell",
-            "title": "Dawn of War 4 has me hankering for a Warhammer 40K game as lop-sided as terrific boardgame Root - Rock Paper Shotgun",
-            "description": "RPS argues that Warhammer 40,000: Dawn of War 4 is most enjoyable when it's less of an RTS, and more four games fighting for supremacy.",
-            "url": "https://www.rockpapershotgun.com/dawn-of-war-4-has-me-hankering-for-a-warhammer-40k-game-as-lop-sided-as-terrific-boardgame-root",
-            "urlToImage": "https://assetsio.gnwcdn.com/dow-4-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-            "publishedAt": "2026-12-04T18:00:00Z",
-            "content": "I find Warhammer 40,000: Dawn of War 4 most entertaining when its four major factions make least sense to one another - when each side's atrocious technologies and malignant cultural dynamics create … [+5968 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Techpowerup.com"
-            },
-            "author": null,
-            "title": "PUBG Creator's Game Studio Files for Bankruptcy After Gen-AI Game Flops - TechPowerUp",
-            "description": "Brendan Greene, the original creator of PUBG, announced his new game studio, PlayerUnknown Productions, in 2019, launching its first game, Preface: Undiscovered World, in 2024, then moving onto its first generative AI-powered game, Prologue: Go Wayback! in No…",
-            "url": "https://www.techpowerup.com/355488/pubg-creators-game-studio-files-for-bankruptcy-after-gen-ai-game-flops",
-            "urlToImage": "https://www.techpowerup.com/img/89OBZVLTuFImDp0N.jpg",
-            "publishedAt": "2026-12-04T17:56:41Z",
-            "content": "This should only take a few seconds. If you have issues, please do contact us, we want to learn about any problems.\r\nDrag the handle to the target\r\nNeed help? Contact Us. Please mention your IP: 216.… [+8 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "SlashGear"
-            },
-            "author": "Shane O'Neill",
-            "title": "iOS 27 Adds A Game-Changing Feature To Apple CarPlay - SlashGear",
-            "description": "See how the iOS 27 CarPlay MiniPlayer adds quick playback controls, plus smaller-screen limits, scrubbing gaps, and why an iOS 27 iPhone is required.",
-            "url": "https://www.slashgear.com/2333253/ios-27-apple-carplay-miniplayer-details/",
-            "urlToImage": "https://www.slashgear.com/img/gallery/ios-27-adds-a-game-changing-feature-to-apple-carplay/l-intro-1796204873.jpg",
-            "publishedAt": "2026-12-04T17:45:00Z",
-            "content": "On the whole, the MiniPlayer feature is a huge step forward for Apple-specific drivers. It doesn't require any kind of update for your vehicle, as it's a phone-specific addition that displays through… [+1465 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "MacRumors"
-            },
-            "author": "Mitchel Broussard",
-            "title": "Apple's New (RED) AirPods Max 2 Now Available for $100 Off - MacRumors",
-            "description": "Apple launched the new line of (RED) products earlier this week, including a Silver AirPods Max 2 with (RED) detailing. On Amazon, you can now get...",
-            "url": "https://www.macrumors.com/2026/12/04/red-airpods-max-2-100-off/",
-            "urlToImage": "https://images.macrumors.com/t/Bn2buq-HNpuCbpdf85JGNRmkF8U=/2500x/article-new/2026/12/airpods-max-2-red.jpeg",
-            "publishedAt": "2026-12-04T17:36:00Z",
-            "content": "Apple launched the new line of (RED) products earlier this week, including a Silver AirPods Max 2 with (RED) detailing. On Amazon, you can now get this model for $449.00, down from $549.00, now the f… [+947 chars]"
-        },
-        {
-            "source": {
-                "id": "bloomberg",
-                "name": "Bloomberg"
-            },
-            "author": "Jason Schreier",
-            "title": "‘Iron Man’ Was Pulled From the Game Awards After Trailer Leak - Bloomberg.com",
-            "description": "After a trailer leaked in August, EA had to revamp the game’s entire marketing plan",
-            "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/-iron-man-game-pulled-from-game-awards-after-trailer-leak-game-on",
-            "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i0P3QkyMiCuM/v0/1200x659.png",
-            "publishedAt": "2026-12-04T17:30:37Z",
-            "content": "Hi everyone. Today weve got a scoop about the new Iron Man game, but first...\r\nThis weeks top gaming news:"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "PCMag.com"
-            },
-            "author": "Michael Kan",
-            "title": "GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports - PCMag",
-            "description": "Take-Two Interactive's copyright infringement notices against unauthorized GTA 6 projects say PC game modders are tinkering with game leaks 'prior to Take-Two's commercial release.'",
-            "url": "https://www.pcmag.com/news/gta-6-pc-release-confirmed-in-copyright-complaint-against-unofficial-ports",
-            "urlToImage": "https://i.pcmag.com/imagery/articles/04khulWHUThQY4ayr3X2lJy-1.fit_lim.size_1200x630.v1796400913.jpg",
-            "publishedAt": "2026-12-04T17:00:10Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Push Square"
-            },
-            "author": "Robert Ramsey",
-            "title": "Poll: Vote for Your PS5 Game of the Year 2026 - Push Square",
-            "description": "Help decide Push Square's GOTY",
-            "url": "https://www.pushsquare.com/features/poll-vote-for-your-ps5-game-of-the-year-2026",
-            "urlToImage": "https://images.pushsquare.com/863e9387164e3/1280x720.jpg",
-            "publishedAt": "2026-12-04T17:00:00Z",
-            "content": "Image: Push Square\r\nOur Game of the Year coverage on Push Square begins right here, right now, with one of the most important parts of the whole thing: the community poll.\r\nLongtime readers will know… [+1154 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Fortnite Tracker"
-            },
-            "author": "Fortnite Tracker",
-            "title": "Fortnite Player Count — Live Active Players & Population Stats - Fortnite Tracker",
-            "description": null,
-            "url": "https://fortnitetracker.com/fortnite/population",
-            "urlToImage": null,
-            "publishedAt": "2026-12-04T16:52:50Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Bloody Disgusting"
-            },
-            "author": "Mike Wilson",
-            "title": "‘Alien Trilogy: Definitive Edition’ Announced for PC, Consoles in 2027 [Trailer] - Bloody Disgusting",
-            "description": "Nightdive Studios and Atari are bringing back the classic Alien Trilogy for a new generation. Alien Trilogy: Definitive Edition is a modern revival of the atmospheric 1996 first-person shooter that faithfully captured the dread and high-octane action of the f…",
-            "url": "https://bloody-disgusting.com/video-games/3977487/alien-trilogy-definitive-edition-announced-for-pc-consoles-in-2027-trailer/",
-            "urlToImage": "https://i0.wp.com/bloody-disgusting.com/wp-content/uploads/2026/12/alientrilogy.jpg?fit=900%2C580&ssl=1",
-            "publishedAt": "2026-12-04T16:30:15Z",
-            "content": "Nightdive Studios and Atari are bringing back the classic Alien Trilogy for a new generation. Alien Trilogy: Definitive Edition is a modern revival of the atmospheric 1996 first-person shooter that f… [+1566 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Digital Camera World"
-            },
-            "author": "Mike Harris",
-            "title": "Nikon Z70 vs D500: Two flagship APS-C titans go head-to-head as new mirrorless camera aims to take on the old DSLR's crown - Digital Camera World",
-            "description": "Nikon’s cutting-edge 41MP mirrorless goes up against a DSLR wildlife icon",
-            "url": "https://www.digitalcameraworld.com/cameras/nikon-z70-vs-d500-two-flagship-aps-c-titans-go-head-to-head-as-new-mirrorless-camera-aims-to-take-on-the-old-dslrs-crown",
-            "urlToImage": "https://cdn.mos.cms.futurecdn.net/QZ3cFfDmboq7tFLCv6Gh9c-1809-80.jpg",
-            "publishedAt": "2026-12-04T16:00:00Z",
-            "content": "Nikon fans have been calling for a spiritual successor to the Nikon D500 ever since the Z-mount launched in 2018. But now that the Nikon Z70 has finally launched its bid to become one of the best Nik… [+13047 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "PhoneArena"
-            },
-            "author": "Anam Hamid",
-            "title": "T-Mobile is trying to win back longtime customers with new offer - PhoneArena",
-            "description": "You get a free Pixel 11, you get a free Pixel 11, and YOU get a free Pixel 11.",
-            "url": "https://www.phonearena.com/news/t-mobile-free-pixel-11_id185360",
-            "urlToImage": "https://m-cdn.phonearena.com/images/article/185360-wide-two_1200/T-Mobile-is-trying-to-win-back-longtime-customers-with-new-offer.jpg",
-            "publishedAt": "2026-12-04T15:53:50Z",
-            "content": "As if it weren't bad enough that carriers reserved their best deals for new customers, most telecom companies have started pulling back on subsidies. Verizon's new Simplicity Plan doesn't include a b… [+2143 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Eurogamer.net"
-            },
-            "author": "Eurogamer.net",
-            "title": "PUBG creator Brendan Greene's studio PlayerUnknown Productions has filed for bankruptcy - Eurogamer.net",
-            "description": null,
-            "url": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy",
-            "urlToImage": null,
-            "publishedAt": "2026-12-04T15:48:30Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Kotaku"
-            },
-            "author": "Ethan Gach",
-            "title": "Marathon Fans Can’t Believe How Dramatically The Game Is About To Change - Kotaku",
-            "description": "Symbiosis will completely rebalance the core extraction mode",
-            "url": "https://kotaku.com/marathon-fans-cant-believe-how-dramatically-the-game-is-about-to-change-2001002734",
-            "urlToImage": "https://kotaku.com/app/uploads/2026/12/Sentinel_Vignette_01_1920x1080.jpg",
-            "publishedAt": "2026-12-04T15:30:55Z",
-            "content": "Symbiosis will be Marathon‘s biggest content update yet. Much of the attention has been on the new PvE Expedition mode that’s being added to the game. It’ll work sort of like a roguelike, run-based m… [+3854 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Nintendo Life"
-            },
-            "author": "Jim Norman",
-            "title": "Sharing Any New Layton Puzzle Solution Is Strictly \"Prohibited\", Says Level-5 - Nintendo Life",
-            "description": "A true gentleman keeps his lips sealed, apparently",
-            "url": "https://www.nintendolife.com/news/2026/12/sharing-any-new-layton-puzzle-solution-is-strictly-prohibited-says-level-5",
-            "urlToImage": "https://images.nintendolife.com/92e2dbe984b43/1280x720.jpg",
-            "publishedAt": "2026-12-04T15:30:00Z",
-            "content": "Image: Level-5\r\nWith mere days to go before Professor Layton and The New World of Steam finally arrives on Switch and Switch 2, Level-5 has shared its updated guidelines on what we all are and are no… [+1419 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "9to5Mac"
-            },
-            "author": "Ryan Christoffel",
-            "title": "iOS 27.3 adds new setting that lots of iPhone Duo users will want to turn on - 9to5Mac",
-            "description": "There's a new setting coming in iOS 27.3 that lots of iPhone Duo users will want to turn on: 'Close to Lock.'",
-            "url": "https://9to5mac.com/2026/12/04/ios-27-3-adds-new-setting-that-lots-of-iphone-duo-users-will-want-to-turn-on/",
-            "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-duo-split-view-reminders.jpg?quality=82&strip=all&resize=1200,628",
-            "publishedAt": "2026-12-04T15:10:00Z",
-            "content": "iOS 27.3 is coming soon, and it’s a big update for all iPhone users, but especially iPhone Duo owners. Here’s a new setting coming in iOS 27.3 that lots of iPhone Duo users will want to turn on.\r\nIf … [+1165 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Xbox.com"
-            },
-            "author": "Will Fulton, XBOX Wire Editor",
-            "title": "Next Week on XBOX: New Games for December 7 to 11 - XBOX Wire",
-            "description": "Next Week on XBOX: Attack on Titan 3, Path of Exile 2, Stage Tour, Don't Fret, and more coming soon!",
-            "url": "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/",
-            "urlToImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/nwox-hero-eca30568fc825e762f24.jpg",
-            "publishedAt": "2026-12-04T15:03:29Z",
-            "content": "Welcome to Next Week on XBOX! In this weekly feature we cover all the games coming soon to XBOX Series X|S, XBOX One, XBOX on PC, and Game Pass! Get more details on these upcoming games below and cli… [+14433 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Gameinformer.com"
-            },
-            "author": "Marcus Stewart",
-            "title": "Dispatch Season 2 Is Happening With Aaron Paul Returning In Lead Role, Season 1 Choices Will Matter - Game Informer",
-            "description": "Dispatch Season 2 Is Happening With Aaron Paul Returning In Lead Role, Season 1 Choices Will Matter: Robert Robertson III will return. - Game Informer",
-            "url": "https://gameinformer.com/2026/12/04/dispatch-season-2-is-happening-with-aaron-paul-returning-in-lead-role-season-1-choices",
-            "urlToImage": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2025/10/14/f490074a/dispatch_official_release_date_trailer_0-39_screenshot.jpg.webp",
-            "publishedAt": "2026-12-04T14:53:00Z",
-            "content": "Developer AdHoc Studio announced that Season 2 of its hit superhero workplace adventure Dispatch is in the works. The news came last night during the Dispatch: Night Shift concert in Los Angeles.\r\nAd… [+1649 chars]"
         }
     ]
 }

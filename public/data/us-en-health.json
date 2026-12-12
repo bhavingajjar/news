@@ -1,7 +1,306 @@
 {
     "status": "ok",
-    "totalResults": 244,
+    "totalResults": 241,
     "articles": [
+        {
+            "source": {
+                "id": "fox-news",
+                "name": "Fox News"
+            },
+            "author": null,
+            "title": "Natural Ozempic alternative sparks weight loss without side effects, research finds - Fox News",
+            "description": "Stanford researchers say peptide BRP3 suppressed appetite in obese mice and boosted weight loss when paired with semaglutide, Ozempic's active ingredient.",
+            "url": "https://www.foxnews.com/health/natural-ozempic-alternative-sparks-weight-loss-without-side-effects-research-finds",
+            "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/05/young-woman-glp1-injection-fox-news-001.jpeg",
+            "publishedAt": "2026-12-11T01:56:52Z",
+            "content": "Researchers have identified a naturally occurring peptide that helped mice eat less and lose weight. It suppresses appetite through a different pathway than semaglutide, the active ingredient in Ozem… [+3246 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Foxweather.com"
+            },
+            "author": null,
+            "title": "CDC warns of rising drug-resistant 'super bug' bacteria cases in US - FOX Weather",
+            "description": "The Centers for Disease Control and Prevention (CDC) is calling attention to four different pathogens that are on the rise and an urgent threat to human health in the U.S.",
+            "url": "https://www.foxweather.com/earth-space/cdc-drug-resistant-super-bug-bacteria-us",
+            "urlToImage": "https://images.foxweather.com/static.foxweather.com/www.foxweather.com/content/uploads/2026/12/1024/512/gettyimages-2292584818-scaled.jpg?ve=1&tl=1",
+            "publishedAt": "2026-12-10T22:25:00Z",
+            "content": "The Centers for Disease Control and Prevention (CDC) is calling attention to four different pathogens that are on the rise and an urgent threat to human health in the U.S.\r\nThese pathogens are often … [+4682 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "PEOPLE"
+            },
+            "author": "Cara Lynn Shultz",
+            "title": "Boy, 7, Was Diagnosed with Mono. When He Didn’t Recover, His Family Was Given ‘Gut-Wrenching’ News - Yahoo",
+            "description": "A close-knit suburb is rallying around a young boy who has been diagnosed with a rare, aggressive form of brain cancer",
+            "url": "https://people.com/boy-7-diagnosed-with-rare-brain-cancer-12364013",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/ee8a2ee8c03bcbe6b03192eeefa213f8cfaffb6df513e56bb976406b68cb1a71/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F5a6e038106feb1a76ac281781893757e.jpg",
+            "publishedAt": "2026-12-10T22:13:42Z",
+            "content": "NEED TO KNOW\r\n<ul><li>Seven-year-old George Vari was diagnosed with a rare, aggressive brain tumor after initially being treated for mononucleosis\r\n</li><li>DIPG affects about 300 children annually a… [+2915 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": "DC News Now",
+            "title": "Bear meat salad landed man in ICU with parasitic worms - DC News Now",
+            "description": null,
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSDE3SE5DWE44V3hMVGFqVTdqUGlKOHNJUWZCTzlNcTBzZy1jTTM2aEw5ZEp4R2E5OTNHeEM3T3dTSklKcUNTc0R1TmwxcS1rQ19ENUpBTllfN1k5R3loQlptRDdBVjJkdDJueGUtLWpqeXVZT0pvQkpsTmdYV0lVZXBhb01vT2FhZWppbGtTOVZlY1g1bHkzSTFtSUstV2l30gGmAUFVX3lxTE5vZzVkMERNYjVyZFpPSVZaUC1PRDVXMGg3Z3pxTXZ1dkZzem5FSjNkeTVKaTc4OVhkcE55bjZnQ19Kc0ZxeGQzcEdDRHNxTmFCQmdjcFR6UDItTTEwY2o2Z0pBQmNZT19ubEhEVU1MYzFjc2xEVUVMMlVDMFpEN3E4U3JDMDY5dXl5MEpHX1ppSjVaSzFFR1pnZ0IxdzA1ZE1RY0xnR2c?oc=5",
+            "urlToImage": null,
+            "publishedAt": "2026-12-10T21:42:52Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "KTLA Los Angeles"
+            },
+            "author": "Lily Dallow",
+            "title": "Woman’s brain may be in a jar at Southern California hospital 54 years after her death - KTLA",
+            "description": "More than five decades after a 19-year-old mother died at a Southern California hospital, her family is seeking the return of her brain, which medical records indicate was kept for further study, apparently without their knowledge. Kathaleen Olivia Eller died…",
+            "url": "https://ktla.com/news/california/womans-brain-may-be-in-a-jar-at-hospital-54-years-after-her-death/",
+            "urlToImage": "https://ktla.com/wp-content/uploads/sites/4/2025/08/Copy-of-mug-or-photo-bkg-3-3.png?w=1280",
+            "publishedAt": "2026-12-10T21:06:38Z",
+            "content": "More than five decades after a 19-year-old mother died at a Southern California hospital, her family is seeking the return of her brain, which medical records indicate was kept for further study, app… [+2709 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "New York Post"
+            },
+            "author": "Erica Andrews",
+            "title": "Major California county issues concerning alert as deadly sickness rips across the state - Yahoo",
+            "description": "Following the Thanksgiving travel rush, an influenza outbreak has sent more than 9,400 Californians to the hospital and killed 198 people.",
+            "url": "https://nypost.com/2026/12/10/us-news/deadly-california-flu-outbreak-prompts-warning-from-la-health-officials/",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/615661e797c10af463712e1fdc2cf01f934e94ff94e7ac0a321bd994969e4b44/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcalifornia_post_772%2Fd41d419528978ee2cc11b1b55cad708c.jpg",
+            "publishedAt": "2026-12-10T20:03:20Z",
+            "content": "Los Angeles health bosses have revealed this year's flu epidemic is going to get worse after 42 deaths and 452 hospitalizations.\r\nThe Los Angeles County Department of Public Health told the Californi… [+5065 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Plos.org"
+            },
+            "author": "PLOS",
+            "title": "Blood, sweat, and beers: Investigating mosquito biting preferences amidst noise and intoxication in a cross-sectional study at a large music festival - PLOS",
+            "description": null,
+            "url": "https://journals.plos.org/plosntds/article?id\\\\u003d10.1371/journal.pntd.0014875",
+            "urlToImage": null,
+            "publishedAt": "2026-12-10T19:37:02Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Digital Trends"
+            },
+            "author": "Shimon Das",
+            "title": "A 60-year old man asked ChatGPT to fix a computer problem, and it caught his mini-stroke instead - Digital Trends",
+            "description": "A 60-year-old man using ChatGPT to solve a basic computer issue got an unexpected warning when the chatbot noticed his messages had become garbled. Recognizing the signs of a potential neurological emergency, the AI urged him to call an ambulance—a move docto…",
+            "url": "https://www.digitaltrends.com/computing/a-60-year-old-man-asked-chatgpt-to-fix-a-computer-problem-and-it-caught-his-mini-stroke-instead/",
+            "urlToImage": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/07/DT-2026-07-24T065504.064.jpg?resize=1200%2C630&ssl=1",
+            "publishedAt": "2026-12-10T19:20:31Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Science.org"
+            },
+            "author": "Science | AAAS",
+            "title": "Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex - Science | AAAS",
+            "description": null,
+            "url": "https://www.science.org/doi/10.1126/science.aeh5125",
+            "urlToImage": null,
+            "publishedAt": "2026-12-10T19:11:37Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Minnesota Public Radio News"
+            },
+            "author": "Erica Zurek",
+            "title": "Walz takes action against vaccine misinformation as measles cases surge in Minnesota - MPR News",
+            "description": "With 310 measles cases reported statewide in 2026, Walz signs an executive order to strengthen vaccine education and rebuild public trust amid growing concerns over outbreaks and declining vaccination rates.",
+            "url": "https://www.mprnews.org/story/2026/12/10/walz-takes-action-against-vaccine-misinformation-as-measles-cases-surge-in-minnesota",
+            "urlToImage": "https://img.apmcdn.org/b1601a09415750b05f791177ac043b651c092ee8/widescreen/79df2f-20261203-measles-vial-2000.jpg",
+            "publishedAt": "2026-12-10T19:00:00Z",
+            "content": "Measles cases continue to rise in Minnesota, with a total of 310 cases reported so far in 2026. This includes 65 new infections in the past week alone, marking a 27 percent increase from the last wee… [+5084 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Umn.edu"
+            },
+            "author": null,
+            "title": "Do you need a second MMR vaccine dose? An age-by-age, risk-based guide for adults - CIDRAP",
+            "description": null,
+            "url": "https://www.cidrap.umn.edu/measles/do-you-need-second-mmr-vaccine-dose-age-age-risk-based-guide-adults",
+            "urlToImage": "https://www.cidrap.umn.edu/sites/default/files/styles/layout_large/public/article/iStock-1667819272.jpg?itok=UIXRAyxh",
+            "publishedAt": "2026-12-10T18:07:15Z",
+            "content": "As a former media executive, Pam Smith-Rodden closely follows the news and felt distressed by the increasing number of measles cases in the United States, including in her home state of Indiana. \r\nAf… [+2702 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Slate Magazine"
+            },
+            "author": "Gideon Meyerowitz-Katz",
+            "title": "Does Weed Cause Cancer? There Are Some Huge Caveats, Especially for Women. - Slate",
+            "description": "I’m an epidemiologist. Let’s look at the research.",
+            "url": "https://slate.com/technology/2026/12/weed-cannabis-cancer-testicles-research-smoking-risk.html",
+            "urlToImage": "https://compote.slate.com/images/7d16970c-3d35-4a57-9477-17677270b858.jpeg?crop=1560%2C1040%2Cx0%2Cy0&width=1560",
+            "publishedAt": "2026-12-10T17:53:00Z",
+            "content": "Sign up for the Slatest to get the most insightful analysis, criticism, and advice out there, delivered to your inbox daily.\r\nThere has been a long-running discussion on the potential risks of using … [+4435 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "HuffPost"
+            },
+            "author": null,
+            "title": "My Husband Was Diagnosed With Cancer. The Way We Found Out Was Shockingly Insensitive. - HuffPost",
+            "description": "“When I heard the beep to leave a message, I let out my anger on my husband’s primary care physician's answering service.”",
+            "url": "https://www.huffpost.com/entry/husband-cancer-diagnosis-voicemail-insensitive_n_6b199afce4b0d7b9badfc589",
+            "urlToImage": "https://img.huffingtonpost.com/asset/674f47131900001a0090061a.jpg?cache=WKKKYBvp1I&ops=500_281%2Cscalefit_1200_630",
+            "publishedAt": "2026-12-10T17:49:42Z",
+            "content": "The author and Gavin in the hospital, where he was admitted due to a dangerously low white blood cell count and immune system markers.\r\nIt was Oct. 28, 2023. Gavin woke up late that Saturday and came… [+10062 chars]"
+        },
+        {
+            "source": {
+                "id": "usa-today",
+                "name": "USA Today"
+            },
+            "author": "Gavin Escott",
+            "title": "Is running 30 minutes every day enough exercise? - USA Today",
+            "description": "Running is one of the best ways to improve your fitness, but running every day carries a risk of injury.",
+            "url": "https://www.usatoday.com/story/life/health-wellness/do-daily-runs-have-more-benefits/92592011007/",
+            "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/11/03/USAT/92592504007-getty-images-2254787382.jpg?crop=2119,1193,x0,y110&width=2119&height=1193&format=pjpg&auto=webp",
+            "publishedAt": "2026-12-10T17:38:00Z",
+            "content": "One of the most accessible exercises out there, running is a great way to improve your physical and mental health. Even runs on the shorter side, around 30 minutes, can bring a bevy of health benefit… [+2319 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "syracuse.com"
+            },
+            "author": "Syracuse.com",
+            "title": "5 wild deer confirmed with Chronic Wasting Disease in Western NY among 680 deer sampled - Syracuse.com",
+            "description": null,
+            "url": "https://www.syracuse.com/news/2026/12/5-wild-deer-confirmed-with-chronic-wasting-disease-in-western-ny-among-680-deer-sampled.html",
+            "urlToImage": null,
+            "publishedAt": "2026-12-10T17:21:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "AL.com"
+            },
+            "author": "AL.com",
+            "title": "Perijove COVID variant: Alabama among the hardest hit states, what to know - AL.com",
+            "description": null,
+            "url": "https://www.al.com/news/2026/12/perijove-covid-variant-alabama-among-the-hardest-hit-states-what-to-know.html",
+            "urlToImage": null,
+            "publishedAt": "2026-12-10T16:33:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": "msnbc",
+                "name": "MS Now"
+            },
+            "author": "Steve Benen",
+            "title": "GOP’s Ron Johnson pushes radical line on measles despite cases in his home state - Yahoo",
+            "description": "As Wisconsin struggles with measles, the senator could help to make things better. Instead, he’s going out of his way to make matters worse.",
+            "url": "https://www.ms.now/rachel-maddow-show/maddowblog/ron-johnson-measles-wisconsin-vaccines-public-health",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/32950533098fc6d036f278aa2a6bcb38c6d8c0044f4c39d6477254778e58435c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmsnbc_articles_593%2Fe0618e3c3872758fa44ae3ef90d0fd4e.jpg",
+            "publishedAt": "2026-12-10T16:32:02Z",
+            "content": "Shortly after Donald Trump grudgingly left the White House after his 2020 defeat, the president was effectively banned from most major social media platforms and made few television appearances. Arou… [+2916 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Newser"
+            },
+            "author": "Arden Dier",
+            "title": "Researchers Track Soaring HIV Deaths After USAID Cuts - Newser",
+            "description": "In Zambia, HIV deaths climbed 26% in a year",
+            "url": "https://www.newser.com/story/401421/after-usaid-cuts-zambia-hiv-deaths-jumped-26.html",
+            "urlToImage": "https://cdn.newser.com/image/1729624-12-20261210101702.jpeg",
+            "publishedAt": "2026-12-10T15:47:00Z",
+            "content": "A sharp reduction in US aid appears to have had swift, measurable consequences for people with HIV in one African nation. A new working paper using Zambian health records finds deaths rose 26% among … [+1179 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "New York Post"
+            },
+            "author": "Allie Yang",
+            "title": "Horny goat weed may help protect the brain from Alzheimer’s: study - New York Post",
+            "description": "An herb famous in traditional Chinese medicine could have a new, unexpected use.",
+            "url": "https://nypost.com/2026/12/10/health/horny-goat-weed-could-protect-the-brain-from-alzheimers-study/",
+            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-bzu1w5pdf-1796914422918.jpg?quality=75&strip=all&1796896440&w=1200",
+            "publishedAt": "2026-12-10T15:18:00Z",
+            "content": "An herb famous in traditional Chinese medicine could have a new, unexpected use.\r\nAs the name suggests, “horny goat weed” is known for helping men keep it up during sex by increasing blood flow thoug… [+4004 chars]"
+        },
+        {
+            "source": {
+                "id": "cnn",
+                "name": "CNN"
+            },
+            "author": "Kaitlyn Meehan",
+            "title": "Lymphatic drainage products: De-bloating miracle or shaky science? - CNN",
+            "description": "The products promising to drain your body of toxins are scientifically unproven, if basically harmless. Simple movement, though, can help prevent lymphatic swelling.",
+            "url": "https://www.cnn.com/2026/12/10/health/lymphatic-system-fad-check-wellness",
+            "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/lymphatic-draining.jpg?c=16x9&q=w_800,c_fill",
+            "publishedAt": "2026-12-10T15:00:22Z",
+            "content": "Its a short leap between being convinced you have toxins circulating through your body and wanting products to help you drain them. And there is no shortage of manufactures peddling unregulated cures… [+4893 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Science Daily"
+            },
+            "author": null,
+            "title": "Scientists discover a way to kill cancer cells by making them consume more sugar - Science Daily",
+            "description": "Scientists have discovered a surprising way to kill cancer cells by forcing them to break down more sugar while blocking their ability to use fat for energy. The experimental drug showed remarkable potential against multiple types of cancer cells and aggressi…",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm",
+            "urlToImage": "https://www.sciencedaily.com/images/1920/bright-glowing-cancer-cell-destruction.webp",
+            "publishedAt": "2026-12-10T13:08:01Z",
+            "content": "Cancer cells rely heavily on sugar to power their rapid growth, making their energy metabolism an attractive target for cancer treatments. For years, researchers have explored ways to starve cancer c… [+5582 chars]"
+        },
+        {
+            "source": {
+                "id": "fox-news",
+                "name": "Fox News"
+            },
+            "author": null,
+            "title": "Disabling back pain suffered by one group more than others — and everyday mistakes worsen it - Fox News",
+            "description": "A Global Burden of Disease study reveals women bear a higher burden of low back pain than men, with hormonal shifts and caregiving strain driving risk.",
+            "url": "https://www.foxnews.com/health/disabling-back-pain-suffered-one-group-more-than-others-everyday-mistakes-worsen-it",
+            "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/10/woman-back-neck-pain.jpg",
+            "publishedAt": "2026-12-10T12:00:12Z",
+            "content": "More than 635 million people about 8% of the global population live with lower back pain, making it the leading cause of disability globally, according to new research from the Global Burden of Disea… [+4877 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Medscape"
+            },
+            "author": null,
+            "title": "Chronic Urine Retention Rare in Long-Standing T1D - Medscape",
+            "description": "Chronic retention of urine after voiding is rare among adults with long-standing type 1 diabetes, a study finds.",
+            "url": "https://www.medscape.com/viewarticle/chronic-urine-retention-rare-adults-long-standing-type-1-2026a1001bvn",
+            "urlToImage": "https://img.lb.wbmdstatic.com/vim/live/webmd/consumer_assets/f/f/6/d2ecd6fa-63bc-4a0f-970f-a432f0f236ff/gty_230102_overactive_bladder_800x450.jpg",
+            "publishedAt": "2026-12-10T11:28:28Z",
+            "content": "TOPLINE\r\nRetention of 300 mL or more of urine after voiding was rare in adults with long-standing type 1 diabetes (T1D). Peripheral nerve damage and voiding symptoms were associated with higher odds … [+2895 chars]"
+        },
         {
             "source": {
                 "id": "usa-today",
@@ -14,6 +313,45 @@
             "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/11/04/USAT/92609311007-getty-images-2222144193.jpg?crop=2120,1193,x0,y0&width=2120&height=1193&format=pjpg&auto=webp",
             "publishedAt": "2026-12-10T10:11:23Z",
             "content": "You might have seen influencers on TikTok boast about the newest supplement to help you lose belly fat. Or perhaps youve taken to strict calorie counting, hoping to lose stubborn mid-section weight, … [+3636 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Nature.com"
+            },
+            "author": null,
+            "title": "Single-cell and spatial transcriptomic atlas of skin pathological niches - Nature",
+            "description": "A spatially resolved single-cell and spatial transcriptomic atlas of 3.7 million skin cells reveals 26 skin niches correlating with histopathological features in health and disease.",
+            "url": "https://www.nature.com/articles/s41591-026-04738-3",
+            "urlToImage": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41591-026-04738-3/MediaObjects/41591_2026_4738_Fig1_HTML.png",
+            "publishedAt": "2026-12-10T10:09:33Z",
+            "content": "Constructing an in situ molecular skin atlas\r\nTo generate a spatially informed skin cell atlas in health and inflammatory disease, we first assembled a single-cell RNA sequencing (scRNA-seq) atlas of… [+40441 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Eatingwell.com"
+            },
+            "author": "https://www.facebook.com/EatingWell/",
+            "title": "The Surprising Food You Should Eat More of As You Age, According to Research - EatingWell",
+            "description": "A six-month trial suggests daily peanut butter may boost lower-body power in older adults—without weight gain. Here’s what it means.",
+            "url": "https://www.eatingwell.com/surprising-food-for-healthy-aging-12294993",
+            "urlToImage": "https://www.eatingwell.com/thmb/cDLhcgR0-vHqQ8u41bSjdl5TYp0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/The-Surprising-Food-You-Should-Eat-More-of-as-You-Age-According-to-a-New-Study-32d1ef205ff4498b92e9412af0dac93b.jpg",
+            "publishedAt": "2026-12-10T10:00:00Z",
+            "content": "While getting older is a privilege, some of the changes that come with it? Not so much. Muscle mass and strength naturally begin to decline as early as your 30sand the process tends to accelerate aft… [+7222 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Toronto Star"
+            },
+            "author": "Kevin Jiang",
+            "title": "Are all ultraprocessed foods bad for you? Nutrition experts told us which ones they eat — and avoid - Toronto Star",
+            "description": "The label includes everything from chips and pop to fortified bread and oat milk. That needs to change, researchers say.",
+            "url": "https://www.thestar.com/life/health-wellness/are-all-ultraprocessed-foods-bad-for-you-nutrition-experts-told-us-which-ones-they-eat-and-avoid/article_bb2c0307-c146-47ba-9979-d048cab77530.html",
+            "urlToImage": "https://bloximages.chicago2.vip.townnews.com/thestar.com/content/tncms/assets/v3/editorial/3/dd/3dd4a59c-b8e5-5c10-af0a-3ee0fe382500/6b1869815310e.image.jpg?crop=1726%2C906%2C0%2C146&resize=1200%2C630&order=crop%2Cresize",
+            "publishedAt": "2026-12-10T10:00:00Z",
+            "content": "The words ultraprocessed food likely bring to mind a vision of garishly coloured candies, the crunch of chips or the smell of stale takeout grease. You’re probably not thinking of packaged whole-whea… [+5099 chars]"
         },
         {
             "source": {
@@ -31,6 +369,19 @@
         {
             "source": {
                 "id": null,
+                "name": "WTHR"
+            },
+            "author": "WTHR",
+            "title": "CVS: Testing underway after patient with possible measles symptoms visits Carmel clinic - WTHR",
+            "description": null,
+            "url": "https://www.wthr.com/article/news/health/health-department-says-no-confirmed-measles-cases-in-hamilton-county-amid-reports-of-suspected-cases-at-carmel-cvs-indiana/531-a036c564-7c73-42df-9a3a-f35518b5e656",
+            "urlToImage": null,
+            "publishedAt": "2026-12-10T09:07:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "KARE11.com"
             },
             "author": "kare11.com",
@@ -40,6 +391,19 @@
             "urlToImage": null,
             "publishedAt": "2026-12-10T07:23:11Z",
             "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BBC News"
+            },
+            "author": null,
+            "title": "We can't wait a year for break-through cancer drug - BBC",
+            "description": "Experts hope daraxonrasib will be a breakthrough in the treatment of pancreatic cancer.",
+            "url": "https://www.bbc.com/news/articles/cxnv4p89pr7go",
+            "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/b006/live/3f1dc050-f3c4-11f1-aa6d-cfaee771ca81.jpg",
+            "publishedAt": "2026-12-10T06:20:59Z",
+            "content": "NICE - which decides which treatments, medicines, and care standards are recommended for the NHS - said it aimed \"to publish guidance close to a medicine receiving its UK licence and work with the MH… [+76 chars]"
         },
         {
             "source": {
@@ -134,6 +498,19 @@
         },
         {
             "source": {
+                "id": null,
+                "name": "Neurosciencenews.com"
+            },
+            "author": "Neuroscience News",
+            "title": "Brain Cells Turn Against Myelin in MS, and It’s Reversible - Neuroscience News",
+            "description": "Fibroblast growth factor causes oligodendrocytes to destroy myelin in MS, a switch researchers reversed.",
+            "url": "https://neurosciencenews.com/myelin-multiple-sclerosis-reversable-neurology-32472/",
+            "urlToImage": "https://neurosciencenews.com/files/2026/12/myelin-damage-reversable-neuroscience.jpg",
+            "publishedAt": "2026-12-09T23:25:21Z",
+            "content": "Summary:\r\nResearchers overturned the long-standing view that myelin-producing brain cells are merely passive victims in multiple sclerosis (MS). The study reveals that a protein signal called fibrobl… [+8582 chars]"
+        },
+        {
+            "source": {
                 "id": "associated-press",
                 "name": "Associated Press"
             },
@@ -161,6 +538,19 @@
         {
             "source": {
                 "id": null,
+                "name": "Martha Stewart"
+            },
+            "author": "https://www.facebook.com/marthastewart/",
+            "title": "The No. 1 Food to Eat for Better Gut Health, According to Nutrition Experts - Martha Stewart",
+            "description": "Fermented foods are the top choice for gut health, experts say. Discover how yogurt, kimchi, and kefir support your microbiome and overall well-being.",
+            "url": "https://www.marthastewart.com/best-food-for-gut-health-12360101",
+            "urlToImage": "https://www.marthastewart.com/thmb/FzTMOp2KSWYaHJDJl1_spxcuyJs=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-978768084-41b088a72d4a414ca5966bddfedcd94b.jpg",
+            "publishedAt": "2026-12-09T22:01:00Z",
+            "content": "Gut health can feel like a bit of a mystery. Unlike eating enough protein or seeing how hydration affects your skin, gut health is an important, yet somewhat immeasurable, key to human health. The gu… [+3411 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Nature.com"
             },
             "author": null,
@@ -170,6 +560,19 @@
             "urlToImage": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11415-5/MediaObjects/41586_2026_11415_Fig1_HTML.png",
             "publishedAt": "2026-12-09T21:58:08Z",
             "content": "Animals\r\nAll procedures involving mice and rats were approved by the Institutional Administrative Panel on Laboratory Animal Care (APLAC) of Stanford University and followed the National Institutes o… [+52804 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Press Herald"
+            },
+            "author": "Drew Johnson",
+            "title": "Maine health officials warn of seasonal virus uptick - The Portland Press Herald",
+            "description": "The flu and COVID-19 have accounted for more than 400 hospitalizations combined in the state so far this season, according to the Maine CDC.",
+            "url": "https://www.pressherald.com/2026/12/09/maine-health-officials-warn-of-seasonal-virus-uptick/",
+            "urlToImage": "https://www.pressherald.com/wp-content/uploads/sites/4/2022/11/Flu_Season_95660-1668820732.jpg?w=780",
+            "publishedAt": "2026-12-09T21:53:24Z",
+            "content": "Health officials are urging Mainers to take precautions as seasonal viruses continue to rise.\r\nIn an announcement on Wednesday, the Maine Center for Disease Control and Prevention said hundreds of pe… [+962 chars]"
         },
         {
             "source": {
@@ -264,6 +667,19 @@
         },
         {
             "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": "News-Medical",
+            "title": "High blood pressure rewires the immune system to drive heart disease - News-Medical",
+            "description": null,
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWtCODhYYU1mXzJaLVZiVmxWVU9OSDdYalhBUmE0WklpaFhVTXI4R0NMVTdLRVdTU2xWV015VFhYR3poNlBrdV9reExWVUQzcWlENHNNYU83N0l1bDJRcHl4WVVQOWZndGdfS2lfcjBXY3dmbHZod2V1V1pXRG5kZ1ZLQzV4WVgyYkRSQTNKcmlKUWxPVms1S0JFMTUxaGNFYi13aFdralgxRDhmMXd0cFdBd3YyS3M?oc=5",
+            "urlToImage": null,
+            "publishedAt": "2026-12-09T19:35:00Z",
+            "content": null
+        },
+        {
+            "source": {
                 "id": null,
                 "name": "Healthline"
             },
@@ -287,6 +703,19 @@
             "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/7YHK35BBYGWDXRRKWYDL65KZRM_size-normalized.jpg&w=1440",
             "publishedAt": "2026-12-09T19:00:00Z",
             "content": "You may not really think about falls until you experience a catastrophic one. For much of life, they can be relatively inconsequential, leading to perhaps a rolled ankle or scraped knee that heals qu… [+5 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "The Conversation Africa"
+            },
+            "author": "Justin Rustenhoven, Taylor Stevenson",
+            "title": "Discovery of toxic buildup outside the brain opens new path for treatment of Parkinson’s - The Conversation",
+            "description": "Drugs targeting a toxic protein in the protective layer around the brain of people with Parkinson’s could improve waste clearance and reduce inflammation.",
+            "url": "https://theconversation.com/discovery-of-toxic-buildup-outside-the-brain-opens-new-path-for-treatment-of-parkinsons-297479",
+            "urlToImage": "https://images.theconversation.com/files/776799/original/file-20261207-62-6urfzs.jpg?ixlib=rb-4.1.1&rect=0%2C603%2C6500%2C3250&q=45&auto=format&w=1356&h=668&fit=crop",
+            "publishedAt": "2026-12-09T18:23:31Z",
+            "content": "Parkinsons is the fastest-growing neurological condition globally. About ten million people live with the neurodegenerative disease which is caused by the loss of nerve cells that produce dopamine in… [+4378 chars]"
         },
         {
             "source": {
@@ -781,6 +1210,19 @@
             "urlToImage": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/GettyImages-1773970411-e1796762564218.jpg?w=1280",
             "publishedAt": "2026-12-08T22:15:47Z",
             "content": "(NEXSTAR) The flu season has arrived earlier than usual this year and cases are rising rapidly across the country especially in some states.\r\nThe Centers for Disease Control and Prevention (CDC) said… [+2447 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Parade"
+            },
+            "author": "Beth Ann Mayer",
+            "title": "Cardiologists Warn: Reduced Leg Hair Growth Could Indicate Heart Issues - AOL.com",
+            "description": "Cardiologists agreed that this surprising symptom can spell trouble.",
+            "url": "https://parade.com/health/leg-symptom-get-heart-checked-cardiologists",
+            "urlToImage": "https://hermes.media.static.aol.com/media/2026/12/09/35acbc7d-9a64-39e9-995a-500836e91a3e/2b0772a2-5036-4ba0-bfec-5d3bb7e8567a.jpg",
+            "publishedAt": "2026-12-08T21:25:00Z",
+            "content": "Heart disease remains at the top of a grim list as the No. 1 cause of death for U.S. adults, according to American Heart Association data. Its no wonder cardiologists and primary care doctors regular… [+5973 chars]"
         },
         {
             "source": {
@@ -1929,6 +2371,19 @@
         {
             "source": {
                 "id": null,
+                "name": "BBC News"
+            },
+            "author": null,
+            "title": "I found out I had incurable bowel cancer at 21 - you're never 'too young' - BBC",
+            "description": "Sophie is one of a rising number of younger people being diagnosed with bowel cancer.",
+            "url": "https://www.bbc.com/news/articles/cqgklr4zzvklo",
+            "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/29b6/live/48a157b0-f21e-11f1-99b6-a35a62fa4264.jpg",
+            "publishedAt": "2026-12-07T06:03:35Z",
+            "content": "Theories include the link with obesity, a lack of fibre in the diet or higher consumption of red and processed meats, but as Barrington explained, \"I don't think we've found anything yet to hang our … [+45 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Medscape"
             },
             "author": null,
@@ -2679,500 +3134,6 @@
             "urlToImage": "https://assets-varnish.triblive.com/2026/12/10188333_web1_covid.jpg",
             "publishedAt": "2026-12-05T10:29:54Z",
             "content": "A new covid variant nicknamed “Perijove” by the World Health Organization is circulating across the U.S., but health officials said there is little evidence the new variant causes more severe illness… [+2162 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "News-Medical.Net"
-            },
-            "author": null,
-            "title": "Exercise boosts irisin transport to support brain health and memory - News-Medical",
-            "description": "Exercise may protect the brain through tiny particles that circulate in the bloodstream. A study published today (December 4th) in Nature Aging, involving the D'Or Institute for Research and Education (IDOR), Pioneer Science, and researchers from the Federal …",
-            "url": "https://www.news-medical.net/news/20261204/Exercise-boosts-irisin-transport-to-support-brain-health-and-memory.aspx",
-            "urlToImage": "https://www.news-medical.net/images/tags/TagImage-570-4584007112839127124-620x480.jpg",
-            "publishedAt": "2026-12-05T04:55:00Z",
-            "content": "Exercise may protect the brain through tiny particles that circulate in the bloodstream. A study published today (December 4th) in Nature Aging, involving the D'Or Institute for Research and Educatio… [+5095 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Health.com"
-            },
-            "author": "https://www.facebook.com/Health/",
-            "title": "5 Habits Neurologists Recommend to Keep Your Brain Sharp as You Age - Health.com",
-            "description": "Protecting your brain health starts with everyday habits. Discover the neurologist-recommended strategies to preserve memory and thinking as you age.",
-            "url": "https://www.health.com/habits-long-term-brain-health-12244601",
-            "urlToImage": "https://www.health.com/thmb/N_rKW6U-_-2m-350eBKVdBenpCY=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-2216901045-01dca9b2ae0f4257a2472c52eb73e067.jpg",
-            "publishedAt": "2026-12-05T04:43:43Z",
-            "content": "These days, many people are thinking not just about longevity, but also healthspan, or the number of years spent in good health. An important part of healthy aging is maintaining brain function as yo… [+4854 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Who13.com"
-            },
-            "author": "Skyler Stamps",
-            "title": "Iowa sees rise in unidentified virus with persistent cough and no antibiotic cure - WHO13.com",
-            "description": "DES MOINES, Iowa– A new virus is making its way through Iowa with some cases lasting up to a couple of months. The virus first started showing up around September, according to Janae Brown, a nurse practitioner at UnityPoint Health. As with other viruses arou…",
-            "url": "https://who13.com/news/metro-news/iowa-sees-rise-in-unidentified-virus-with-persistent-cough-and-no-antibiotic-cure/",
-            "urlToImage": "https://who13.com/wp-content/uploads/sites/19/2024/12/GettyImages-1076823102-e1703111036239.jpg?w=1280",
-            "publishedAt": "2026-12-05T03:15:58Z",
-            "content": "DES MOINES, Iowa– A new virus is making its way through Iowa with some cases lasting up to a couple of months.\r\nThe virus first started showing up around September, according to Janae Brown, a nurse … [+1334 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "KING5.com"
-            },
-            "author": null,
-            "title": "FDA issues vision loss warning on GLP-1 medication: HealthLink - KING5.com",
-            "description": "While cases of the eye condition are very rare, the FDA has found reason to issue a safety warning label for the GLP-1 meds.",
-            "url": "https://www.king5.com/article/news/health/fda-issues-vision-loss-warning-on-glp-1-medication-healthlink/281-4178208b-90aa-4bdb-bc38-8437648c986d",
-            "urlToImage": "https://media.king5.com/assets/KING/images/08897d7f-0894-4c95-865e-30e6323c7c8f/20261205T025115/08897d7f-0894-4c95-865e-30e6323c7c8f_1920x1080.jpg",
-            "publishedAt": "2026-12-05T02:51:00Z",
-            "content": "SEATTLE GLP-1 weight-loss drugs have been widely used for their effectiveness in treating diabetes and obesity. But reports of vision loss while using the drug are now being addressed.\r\nIn November, … [+2425 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "KCCI Des Moines"
-            },
-            "author": "Suzanne Behnke",
-            "title": "Viral illnesses, flu increase in Iowa - KCCI",
-            "description": "Two Iowans have died from the flu, state health officials reported this week. Both were older adults, one from central Iowa and the other from the eastern part of the state.",
-            "url": "https://www.kcci.com/article/viral-illnesses-flu-increase-in-iowa-tips-stay-healthy/74617508",
-            "urlToImage": "https://kubrick.htvapps.com/vidthumb/3905a75e-efef-4e9c-ad3e-f29eb1030c77/33b6da0f-e225-4a47-a8e8-593ebf73d509.jpg?crop=0.816xw%3A0.815xh%3B0.0863xw%2C0&resize=1200%3A*",
-            "publishedAt": "2026-12-05T01:42:00Z",
-            "content": "DES MOINES, IowaIowa is seeing more respiratory illnesses, according to the latest report from the Iowa Health and Human Services Department.\r\nThe weekly report shows 112 positive cases of influenza … [+1256 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "13WHAM-TV"
-            },
-            "author": "Daniel Finkelstein & WHAM Stafff",
-            "title": "Child with measles dies in Seneca County - 13WHAM-TV",
-            "description": "An unvaccinated child who tested positive for measles has died, the Seneca County Health Department announced in a release Friday.",
-            "url": "https://13wham.com/news/local/unvaccinated-child-dies-from-measles-in-seneca-county-new-york-outbreak",
-            "urlToImage": "https://13wham.com/resources/media2/16x9/6000/1320/0x313/90/e7c8645c-500f-4b87-8801-043c7fa595a9-GettyImages2202122580.jpg",
-            "publishedAt": "2026-12-05T01:20:43Z",
-            "content": "Waterloo, N.Y. (WHAM) An unvaccinated child who tested positive for measles has died, the Seneca County Public Health Department announced in a release Friday.\r\nThe department declined to provide add… [+3040 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "PBS"
-            },
-            "author": null,
-            "title": "Flu cases surge across the U.S., fueled by holiday gatherings and shopping - PBS",
-            "description": "In its latest update Friday, the Centers for Disease Control and Prevention said 30 states reported high or very high levels of flu-like illness last week — nearly double the number from the week before.",
-            "url": "https://www.pbs.org/newshour/health/flu-cases-surge-across-the-u-s-fueled-by-holiday-gatherings-and-shopping",
-            "urlToImage": "https://d3i6fh83elv35t.cloudfront.net/static/2026/04/2026-04-16T200102Z_1713591681_RC2JQKAGNVED_RTRMADP_3_USA-HEALTH-TRUMP-CDC-1024x683.jpg",
-            "publishedAt": "2026-12-04T23:45:17Z",
-            "content": "NEW YORK (AP) Flu season is intensifying, with more than half the states reporting high levels of viral activity.\r\nIn its latest update Friday, the Centers for Disease Control and Prevention said 30 … [+2981 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Newsnationnow.com"
-            },
-            "author": "Elise Waller",
-            "title": "Flu surge prompts hospitals to reinstate mask requirements - Yahoo",
-            "description": "Hospitals are reinstating mask mandates as flu cases surge and a new COVID variant is monitored.",
-            "url": "https://www.newsnationnow.com/health/flu-surge-hospitals-mask-requirements/",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/cbd8a4b64e38e20923acf01d264cb68aea5b5f1eb6d0345b3454aa04d8538b81/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnewsnation_articles_600%2Fa6290564b2969ec83abc1684e5ec1ca0.jpg_up.jpg",
-            "publishedAt": "2026-12-04T23:13:13Z",
-            "content": "(NewsNation) Major health care systems are reinstating mask requirements as influenza cases rise and respiratory viruses spread across the country.\r\nHealth officials are monitoring widespread flu act… [+1626 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CNYcentral.com"
-            },
-            "author": "Matthew Benninger",
-            "title": "Second child in New York State dies from measles outbreak - WSTM",
-            "description": "Unvaccinated Seneca County child dies of measles, New York’s second measles death. Gov. Hochul extends disaster emergency and expands midwives’ authority to administer MMR vaccinations.",
-            "url": "https://cnycentral.com/news/local/second-child-in-new-york-state-dies-from-measles-outbreak",
-            "urlToImage": "https://cnycentral.com/resources/media2/16x9/327/1320/0x105/90/64f5dbc2-d17d-4f10-beaf-ab8515cbe18d-measles.png",
-            "publishedAt": "2026-12-04T23:11:23Z",
-            "content": "SENECA COUNTY A child in Seneca County has died from measles, the Seneca County Health Department announced on Friday.\r\nThe health department said the child was not vaccinated. This is the second chi… [+1728 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "KRCRTV.COM"
-            },
-            "author": "Adam Robinson",
-            "title": "Rabid fox found in Shasta County; dog and people potentially exposed - KRCR",
-            "description": "A rabid fox in Shasta County exposed a dog and people this month, officials say. Health leaders urge rabies shots for pets and avoiding wild animals, warning the virus is fatal without fast treatment.",
-            "url": "https://krcrtv.com/news/local/rabid-fox-found-in-shasta-county-dog-and-people-potentially-exposed",
-            "urlToImage": "https://krcrtv.com/resources/media/82ef1c9e-3d51-465e-9858-ef5c68a865b5-jumbo16x9_ncgrayfox1jpg2189899ver10.jpg?1513914763628",
-            "publishedAt": "2026-12-04T22:49:49Z",
-            "content": "SHASTA COUNTY, Calif. A fox in Shasta County tested positive for rabies this month, exposing a dog and people to the virus, county health officials said Friday, Dec. 4.\r\nShasta County Health and Huma… [+1013 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Medical Xpress"
-            },
-            "author": null,
-            "title": "Metastatic breast cancer patients survive years longer after experimental treatment - Medical Xpress",
-            "description": "Patients with an advanced form of metastatic breast cancer had a median survival more than eight times the historical median in a new clinical trial led by Northwestern University, Moffitt Cancer Center in Florida and the University of Utah.",
-            "url": "https://medicalxpress.com/news/2026-12-metastatic-breast-cancer-patients-survive.html",
-            "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/injection-6.jpg",
-            "publishedAt": "2026-12-04T22:40:01Z",
-            "content": "Patients with an advanced form of metastatic breast cancer had a median survival more than eight times the historical median in a new clinical trial led by Northwestern University, Moffitt Cancer Cen… [+5282 chars]"
-        },
-        {
-            "source": {
-                "id": "fox-news",
-                "name": "Fox News"
-            },
-            "author": null,
-            "title": "Weekly alcohol drink count could impact your lifespan in unexpected way, data shows - Fox News",
-            "description": "A 28-year Swedish study of 81,500 adults links heavy drinking to nearly triple the risk of death from liver disease, but moderate drinkers fared better.",
-            "url": "https://www.foxnews.com/health/weekly-alcohol-drink-count-could-impact-lifespan-unexpected-way-data-shows",
-            "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/03/wine-liquor-beer-health-risks-what-to-know-food-drink-1.jpg",
-            "publishedAt": "2026-12-04T22:08:47Z",
-            "content": "New research has revealed how weekly drinking can impact longevity.\r\nA 28-year study surveying the health of more than 81,500 Swedish adults analyzed how long-term alcohol habits affect lifespan and … [+2798 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Abcnews.com"
-            },
-            "author": "ABC News - Breaking News, Latest News and Videos",
-            "title": "Indiana reports 1st measles death this year, as New York sees 2nd fatality amid outbreak - ABC News - Breaking News, Latest News and Videos",
-            "description": null,
-            "url": "https://abcnews.com/Health/new-york-records-2nd-measles-death-unvaccinated-child/story?id\\\\u003d138660997",
-            "urlToImage": null,
-            "publishedAt": "2026-12-04T22:07:04Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": "nbc-news",
-                "name": "NBC News"
-            },
-            "author": "Erika Edwards",
-            "title": "CDC issues first measles health alert in more than a year - NBC News",
-            "description": "The Centers for Disease Control and Prevention issued a health alert late Friday on the surging measles cases in the United States.",
-            "url": "https://www.nbcnews.com/health/health-news/measles-cdc-alert-pregnancy-deaths-cases-us-rcna612826",
-            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/BeierMidwife-62-d680ee.jpg",
-            "publishedAt": "2026-12-04T21:39:00Z",
-            "content": "The Centers for Disease Control and Prevention issued a health alert late Friday on the surging measles cases in the United States. Its the agencys first health alert on the virus in more than a year… [+3771 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Nature.com"
-            },
-            "author": null,
-            "title": "‘Exciting times’: stem-cell treatments for heart failure show promise - Nature",
-            "description": "Race to develop engineered tissue for damaged hearts heats up.",
-            "url": "https://www.nature.com/articles/d41586-026-03930-2",
-            "urlToImage": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03930-2/d41586-026-03930-2_54058246.jpg",
-            "publishedAt": "2026-12-04T21:03:09Z",
-            "content": "A sheet of cardiac muscle cells, derived from stem cells, developed at Osaka University in Japan.Credit: Newscom/Alamy Live News\r\nHeart-tissue grafts that can replace damaged heart muscle could help … [+4089 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Abcnews.com"
-            },
-            "author": "MIKE STOBBE AP medical writer",
-            "title": "Flu is surging across the US, fueled by shopping and holiday gatherings - ABC News - Breaking News, Latest News and Videos",
-            "description": "Flu season is intensifying, with over half the states reporting high levels of viral activity",
-            "url": "https://abcnews.com/Health/wireStory/flu-surging-us-fueled-shopping-holiday-gatherings-138675084",
-            "urlToImage": "https://i.abcnewsfe.com/a/a15e2a66-8674-4dd2-838e-f462b0502bc4/wirestory_ac45cd8839904e43aa00f332c198d1c8_16x9.jpg?w=1600",
-            "publishedAt": "2026-12-04T20:48:51Z",
-            "content": "NEW YORK -- Flu season is intensifying, with more than half the states reporting high levels of viral activity.\r\nIn its latest update Friday, the Centers for Disease Control and Prevention said 30 st… [+3158 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Verywellhealth.com"
-            },
-            "author": "https://www.facebook.com/verywell",
-            "title": "What to Drink Before Bed to Support Healthy Aging - Verywell Health",
-            "description": "Drinking a glass of milk before bed comes with multiple benefits—and it could be especially beneficial to older adults. Drinking milk before bed supports bone, muscle, and even brain health, according to dietitians.",
-            "url": "https://www.verywellhealth.com/best-late-night-drink-healthy-aging-12292610",
-            "urlToImage": "https://www.verywellhealth.com/thmb/rA2-keH8H5mfwCyTRXUzD2fAXM0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/VWH-GettyImages-1340642034-73a44e3763b842afac79942f349fa774.jpg",
-            "publishedAt": "2026-12-04T20:42:09Z",
-            "content": "<ul><li>Drink 6 to 8 ounces of milk, warm or cold, about an hour before bed.</li><li>Milk provides protein and calcium that support muscle and bone health as you age.</li><li>Avoid adding sugar or co… [+3474 chars]"
-        },
-        {
-            "source": {
-                "id": "fox-news",
-                "name": "Fox News"
-            },
-            "author": null,
-            "title": "Former Sen Ben Sasse shares candid update after brutal pancreatic cancer radiation - Fox News",
-            "description": "Ben Sasse says more tumors are dead after five days of targeted SBRT radiation at MD Anderson, joking that he now \"glows in the dark\" as fatigue takes its toll.",
-            "url": "https://www.foxnews.com/health/former-sen-ben-sasse-shares-candid-update-brutal-pancreatic-cancer-radiation",
-            "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/ben-sasse.jpg",
-            "publishedAt": "2026-12-04T20:35:52Z",
-            "content": "Ben Sasse shared a candid, darkly humorous update on his Stage 4 pancreatic cancer battle Friday, breaking down the \"good, bad, ugly and gratitude\" of his latest treatment round.\r\nIn a post on X, the… [+2496 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "TMZ"
-            },
-            "author": "TMZ Staff",
-            "title": "CDC Says Measles Elimination in the U.S. Could Take Years - TMZ",
-            "description": "The Centers for Disease Control and Prevention is in an \"all-out effort\" to get the measles back to elimination status ... but it could take years to undo the damage.",
-            "url": "https://www.tmz.com/2026/12/04/measles-usa-elimination-status-could-take-years/",
-            "urlToImage": "https://imagez.tmz.com/image/cb/16by9/2026/12/04/cbacb7052de049aa9a2dfbf30a7a4328_xl.jpg",
-            "publishedAt": "2026-12-04T19:51:00Z",
-            "content": "The Centers for Disease Control and Prevention is in an \"all-out effort\" to get the measles back to elimination status ... but it could take years to undo the damage.\r\nCDC Director Erica Schwartz sai… [+1094 chars]"
-        },
-        {
-            "source": {
-                "id": "ars-technica",
-                "name": "Ars Technica"
-            },
-            "author": "Beth Mole",
-            "title": "Report: FDA actually discussing Trump's bonkers idea to split MMR vaccine - Ars Technica",
-            "description": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
-            "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
-            "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg",
-            "publishedAt": "2026-12-04T19:39:23Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "STAT"
-            },
-            "author": "Isabella Cueto",
-            "title": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious - STAT",
-            "description": "Patients fear that a new classification for a type of Ehlers-Danlos syndrome will lead to more people being disbelieved or overlooked.",
-            "url": "https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/",
-            "urlToImage": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_334785042-1024x576.jpeg",
-            "publishedAt": "2026-12-04T19:36:50Z",
-            "content": "Hypermobile Ehlers-Danlos syndrome ought to be reclassified as hypermobility spectrum disorder, an international panel recommended this week.\r\nThe announcement, which was tucked into a group of paper… [+4284 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "NEWS10 ABC"
-            },
-            "author": "Johan Sheridan",
-            "title": "Hochul extends measles emergency after second unvaccinated child dies in New York - NEWS10 ABC",
-            "description": "New York Governor Kathy Hochul extended the state's measles disaster emergency through January 2 after the death of an unvaccinated child in Seneca County, also granting midwives expanded authority to administer vaccines and order diagnostic tests.",
-            "url": "https://www.news10.com/capitol/hochul-extends-measles-disaster/",
-            "urlToImage": "https://www.news10.com/wp-content/uploads/sites/64/2026/12/AdobeStock_2201694837.jpeg?w=1280",
-            "publishedAt": "2026-12-04T19:28:19Z",
-            "content": "New York Governor Kathy Hochul extended the state's measles disaster emergency through January 2, 2027, following the death of an unvaccinated child in Seneca County. This update authorizes licensed … [+6972 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Newser"
-            },
-            "author": "John Johnson",
-            "title": "Now Fighting Mosquito-Borne Illnesses: Mosquitoes - Newser",
-            "description": "Insects bred in the lab with a virus-fighting bacterium protected children from dengue",
-            "url": "https://www.newser.com/story/401123/now-fighting-mosquito-borne-illnesses-mosquitoes.html",
-            "urlToImage": "https://cdn.newser.com/image/1728496-12-20261204135604.jpeg",
-            "publishedAt": "2026-12-04T19:26:00Z",
-            "content": "Mosquitoes turned out to be the unlikely heroes in one Brazilian city. Researchers in Belo Horizonte released 32 million lab-bred mosquitoes carrying a virus-fighting bacterium called Wolbachia betwe… [+880 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "News-Medical.Net"
-            },
-            "author": null,
-            "title": "Long-term statin treatment reshapes coronary plaques beyond cholesterol lowering - News-Medical",
-            "description": "Novel radiomic analyses presented at EACVI 2026 indicate that long-term statin treatment changes the composition of atherosclerotic plaques independently of cholesterol lowering.",
-            "url": "https://www.news-medical.net/news/20261204/Long-term-statin-treatment-reshapes-coronary-plaques-beyond-cholesterol-lowering.aspx",
-            "urlToImage": "https://www.news-medical.net/image-handler/picture/2014/7/Cholesterol-620x480.jpg",
-            "publishedAt": "2026-12-04T19:23:00Z",
-            "content": "Novel radiomic analyses presented at EACVI 2026 indicate that long-term statin treatment changes the composition of atherosclerotic plaques independently of cholesterol lowering. \r\nIt is well known t… [+2933 chars]"
-        },
-        {
-            "source": {
-                "id": "nbc-news",
-                "name": "NBC News"
-            },
-            "author": "Matt Lavietes, Marlene Lenthang",
-            "title": "Second child dies of congenital measles in the U.S. - NBC News",
-            "description": "A second child in New York has died after contracting measles, health officials said Friday, amid the largest surge of the virus the U.S. has seen in decades.",
-            "url": "https://www.nbcnews.com/news/us-news/second-child-dies-measles-new-york-us-death-toll-16-rcna612843",
-            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-10/261015-vaccine-rs-4c96db.jpg",
-            "publishedAt": "2026-12-04T19:22:00Z",
-            "content": "A child in Indiana has died of congenital measles, state health officials said Friday, the second death in the country linked to a baby born with the virus since outbreaks began last year.\r\nThe child… [+1082 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "New York Post"
-            },
-            "author": "McKenzie Beard",
-            "title": "I’m a doctor — how to prevent going blind on a GLP-1 - New York Post",
-            "description": "Weight isn’t the only thing GLP-1 users stand to lose.",
-            "url": "https://nypost.com/2026/12/04/health/im-a-doctor-how-to-prevent-going-blind-on-a-glp-1/",
-            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/150985579.jpg?quality=75&strip=all&w=1200",
-            "publishedAt": "2026-12-04T19:09:00Z",
-            "content": "Weight isnt the only thing GLP-1 users stand to lose.\r\nLast month, the FDA ordered drugmakers to update safety warnings on their blockbuster weight-loss and diabetes treatments, flagging a potential … [+4526 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "KCCI Des Moines"
-            },
-            "author": null,
-            "title": "Iowa health officials report dozens of new cases of measles - KCCI",
-            "description": "This year's measles outbreak is the state's biggest since 1986, when Iowa had 134 cases.",
-            "url": "https://www.kcci.com/article/iowa-health-officials-report-dozens-of-new-cases-of-measles/74615051",
-            "urlToImage": "https://kubrick.htvapps.com/vidthumb/ef07b5bf-15b2-4bd8-986d-12e943cc1a90/7fa42c64-db4a-4ad6-a1e9-8fd74d120949.jpg?crop=1.00xw%3A1.00xh%3B0%2C0&resize=1200%3A*",
-            "publishedAt": "2026-12-04T18:38:00Z",
-            "content": "DES MOINES, IowaIowa health officials have confirmed dozens of new measles cases, bumping this year's total up to 90. \r\nAccording to a weekly update from the Iowa Health and Human Services Department… [+1104 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Science Daily"
-            },
-            "author": null,
-            "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression - Science Daily",
-            "description": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute…",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
-            "urlToImage": "https://www.sciencedaily.com/images/1920/glucosamine-chondroitin-joint-pain-supplement.webp",
-            "publishedAt": "2026-12-04T18:28:36Z",
-            "content": "A popular supplement that many older adults take to relieve joint pain may have an unexpected downside for brain health. Researchers at the University of Florida have found that glucosamine use is as… [+9036 chars]"
-        },
-        {
-            "source": {
-                "id": "usa-today",
-                "name": "USA Today"
-            },
-            "author": "David Oliver",
-            "title": "Blood tests for cancer are on the rise. One of them saved her life - USA Today",
-            "description": "A wave of blood tests for cancer have hit the market – though read the fine print and chat with a health care provider before you take one yourself.",
-            "url": "https://www.usatoday.com/story/life/health-wellness/2026/12/04/shield-blood-test-cancer/92932397007/",
-            "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/01/USAT/93034430007-unknown.jpeg?crop=1133,637,x8,y1037&width=1133&height=637&format=pjpg&auto=webp",
-            "publishedAt": "2026-12-04T18:04:00Z",
-            "content": "Donna Dollarhide listens to her daughter DeeDee. So when she told her about a new kind of colon cancer screening a blood test Donna followed her daughter's advice. The test could also check for other… [+5254 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Slate Magazine"
-            },
-            "author": "Rich Juzwiak",
-            "title": "A Guy on an App Made a Disgusting Request. But I’m Worried My Answer Was Mean. - Slate",
-            "description": "Is this normal?",
-            "url": "https://slate.com/advice/2026/12/sex-advice-accidental-kink-shaming.html",
-            "urlToImage": "https://compote.slate.com/images/341cdaeb-cb30-4ec9-bdcd-3861f54f2dee.gif?crop=1560%2C1040%2Cx0%2Cy0&width=1560",
-            "publishedAt": "2026-12-04T18:00:00Z",
-            "content": "Our advice columnists have heard it all over the yearsso were diving into the How to Do It archives to share classic letters with our readers. Have a question?Send it to StoyaandRich here. (Its anony… [+17920 chars]"
-        },
-        {
-            "source": {
-                "id": "the-washington-post",
-                "name": "The Washington Post"
-            },
-            "author": "Gretchen Reynolds",
-            "title": "Column | Scientists may have found the walking sweet spot for longevity - The Washington Post",
-            "description": "A new study sheds light on how much — and how fast — you need to walk for a longer life.",
-            "url": "https://www.washingtonpost.com/wellness/2026/12/04/scientists-may-have-found-walking-sweet-spot-longevity/",
-            "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/JY6KGN6MCKMVOW4VSIZHR2UA7I.jpg&w=1440",
-            "publishedAt": "2026-12-04T18:00:00Z",
-            "content": "What kinds of walks are best for longevity? Short walks? Long ones? Fast walks? Slow ones? \r\nThose questions have bedeviled exercise scientists in recent years. Many studies have attempted to tease o… [+187 chars]"
-        },
-        {
-            "source": {
-                "id": "the-washington-post",
-                "name": "The Washington Post"
-            },
-            "author": "Tara Parker-Pope",
-            "title": "Column | Millions of people take GLP-1 drugs. Why do so many quit? - The Washington Post",
-            "description": "These are the biggest reasons people quit the weight-loss drugs — and strategies to make them work for you.",
-            "url": "https://www.washingtonpost.com/health/2026/12/04/why-so-many-quit-glp-1s-what-do-about-it/",
-            "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/7CYFXNDGSBHH3G5JQOF6DTARCY_size-normalized.jpg&w=1440",
-            "publishedAt": "2026-12-04T18:00:00Z",
-            "content": "When I first started taking a GLP-1 drug a few years ago, I used to joke that the letters GLP, short for glucagon-like peptide, actually stood for good luck, people, because I felt as if I was on my … [+29 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Avon, CT Patch"
-            },
-            "author": "Michelle Witte",
-            "title": "Highly Mutated COVID Variant Gains Ground: What To Know In VA - Patch",
-            "description": "COVID-19, flu and RSV are circulating in Virginia. Here's how the illnesses are trending.",
-            "url": "https://patch.com/virginia/across-va/highly-mutated-covid-variant-gains-ground-what-know-va",
-            "urlToImage": "https://patch.com/img/cdn20/shutterstock/27258867/20261203/055149/styles/patch_image/public/shutterstock-136366421___03175047567.jpg",
-            "publishedAt": "2026-12-04T17:27:26Z",
-            "content": "Respiratory syncytial virus, or RSV, was still circulating at low levels in most of the country in late November, though the CDC says activity was picking up nationally. Hospitalizations usually peak… [+782 chars]"
-        },
-        {
-            "source": {
-                "id": "nbc-news",
-                "name": "NBC News"
-            },
-            "author": "Reuters",
-            "title": "WHO research agency says smoking cannabis probably causes cancer - NBC News",
-            "description": "Smoking cannabis is probably carcinogenic to humans, the World Health Organization’s cancer research agency said in its first formal assessment of the cancer hazard of the substance.",
-            "url": "https://www.nbcnews.com/health/health-news/smoking-cannabis-probably-causes-cancer-world-health-organization-rcna612835",
-            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2024-04/240402-marijuana-pot-joint-smoke-ew-635p-0d6a19.jpg",
-            "publishedAt": "2026-12-04T17:10:28Z",
-            "content": "Smoking cannabis is probably carcinogenic to humans, the World Health Organizations cancer research agency said on Friday in its first formal assessment of the cancer hazard of the substance.\r\nThe cl… [+1594 chars]"
-        },
-        {
-            "source": {
-                "id": "medical-news-today",
-                "name": "Medical News Today"
-            },
-            "author": "Maria Cohut, Ph.D.",
-            "title": "Blood pressure drugs tied to lower cardiovascular risk across spectrum - Medical News Today",
-            "description": "Blood pressure drugs may help lower the odds of serious cardiovascular events even in low-risk individuals, research shows.",
-            "url": "https://www.medicalnewstoday.com/articles/blood-pressure-drugs-may-help-keep-stroke-at-bay-even-in-low-risk-individuals",
-            "urlToImage": "https://media.post.rvohealth.io/wp-content/uploads/sites/3/2026/12/getty_1635105799_facebook_1200x630-1200x628.jpg",
-            "publishedAt": "2026-12-04T16:50:25Z",
-            "content": "<ul><li>A large meta-analysis of data from clinical trials confirms that taking anti-hypertensive medication to treat high blood pressure can lower the risk of major cardiovascular events down the li… [+6512 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "New York Post"
-            },
-            "author": "Ross O'Keefe",
-            "title": "Family of Cal Poly student stricken with E. Coli details horrific symptoms as he battles for his life - Yahoo",
-            "description": "A sick Cal Poly freshman is battling for his life after contracting a vicious case of E. Coli before Thanksgiving last month — and his family can only pray h...",
-            "url": "https://nypost.com/2026/12/04/us-news/family-of-cal-poly-student-sick-with-e-coli-details-health-battle/",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/c6d4e52a1a1f385e3c23517a12b7bbd9053f33569104e91aa76eb83405358e45/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcalifornia_post_772%2F2b1f036db9307e7cf8652b6d71ee744f.jpg",
-            "publishedAt": "2026-12-04T15:24:55Z",
-            "content": "A sick Cal Poly freshman is battling for his life after contracting a vicious case of E. coli before Thanksgiving last month and his family can only pray he makes it.\r\nCal Poly San Luis Obispo first-… [+3547 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Endpoints.news"
-            },
-            "author": "Ryan Cross",
-            "title": "New details about gene therapy death raise questions about brain-targeting viruses - Endpoints News",
-            "description": "Capsida Biotherapeutics' gene therapy killed a child after getting stuck in brain blood vessel cells, causing fatal swelling. New NEJM findings reveal unprecedented toxicity, halting Capsida's brain therapies.",
-            "url": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
-            "urlToImage": "https://endpoints.news/wp-content/uploads/2026/09/aav_under_scrutiny_og.jpg",
-            "publishedAt": "2026-12-04T15:00:00Z",
-            "content": "Last year, a promis­ing new tech­nol­o­gy for de­liv­er­ing genes in­to the brain through a sim­ple blood in­fu­sion led to a young childs death. The ther­a­py"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "New York Post"
-            },
-            "author": "Allie Yang",
-            "title": "Kids have a nearly 50% higher risk of autism if their moms had a troubling food issue while pregnant - Yahoo",
-            "description": "A mom's diet can leave kids with lifelong conditions like autism or other neurodevelopmental disorders, like ADHD and Tourette's.",
-            "url": "https://nypost.com/2026/12/04/health/moms-food-issue-linked-to-50-higher-risk-of-autism-for-child/",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/85ea071dc51f9da81f710008ef4c0a87d0205fba823f918edbf50cee05bdd26b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_articles_869%2Ff817e6d4bd05707e9734359f78f513c3.jpg",
-            "publishedAt": "2026-12-04T14:57:04Z",
-            "content": "What's good for mom is good for baby.\r\nWe know that what a mother consumes plays a direct role in how her baby develops whether it's risky decisions like drinking alcohol or eating raw meat, or good … [+3683 chars]"
         }
     ]
 }
