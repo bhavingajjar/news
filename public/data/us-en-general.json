@@ -1,7 +1,423 @@
 {
     "status": "ok",
-    "totalResults": 248,
+    "totalResults": 241,
     "articles": [
+        {
+            "source": {
+                "id": "espn",
+                "name": "ESPN"
+            },
+            "author": "ESPN",
+            "title": "Celtics 94-84 Spurs (Dec 11, 2026) Game Recap - ESPN",
+            "description": null,
+            "url": "https://www.espn.com/nba/recap?gameId\\\\u003d401909456",
+            "urlToImage": null,
+            "publishedAt": "2026-12-12T03:53:20Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Darshan Desai",
+            "title": "Anthony Joshua wins dreadful fight over Tyson Fury in long-awaited 'Battle of Britain' - Yahoo Sports",
+            "description": "Boxing fans have been looking forward to seeing Anthony Joshua and Tyson Fury share the ring for more than a decade. It definitely wasn't worth the wait.",
+            "url": "https://sports.yahoo.com/boxing/live/tyson-fury-vs-anthony-joshua-live-results-round-by-round-updates-ring-walks-for-todays-netflix-fight-140000082.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/dc4313c423901c4e5f7f71134d065114b80dee85325bdf415f2f2ed4442d2133/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Ffury-vs-joshua-bright-and-vivid-v3_1552.jpg",
+            "publishedAt": "2026-12-12T03:18:00Z",
+            "content": "Boxing fans have been looking forward to seeing Anthony Joshua and Tyson Fury share the ring for more than a decade. On Friday night, the two future Hall of Famers finally did but it definitely wasn'… [+14341 chars]"
+        },
+        {
+            "source": {
+                "id": "cbs-news",
+                "name": "CBS News"
+            },
+            "author": "Steve  Hartman",
+            "title": "A trooper arrested her for a DUI. Every year since, she's delivered him a thank-you card: \"He changed my life\" - CBS News",
+            "description": "For more than a decade, Kim Slavens has hand-delivered an annual thank you card to the trooper who arrested her for a DUI.",
+            "url": "https://www.cbsnews.com/news/kim-slavens-thank-you-card-ohio-trooper-dui-arrest/",
+            "urlToImage": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/12/2e7d7f14-448e-4146-aa3c-e4c2450d02dc/thumbnail/1200x630/6ed2c78cb1b6d4b83fc5352e1fa6b0ef/1797033905228.png",
+            "publishedAt": "2026-12-12T01:44:00Z",
+            "content": "A lump of coal cannot fit in an envelope. So what else could Kim Slavens have possibly been hand-delivering last week to the man responsible for the worst day of her life?\r\n\"I've never experienced an… [+2039 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "NBCSports.com"
+            },
+            "author": "Mike Florio",
+            "title": "Hakeem Jeffries highlights the hypocrisy of the Protect College Sports Act - NBC Sports",
+            "description": "The Protect College Sports Act is nearly dead.",
+            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hakeem-jeffries-highlights-the-hypocrisy-of-the-protect-college-sports-act",
+            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/b768c49/2147483647/strip/true/crop/7738x4353+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7a%2F3f%2F1ab21b844dd9a9f64e405da118a8%2F2309377899.jpg",
+            "publishedAt": "2026-12-12T01:02:10Z",
+            "content": "The Protect College Sports Act is nearly dead. On Friday, incoming Speaker of the U.S. House of Representatives Hakeem Jeffries (D-N.Y.) pointed out the central hypocrisy in the effort to pass a law … [+1784 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "KOMO News"
+            },
+            "author": "Elizabeth Stanton",
+            "title": "Ron Howard testifies in Congress why 'Andy Griffith Show' wouldn’t film in America today - KOMO",
+            "description": "Howard was joined by Sean Astin and Jeremy Renner on Capitol Hill in support of a federal tax incentive to keep productions in the U.S.",
+            "url": "https://komonews.com/news/entertainment/ron-howard-testifies-in-congress-why-andy-griffith-show-wouldnt-film-in-america-today",
+            "urlToImage": "https://komonews.com/resources/media2/16x9/7616/1320/0x398/90/1ba7e92c-17cb-495b-9093-1a3f261cc2da-GettyImages2309263543.jpg",
+            "publishedAt": "2026-12-12T00:39:46Z",
+            "content": "Hollywood legend Ron Howard is speaking out on behalf of the film industry in the United States.\r\nUNITED STATES - DECEMBER 10: From left, Sean Astin, actor, producer, director, and president, SAG-AFT… [+2247 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "WABC-TV"
+            },
+            "author": null,
+            "title": "New SoHo mural by André Trenier honors Jacky Liang, chef killed in subway attack - ABC7 New York",
+            "description": "A new mural in Manhattan's SoHo neighborhood is a tribute to Jacky Liang, the 42-year-old chef from China who was killed on a subway platform in Brooklyn.",
+            "url": "https://abc7ny.com/story/new-mural-soho-pays-tribute-jacky-liang/20147441/",
+            "urlToImage": "https://cdn.abcotvs.com/dip/images/20147566_121126-wabc-jacky-liang-mural-img.png?w=1600",
+            "publishedAt": "2026-12-12T00:27:39Z",
+            "content": "SOHO, Manhattan (WABC) -- A new mural honoring Jacky Liang in Manhattan's SoHo neighborhood is bringing New Yorkers together through art, offering a place for remembrance, reflection and solidarity.\r… [+2626 chars]"
+        },
+        {
+            "source": {
+                "id": "espn",
+                "name": "ESPN"
+            },
+            "author": "Michael F. Florio",
+            "title": "Fantasy football Week 14 inactives: Who's in and who's out? - ESPN",
+            "description": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+            "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active",
+            "urlToImage": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758859_1296x729_16%2D9.jpg",
+            "publishedAt": "2026-12-12T00:00:00Z",
+            "content": "Players with early starts\r\nKyle Pitts Sr., TE, Falcons (foot): After getting in some limited work Wednesday, Pitts did not practice at all Thursday. That tends to indicate he was injured at practice.… [+11405 chars]"
+        },
+        {
+            "source": {
+                "id": "cnn",
+                "name": "CNN"
+            },
+            "author": "Kevin Liptak",
+            "title": "Lutnick tries to deflect blame for chips going to China, pointing finger at Bessent - CNN",
+            "description": "Preparing to face angry lawmakers next week seeking answers on the administrations’s handling of chip export rules, Commerce Secretary Howard Lutnick has looked to preempt reproach by blaming someone else: Treasury Secretary Scott Bessent.",
+            "url": "https://www.cnn.com/2026/12/11/politics/lutnick-bessent-blame-china-chips",
+            "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2308748650.jpg?c=16x9&q=w_800,c_fill",
+            "publishedAt": "2026-12-11T22:50:36Z",
+            "content": "Preparing to face angry lawmakers next week seeking answers on the administrationss handling of chip export rules, Commerce Secretary Howard Lutnick has looked to preempt reproach by blaming someone … [+2901 chars]"
+        },
+        {
+            "source": {
+                "id": "politico",
+                "name": "Politico"
+            },
+            "author": "Riley Rogerson, Katherine Tully-McManus, Jordain Carney",
+            "title": "Democrats ducked a shutdown brawl over Iran. They insist the fight is just beginning. - Politico",
+            "description": "The annual defense authorization and a March funding deadline are emerging as the next moments for confrontation with President Donald Trump.",
+            "url": "https://www.politico.com/news/2026/12/11/democrats-iran-shutdown-fight-01207596",
+            "urlToImage": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2Fd5%2F8f%2Fe58b90b84787b8d7f6b26832dc7c%2Fu-s-congress-6-44.jpg",
+            "publishedAt": "2026-12-11T22:05:00Z",
+            "content": "Some senior Democrats suggested last month they would use Fridays government spending deadline to force a reckoning with President Donald Trump over the Iran war, with the partys top House appropriat… [+739 chars]"
+        },
+        {
+            "source": {
+                "id": "cbs-news",
+                "name": "CBS News"
+            },
+            "author": "Faris  Tanyos, Nicole  Sganga, Kerry  Breen",
+            "title": "At least 1 killed in shooting at Milwaukee Islamic center, suspect in critical condition, sources say - CBS News",
+            "description": "One person was killed and another wounded in a shooting Friday afternoon at the Islamic Dawah Center in Milwaukee, authorities said. The suspected gunman is dead.",
+            "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/",
+            "urlToImage": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/11/e3cdb22c-2fcf-4f96-a270-4e399f02bee9/thumbnail/1200x630/7be87bd99f419508001998b32f171d08/ap26345777674491.jpg",
+            "publishedAt": "2026-12-11T21:55:25Z",
+            "content": "One person was killed and another was wounded in a shooting Friday afternoon at the Islamic Dawah Center in Milwaukee, authorities said. Police said the suspect, who was wearing body armor and white … [+4110 chars]"
+        },
+        {
+            "source": {
+                "id": "associated-press",
+                "name": "Associated Press"
+            },
+            "author": "Lindsay Whitehurst",
+            "title": "Supreme Court temporarily halts order that could reinstate deportation protections for Venezuelans - AP News",
+            "description": "The Supreme Court has temporarily halted an order that could have restored deportation protections for Venezuelan migrants. The Trump administration appealed after a California court found it unlawful to end their temporary protected status. Reinstating the p…",
+            "url": "https://apnews.com/article/supreme-court-immigration-trump-59975399036a21d3ed57fd6d9e2c3ebd",
+            "urlToImage": "https://dims.apnews.com/dims4/default/c858c49/2147483647/strip/true/crop/8610x5740+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Ff6%2Fe6%2Fa39986b4a9a19163ffd6d239b0b8%2Faa1f9bd5b3ca4544a29645cfb47cf7b6",
+            "publishedAt": "2026-12-11T21:50:42Z",
+            "content": "WASHINGTON (AP) The Supreme Court on Friday temporarily halted an order that could restore deportation protections for hundreds of thousands of Venezuelan migrants.\r\nThe pause signed by Justice Elena… [+1987 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "CNBC"
+            },
+            "author": "Annika Kim Constantino",
+            "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity - CNBC",
+            "description": "The agency first cleared Foundayo for weight management in April.",
+            "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+            "urlToImage": "https://image.cnbcfm.com/api/v1/image/108345367-1785944365993-gettyimages-2275860755-64393_48_mso6316.jpeg?v=1797022642&w=1920&h=1080",
+            "publishedAt": "2026-12-11T21:43:06Z",
+            "content": "The Food and Drug Administration on Friday approved Eli Lilly's GLP-1 pill, Foundayo, for Type 2 diabetes a move that will expand the drug's reach in the U.S. \r\nThe agency first cleared Foundayo for … [+2755 chars]"
+        },
+        {
+            "source": {
+                "id": "cbs-news",
+                "name": "CBS News"
+            },
+            "author": "Megan  Cerullo",
+            "title": "Principal Financial 401(k)s remain inaccessible for 9th straight day. Some customers are suing. - CBS News",
+            "description": "Customers have been locked out of their 401(k)s since Dec. 2 amid suspicious activity, with some alleging it has cost them financially.",
+            "url": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/",
+            "urlToImage": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/69c739c8-b547-40ae-85ed-e4bccd461b68/thumbnail/1200x630/daff4209fd2dc7c2e7553692400b8c77/gettyimages-2278533438.jpg",
+            "publishedAt": "2026-12-11T21:35:00Z",
+            "content": "Millions of Americans with retirement accounts at Principal Financial Group are fretting over the security of their savings as an outage remains unresolved for a ninth consecutive day, locking them o… [+3437 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Thehealthy.com"
+            },
+            "author": "Miranda Manier",
+            "title": "What’s the “Mystery Illness” Going Around Right Now? Infectious Disease Experts Explain - The Healthy",
+            "description": "Persistent coughs, fatigue, and negative COVID and flu tests have left people wondering what's making them sick. Two physicians explain what's really going around—and when to be concerned.",
+            "url": "https://www.thehealthy.com/news/whats-the-mystery-illness-going-around-right-now-infectious-disease-experts-explain/",
+            "urlToImage": "https://www.thehealthy.com/wp-content/uploads/2026/12/GettyImages-2267052492.jpg",
+            "publishedAt": "2026-12-11T21:02:21Z",
+            "content": "Skip to main content\r\nPersistent coughs, fatigue, and negative COVID and flu tests have left people wondering what's making them sick. Two physicians explain what's really going aroundand when to be … [+5115 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Rolling Stone"
+            },
+            "author": "Nancy Dillon",
+            "title": "Gotye Sues Doechii in $10 Million Lawsuit Over Alleged Unauthorized ‘Anxiety’ Sample - Rolling Stone",
+            "description": "Doechii is facing a new $10 million lawsuit over her alleged unauthorized sample of Gotye's \"Somebody That I Used to Know\" in \"Anxiety.\"",
+            "url": "http://www.rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684/",
+            "urlToImage": "https://www.rollingstone.com/wp-content/uploads/2026/12/doechii-lawsuit-anxiety.jpg?crop=0px%2C9px%2C1800px%2C1014px&resize=1600%2C900",
+            "publishedAt": "2026-12-11T20:57:26Z",
+            "content": "A new lawsuit claims Doechii and her record labels never finalized a deal to sample Gotye’s “Somebody That I Used to Know” for her smash hit “Anxiety” and have spent nearly two years “stonewalling” t… [+2527 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "WHAS11.com"
+            },
+            "author": "WHAS11",
+            "title": "Beshear signs executive order negating federal hemp ban for state of Kentucky - WHAS11",
+            "description": null,
+            "url": "https://www.whas11.com/article/news/politics/beshear-signs-executive-order-negating-federal-hemp-ban-for-state-of-kentucky/417-284855e3-2eeb-45c2-b8b1-f27bddc41551",
+            "urlToImage": null,
+            "publishedAt": "2026-12-11T20:54:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Variety"
+            },
+            "author": "Ethan Shanfeld",
+            "title": "‘Family Ties’ Reunion: Meredith Baxter Was Absent From ‘NBC100’ Due to ‘Illness’ - Variety",
+            "description": "Meredith Baxter was absent from the 'Family Ties' cast reunion at 'NBC100' due to illness, her rep told the media.",
+            "url": "https://variety.com/2026/tv/news/why-meredith-baxter-wasnt-in-family-ties-reunion-nbc100-1236972773/",
+            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/TSDFATI_EC035-e1797019217981.jpg?crop=0px%2C85px%2C2420px%2C1361px&resize=1000%2C563",
+            "publishedAt": "2026-12-11T20:15:00Z",
+            "content": "The casts of NBC’s most beloved series reunited on Thursday at the “NBC100” primetime special, filmed live at the Dolby Theater in Los Angeles.\r\nBut among those missing from the celebration was Mered… [+1371 chars]"
+        },
+        {
+            "source": {
+                "id": "ars-technica",
+                "name": "Ars Technica"
+            },
+            "author": "Eric Berger",
+            "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again - Ars Technica",
+            "description": "Voyager 1 is now more than one light-day from Earth.",
+            "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+            "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-1152x648.jpg",
+            "publishedAt": "2026-12-11T20:07:30Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": "nbc-news",
+                "name": "NBC News"
+            },
+            "author": "Kaitlin Sullivan, Sara G. Miller",
+            "title": "CDC acknowledges all 17 measles deaths reported by states after disputing the toll - NBC News",
+            "description": "The CDC on Friday acknowledged all 17 measles deaths reported by states this year after months of disputing that several of the deaths were associated with the virus.",
+            "url": "https://www.nbcnews.com/health/health-news/cdc-acknowledges-17-measles-deaths-reported-states-disputing-toll-rcna614113",
+            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261202-measles-screening-sign-ew-1134a-ef878e.jpg",
+            "publishedAt": "2026-12-11T19:30:09Z",
+            "content": "The Centers for Disease Control and Prevention on Friday acknowledged all 17 measles deaths reported by states this year after months of disputing that several of the deaths were associated with the … [+2408 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Abcnews.com"
+            },
+            "author": "ABC News - Breaking News, Latest News and Videos",
+            "title": "Measles cases surpass 7,000 in the US with infections confirmed in 45 states: CDC - ABC News - Breaking News, Latest News and Videos",
+            "description": null,
+            "url": "https://abcnews.com/Health/measles-cases-surpass-7000-us-infections-confirmed-45/story?id\\\\u003d138844382",
+            "urlToImage": null,
+            "publishedAt": "2026-12-11T19:13:17Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "PBS"
+            },
+            "author": null,
+            "title": "Appeals court rules Pentagon can't punish Mark Kelly for urging troops to refuse illegal orders - PBS",
+            "description": "Defense Secretary Pete Hegseth lacks the authority to punish Democratic Sen. Mark Kelly, a retired Navy captain, for participating in a video that called on troops to resist illegal orders, a divided federal appeals court ruled Friday.",
+            "url": "https://www.pbs.org/newshour/politics/appeals-court-rules-pentagon-cant-punish-mark-kelly-for-urging-troops-to-refuse-illegal-orders",
+            "urlToImage": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-11T160115Z_394429986_RC2CFX9ZS55D_RTRMADP_3_USA-TRUMP-PENTAGON-KELLY-1024x683.jpg",
+            "publishedAt": "2026-12-11T18:08:57Z",
+            "content": "WASHINGTON (AP) Defense Secretary Pete Hegseth lacks the authority to punish Democratic Sen. Mark Kelly, a retired Navy captain, for participating in a video that called on troops to resist illegal o… [+4544 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "9to5google.com"
+            },
+            "author": "Abner Li",
+            "title": "YouTube Music Now Playing redesign adds split view for Lyrics on Android - 9to5Google",
+            "description": "YouTube Music for Android is rolling out a redesign of the Now Playing screen that adds a split view for Lyrics and other screens.",
+            "url": "http://9to5google.com/2026/12/11/youtube-music-now-playing-redesign-split/",
+            "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-Youtube-Music.jpg?quality=82&strip=all&resize=1200,628",
+            "publishedAt": "2026-12-11T18:05:00Z",
+            "content": "YouTube Music for Android is rolling out a redesign of the Now Playing screen that adds a split view for Lyrics and other screens.\r\nThe redesign introduced in April only provided a split screen view … [+737 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BBC News"
+            },
+            "author": null,
+            "title": "How Canada's Carney and India's Modi are mending ruptured ties - BBC",
+            "description": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
+            "url": "https://www.bbc.com/news/articles/cxq6e15l223vo",
+            "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/12d3/live/5a8e6b80-f583-11f1-9aeb-93c1e64a38f2.jpg",
+            "publishedAt": "2026-12-11T17:18:35Z",
+            "content": "\"We are engaging with countries so that if we have issues of concern, we can raise them at the level of national security and defence as well as at the political level,\" said Max Watson, a spokespers… [+54 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "TODAY"
+            },
+            "author": "Scott Stump",
+            "title": "What Was the Cause of Death for Punch, the Beloved Viral Monkey? - TODAY.com",
+            "description": "Fans around the world are mourning the loss of Punch, the beloved monkey at a Japanese zoo that went viral for bonding with a stuffed orangutan toy after being abandoned by his mother.",
+            "url": "https://www.today.com/health/news/punch-monkey-cause-death-explained-rcna614072",
+            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/rockcms/2026-02/punch-the-monkey-lc-260220-537566.jpg",
+            "publishedAt": "2026-12-11T17:10:51Z",
+            "content": "Fans around the world are mourning the loss of Punch, the beloved monkey at a Japanese zoo that went viral for bonding with a stuffed orangutan toy after being abandoned by his mother. \r\nThe macaque … [+3654 chars]"
+        },
+        {
+            "source": {
+                "id": "nbc-news",
+                "name": "NBC News"
+            },
+            "author": "Jane C. Timm",
+            "title": "Mississippi Republicans pass state legislative redistricting plan - NBC News",
+            "description": "Republican lawmakers in Mississippi passed a new redistricting plan for state Senate and House seats Friday, diluting Black-majority districts in the state Legislature to draw more districts that are expected to elect Republicans.",
+            "url": "https://www.nbcnews.com/politics/elections/mississippi-republicans-pass-state-legislative-redistricting-plan-rcna613663",
+            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2024-11/241118-Mississippi-State-Capitol-ew-437p-4a913b.jpg",
+            "publishedAt": "2026-12-11T16:50:03Z",
+            "content": "Republican lawmakers in Mississippi passed a new redistricting plan for state Senate and House seats Friday, diluting Black-majority districts in the state Legislature to draw more districts that are… [+2340 chars]"
+        },
+        {
+            "source": {
+                "id": "techcrunch",
+                "name": "TechCrunch"
+            },
+            "author": "Russell Brandom",
+            "title": "Jensen Huang had another bad day in Congress - TechCrunch",
+            "description": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+            "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+            "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+            "publishedAt": "2026-12-11T15:59:27Z",
+            "content": "Yesterday, Nvidia CEO Jensen Huang appeared before U.S. lawmakers once again, this time in a classified hearing with the House Intelligence Committee. Because it’s classified, we don’t know exactly w… [+1391 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Forbes",
+            "title": "Franchises Dominate 60% Of Announcements At The 2026 Game Awards - Forbes",
+            "description": null,
+            "url": "https://www.forbes.com/sites/kalaichik/2026/12/11/franchises-dominate-60-of-announcements-at-the-2026-game-awards/",
+            "urlToImage": null,
+            "publishedAt": "2026-12-11T15:44:59Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Abcnews.com"
+            },
+            "author": "ABC News - Breaking News, Latest News and Videos",
+            "title": "The Geminid meteor shower peaks this weekend: What to know - ABC News - Breaking News, Latest News and Videos",
+            "description": null,
+            "url": "https://abcnews.com/US/geminid-meteor-shower-peaks-weekend/story?id\\\\u003d138844472",
+            "urlToImage": null,
+            "publishedAt": "2026-12-11T15:39:36Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "MacRumors"
+            },
+            "author": "Tim Hardwick",
+            "title": "iPhone Air 3 Reportedly Missing From Apple's 2028 Roadmap - MacRumors",
+            "description": "Apple currently has no third-generation iPhone Air on its 2027-2028 product roadmap, claims a Chinese leaker, raising the possibility that its...",
+            "url": "https://www.macrumors.com/2026/12/11/iphone-air-3-missing-apple-roadmap/",
+            "urlToImage": "https://images.macrumors.com/t/4rBJhPkChNilujrAMHX2a_YNqqE=/1801x/article-new/2025/02/iphone-air-camera.jpg",
+            "publishedAt": "2026-12-11T14:02:53Z",
+            "content": "Apple currently has no third-generation iPhone Air on its 2027-2028 product roadmap, claims a Chinese leaker, raising the possibility that its ultra-thin smartphone will be discontinued after just tw… [+3349 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Android Authority"
+            },
+            "author": null,
+            "title": "Android 18 Beta 1 lays groundwork for a standard wireless charging interface for any Android phone - Android Authority",
+            "description": "Android 18 Beta 1 reveals a new wireless charging HAL supporting Qi2 25W data, fan controls, and slow-charging alerts for all Android phones.",
+            "url": "https://www.androidauthority.com/android-18-beta-1-wireless-charging-hal-apk-teardown-3745638/",
+            "urlToImage": "https://www.androidauthority.com/wp-content/uploads/2025/08/google-pixel-snap-wireless-qi2-desk-charger-with-pixel-10.jpg",
+            "publishedAt": "2026-12-11T13:41:00Z",
+            "content": "<ul><li>Google is building a new android.hardware.wireless_power hardware abstraction layer (HAL) in Android 18 Beta 1 to standardize how Android communicates with wireless charging hardware.</li><li… [+5413 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Space.com"
+            },
+            "author": "Chelsea Gohd",
+            "title": "Processing a 10-billion-pixel picture: How the Roman Space Telescope's gorgeous images are made - Space",
+            "description": "\"As a team, we are trying to make sure that the image we put out to the public is the truest representation of the sky possible.\"",
+            "url": "https://www.space.com/astronomy/processing-a-10-billion-pixel-picture-how-the-roman-space-telescopes-gorgeous-images-are-made",
+            "urlToImage": "https://cdn.mos.cms.futurecdn.net/Vf2PVEcpPouviXYvB7zRqc-2500-80.jpg",
+            "publishedAt": "2026-12-11T11:00:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": "the-washington-post",
+                "name": "The Washington Post"
+            },
+            "author": "William Booth",
+            "title": "After 8-year journey, a pair of probes can start unlocking Mercury’s mysteries - The Washington Post",
+            "description": "Having achieved one of the most technically complex planetary voyages ever flown, scientists hope to answer questions about the evolution of our solar system.",
+            "url": "https://www.washingtonpost.com/world/2026/12/10/bepicolombo-mission-puts-probes-mercurys-orbit-after-8-year-journey/",
+            "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/ZHCXTIEJVJQDJ4DUUO6RD37TI4.jpg&w=1440",
+            "publishedAt": "2026-12-11T06:30:02Z",
+            "content": "DARMSTADT, Germany After eight years and 6 billion miles whizzing around the sun and swinging by the inner planets, a pair of space probes launched by the European and Japanese space agencies slipped… [+82 chars]"
+        },
         {
             "source": {
                 "id": "the-washington-post",
@@ -79,6 +495,19 @@
             "urlToImage": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1211%2Fr1758559_1296x729_16%2D9.jpg",
             "publishedAt": "2026-12-11T04:55:00Z",
             "content": "The Brooklyn Nets are trading forward Michael Porter Jr., guard Terance Mann, two first-round picks and two second-round picks to the New Orleans Pelicans for forward Trey Murphy III and guard Jordan… [+6202 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Hollywood Reporter"
+            },
+            "author": "Lexy Perez",
+            "title": "Justin Timberlake Details Britney Spears Breakup, Admits He “Should’ve Asked More Questions” About Janet Jackson Super Bowl Fallout in Docuseries - The Hollywood Reporter",
+            "description": "In the first two episodes of Apple TV's 'Timberlake,' the pop star talks about the letter discovery that ended his relationship with Spears and the \"Cry Me a River\" video, and Jackson says he \"was treated very unfairly.\"",
+            "url": "http://www.hollywoodreporter.com/tv/tv-features/justin-timberlake-doc-reveals-britney-spears-janet-jackson-1236774517/",
+            "urlToImage": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Justin-Timberlake-with-Britney-Spears-Janet-Jackson-Split-Getty-H-2026.jpg?w=1296&h=730&crop=1",
+            "publishedAt": "2026-12-11T04:40:39Z",
+            "content": "[Warning: This story contains spoilers for Episodes 1 and 2 of Apple TV’s Timberlake.]\r\nJustin Timberlake is ready to speak out.\r\nIn Timberlake, the Fisher Stevens-directed docuseries released Friday… [+14296 chars]"
         },
         {
             "source": {
@@ -287,6 +716,19 @@
             "urlToImage": "https://www.investors.com/wp-content/uploads/2026/12/stock-Nvidia-CEO-Jensen-Huang-panel-company.jpg",
             "publishedAt": "2026-12-10T21:22:00Z",
             "content": "Information in Investors Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, solicitation, or rating to buy or sell securities. … [+1064 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Heart.org"
+            },
+            "author": null,
+            "title": "2026 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease - professional.heart.org",
+            "description": "Learn how lifelong cardiovascular health promotion, regular risk monitoring, and ASCVD risk assessment can help prevent heart disease early.",
+            "url": "https://professional.heart.org/en/science-news/2026-guideline-on-the-primary-prevention-of-cardiovascular-disease",
+            "urlToImage": "https://professional.heart.org/-/media/PHD-Images/Science-News/Figures/figure_1_2026_GL_primary_prevention_cvd_750x500.jpg?sc_lang=en&hash=4C6DE9C7069197AE6714DD237461D4F5",
+            "publishedAt": "2026-12-10T19:23:58Z",
+            "content": "Watch video\r\nVideo: 2026 ACC/AHA Primary Prevention Guideline: Preserving Cardiovascular Health Across the Life Course\r\nIn this new installment of Circulation in Motion, Guideline Chair Amit Khera, M… [+292 chars]"
         },
         {
             "source": {
@@ -2692,539 +3134,6 @@
             "urlToImage": "https://static.dw.com/image/80018733_6.jpg",
             "publishedAt": "2026-12-06T04:21:30Z",
             "content": "Iran's Revolutionary Guard (IRGC) said on Saturday that five tankers had caught fire in the Strait of Hormuz after violating the blockade set up by Iran in response to the war launched by the US and … [+1571 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "HuffPost"
-            },
-            "author": null,
-            "title": "CIA Chief Says Russia Won't End Ukraine War This Winter, Touts Trump’s ‘Strategic Patience’ On Iran - HuffPost",
-            "description": "CIA Director John Ratcliffe says Russia is unlikely to end the war against Ukraine this winter.",
-            "url": "https://www.huffpost.com/entry/trump-ratcliffe-cia-interview_n_6b14cfdde4b0a5ac15fa1c6b",
-            "urlToImage": "https://img.huffingtonpost.com/asset/6b14d0341800001ae3d9a53c.jpeg?cache=TdKqSPfftk&ops=500_281%2Cscalefit_1200_630",
-            "publishedAt": "2026-12-06T03:10:53Z",
-            "content": "John Ratcliffe, director of the Central Intelligence Agency (CIA), arrives for a portrait unveiling ceremony for former US House Speaker Kevin McCarthy in Statuary Hall at the US Capitol in Washingto… [+5021 chars]"
-        },
-        {
-            "source": {
-                "id": "usa-today",
-                "name": "USA Today"
-            },
-            "author": "Anthony Thompson",
-            "title": "CDC issues measles alert as US outbreak nears 7,000 cases - USA Today",
-            "description": "The CDC warns of continued measles spread as US cases reach a 35-year high. Here's what to know about vaccination and prevention.",
-            "url": "https://www.usatoday.com/story/news/health/2026/12/05/cdc-measles-alert-as-cases-surge-nationwide/93108268007/",
-            "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/07/24/USAT/91036479007-getty-images-1196157315.jpg?crop=2120,1193,x0,y0&width=2120&height=1193&format=pjpg&auto=webp",
-            "publishedAt": "2026-12-06T01:58:00Z",
-            "content": "The Centers for Disease Control and Prevention is warning of continued measles transmission across the United States, urging health care providers to strengthen vaccination efforts and quickly identi… [+3899 chars]"
-        },
-        {
-            "source": {
-                "id": "nbc-news",
-                "name": "NBC News"
-            },
-            "author": "Phil Helsel, Megan Shannon, Kyla Guilfoil",
-            "title": "Trump says U.N. Ambassador Mike Waltz to be new White House press secretary - NBC News",
-            "description": "President Donald Trump said late Friday that U.S.",
-            "url": "https://www.nbcnews.com/politics/politics-news/un-ambassador-michael-waltz-press-secretary-rcna612944",
-            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2025-02/250215-Michael-Waltz-ch-1247-1ebc0c.jpg",
-            "publishedAt": "2026-12-06T01:39:00Z",
-            "content": "President Donald Trump said late Friday that U.S. Ambassador to the United Nations Mike Waltz, who mistakenly added a journalist to a Signal chat about strikes in Yemen, will be the next White House … [+3527 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "BBC News"
-            },
-            "author": null,
-            "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming - BBC",
-            "description": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-            "url": "https://www.bbc.com/news/articles/cmlywz07290po",
-            "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/4d53/live/7eb12c50-f001-11f1-99b6-a35a62fa4264.jpg",
-            "publishedAt": "2026-12-06T01:04:36Z",
-            "content": "Then in November came the US midterm elections, which handed Democrats a seismic win in both the House of Representatives and the Senate. A part of that victory was driven by voter ire toward data ce… [+138 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Variety"
-            },
-            "author": "Mya Copeland",
-            "title": "Amanda Seyfried Says She Turned Down Hosting ‘SNL’ ‘Quite a Bit of Times’ Because Live Television Is ‘One of My Biggest Fears’ - Variety",
-            "description": "Amanda Seyfried makes her “Saturday Night Live” hosting debut tonight, overcoming one of her biggest fears.",
-            "url": "https://variety.com/2026/tv/news/amanda-seyfried-turned-down-hosting-snl-biggest-fears-1236966768/",
-            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2304078472.jpg?w=1000&h=563&crop=1",
-            "publishedAt": "2026-12-06T00:54:00Z",
-            "content": "Amanda Seyfried will overcome one of her biggest fears when she makes her “Saturday Night Live” hosting debut Saturday. The actress recently admitted she’s turned down the show “quite a bit of times”… [+1336 chars]"
-        },
-        {
-            "source": {
-                "id": "associated-press",
-                "name": "Associated Press"
-            },
-            "author": "Geoff Mulvihill",
-            "title": "Hail and tornadoes could hit Texas, and heavy snow is expected in Colorado as storms march east - AP News",
-            "description": "Forecasters say a storm could bring tornadoes and large hail to north Texas and bordering states Saturday night. The National Weather Service says there will be a risk of flash floods as the storm moves east into Tennessee and Kentucky on Sunday. The storm is…",
-            "url": "https://apnews.com/article/floods-tornado-hail-texas-oklahoma-el-nino-97260a4bd18246b512729e3bbe1ca681",
-            "urlToImage": "https://dims.apnews.com/dims4/default/813e45c/2147483647/strip/true/crop/1281x854+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F0c%2F94%2Fcbc970464ba8bfbc6042dd7cdd78%2Fthe-ap-default-image-2026.png",
-            "publishedAt": "2026-12-06T00:43:00Z",
-            "content": "Possible tornadoes were spotted in the lower Plains on Saturday as a storm that had the potential for more twisters, damaging wind and hail kept crossing the U.S.\r\nThe system moving across the southe… [+1438 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Push Square"
-            },
-            "author": "Sammy Barker",
-            "title": "Fortnite Live Event Breaks Concurrent Player Record, Adds FPS Mode in New Infinite Season - Push Square",
-            "description": "Tops over 19 million players",
-            "url": "https://www.pushsquare.com/news/2026/12/fortnite-live-event-breaks-concurrent-player-record-adds-fps-mode-in-new-infinite-season",
-            "urlToImage": "https://images.pushsquare.com/5f629110775be/1280x720.jpg",
-            "publishedAt": "2026-12-06T00:30:00Z",
-            "content": "Update [Sun 6th Dec 2026, 12:30am]:\r\nFortnite has broken its concurrent player record with its latest live event, topping 19 million users across all platforms:\r\nOver 19 million players made Out of T… [+1750 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "NPR"
-            },
-            "author": "Chandelis Duster",
-            "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change - NPR",
-            "description": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
-            "url": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
-            "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3070x1727+115+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F60%2F9d%2F36c9e8db44af8ae4dc9e9f61841a%2Fgettyimages-1033401748.jpg",
-            "publishedAt": "2026-12-06T00:28:49Z",
-            "content": "President Trump has renamed two landmarks in California in honor of John Wayne after local officials voted to remove the actor's name from an Orange County airport this week.\r\nTrump on Friday signed … [+3382 chars]"
-        },
-        {
-            "source": {
-                "id": "cbs-news",
-                "name": "CBS News"
-            },
-            "author": "Joe  Ruch",
-            "title": "Heavy snow, 50 mph wind gusts could create whiteout conditions across parts of Colorado overnight - CBS News",
-            "description": "A winter storm is moving through Colorado, prompting a First Alert Weather Day as heavy snow and powerful winds threaten to create dangerous travel conditions Saturday night into Sunday morning.",
-            "url": "https://www.cbsnews.com/colorado/news/heavy-snow-50-mph-wind-gusts-whiteout-conditions-colorado-overnight/",
-            "urlToImage": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/05/32ec053c-46c9-46ff-a9a6-dbac18b83865/thumbnail/1200x630/7ff4ddb7a4dde954e3d9d7cd4f5f620f/fr-snow-no-numbers.png",
-            "publishedAt": "2026-12-05T23:59:00Z",
-            "content": "A winter storm is moving through Colorado, prompting a First Alert Weather Day as heavy snow and powerful winds threaten to create dangerous travel conditions Saturday night into Sunday morning.\r\nWe'… [+1627 chars]"
-        },
-        {
-            "source": {
-                "id": "associated-press",
-                "name": "Associated Press"
-            },
-            "author": null,
-            "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway - AP News",
-            "description": "New York politicians, community leaders and others have marched across the Brooklyn Bridge to call for justice for Liang Jie Cai. He was a restaurant chef and Chinese immigrant who died after being severely beaten in a subway train on his way home from work. …",
-            "url": "https://apnews.com/article/liang-new-york-subway-death-rally-16a45ae71f458404233451efbe35f29b",
-            "urlToImage": "https://dims.apnews.com/dims4/default/a8d9b8b/2147483647/strip/true/crop/4460x2777+0+0/resize/1200x747!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F36%2Fe3%2Fdac95d5d6377f569a1d56725b812%2F5e7b13472e574460b50c584eae790168",
-            "publishedAt": "2026-12-05T22:42:00Z",
-            "content": "NEW YORK (AP) New York politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jie Cai, a restaurant chef who died after being severely … [+2122 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "MakeUseOf"
-            },
-            "author": "Shaheer Khan",
-            "title": "Intel says its new hyper-threading bug won't be fixed, and it hits multiple CPU generations - MakeUseOf",
-            "description": "Intel documented a new CPU erratum affecting 3 CPU generations, but labels it as a \"no fix.\"",
-            "url": "https://www.makeuseof.com/intel-finds-a-new-hyper-threading-bug-affecting-several-cpu-generations-but-admits-it-has-no-fix/",
-            "urlToImage": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/04/intel-core-i5-gen-14-cpu-1.jpg?w=1600&h=900&fit=crop",
-            "publishedAt": "2026-12-05T22:36:49Z",
-            "content": "Summary\r\n<ul><li>\r\n Intel found a hyper-threading bug in 12th-, 13th-, and 14th-gen CPUs (Alder/Raptor/Meteor/Core Ultra 200U); no patch is planned.\r\n </li><li>\r\n Intel labels it 'no fix', but BIOS-l… [+2470 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Yahoo Entertainment"
-            },
-            "author": "Ben Fowlkes",
-            "title": "UFC Saudi Arabia results: Israel Adesanya's losing streak continues as Roman Kopylov dominates on short notice - Yahoo Sports",
-            "description": "Israel Adesanya's hunt for redemption — and his first win since 2023 — came up short Saturday against Roman Kopylov in the main event of UFC Saudi Arabia.",
-            "url": "https://sports.yahoo.com/mma/live/ufc-saudi-arabia-live-now-adesanya-vs-kopylov-results-round-by-round-updates-for-todays-fights-181644587.html",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/dcb6e4c507420d8f0e6c3c71f9ffdad740351b4c69bdec5000be8505a1ce437d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fa335f3cf-89a3-404b-a449-d04c4e20a93b",
-            "publishedAt": "2026-12-05T22:21:50Z",
-            "content": "Israel Adesanya's hunt for redemption and his first win since 2023 came up short on Saturday. Late replacement Roman Kopylov stepped in on only a few days' notice and came very close to knocking out … [+12629 chars]"
-        },
-        {
-            "source": {
-                "id": "al-jazeera-english",
-                "name": "Al Jazeera English"
-            },
-            "author": "Mohammed R Mhawish, Kristen Talman",
-            "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war? - Al Jazeera",
-            "description": "At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.",
-            "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war",
-            "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b147dbae6-1796505018.jpg?resize=1920%2C1440",
-            "publishedAt": "2026-12-05T22:18:40Z",
-            "content": "At least 82 US aircraft have been lost or damaged in the United States and Israels war on Iran, a total that now includes an F-16 fighter jet that went down near the Strait of Hormuz.\r\nThe F-16 crash… [+6400 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Entertainment Weekly"
-            },
-            "author": "https://www.facebook.com/entertainmentweekly",
-            "title": "Glenn Close reveals iconic movie scene where she ‘peed’ herself: ‘At the end I realized’ - Entertainment Weekly",
-            "description": "Glenn Close peed herself while performing her intense final scene in ‘Dangerous Liaisons,’ although she didn’t notice until she finished the performance.",
-            "url": "https://ew.com/glenn-close-reveals-iconic-movie-dangerous-liaisons-scene-where-she-peed-herself-12343442",
-            "urlToImage": "https://ew.com/thmb/2qbMki41sFae7eac0MRdR8jp7oo=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/glenn-close-102026-dc5b4dd3830046fbb921a4f73016fa0c.jpg",
-            "publishedAt": "2026-12-05T21:59:29Z",
-            "content": "Glenn Close confessed that she had an accident while filming her iconic final scene in Dangerous Liaisons.\r\n Speaking with costar John Malkovich for Variety and CNNs Actors on Actors series, she reca… [+1533 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "PBS"
-            },
-            "author": null,
-            "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says - PBS",
-            "description": "Juan Proano, the CEO of the League of United Latin American Citizens, or LULAC, said 48-year-old Jose Marcos Izaguirre was on his way to paint a gym with a family crew when ICE agents stopped them. Proano said he spoke with Leslie Ramirez, Izaguirre’s sister-…",
-            "url": "https://www.pbs.org/newshour/nation/man-shot-by-ice-in-san-antonio-in-critical-but-stable-condition-hispanic-civil-rights-group-says",
-            "urlToImage": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26339697930281-1024x683.jpg",
-            "publishedAt": "2026-12-05T20:46:34Z",
-            "content": "A man originally from Honduras who was shot this week by a U.S. Immigration and Customs Enforcement officer during a traffic stop in San Antonio is in critical but stable condition, a Hispanic civil … [+3487 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "NPR"
-            },
-            "author": "Brian Mann",
-            "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing - NPR",
-            "description": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
-            "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
-            "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1501x844+0+104/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff6%2F26%2F2c3ec260469890d54df65771e9d1%2Fap25342542479378.jpg",
-            "publishedAt": "2026-12-05T19:27:13Z",
-            "content": "Luigi Mangione, who pleaded guilty in August to stalking and killing UnitedHealthcare CEO Brian Thompson, says a federal judge should sentence him to 25 years behind bars, not the life sentence that … [+3643 chars]"
-        },
-        {
-            "source": {
-                "id": "nbc-news",
-                "name": "NBC News"
-            },
-            "author": "Courtney Kube",
-            "title": "Fort Hood gunman Nidal Hasan executed by firing squad at site of 2009 mass shooting - NBC News",
-            "description": "Former Army Maj. Nidal Hasan set to be executed by firing squad Saturday at Fort Hood",
-            "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830",
-            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261205-Moskowitz-crop-Fort-Hood-ww-1-8bdc39.jpg",
-            "publishedAt": "2026-12-05T19:00:23Z",
-            "content": "Hasan, who admitted to opening fire on his fellow U.S. soldiers in opposition to Americas invasion of Afghanistan, was flown to Fort Hood on Friday afternoon from Fort Leavenworth, Kansas, where he h… [+3075 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Spaceflight Now"
-            },
-            "author": "Will Robinson-Smith",
-            "title": "SpaceX launches intelligence-gathering satellites for the NRO - Spaceflight Now",
-            "description": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
-            "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
-            "urlToImage": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL-132_liftoff.jpeg",
-            "publishedAt": "2026-12-05T18:44:12Z",
-            "content": "A SpaceX Falcon 9 rocket ignites its engines in support of the NROL-132 mission at Space Launch Complex 4 East (SLC-4E) at Vandenberg Space Force Base, California, Dec. 5, 2026. Guardians and Airmen … [+2907 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "DW (English)"
-            },
-            "author": "Juri Rescheto",
-            "title": "Russia: At least 5 killed in nuclear research center blast. What really happened? - DW.com",
-            "description": "Russian authorities have given the all-clear after 5 were killed in a fire and explosion at a Russian nuclear research facility. Experts say it is not comparable to the Chernobyl nuclear disaster, but questions remain.",
-            "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970",
-            "urlToImage": "https://static.dw.com/image/80141723_6.jpg",
-            "publishedAt": "2026-12-05T18:31:37Z",
-            "content": "Five dead, a fire in a heavily restricted facility, and an unusually swift announcement by the authorities.\r\nWhen an explosion shook the production hall of Russia's main nuclear weapons research cent… [+6397 chars]"
-        },
-        {
-            "source": {
-                "id": "cbs-news",
-                "name": "CBS News"
-            },
-            "author": "Eleanor  Watson, James  LaPorta",
-            "title": "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz - CBS News",
-            "description": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday, two U.S. officials told CBS News.",
-            "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-            "urlToImage": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/05/5e93aa02-20f8-4786-afb9-47decedcfdf1/thumbnail/1200x630/d0d6926950dccf2995a748b4f98864aa/ap26337589466464.jpg",
-            "publishedAt": "2026-12-05T18:30:17Z",
-            "content": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday, two U.S. officials told CBS News. The pilot was rescued by an unmanned surface vessel, according to a senior U.S. military … [+2880 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Internet"
-            },
-            "author": "The Hacker News",
-            "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing - The Hacker News",
-            "description": "OpenAI and Anthropic say their researchers found cryptographic weaknesses behind the NSA warning, but NIST's post-quantum standards are unaffected.",
-            "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-            "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPGC5J3robxK_XGzjjg2Kmwcd2ZqzrYhoHpQkoRNe2xgvoECDk4_tj7z4Fvz0EdCWsWP_M8B7bea-e6Bw9QPk64SUwYU6ROjeTB-16fW5yyvgkiBki51w6g1i6Jz2iUE2r9QGvXKjyka9sWrgX3WMPuqpBYq1zMk9XPMGNL0ivjWLgyE4-24Zrwy93gc8/s1600/open-ai.jpg",
-            "publishedAt": "2026-12-05T18:12:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Hollywood Reporter"
-            },
-            "author": "Ryan Gajewski",
-            "title": "‘Violent Night 2’ Eyes Third Place at Box Office as ‘Spider-Man: Brand New Day’ Returns in Sleepy Weekend - The Hollywood Reporter",
-            "description": "'Hunger Games: Sunrise on the Reaping' continues its reign for the frame that sees Pedro Pascal drama 'Behemoth!' joining the action.",
-            "url": "http://www.hollywoodreporter.com/movies/movie-news/hunger-games-box-office-violent-night-2-spider-man-behemoth-1236770085/",
-            "urlToImage": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/2606_FP_1141709U_00350874R-H-2026.jpg?w=1296&h=730&crop=1",
-            "publishedAt": "2026-12-05T18:05:38Z",
-            "content": "Violent Night 2 is bringing Santa Claus to cinemas over the weekend, but December has a bit longer to wait before the box office gets truly spirited. \r\nUniversal Pictures released director Tommy Wirk… [+4196 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Servethehome.com"
-            },
-            "author": "Ryan Smith",
-            "title": "Intel Launches Arc Pro B65 Super: 32GB AI Video Card Gets a Bit Faster - ServeTheHome",
-            "description": "Intel has expanded its Arc Pro family of workstation and server video cards with the Arc Pro B65 Super. The enhanced version of the B65 offers higher GPU clockspeeds and is aimed at the AI market",
-            "url": "https://www.servethehome.com/intel-arc-pro-b65-super/",
-            "urlToImage": "https://www.servethehome.com/wp-content/uploads/2026/12/Intel-Arc-Pro-B65-Super-Logo.png",
-            "publishedAt": "2026-12-05T18:00:01Z",
-            "content": "Intel this week has unexpectedly expanded its Arc Pro lineup of workstation and server video cards with a new addition: the Arc Pro B65 Super.\r\nThe revised version of their original Arc Pro B65 video… [+7268 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Warhammer-community.com"
-            },
-            "author": null,
-            "title": "Saturday Pre-orders – Head behind enemy lines on Armageddon - Warhammer Community",
-            "description": "Grab new Kill Team pre-orders and a selection of classic kits.",
-            "url": "https://www.warhammer-community.com/articles/ol3lyoln/saturday-pre-orders-head-behind-enemy-lines-on-armageddon",
-            "urlToImage": "https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/preorders-dec05-2-share-uzjiyuoi0s.jpg",
-            "publishedAt": "2026-12-05T17:56:57Z",
-            "content": "© Copyright Games Workshop Limited 2026. GW, Games Workshop, Citadel, White Dwarf, Space Marine, 40K, Warhammer, Warhammer 40,000, the Aquila Double-headed Eagle logo, Warhammer Age of Sigmar, Battle… [+1391 chars]"
-        },
-        {
-            "source": {
-                "id": "associated-press",
-                "name": "Associated Press"
-            },
-            "author": "Collin Binkley, Aamer Madhani",
-            "title": "Trump uses Reagan Library speech to defend a foreign policy that's caused him electoral headaches - AP News",
-            "description": "President Donald Trump used his address at the Ronald Reagan Presidential Library to argue he's leading America through a major national revival. He spoke on Friday at the Ronald Reagan Presidential Library and played up his foreign policy moves, including mi…",
-            "url": "https://apnews.com/article/trump-reagan-library-defense-forum-fec8f7c7a918f096a7d0c0c3c1af95be",
-            "urlToImage": "https://dims.apnews.com/dims4/default/3f7dbdd/2147483647/strip/true/crop/4392x2928+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F74%2Fae%2F910cbbe6c097a8e7618d09398cea%2F3b12e017321e49a0ab6f9211ace1b1fc",
-            "publishedAt": "2026-12-05T17:24:00Z",
-            "content": "SIMI VALLEY, California (AP) President Donald Trump used an address at the Ronald Reagan Presidential Library to reject criticism of his war in Iran and his wide-ranging tariffs, arguing that he is g… [+7292 chars]"
-        },
-        {
-            "source": {
-                "id": "associated-press",
-                "name": "Associated Press"
-            },
-            "author": "Pan Pylas, Victoria Eastwood",
-            "title": "British spy chief warns of AI’s ‘catastrophic risks’ and cyber disruption ahead - AP News",
-            "description": "Britain's spy chief warns of \"potentially catastrophic risks\" from artificial intelligence, urging global preparation for complex cyber disruptions. Speaking at the Doha Forum, MI6 head Blaise Metreweli highlights AI's dual role in accelerating conflict and o…",
-            "url": "https://apnews.com/article/qatar-doha-forum-ai-mi6-metreweli-0bed11c8e8a1962f0fe7afad612bf75e",
-            "urlToImage": "https://dims.apnews.com/dims4/default/7076148/2147483647/strip/true/crop/6000x4000+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F45%2F27%2Fecc339a2aa3400cd6eea38b41f53%2Fbc8d03330b99442a83abcd6b815a3891",
-            "publishedAt": "2026-12-05T17:20:00Z",
-            "content": "DOHA, Qatar (AP) Britains spy chief warned Saturday of potentially catastrophic risks surrounding artificial intelligence and said that the world should prepare for a period of broad, complex cyber d… [+2874 chars]"
-        },
-        {
-            "source": {
-                "id": "the-washington-post",
-                "name": "The Washington Post"
-            },
-            "author": "Lena H. Sun",
-            "title": "CDC issues long-awaited measles alert as outbreaks widen - The Washington Post",
-            "description": "Doctors welcomed the guidance but said it lacked specifics on pregnancy and included political language they found out of place.",
-            "url": "https://www.washingtonpost.com/health/2026/12/05/cdc-issues-long-awaited-measles-alert-outbreaks-widen/",
-            "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/46X4RHALNBJUQUU2RENGXPDC2U.JPG&w=1440",
-            "publishedAt": "2026-12-05T17:17:20Z",
-            "content": "The Centers for Disease Control and Prevention late Friday issued a long-awaited health alert about the nations widening measles outbreaks, pulling together existing recommendations for doctors but o… [+136 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Phys.Org"
-            },
-            "author": null,
-            "title": "Gaia unveils 2-billion-star map of our galaxy and beyond - Phys.org",
-            "description": "The European Space Agency's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission's 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of \"dormant\"…",
-            "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
-            "urlToImage": "https://scx2.b-cdn.net/gfx/news/2026/gaia-unveils-two-billi.jpg",
-            "publishedAt": "2026-12-05T16:30:01Z",
-            "content": "The European Space Agency's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission's 11-year lifetime. It reveals thousands of … [+5718 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "MacRumors"
-            },
-            "author": "Joe Rossignol",
-            "title": "Apple Wallet Driver's Licenses Coming to These U.S. States - MacRumors",
-            "description": "Starting next year, residents of Connecticut will be able to add their driver's license or state ID to the Apple Wallet app on the iPhone and...",
-            "url": "https://www.macrumors.com/2026/12/05/apple-wallet-ids-coming-to-these-states/",
-            "urlToImage": "https://images.macrumors.com/t/LzqpdH2debz2nl21zYgkA777-80=/2500x/article-new/2024/04/apple-wallet-drivers-license-feature-iPhone-15-pro.jpg",
-            "publishedAt": "2026-12-05T16:20:00Z",
-            "content": "Starting next year, residents of Connecticut will be able to add their driver's license or state ID to the Apple Wallet app on the iPhone and Apple Watch. The digital ID can be used to display proof … [+2917 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "PBS"
-            },
-            "author": null,
-            "title": "Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged - PBS",
-            "description": "Liang Jie Cai, 42, was heading back from work when three people approached him in a subway car, according to officials and graphic video shared across social media. Liang was punched and kicked in the attack, which spilled out onto the platform.",
-            "url": "https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged",
-            "urlToImage": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-04T194515Z_633604458_RC241PAIB9LP_RTRMADP_3_USA-DAILYLIFE-1024x683.jpg",
-            "publishedAt": "2026-12-05T16:07:12Z",
-            "content": "NEW YORK (AP) A Chinese immigrant chef died Friday from injuries suffered when he was attacked on a New York City subway platform the night before Thanksgiving, and a 12-year-old boy is among three y… [+2519 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Eonline.com"
-            },
-            "author": null,
-            "title": "Tearful Oprah Winfrey Shares Candid Reason She Never Wanted Kids - E! News",
-            "description": "Oprah Winfrey revealed why she never wanted kids during InScope Art Festival in Miami: “What is required to be a good mother, I knew that I didn't have.”",
-            "url": "https://www.eonline.com/news/1438636/oprah-winfrey-details-why-she-never-wanted-kids",
-            "urlToImage": "https://akns-images.eonline.com/eol_images/Entire_Site/20261205/868790c2-7c46-40c5-9c52-29fb3c75f1f8_1796483427.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
-            "publishedAt": "2026-12-05T15:22:00Z",
-            "content": "Oprah Winfrey is pulling back the curtain on her personal life.\r\nThe former daytime TV hostwho has been in a relationship with partner Stedman Graham for 40 yearsdetailed why she never had the desire… [+790 chars]"
-        },
-        {
-            "source": {
-                "id": "techcrunch",
-                "name": "TechCrunch"
-            },
-            "author": "Sarah Perez",
-            "title": "8 more iPhone Duo apps that put its foldable screen to good use - TechCrunch",
-            "description": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
-            "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
-            "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/12/iphone-duo-GettyImages-2303814147.jpg?w=1024",
-            "publishedAt": "2026-12-05T15:18:36Z",
-            "content": "There are now 400,000 apps optimized for the iPhone Duo, according to this week’s announcement by Apple’s senior vice president of Worldwide Marketing, Greg Joswiak — a number that’s roughly double t… [+9744 chars]"
-        },
-        {
-            "source": {
-                "id": "newsweek",
-                "name": "Newsweek"
-            },
-            "author": "Hugh Cameron",
-            "title": "What Could Trigger Trump Impeachment As Nvidia Scandal Speculation Grows - Newsweek",
-            "description": "Trump has been a stalwart defender of Jensen Huang amid the unfolding scandal concerning Nvidia's chips and its CEO's affairs.",
-            "url": "https://www.newsweek.com/what-could-trigger-trump-impeachment-as-nvidia-scandal-speculation-grows-12796793",
-            "urlToImage": "https://assets.newsweek.com/wp-content/uploads/2026/12/AP26337666424352.jpg?w=1200&crop=1",
-            "publishedAt": "2026-12-05T15:01:00Z",
-            "content": "The scandal surrounding Jensen Huang's return to Nvidia has drawn scrutiny toward the administration and Donald Trump, sparking speculation about another impeachment effort against the president.\r\nDu… [+5800 chars]"
-        },
-        {
-            "source": {
-                "id": "nbc-news",
-                "name": "NBC News"
-            },
-            "author": "The Associated Press",
-            "title": "Gunmen attack copper and gold mine in Pakistan, kill 5 and take foreign hostages - NBC News",
-            "description": "Four civilians and a member of Pakistan’s security forces were killed after gunmen attacked a camp at a copper and gold mining project in the southwestern Pakistani province of Balochistan, a top Pakistani government official said on Saturday.",
-            "url": "https://www.nbcnews.com/world/pakistan/gunmen-attack-copper-gold-mine-pakistan-kill-5-take-foreign-hostages-rcna612949",
-            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261205-pakistan-flag-ch-0911-fabd54.jpg",
-            "publishedAt": "2026-12-05T14:29:50Z",
-            "content": "Four civilians and a member of Pakistans security forces were killed after gunmen attacked a camp at a copper and gold mining project in the southwestern Pakistani province of Balochistan, a top Paki… [+4536 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Rolling Stone"
-            },
-            "author": "Andy Greene",
-            "title": "The Feud Between Roger Waters and David Gilmour May Be the Nastiest in Rock History - Rolling Stone",
-            "description": "Pink Floyd's Roger Waters and David Gilmour feel such raging animosity toward one another that there's almost no precedent for it in rock history.",
-            "url": "http://www.rollingstone.com/music/music-features/roger-waters-david-gilmour-feud-pink-floyd-1235670225/",
-            "urlToImage": "https://www.rollingstone.com/wp-content/uploads/2026/12/Roger-Waters-and-David-Gilmour.jpg?crop=0px%2C58px%2C1800px%2C1014px&resize=1600%2C900",
-            "publishedAt": "2026-12-05T14:05:00Z",
-            "content": "Roger Waters has never been one to restrain himself while speaking in a public setting. Whether the topic is punk rock (“empty posturing”), Donald Trump (“a real scumbag”), Russia’s invasion of Ukrai… [+9638 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Variety"
-            },
-            "author": "Kate Aurthur",
-            "title": "‘I Love Being Vile’: Glenn Close and John Malkovich Reunite to Discuss Shocking ‘Dangerous Liaisons’ Set Stories, ‘The Hunger Games’ and More - Variety",
-            "description": "Glenn Close and her 'Dangerous Liaisons' co-star John Malkovich reunite for 'Actors on Actors' to discuss 'Hunger Games,' vile characters and more.",
-            "url": "https://variety.com/2026/film/features/glenn-close-john-malkovich-hunger-games-vile-characters-1236965255/",
-            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/Glenn-Close-John-Malkovich-Actors-on-Actors.jpg?crop=0px%2C154px%2C1200px%2C675px&resize=1000%2C563",
-            "publishedAt": "2026-12-05T14:00:00Z",
-            "content": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel, starting at 4 p.m. ET.\r\n… [+12667 chars]"
-        },
-        {
-            "source": {
-                "id": "fox-sports",
-                "name": "Fox Sports"
-            },
-            "author": null,
-            "title": "How to Watch Texas vs. Georgia: SEC Championship TV Channel, Live Stream, Time - FOX Sports",
-            "description": "Texas vs. Georgia kicks off Saturday, Dec. 5, at 4 p.m. ET on ABC. Get the ESPN Bundle streaming info and players to watch for the SEC title game in Atlanta.",
-            "url": "https://www.foxsports.com/stories/college-football/how-to-watch-texas-vs-georgia-tv-channel-live-stream-time-dec-5-2026",
-            "urlToImage": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/7a274cf6ed7435adaa4c2e09bc69e084b24a512a929051911aa5fd3236ff95f4.png?ve=1&tl=1",
-            "publishedAt": "2026-12-05T13:54:27Z",
-            "content": "The No. 3 Texas Longhorns and No. 1 Georgia Bulldogs meet in the SEC Championship Game on Saturday, Dec. 5, 2026, at 4 p.m. ET from Mercedes-Benz Stadium in Atlanta.\r\nGeorgia is 11-1 and Texas is 10-… [+2074 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CNBC"
-            },
-            "author": "Azhar Sukri",
-            "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show - CNBC",
-            "description": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
-            "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
-            "urlToImage": "https://image.cnbcfm.com/api/v1/image/108563686-1796314675161-gettyimages-2308091882-cs015049_8ab6yjj2.jpeg?v=1796314692&w=1920&h=1080",
-            "publishedAt": "2026-12-05T13:50:37Z",
-            "content": "Nvidia CEO Jensen Huang (C) arrives to appear before Congress for a hearing on Capitol Hill in Washington, DC on December 1, 2026. \r\nThe transcript of Nvidia CEO Jensen Huang's closed-door testimony … [+5822 chars]"
-        },
-        {
-            "source": {
-                "id": "cbs-news",
-                "name": "CBS News"
-            },
-            "author": "Kerry  Breen",
-            "title": "A man's routine eye exam revealed a rare disease. Doctors can't explain how he has perfect vision years later. - CBS News",
-            "description": "John Callahan expected his eye exam to be normal. Then he found out he had ocular melanoma, a rare form of cancer.",
-            "url": "https://www.cbsnews.com/news/ocular-melanoma-eye-exam-radiation-vision/",
-            "urlToImage": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/10/22/d3909a91-351b-4882-b240-ecda704c1906/thumbnail/1200x630/0d7fa7d68666c98d22a42b9df22d5cce/image004-1.png",
-            "publishedAt": "2026-12-05T13:00:12Z",
-            "content": "When lawyer John Callahan went for his regular eye exam at his area mall in July 2024, he expected to walk out with a new prescription for contact lenses. \r\nBut while the optician was looking at his … [+5647 chars]"
-        },
-        {
-            "source": {
-                "id": "bleacher-report",
-                "name": "Bleacher Report"
-            },
-            "author": "Nicholas Nathanson",
-            "title": "2026 Bowl Predictions, Final Playoff Bracket Picture, Projections for More Top Games - Bleacher Report",
-            "description": "Which 12 teams will compete in the College Football Playoff this year? Friday brought us one step closer to the answer.",
-            "url": "https://bleacherreport.com/articles/25541303-2026-bowl-predictions-final-playoff-bracket-picture-projections-more-top-games",
-            "urlToImage": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/2026-12/bnt-cfp-bracket-(confirmed)-high-quality_0.jpg?w=1120&h=630",
-            "publishedAt": "2026-12-05T12:17:47Z",
-            "content": "Saturday Preview\r\n3 of 4No. 2 Utah kept its undefeated season alive on Friday with a thrilling 19-point comeback in the Big 12 Championship game against No. 9 Texas Tech, likely cementing its first-r… [+1626 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Financial Times"
-            },
-            "author": null,
-            "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero - Financial Times",
-            "description": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
-            "url": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6\\\\u003d1",
-            "urlToImage": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffcc55042-8cc8-4f72-822a-4dd0daa12bec.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
-            "publishedAt": "2026-12-05T12:00:09Z",
-            "content": "Then $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial."
         }
     ]
 }

@@ -1,7 +1,202 @@
 {
     "status": "ok",
-    "totalResults": 329,
+    "totalResults": 320,
     "articles": [
+        {
+            "source": {
+                "id": "ars-technica",
+                "name": "Ars Technica"
+            },
+            "author": "Nick Indge",
+            "title": "Discord is ditching Electron for a new Rust-based client - Ars Technica",
+            "description": "Discord Phoenix promises faster load times and a smaller memory footprint.",
+            "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+            "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png",
+            "publishedAt": "2026-12-11T22:24:07Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Kotaku"
+            },
+            "author": "Ethan Gach",
+            "title": "The Internet Reacts To The Game Awards 2026 - Kotaku",
+            "description": "It was a night full of ups and almost no downs",
+            "url": "https://kotaku.com/the-internet-reacts-to-the-game-awards-2026-2001007921",
+            "urlToImage": "https://kotaku.com/app/uploads/2026/12/GettyImages-2309318219-e1797019081587.jpg",
+            "publishedAt": "2026-12-11T22:00:54Z",
+            "content": "The 13th annual Game Awards has come and gone and it was a big one. It was chock-full of celebrity cameos and major game reveals. Host Geoff Keighley turned into a Simpsons character at one point. Th… [+3388 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gameinformer.com"
+            },
+            "author": "Wesley LeBlanc",
+            "title": "BioShock Remake Will Include Dual-Wielding, Thank Goodness, And We'll See The Game Again In August - Game Informer",
+            "description": "Though you can dual-wield in BioShock 2, the original BioShock lets you either use a weapon or a plasmid but not both at the same time. - Game Informer",
+            "url": "https://gameinformer.com/2026/12/11/bioshock-remake-will-include-dual-wielding-thank-goodness-and-well-see-the-game-again-in",
+            "urlToImage": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/11/21fcd669/bioshock_03.jpg.webp",
+            "publishedAt": "2026-12-11T21:22:00Z",
+            "content": "2K Games and developer Lightkeeper, formerly Cloud Chamber, revealed during The Game Awards 2026 that it is creating a remake of the first BioShock game and it's due out in 2028. Today, the team publ… [+2373 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Theregister.com"
+            },
+            "author": "Jessica Lyons",
+            "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS - The Register",
+            "description": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
+            "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+            "urlToImage": "https://image.theregister.com/5314340.jpg?imageId=5314340&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+            "publishedAt": "2026-12-11T19:31:02Z",
+            "content": "The Microsoft IIS vulns keep coming, with Redmond issuing an emergency patch for another critical flaw already under attack. The US and Australian governments have both issued patch warnings, with Au… [+5284 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Newser"
+            },
+            "author": "Polly Davis Doig",
+            "title": "Grand Theft Auto Steals Retirees' Hearts - Newser",
+            "description": "Residents at French retirement home ease loneliness, have some fun with the video game",
+            "url": "https://www.newser.com/story/401502/grand-theft-auto-steals-retirees-hearts.html",
+            "urlToImage": "https://cdn.newser.com/image/1729891-12-20261211130802.jpeg",
+            "publishedAt": "2026-12-11T18:38:00Z",
+            "content": "Jacqueline Bogais didn't just pick up a new hobby at the age of 82—she picked up Grand Theft Auto VI. The French retiree, who lives in a senior-living home east of Paris, is now behind a controller a… [+779 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "9to5google.com"
+            },
+            "author": "Abner Li",
+            "title": "YouTube Music Now Playing redesign adds split view for Lyrics on Android - 9to5Google",
+            "description": "YouTube Music for Android is rolling out a redesign of the Now Playing screen that adds a split view for Lyrics and other screens.",
+            "url": "http://9to5google.com/2026/12/11/youtube-music-now-playing-redesign-split/",
+            "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-Youtube-Music.jpg?quality=82&strip=all&resize=1200,628",
+            "publishedAt": "2026-12-11T18:05:00Z",
+            "content": "YouTube Music for Android is rolling out a redesign of the Now Playing screen that adds a split view for Lyrics and other screens.\r\nThe redesign introduced in April only provided a split screen view … [+737 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Pure Xbox"
+            },
+            "author": "Fraser Gilbert",
+            "title": "Star Wars: KOTOR Remake Dev Explains Why Xbox Game Pass Mention Was Removed - Pure Xbox",
+            "description": "\"There are lots of people that interact with the assets that get uploaded\"",
+            "url": "https://www.purexbox.com/news/2026/12/star-wars-kotor-remake-dev-explains-why-xbox-game-pass-mention-was-removed",
+            "urlToImage": "https://images.purexbox.com/f62b771425172/1280x720.jpg",
+            "publishedAt": "2026-12-11T17:12:00Z",
+            "content": "Yesterday, there was all kinds of buzz about a trailer that had leaked on the Xbox Store for the Star Wars: Knights of the Old Republic Remake, and how it mentioned at the end that the game would be … [+1471 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Forbes",
+            "title": "Franchises Dominate 60% Of Announcements At The 2026 Game Awards - Forbes",
+            "description": null,
+            "url": "https://www.forbes.com/sites/kalaichik/2026/12/11/franchises-dominate-60-of-announcements-at-the-2026-game-awards/",
+            "urlToImage": null,
+            "publishedAt": "2026-12-11T15:44:59Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Nintendoeverything.com"
+            },
+            "author": "Brian",
+            "title": "How to access Sea of Sorrow DLC in Hollow Knight: Silksong - Nintendo Everything",
+            "description": "The Hollow Knight: Silksong - Sea of Sorrow DLC just went live, and here's how you can access it on all platforms.",
+            "url": "https://nintendoeverything.com/how-to-access-sea-of-sorrow-dlc-in-hollow-knight-silksong/",
+            "urlToImage": "https://nintendoeverything.com/wp-content/uploads/How-to-access-Sea-of-Sorrow-DLC-in-Hollow-Knight-Silksong.jpg",
+            "publishedAt": "2026-12-11T15:13:31Z",
+            "content": "Hollow Knight: Silksong just released Sea of Sorrow as its first free DLC, and Team Cherry has now shared information about how to access it.\r\nThe Sea of Sorrow adventure is available midway through … [+1427 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Mobalytics.gg"
+            },
+            "author": null,
+            "title": "[1.0] Cyclon's Definitiv Guide to Cyclone - Mobalytics",
+            "description": "Conquer the game with [1.0] Cyclon's Definitiv Guide to Cyclone PoE 2 Duelist build! Learn everything about the build: equipment, skill gems, passive tree, gameplay, and mechanics.",
+            "url": "https://mobalytics.gg/poe-2/builds/cyclons-definitiv-guide-to-cyclone",
+            "urlToImage": "https://cdn.mobalytics.gg/assets/poe-2/images/og-images/og-image-optimized.png?v=1",
+            "publishedAt": "2026-12-11T14:45:24Z",
+            "content": "Campaign: This Variant will be updated the moment I finish the Campaign and have actual experience with what works and what doesn't.\r\nFor now, it's a theory of what I assume will feel Good.\r\nBleed\r\nI… [+1779 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "MacRumors"
+            },
+            "author": "Tim Hardwick",
+            "title": "iPhone Air 3 Reportedly Missing From Apple's 2028 Roadmap - MacRumors",
+            "description": "Apple currently has no third-generation iPhone Air on its 2027-2028 product roadmap, claims a Chinese leaker, raising the possibility that its...",
+            "url": "https://www.macrumors.com/2026/12/11/iphone-air-3-missing-apple-roadmap/",
+            "urlToImage": "https://images.macrumors.com/t/4rBJhPkChNilujrAMHX2a_YNqqE=/1801x/article-new/2025/02/iphone-air-camera.jpg",
+            "publishedAt": "2026-12-11T14:02:53Z",
+            "content": "Apple currently has no third-generation iPhone Air on its 2027-2028 product roadmap, claims a Chinese leaker, raising the possibility that its ultra-thin smartphone will be discontinued after just tw… [+3349 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Android Authority"
+            },
+            "author": null,
+            "title": "Android 18 Beta 1 lays groundwork for a standard wireless charging interface for any Android phone - Android Authority",
+            "description": "Android 18 Beta 1 reveals a new wireless charging HAL supporting Qi2 25W data, fan controls, and slow-charging alerts for all Android phones.",
+            "url": "https://www.androidauthority.com/android-18-beta-1-wireless-charging-hal-apk-teardown-3745638/",
+            "urlToImage": "https://www.androidauthority.com/wp-content/uploads/2025/08/google-pixel-snap-wireless-qi2-desk-charger-with-pixel-10.jpg",
+            "publishedAt": "2026-12-11T13:41:00Z",
+            "content": "<ul><li>Google is building a new android.hardware.wireless_power hardware abstraction layer (HAL) in Android 18 Beta 1 to standardize how Android communicates with wireless charging hardware.</li><li… [+5413 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "MacRumors"
+            },
+            "author": "Tim Hardwick",
+            "title": "20th Anniversary iPhone Among Four 2027 Pro Models, Says Leaker - MacRumors",
+            "description": "A second Chinese leaker with sources in Apple's supply chain has corroborated a rumor that Apple is developing four new iPhone Pro models for a...",
+            "url": "https://www.macrumors.com/2026/12/11/four-iphones-20th-anniversary-pro-models/",
+            "urlToImage": "https://images.macrumors.com/t/28K8GzT_qW1bSru-H9LUBSEsEIQ=/2500x/article-new/2026/01/Mostly-Screen-iPhone-Purple-Feature-2027.jpg",
+            "publishedAt": "2026-12-11T10:45:29Z",
+            "content": "A second Chinese leaker with sources in Apple's supply chain has corroborated a rumor that Apple is developing four new iPhone Pro models for a fall 2027 launch. Weibo user \"Digital Chat Station\" say… [+386 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Mobalytics.gg"
+            },
+            "author": null,
+            "title": "[1.0] Chayula Trapper League Start - Mobalytics",
+            "description": "Conquer the game with [1.0] Chayula Trapper League Start PoE 2 Monk build! Learn everything about the build: equipment, skill gems, passive tree, gameplay, and mechanics.",
+            "url": "https://mobalytics.gg/poe-2/profile/xthefarmerx/builds/1-0-level-1-to-arbiter-infiltrator-trapper",
+            "urlToImage": "https://cdn.mobalytics.gg/assets/poe-2/images/og-images/og-image-optimized.png?v=1",
+            "publishedAt": "2026-12-11T09:50:29Z",
+            "content": "***ALERT ACT 1 FEELS ROUGH UNLESS YOU FREEZE - NEED PHYS + FREEZE SUP ON FREEZING TRAP - ACT 2 YOU LEGIT 1 BUTTON CLEAR ONE SHOT EVERYTHING\r\nLevel 1-6 We need to mule 1 shadow character - which means… [+2822 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Forbes",
+            "title": "‘Big Walk’ Dev Mentions Palestine And Boycott Xbox During Game Awards Win - Forbes",
+            "description": null,
+            "url": "https://www.forbes.com/sites/laurasirikul/2026/12/11/big-walk-dev-mentions-palestine-and-boycott-xbox-during-game-awards-win/",
+            "urlToImage": null,
+            "publishedAt": "2026-12-11T08:52:40Z",
+            "content": null
+        },
         {
             "source": {
                 "id": null,
@@ -14,6 +209,19 @@
             "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1600/ms-iis.jpg",
             "publishedAt": "2026-12-11T05:03:00Z",
             "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Kotaku"
+            },
+            "author": "Ash Parrish",
+            "title": "Kingdom Hearts 4 Gave Sora A Fursona, Ensuring Millions Of Furry Artists Remain Employed - Kotaku",
+            "description": "The furry community stays winning",
+            "url": "https://kotaku.com/kingdom-hearts-4-gave-sora-a-fursona-ensuring-millions-of-furry-artists-remain-employed-2001007240",
+            "urlToImage": "https://kotaku.com/app/uploads/2026/12/VS-YouTube-143THEGAMEAWARDS2026Official4K60LivestreamTODAY-730pET430pPT1230aGMT-YouTube-10730-1200x675.jpg",
+            "publishedAt": "2026-12-11T04:47:15Z",
+            "content": "Kingdom Hearts 4 had a big night at the Game Awards. It got a new trailer, we learned that Final Fantasy characters are making their triumphant return after years of being abandoned, and we saw the n… [+2205 chars]"
         },
         {
             "source": {
@@ -44,6 +252,45 @@
         {
             "source": {
                 "id": null,
+                "name": "Variety"
+            },
+            "author": "Jordan Moreau",
+            "title": "DC’s ‘Injustice 3’ Game Revealed for 2027 With New Fighters Like Static Shock, Constantine, Beast Boy, Plastic Man and Batwoman - Variety",
+            "description": "'Injustice 3' reveals its video game cast includes Static Shock, Constantine, Batwoman, Beast Boy and sets an April 27 release date.",
+            "url": "https://variety.com/2026/gaming/news/injustice-3-static-shock-constantine-beast-boy-batwoman-1236972226/",
+            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/injustice.jpg?w=1000&h=563&crop=1",
+            "publishedAt": "2026-12-11T04:10:00Z",
+            "content": "The next entry in DC’s fighting video game series “Injustice” has been revealed at the Game Awards on Thursday night. Ed Boon, creative director of developer NetherRealm Studios, took the stage to fo… [+1532 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Nintendo Life"
+            },
+            "author": "Liam Doolan",
+            "title": "Phoenix Wright Is Back! Capcom Announces Ace Attorney: Next Chapter For Switch 2 - Nintendo Life",
+            "description": "It's \"nothing short of a miracle\"",
+            "url": "https://www.nintendolife.com/news/2026/12/phoenix-wright-is-back-capcom-announces-ace-attorney-next-chapter-for-switch-2",
+            "urlToImage": "https://images.nintendolife.com/7e7a20a1dc2c9/1280x720.jpg",
+            "publishedAt": "2026-12-11T04:10:00Z",
+            "content": "@Jireland92 That's a sad way of looking at things. I personally thought Dual Destinies was the lowest point of the series but I wouldn't have wanted to stop the series there. The only way from the bo… [+941 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Xbox.com"
+            },
+            "author": "Will Fulton, XBOX Wire Editor",
+            "title": "Race to the Top in Forza Horizon 6: Racers Paradise, Coming January 21 - XBOX Wire",
+            "description": "Discover the tropical island of Okinawa and earn the right to challenge the unbeaten Island Boss, Tae-jun Kinjo, played by world-famous automotive celebrity and actor Sung Kang.",
+            "url": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
+            "urlToImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FH6_Exp-1-Reveal_KeyArt_Horizontal_1920x1080_RGB-441796eaff3f9b82b895.jpg",
+            "publishedAt": "2026-12-11T04:05:29Z",
+            "content": "Today at The Game Awards, Playground Games debuted the trailer for Forza Horizon 6: Racers Paradise, the all-new expansion coming to Forza Horizon 6 on January 21, 2027.\r\nForza Horizon 6: Racers Para… [+4296 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Star Wars"
             },
             "author": null,
@@ -66,6 +313,19 @@
             "urlToImage": "https://images.nintendolife.com/c72f538c653a4/1280x720.jpg",
             "publishedAt": "2026-12-11T04:00:00Z",
             "content": "Update [Fri 11th Dec 2026, 4am]: Well, the leaks were real! Injustice 3 is officially coming to the Switch 2 and other platforms on 27th April 2027. More details soon...\r\nOriginal Story:[Thu 10th Dec… [+1135 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Nintendo Life"
+            },
+            "author": "Liam Doolan",
+            "title": "Resident Evil Veronica Locks In Fall Release, Requiem 'Echoes Of Spencer' DLC Out March - Nintendo Life",
+            "description": "A familiar face returns",
+            "url": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-locks-in-fall-release-requiem-echoes-of-spencer-dlc-out-march",
+            "urlToImage": "https://images.nintendolife.com/91dee63606255/1280x720.jpg",
+            "publishedAt": "2026-12-11T03:35:00Z",
+            "content": "Image: Nintendo Life / Capcom\r\nThe Game Awards this year dished out updates about Resident Evil Veronica and Resident Evil Requiem's DLC for Switch 2.\r\nFirst up is the second official trailer for Res… [+1459 chars]"
         },
         {
             "source": {
@@ -105,6 +365,32 @@
             "urlToImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/XboxCom-Wallpaper-Console-KEY-ART-54e7213e436435529cc5-1024x576.png",
             "publishedAt": "2026-12-11T03:10:29Z",
             "content": "During The Game Awards, Spyro fans got their first in-depth look at the world, characters and gameplay of the upcoming Spyro: A Realm Beyond, alongside the news that the game will launch on April 2, … [+7533 chars]"
+        },
+        {
+            "source": {
+                "id": "ign",
+                "name": "IGN"
+            },
+            "author": "Michael Higham",
+            "title": "Spyro: A Realm Beyond Is Coming April 2027, New Trailer Shows Off the Open World Adventure - IGN",
+            "description": "Developer Toys for Bob is coming out with Spyro's first original adventure in nearly 20 years, going open world with an emphasis on freeform exploration.",
+            "url": "https://www.ign.com/articles/spyro-a-realm-beyond-is-coming-april-2027-new-trailer-shows-off-the-open-world-adventure",
+            "urlToImage": "https://assets-prd.ignimgs.com/2026/12/11/spyro-reveal-hero-02-1920x1080-branded-final-1796954357667.png?width=1280&format=jpg&auto=webp&quality=80",
+            "publishedAt": "2026-12-11T02:59:00Z",
+            "content": "During The Game Awards 2026, developer Toys for Bob showed a new gameplay trailer for the next game starring the precious purple dragon, Spyro: A Realm Beyond. It's the first brand-new entry in 20 ye… [+2164 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gameinformer.com"
+            },
+            "author": "Charles Harte",
+            "title": "Chris Redfield Returns In March Resident Evil Requiem DLC, Anthology Series To Follow - Game Informer",
+            "description": "The big batch of new content is known collectively as Resident Evil Requiem Anniversary Edition. - Game Informer",
+            "url": "https://gameinformer.com/2026/12/10/chris-redfield-returns-in-march-resident-evil-requiem-dlc-anthology-series-to-follow",
+            "urlToImage": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/10/68cd8e64/re03.jpg.webp",
+            "publishedAt": "2026-12-11T02:58:00Z",
+            "content": "Resident Evil Requiem is one of the year's biggest games hence all its nominations at this year's Game Awards ceremony and we're getting more of it soon. A new series of reveals at the 2026 Game Awar… [+1699 chars]"
         },
         {
             "source": {
@@ -174,6 +460,32 @@
         {
             "source": {
                 "id": null,
+                "name": "Eurogamer.net"
+            },
+            "author": "Robert Purchese",
+            "title": "A demo for the Mass Effect-like Exodus is available to play right now, and here's what's in it - Eurogamer.net",
+            "description": "Got a Mass Effect-shaped hole in your heart? Plug it with a demo for Exodus, a game made by former BioWare developers at Archetype Entertainment.",
+            "url": "https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg",
+            "urlToImage": "https://assetsio.gnwcdn.com/jun-exodus.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "publishedAt": "2026-12-11T02:08:00Z",
+            "content": "The Mass Effect-like sci-fi role-playing game Exodus, made by a team of former BioWare veterans, has just received a playable demo. It's available on all platforms that Exodus is coming to - PC (Stea… [+2499 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gematsu"
+            },
+            "author": "Sal Romano",
+            "title": "The Duskbloods launches March 18, 2027 - Gematsu",
+            "description": "Player-versus-player-versus-environment-based multiplayer action game The Duskbloods will launch for Switch 2 on March 18, 2027 for $69.99, FromSoftware announced.",
+            "url": "https://www.gematsu.com/2026/12/the-duskbloods-launches-march-18-2027",
+            "urlToImage": "https://www.gematsu.com/wp-content/uploads/2026/12/Duskbloods-Dated_12-10-26.jpg",
+            "publishedAt": "2026-12-11T02:01:03Z",
+            "content": "Player-versus-player-versus-environment-based multiplayer action game The Duskbloods will launch for Switch 2 on March 18, 2027 for $69.99, FromSoftware announced. \r\nThe game will be available both p… [+912 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Xbox.com"
             },
             "author": "Will Fulton, XBOX Wire Editor",
@@ -183,6 +495,19 @@
             "urlToImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/Wire-Hero-Art-716c7e4593d489db9da4.jpg",
             "publishedAt": "2026-12-11T02:00:29Z",
             "content": "Step into the lighthouse and bear witness to the future of the BioShock series. As revealed during The Game Awards on December 10, BioShock Memento Mori brings the franchise into its next era, and yo… [+3378 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Mobalytics.gg"
+            },
+            "author": null,
+            "title": "[1.0] MasterT's Lord of Shadows Assassin League Start Guide - PoE 2 Shadow Build Guide - Mobalytics",
+            "description": "Conquer the game with [1.0] MasterT's Lord of Shadows Assassin League Start Guide PoE 2 Shadow build! Learn everything about the build: equipment, skill gems, passive tree, gameplay, and mechanics.",
+            "url": "https://mobalytics.gg/poe-2/profile/mastert/builds/my-build",
+            "urlToImage": "https://cdn.mobalytics.gg/assets/poe-2/images/og-images/og-image-optimized.png?v=1",
+            "publishedAt": "2026-12-11T01:54:57Z",
+            "content": "Levelling Instructions:\r\nThroughout the entire campaign you ALWAYS want to interact with the league mechanic, it always gives special rewards that help you get a big boost in your gear and progressio… [+8749 chars]"
         },
         {
             "source": {
@@ -213,6 +538,19 @@
         {
             "source": {
                 "id": null,
+                "name": "Gematsu"
+            },
+            "author": "Sal Romano",
+            "title": "Dead Rising Wreckoning announced for PS5, Xbox Series, Switch 2, and PC - Gematsu",
+            "description": "Capcom has announced Dead Rising Wreckoning, the next entry in the Dead Rising series. It will launch for PlayStation 5, Xbox Series, Switch 2, and PC via Steam in 2028.",
+            "url": "https://www.gematsu.com/2026/12/dead-rising-wreckoning-announced-for-ps5-xbox-series-switch-2-and-pc",
+            "urlToImage": "https://www.gematsu.com/wp-content/uploads/2026/12/DR-Wreckoning-Ann_12-10-26.jpg",
+            "publishedAt": "2026-12-11T01:28:02Z",
+            "content": "About\r\nZombie Paradise Returns! Enter the world’s most maniacal movie studio\r\nStory\r\nFreelance journalist Frank West is back on the beat, searching for a scoop that’ll put him back in the limelight. … [+793 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Anime News Network"
             },
             "author": null,
@@ -226,6 +564,19 @@
         {
             "source": {
                 "id": null,
+                "name": "Escapecollective.com"
+            },
+            "author": "Alex Hunt",
+            "title": "A few of my favourite things 2026: Alex Hunt - Escape Collective",
+            "description": "What a year it's been. Here are six products that have made 2026 more fun.",
+            "url": "https://escapecollective.com/a-few-of-my-favourite-things-2026-alex-hunt/",
+            "urlToImage": "https://escapecollective.com/content/images/size/w1200/2026/12/Fave-things-title.jpg",
+            "publishedAt": "2026-12-11T00:30:17Z",
+            "content": "2026 marks the third instalment of my Favourite Things, and looking back, the things I've found myself enjoying and reaching for have continued to shift. While road racing, tech, and performance have… [+4215 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Variety"
             },
             "author": "Clayton Davis",
@@ -235,6 +586,19 @@
             "urlToImage": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-8-1-1.jpg?w=1000&h=563&crop=1",
             "publishedAt": "2026-12-10T23:30:00Z",
             "content": "The 2026 Game Awards are underway in Los Angeles, with Rockstar Games’ “Grand Theft Auto VI” leading the field with nine nominations. The game has already made history, generating a reported $3.79 bi… [+10448 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "SVG"
+            },
+            "author": "Joe Roberts",
+            "title": "5 Biggest Problems In GTA 6, Ranked - SVG",
+            "description": "\"Grand Theft Auto 6\" is probably everyone's game of the year, rightly, but that doesn't mean we can't notice a handful of flaws we need to discuss.",
+            "url": "https://www.svg.com/2339347/gta-6-biggest-problems-ranked/",
+            "urlToImage": "https://www.svg.com/img/gallery/5-biggest-problems-in-gta-6-ranked/l-intro-1796745531.jpg",
+            "publishedAt": "2026-12-10T23:00:00Z",
+            "content": "\"GTA 6\" comes with a new criminal profile system which tracks Jason Duval and Lucia Caminos' in-game actions and assigns them a label. Violent actions push them more toward the \"Irredeemable\" side of… [+1476 chars]"
         },
         {
             "source": {
@@ -261,6 +625,32 @@
             "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i0KuzUrMAUkE/v0/1200x800.jpg",
             "publishedAt": "2026-12-10T20:00:00Z",
             "content": "Instinct, a buzzy personal AI assistant company that works inside of Apple Inc.s iMessage, is expanding to its own standalone app for the first time along with adding the capacity to support DoorDash… [+560 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Push Square"
+            },
+            "author": "Liam Croft",
+            "title": "BioShock Trilogy Upgraded with 4K, 60fps Boosts in New Legacy Versions - Push Square",
+            "description": "All three games updated and enhanced",
+            "url": "https://www.pushsquare.com/news/2026/12/bioshock-trilogy-upgraded-with-4k-60fps-boosts-in-new-legacy-versions",
+            "urlToImage": "https://images.pushsquare.com/e57eb204817b5/1280x720.jpg",
+            "publishedAt": "2026-12-10T19:15:00Z",
+            "content": "It's been confirmed that BioShock: The Collection, which bundles together remasters of all three games, has today been updated to BioShock: Legacy Collection.\r\nThis is to reflect new enhancements tha… [+1295 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "MacRumors"
+            },
+            "author": "Juli Clover",
+            "title": "HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix - MacRumors",
+            "description": "With the HomeView 27.3 software update, the home hub now supports running Anthropic's Claude, OpenAI's ChatGPT, and more.   If you have a...",
+            "url": "https://www.macrumors.com/2026/12/10/homeview-27-3-features/",
+            "urlToImage": "https://images.macrumors.com/t/fz_g98ZK64nQjM00TEcGz6QxRqA=/2071x/article-new/2026/12/HomeView-27.3-AI-Apps-Feature.jpg",
+            "publishedAt": "2026-12-10T18:54:41Z",
+            "content": "With the HomeView 27.3 software update, the home hub now supports running Anthropic's Claude, OpenAI's ChatGPT, and more.\r\nIf you have a HomeView and a connected iPhone running iOS 27.3, you'll see c… [+3090 chars]"
         },
         {
             "source": {
@@ -317,6 +707,19 @@
         {
             "source": {
                 "id": null,
+                "name": "AOL"
+            },
+            "author": "Camryn Rabideau",
+            "title": "My Boomer parents shocked me with their Christmas request — new tech for their living room - AOL.com",
+            "description": "My parents had a surprising request on their holiday wishlist this year: a high-tech new TV for their home.",
+            "url": "https://www.aol.com/shopping/my-boomer-parents-shocked-me-with-their-christmas-request-new-tech-for-their-living-room-164828000.html",
+            "urlToImage": "https://hermes.media.transform.aol.com/34fb2d1b22eb13c851c16d5f9b780c3e1ee1edbd/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/uploads/2026/12/10/7e170fc1-6e94-4030-bab1-383278b7c53e.jpg",
+            "publishedAt": "2026-12-10T16:48:28Z",
+            "content": "My parents are in their late 60s, and they're quite content in their retirement. So when the holidays roll around each year, they don't ask for much like most parents, they're just happy to see the w… [+2011 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "GamesIndustry.biz"
             },
             "author": "Sophie McEvoy",
@@ -326,6 +729,19 @@
             "urlToImage": "https://assetsio.gnwcdn.com/GTA-6-gaming-1200x675.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
             "publishedAt": "2026-12-10T14:03:00Z",
             "content": "More than 350,000 PlayStation 4 owners upgraded to PlayStation 5 during Grand Theft Auto 6's 12-day launch period, according to Ampere Analysis data.\r\nOver the past year, more than 2.1 million GTA 6 … [+1741 chars]"
+        },
+        {
+            "source": {
+                "id": "the-verge",
+                "name": "The Verge"
+            },
+            "author": "Victoria Song",
+            "title": "I wore Google’s trendy new AI glasses for a week - The Verge",
+            "description": "The Warby Parker and Gentle Monster Android XR glasses are here and while Gemini is a step up, the smart glasses race is far from over.",
+            "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268879_Android_XR_glasses_AKrales_0336.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "publishedAt": "2026-12-10T14:00:00Z",
+            "content": "<ul><li></li><li></li><li></li></ul>\r\nGemini has a leg up in AI, but the smart glasses race is far from over.\r\nIf you buy something from a link, The Verge may earn a commission. See our ethics statem… [+8490 chars]"
         },
         {
             "source": {
@@ -3745,539 +4161,6 @@
             "urlToImage": "https://nintendoeverything.com/wp-content/uploads/Kirby-World-Beyond-why-its-a-game-key-card.jpg",
             "publishedAt": "2026-12-06T05:04:24Z",
             "content": "Unfortunately, recent rumors are true: Kirby and the World Beyond is indeed a game-key card. Needless to say, this is a huge bummer for physical collectors. There are plenty of potential reasons why … [+5913 chars]"
-        },
-        {
-            "source": {
-                "id": "buzzfeed",
-                "name": "Buzzfeed"
-            },
-            "author": "Rebecca O'Connell",
-            "title": "30 Things Exceptionally Disorganized People Need - BuzzFeed",
-            "description": "These helpful items will help turn you from a type B to a type A — or at least a type B+.",
-            "url": "https://www.buzzfeed.com/bekoconnell/products-exceptionally-disorganized-people-december-2026-an",
-            "urlToImage": "https://img.buzzfeed.com/buzzfeed-static/static/2025-12/22/18/thumb/wGn-r5XzK.png?crop=1588:831;0,643%26downsize=1250:*",
-            "publishedAt": "2026-12-06T03:06:27Z",
-            "content": "You set the countdown time to 15, 20, 30, or 60 minutes, then flip the cube to start the timer. Two AAA batteries are needed. Check it out in this TikTok office desk tour! \r\nPromising review: \"I have… [+1142 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Nintendo Life"
-            },
-            "author": "Liam Doolan",
-            "title": "Round Up: The Reviews For Dragon Quest Monsters: The Withered World Are In - Nintendo Life",
-            "description": "Here's what the critics think",
-            "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-for-dragon-quest-monsters-the-withered-world-are-in",
-            "urlToImage": "https://images.nintendolife.com/2991eb0c5ab9c/1280x720.jpg",
-            "publishedAt": "2026-12-06T01:30:00Z",
-            "content": "Image: Square Enix\r\nIt's been an incredibly busy start to December and to add to this, Square Enix this week released Dragon Quest Monsters: The Withered World.\r\nThe reviews are now rolling in for th… [+3367 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Push Square"
-            },
-            "author": "Sammy Barker",
-            "title": "Fortnite Live Event Breaks Concurrent Player Record, Adds FPS Mode in New Infinite Season - Push Square",
-            "description": "Tops over 19 million players",
-            "url": "https://www.pushsquare.com/news/2026/12/fortnite-live-event-breaks-concurrent-player-record-adds-fps-mode-in-new-infinite-season",
-            "urlToImage": "https://images.pushsquare.com/5f629110775be/1280x720.jpg",
-            "publishedAt": "2026-12-06T00:30:00Z",
-            "content": "Update [Sun 6th Dec 2026, 12:30am]:\r\nFortnite has broken its concurrent player record with its latest live event, topping 19 million users across all platforms:\r\nOver 19 million players made Out of T… [+1750 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Insider-gaming.com"
-            },
-            "author": "Grant Taylor-Hill",
-            "title": "GTA 6 Snow Weather Showcased in Clips Online - Insider Gaming",
-            "description": "In a series of clips circulating on social media, we've seen what GTA 6's snowy weather mechanics look like.",
-            "url": "https://insider-gaming.com/gta-6-snow-weather-showcased-online-clips-reveal/",
-            "urlToImage": "https://insider-gaming.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-003012-1024x578.png",
-            "publishedAt": "2026-12-06T00:29:08Z",
-            "content": "Grand Theft Auto 6 has had a few weather-related issues since its November 19 release. For a while, players were frustrated that the weather system wouldn’t change, which Rockstar Games addressed wit… [+1985 chars]"
-        },
-        {
-            "source": {
-                "id": "polygon",
-                "name": "Polygon"
-            },
-            "author": "Ashely Claudino",
-            "title": "Fortnite Infinite Officially Launches and Rewrites the Rules for a 'Victory Royale' - Polygon.com",
-            "description": "Fortnite Infinite will be significantly shaking things up for players, including major gameplay elements like the Victory Royale.",
-            "url": "https://www.polygon.com/fortnite-infinite-gameplay-changes-victory-royale/",
-            "urlToImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-protagonists.jpg?w=1600&h=900&fit=crop",
-            "publishedAt": "2026-12-05T23:06:46Z",
-            "content": "Fortnite has entered a new era following the Out of Time event. Geno has been defeated, and Jonesy has landed on a brand-new island. The live event, which featured an epic performance by Drake, excee… [+1739 chars]"
-        },
-        {
-            "source": {
-                "id": "polygon",
-                "name": "Polygon"
-            },
-            "author": "Ford James",
-            "title": "GTA 6’s Soundtrack Falls Short in One Major Way - Polygon.com",
-            "description": "GTA 6 has hundreds of licensed songs, but there is a distinct lack of modern heavy bands and artists.",
-            "url": "https://www.polygon.com/gta-6-soundtrack-falls-short-one-major-way/",
-            "urlToImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-soundtrack-falls-short-header.jpg?w=1600&h=900&fit=crop",
-            "publishedAt": "2026-12-05T23:01:18Z",
-            "content": "Grand Theft Auto 6is what I consider to be the best game of all time. It is a monumental achievement with so much attention to detail that I could spend and probably will spend months of my life expl… [+4054 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Nikonrumors.com"
-            },
-            "author": "[NR] admin",
-            "title": "Nikon Z70 vs. Nikon Z50II comparison - Nikon Rumors",
-            "description": "With the official announcement of the new Nikon Z70, Nikon finally has a high-end APS-C mirrorless body sitting above the Z50II. Both cameras use the DX format and run on the EXPEED 7 processor, so on paper they share the same basic DNA. In practice, they are…",
-            "url": "https://nikonrumors.com/2026/12/05/nikon-z70-vs-nikon-z50ii-comparison.aspx/",
-            "urlToImage": "https://nikonrumors.com/wp-content/uploads/2026/12/Nikon-Z70-vs.-Nikon-Z50II-comparison.webp",
-            "publishedAt": "2026-12-05T22:56:12Z",
-            "content": "With the official announcement of the new Nikon Z70, Nikon finally has a high-end APS-C mirrorless body sitting above the Z50II. Both cameras use the DX format and run on the EXPEED 7 processor, so o… [+5015 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "MakeUseOf"
-            },
-            "author": "Shaheer Khan",
-            "title": "Intel says its new hyper-threading bug won't be fixed, and it hits multiple CPU generations - MakeUseOf",
-            "description": "Intel documented a new CPU erratum affecting 3 CPU generations, but labels it as a \"no fix.\"",
-            "url": "https://www.makeuseof.com/intel-finds-a-new-hyper-threading-bug-affecting-several-cpu-generations-but-admits-it-has-no-fix/",
-            "urlToImage": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/04/intel-core-i5-gen-14-cpu-1.jpg?w=1600&h=900&fit=crop",
-            "publishedAt": "2026-12-05T22:36:49Z",
-            "content": "Summary\r\n<ul><li>\r\n Intel found a hyper-threading bug in 12th-, 13th-, and 14th-gen CPUs (Alder/Raptor/Meteor/Core Ultra 200U); no patch is planned.\r\n </li><li>\r\n Intel labels it 'no fix', but BIOS-l… [+2470 chars]"
-        },
-        {
-            "source": {
-                "id": "ign",
-                "name": "IGN"
-            },
-            "author": "Noah Hunter",
-            "title": "The Best Deals Today: Nintendo Switch 2 Console, Onimusha: Way of the Sword, Metaphor: ReFantazio, and More - IGN",
-            "description": null,
-            "url": "https://www.ign.com/articles/best-deals-for-december-5-2026",
-            "urlToImage": "https://assets-prd.ignimgs.com/2026/09/04/onimusha-blogroll-1788508482292.jpg?width=1280&format=jpg&auto=webp&quality=80",
-            "publishedAt": "2026-12-05T22:23:06Z",
-            "content": "Although Black Friday and Cyber Monday have passed, you can still find plenty of great deals this weekend. Today, you can save big on Nintendo Switch 2, Saros, Onimusha: Way of the Sword, Metaphor: R… [+3293 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Futura"
-            },
-            "author": "Sylvain Biget, Suzanne Lapauze, Sylvain Biget and Suzanne Lapauze",
-            "title": "Engineers at Texas A&M built light-driven craft thinner than a human hair. They estimate a craft like these could reach Alpha Centauri in about 20 years - Futura, le média qui explore le monde",
-            "description": "With today’s rocket propulsion technology, reaching our nearest neighboring star system, Alpha Centauri, would take several hundred thousand years. To dramatically shorten that journey to around 20 years, researchers in the mechanical engineering department a…",
-            "url": "https://www.futura-sciences.com/en/engineers-at-texas-am-built-light-driven-craft-thinner-than-a-human-hair-they-estimate-a-craft-like-these-could-reach-alpha-centauri-in-about-20-years_903807/",
-            "urlToImage": "https://www.futura-sciences.com/en/wp-content/uploads/2026/12/METAJET.webp",
-            "publishedAt": "2026-12-05T21:23:40Z",
-            "content": "With today’s rocket propulsion technology, reaching our nearest neighboring star system, Alpha Centauri, would take several hundred thousand years. To dramatically shorten that journey to around 20 y… [+2361 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "GSMArena.com"
-            },
-            "author": "Prasad",
-            "title": "Nikon releases Z70 APS-C camera with 41MP sensor with 120fps burst capture - GSMArena.com news - GSMArena.com",
-            "description": "Can also record 8K 60fps 12-bit RAW video internally. Nikon has announced the Z70, the company's latest mirrorless hybrid camera that prioritizes high...",
-            "url": "https://www.gsmarena.com/nikon_releases_z70_apsc_camera_with_41mp_sensor_with_120fps_burst_capture-news-75787.php",
-            "urlToImage": "https://fdn.gsmarena.com/imgroot/news/26/12/nikon-z70/-952x498w6/gsmarena_000.jpg",
-            "publishedAt": "2026-12-05T21:06:02Z",
-            "content": "Nikon has announced the Z70, the company's latest mirrorless hybrid camera that prioritizes high resolution stills with fast continuous capture, while also including RAW video capture.\r\nThe Nikon Z70… [+1402 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Fortnite Tracker"
-            },
-            "author": "Fortnite Tracker",
-            "title": "Duos ZB Reload Cash Cup in NA East: Event 1 Event 1 Round 1 - Fortnite Tracker",
-            "description": null,
-            "url": "https://fortnitetracker.com/events/epicgames_S44_ReloadZBDuosCashCup_NAE",
-            "urlToImage": null,
-            "publishedAt": "2026-12-05T20:49:17Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Fortnite Tracker"
-            },
-            "author": "Fortnite Tracker",
-            "title": "Trios Cash Cup Battle Royale in NA East: Event 1 Event 1 Round 1 - Fortnite Tracker",
-            "description": null,
-            "url": "https://fortnitetracker.com/events/epicgames_S44_TriosCashCup_NAE",
-            "urlToImage": null,
-            "publishedAt": "2026-12-05T20:49:17Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "ComicBook.com"
-            },
-            "author": "Tyler Fischer",
-            "title": "Nintendo Gives Switch and Switch 2 Users The Legend of Zelda: Ocarina of Time Remake Free Gift - ComicBook.com",
-            "description": "Nintendo has give The Legend of Zelda: Ocarina of Time Remake fans across Switch and Switch 2 a surprise free gift.",
-            "url": "http://comicbook.com/gaming/news/the-legend-of-zelda-ocarina-of-time-remake-nintendo-switch-2-free-gift/",
-            "urlToImage": "https://comicbook.com/wp-content/uploads/sites/4/2026/09/z-e-l-d-a.png?resize=2000,1125",
-            "publishedAt": "2026-12-05T20:40:40Z",
-            "content": "Nintendo has given The Legend of Zelda: Ocarina of Time Remake fans a free gift. While the game itself is exclusive to the Nintendo Switch 2, this new free gift isn’t. It’s available to both Nintendo… [+2340 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Personacentral.com"
-            },
-            "author": "Alex",
-            "title": "Persona 3 Reload Surpasses 4 Million Copies Sold, Persona 4 Revival Development, Remake Thoughts - Persona Central",
-            "description": "Anime X Game Festival 2026 featured members of the Persona 4 Revival development team talking about various aspects of the game.",
-            "url": "https://personacentral.com/p3r-sales-4-million-p4r-dev/",
-            "urlToImage": "https://personacentral.com/wp-content/uploads/2026/12/agf.jpg",
-            "publishedAt": "2026-12-05T19:03:48Z",
-            "content": "Persona 4 Revival was showcased at the Anime X Game Festival in Korea between December 4 and December 6, 2026. During this event, website This is Game conducted an interview with some of P4R’s develo… [+6893 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Notebookcheck.net"
-            },
-            "author": "Bùi Giang",
-            "title": "Exclusive: Qualcomm's Firewheel AI coprocessor brings its own HBM-class memory to phones - Notebookcheck",
-            "description": "Qualcomm's CPN3050 pairs Hexagon AI hardware with co-packaged custom DRAM, though the company's own simulation shows a phone reaching its skin-temperature limit in under 90 seconds.",
-            "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-s-Firewheel-AI-coprocessor-brings-its-own-HBM-class-memory-to-phones.1469164.0.html",
-            "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/cpn3050_hero.png",
-            "publishedAt": "2026-12-05T18:15:00Z",
-            "content": "Qualcomm is preparing something no Snapdragon phone has had before: an AI chip with its own high-bandwidth memory. According to information shared with Notebookcheck by an anonymous tipster, the CPN3… [+2726 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Servethehome.com"
-            },
-            "author": "Ryan Smith",
-            "title": "Intel Launches Arc Pro B65 Super: 32GB AI Video Card Gets a Bit Faster - ServeTheHome",
-            "description": "Intel has expanded its Arc Pro family of workstation and server video cards with the Arc Pro B65 Super. The enhanced version of the B65 offers higher GPU clockspeeds and is aimed at the AI market",
-            "url": "https://www.servethehome.com/intel-arc-pro-b65-super/",
-            "urlToImage": "https://www.servethehome.com/wp-content/uploads/2026/12/Intel-Arc-Pro-B65-Super-Logo.png",
-            "publishedAt": "2026-12-05T18:00:01Z",
-            "content": "Intel this week has unexpectedly expanded its Arc Pro lineup of workstation and server video cards with a new addition: the Arc Pro B65 Super.\r\nThe revised version of their original Arc Pro B65 video… [+7268 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Warhammer-community.com"
-            },
-            "author": null,
-            "title": "Saturday Pre-orders – Head behind enemy lines on Armageddon - Warhammer Community",
-            "description": "Grab new Kill Team pre-orders and a selection of classic kits.",
-            "url": "https://www.warhammer-community.com/articles/ol3lyoln/saturday-pre-orders-head-behind-enemy-lines-on-armageddon",
-            "urlToImage": "https://assets.warhammer-community.com/articles/0-2026/november/wc-30-11/preorders-dec05-2-share-uzjiyuoi0s.jpg",
-            "publishedAt": "2026-12-05T17:56:57Z",
-            "content": "© Copyright Games Workshop Limited 2026. GW, Games Workshop, Citadel, White Dwarf, Space Marine, 40K, Warhammer, Warhammer 40,000, the Aquila Double-headed Eagle logo, Warhammer Age of Sigmar, Battle… [+1391 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Futurism"
-            },
-            "author": "Victor Tangermann",
-            "title": "New Apple Watch Listens to Every Intimate Conversation and Feeds It to AI - Futurism",
-            "description": "Apple released two controversial features that allow its latest generation of Apple Watches to record every conversation nearby.",
-            "url": "https://futurism.com/future-society/new-apple-watch-listens-every-conversation-ai",
-            "urlToImage": "https://futurism.com/wp-content/uploads/2026/12/new-apple-watch-listens-every-conversation-ai.jpg?quality=85&w=1200",
-            "publishedAt": "2026-12-05T16:49:00Z",
-            "content": "Can’t-miss innovations from the bleeding edge of science and tech\r\nApple has released two controversial features that allow its latest generation of Apple Watches to record every conversation occurri… [+2898 chars]"
-        },
-        {
-            "source": {
-                "id": "ign",
-                "name": "IGN"
-            },
-            "author": "Michael Cripe",
-            "title": "Fortnite Infinite Trailer Reveals New Era Featuring First-Person Battle Royale, New Loot, and More Major Changes - IGN",
-            "description": "Epic Games has revealed Fortnite Infinite, a new era for its massively popular multiplayer game that will bring some of the biggest gameplay changes it's seen in years later today.",
-            "url": "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer",
-            "urlToImage": "https://assets-prd.ignimgs.com/2026/12/05/fortnite-infinite-launch-trailer-1796488219074.png?width=1280&format=jpg&auto=webp&quality=80",
-            "publishedAt": "2026-12-05T16:46:01Z",
-            "content": "Epic Games has revealed Fortnite Infinite\r\n, a new era for its massively popular multiplayer game that will bring some of the biggest gameplay changes it's seen in years later today.\r\nThe launch trai… [+2516 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "MacRumors"
-            },
-            "author": "Joe Rossignol",
-            "title": "Apple Wallet Driver's Licenses Coming to These U.S. States - MacRumors",
-            "description": "Starting next year, residents of Connecticut will be able to add their driver's license or state ID to the Apple Wallet app on the iPhone and...",
-            "url": "https://www.macrumors.com/2026/12/05/apple-wallet-ids-coming-to-these-states/",
-            "urlToImage": "https://images.macrumors.com/t/LzqpdH2debz2nl21zYgkA777-80=/2500x/article-new/2024/04/apple-wallet-drivers-license-feature-iPhone-15-pro.jpg",
-            "publishedAt": "2026-12-05T16:20:00Z",
-            "content": "Starting next year, residents of Connecticut will be able to add their driver's license or state ID to the Apple Wallet app on the iPhone and Apple Watch. The digital ID can be used to display proof … [+2917 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Nintendo Life"
-            },
-            "author": "Gavin Lane",
-            "title": "Poll: A Question For Zelda: Ocarina Of Time Newbies Who Have Now Finished The Game - Nintendo Life",
-            "description": "Did you realise?",
-            "url": "https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game",
-            "urlToImage": "https://images.nintendolife.com/f213a2101791a/1280x720.jpg",
-            "publishedAt": "2026-12-05T16:00:00Z",
-            "content": "Image: Nintendo\r\nToday marks one month since the Ocarina remake arrived and took us back in time. Well, some of us, at least. For others, it's been an entirely new adventure. What an absolute treat!\r… [+3310 chars]"
-        },
-        {
-            "source": {
-                "id": "polygon",
-                "name": "Polygon"
-            },
-            "author": "Tomas Franzese",
-            "title": "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way - Polygon.com",
-            "description": "The entrusted Bibliothèque nationale de France with never-before-seen materials from GTA 6's development",
-            "url": "https://www.polygon.com/gta-6-national-library-of-france-archive/",
-            "urlToImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-kiss.jpg?w=1600&h=900&fit=crop",
-            "publishedAt": "2026-12-05T15:53:48Z",
-            "content": "It's undeniable that Grand Theft Auto 6 will be one of the most important games of the decade, so efforts to preserve it are certainly appreciated. According to a new report, Rockstar has ensured tha… [+1662 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "New York Post"
-            },
-            "author": "Allie Yang",
-            "title": "Rare animal-to-human disease once known as ‘Alaskapox’ is on the rise - New York Post",
-            "description": "Two new cases of borealpox have been identified in Alaska, bringing the total known cases to nine.",
-            "url": "https://nypost.com/2026/12/05/health/rare-disease-once-known-as-alaskapox-is-on-the-rise/",
-            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-j42o7j0ud-1796485675777.jpg?quality=75&strip=all&1796467735&w=1200",
-            "publishedAt": "2026-12-05T15:49:00Z",
-            "content": "Over the last decade or so, patients have trickled in to clinics in Alaska, feeling sick with strange bumps or marks on their skin.\r\nThey thought they might’ve been bitten by an insect or spider, but… [+3677 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Flowrestling.org"
-            },
-            "author": null,
-            "title": "Kearney High Invite - Brackets - FloWrestling",
-            "description": "Watch Kearney High Invite live on FloWrestling!",
-            "url": "https://www.flowrestling.org/events/16483292-kearney-high-invite/brackets",
-            "urlToImage": "https://www.trackwrestling.com/images/gb_33.png",
-            "publishedAt": "2026-12-05T15:21:28Z",
-            "content": ""
-        },
-        {
-            "source": {
-                "id": "techcrunch",
-                "name": "TechCrunch"
-            },
-            "author": "Sarah Perez",
-            "title": "8 more iPhone Duo apps that put its foldable screen to good use - TechCrunch",
-            "description": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
-            "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
-            "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/12/iphone-duo-GettyImages-2303814147.jpg?w=1024",
-            "publishedAt": "2026-12-05T15:18:36Z",
-            "content": "There are now 400,000 apps optimized for the iPhone Duo, according to this week’s announcement by Apple’s senior vice president of Worldwide Marketing, Greg Joswiak — a number that’s roughly double t… [+9744 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Outside"
-            },
-            "author": "Logan Jones-Wilkins",
-            "title": "These Lace Up Shoes Bring Class-Leading Speed and Comfort Despite the Lower Price Tag - Outside Magazine",
-            "description": "The Quoc Pro Lace feels like the best of the best, even at a much more reasonable price point",
-            "url": "https://velo.outsideonline.com/road/road-gear/review-quoc-pro-lace/#article",
-            "urlToImage": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/Quoc-Pro-Lace-Cover.jpg",
-            "publishedAt": "2026-12-05T15:06:38Z",
-            "content": "Updated December 5, 2026 12:23PM\r\nPros\r\nComfortable and forgiving for different foot shapes\r\nLightweight yet stiff\r\nRelatively affordable for WorldTour performance\r\nCons\r\nThe upper and laces are hold… [+8566 chars]"
-        },
-        {
-            "source": {
-                "id": "ign",
-                "name": "IGN"
-            },
-            "author": "Luke Reilly",
-            "title": "Another 99 Incredible Details in GTA 6 – From Gameplay Secrets and Easter Eggs to Astonishing Animations - IGN",
-            "description": "The moment we finalised our first dive into GTA 6’s astonishing attention to detail, GTA 6 immediately provided another avalanche of examples!",
-            "url": "https://www.ign.com/articles/another-99-incredible-details-in-gta-6",
-            "urlToImage": "https://assets-prd.ignimgs.com/2026/12/04/gta6-another99details-blogroll3-1796352206911.jpg?width=1280&format=jpg&auto=webp&quality=80",
-            "publishedAt": "2026-12-05T15:00:00Z",
-            "content": "Grand Theft Auto 6 is the best-reviewed video game of the century, and the most successful entertainment product launch of all time. There are a long list of reasons for this, but one of them is its … [+14036 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Forbes"
-            },
-            "author": "Forbes",
-            "title": "You Have A Secret Private Jet And Speedboat In ‘GTA 6’ - Forbes",
-            "description": null,
-            "url": "https://www.forbes.com/sites/paultassi/2026/12/05/you-have-a-secret-private-jet-and-speedboat-in-gta-6/",
-            "urlToImage": null,
-            "publishedAt": "2026-12-05T14:57:35Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Techpowerup.com"
-            },
-            "author": null,
-            "title": "Intel Core Ultra Series 4 \"Nova Lake\" CPU Badges Surface - TechPowerUp",
-            "description": "Intel's upcoming Core Ultra Series 4 \"Nova Lake\" processor generation is getting ready for launch in just a few weeks or months, and we expect to hear more details at CES in just a few weeks. However, the company's branding has been revealed today thanks to a…",
-            "url": "https://www.techpowerup.com/355513/intel-core-ultra-series-4-nova-lake-cpu-badges-surface",
-            "urlToImage": "https://www.techpowerup.com/img/O3ZoPeIyGFLDPByD.jpg",
-            "publishedAt": "2026-12-05T14:42:52Z",
-            "content": "This should only take a few seconds. If you have issues, please do contact us, we want to learn about any problems.\r\nDrag the handle to the target\r\nNeed help? Contact Us. Please mention your IP: 216.… [+8 chars]"
-        },
-        {
-            "source": {
-                "id": "polygon",
-                "name": "Polygon"
-            },
-            "author": "Tomas Franzese",
-            "title": "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards - Polygon.com",
-            "description": "Leaks can spoil a trailer's chances of being shown during The Game Awards, according to a new report about Marvel's Iron Man from EA",
-            "url": "https://www.polygon.com/iron-man-not-in-game-awards/",
-            "urlToImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/iron-man-game.png?w=1600&h=900&fit=crop",
-            "publishedAt": "2026-12-05T14:37:32Z",
-            "content": "While The Game Awards typically features dozens of new game announcements, some don't make the final cut. While we haven't had many public examples of why certain reveals are removed or kicked out of… [+1859 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Techpowerup.com"
-            },
-            "author": null,
-            "title": "Intel Confirms Hyper-Threading Flaw Across Multiple CPU Generations, No Fix Planned - TechPowerUp",
-            "description": "Intel's Hyper-Threading technology, which provides two virtual threads per CPU core, has been a topic of debate in recent years as Intel has reduced its reliance on this technology. In late November, Intel released a document highlighting a flaw in Hyper-Thre…",
-            "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
-            "urlToImage": "https://www.techpowerup.com/img/Sodzxmlgz2ea72tq.jpg",
-            "publishedAt": "2026-12-05T14:27:12Z",
-            "content": "This should only take a few seconds. If you have issues, please do contact us, we want to learn about any problems.\r\nDrag the handle to the target\r\nNeed help? Contact Us. Please mention your IP: 216.… [+8 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Forbes"
-            },
-            "author": "Forbes",
-            "title": "How To Break Up Lucia And Jason In ‘GTA 6’ For A Totally Different Game - Forbes",
-            "description": null,
-            "url": "https://www.forbes.com/sites/paultassi/2026/12/05/how-to-break-up-lucia-and-jason-in-gta-6-for-a-totally-different-game/",
-            "urlToImage": null,
-            "publishedAt": "2026-12-05T14:21:54Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Forbes"
-            },
-            "author": "Forbes",
-            "title": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question - Forbes",
-            "description": null,
-            "url": "https://www.forbes.com/sites/paultassi/2026/12/05/these-gta-6-online-leaks-cant-be-trusted-but-do-raise-a-key-question/",
-            "urlToImage": null,
-            "publishedAt": "2026-12-05T13:48:19Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "TrueAchievements"
-            },
-            "author": null,
-            "title": "The Game Awards 2026: How, where, and when to watch - TrueAchievements",
-            "description": "It's that time of year when we tune into The Game Awards to celebrate the last 12 months of gaming. Here's how, where, and when to watch this year's show.",
-            "url": "https://www.trueachievements.com/news/how-to-watch-the-game-awards-2026",
-            "urlToImage": "https://www.trueachievements.com/imgs/181592/how-to-watch-the-game-awards-2026.jpg",
-            "publishedAt": "2026-12-05T13:03:35Z",
-            "content": "We're now less than a week away from this year's big gaming awards show, and if you want to tune into the action, here's how, where, and when to watch The Game Awards 2026. The show airs on Thursday,… [+2439 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Visual Capitalist"
-            },
-            "author": "Sofie Gilbert",
-            "title": "The Popular Toy the Year You Were Born (1950-2025) - Visual Capitalist",
-            "description": "Explore the most iconic toys from 1950 to 2025, from Slinky and Barbie to Tamagotchi and Labubu, and discover how play has evolved.",
-            "url": "https://www.visualcapitalist.com/popular-toys-last-75-years/",
-            "urlToImage": "https://www.visualcapitalist.com/wp-content/uploads/2026/11/The-Popular-Toy-the-Year-You-Were-Born-Shareable.webp",
-            "publishedAt": "2026-12-05T12:55:19Z",
-            "content": "The Toys That Defined Generations of Childhood\r\nKey Takeaways\r\n<ul><li>From the Pet Rock in 1975 to the fidget spinner in 2017, some of the most memorable toy crazes have involved remarkably simple o… [+17848 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "X.com"
-            },
-            "author": "Grok",
-            "title": "Attack on Titan 3 Game Opening Animation Wows Fans - X",
-            "description": "The 96-second cinematic highlights dynamic Titan battles, expressive characters, and sharp lighting, earning raves like 'PURE IMAI CINEMA' and comparisons that favor it over past anime seasons. Directed by Imai at MAPPA—the studio behind the final anime seaso…",
-            "url": "https://x.com/i/trending/2128946174480789728",
-            "urlToImage": "https://pbs.twimg.com/media/HYtDyZoWcAEPfyI?format=jpg&name=medium",
-            "publishedAt": "2026-12-05T12:02:22Z",
-            "content": "Last updated 5 hours ago\r\nThe 96-second cinematic highlights dynamic Titan battles, expressive characters, and sharp lighting, earning raves like 'PURE IMAI CINEMA' and comparisons that favor it over… [+459 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "IMDb"
-            },
-            "author": "IMDb",
-            "title": "Fortnite Announces 10x Pirate Shop Access Odds For December 5 - IMDb",
-            "description": null,
-            "url": "https://www.imdb.com/news/ni66141479/?ref_\\\\u003dttnw_art_perm",
-            "urlToImage": null,
-            "publishedAt": "2026-12-05T11:35:35Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Jeremy White",
-            "title": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed - WIRED",
-            "description": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.",
-            "url": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
-            "urlToImage": "https://media.wired.com/photos/6b12a09f1a5b19482ad6b7b5/191:100/w_1280,c_limit/Pump%20and%20tubes.png",
-            "publishedAt": "2026-12-05T11:30:00Z",
-            "content": "Now, three months later, Dyson has confirmed to WIRED that the CameraJet will finally be back on sale in the US next week, part of a staggered rollout that has seen the embattled device gradually bro… [+1902 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "PhoneArena"
-            },
-            "author": "PhoneArena",
-            "title": "Galaxy S27 Ultra could get an iPhone 18 Pro-matching display upgrade, but Signature 27 is miles ahead - PhoneArena",
-            "description": null,
-            "url": "https://www.phonearena.com/news/s27-ultra-peak-brightness_id185375",
-            "urlToImage": null,
-            "publishedAt": "2026-12-05T10:19:21Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Gamegpu.com"
-            },
-            "author": "Evgen Kovalov",
-            "title": "GTA 6 Online will be released in May 2027 and will be sold separately for $40. - GameGPU",
-            "description": "New details about Rockstar Games' GTA 6 Online multiplayer mode have surfaced online. According to fresh insider information,...",
-            "url": "https://en.gamegpu.com/news/igry/gta-6-online-vyjdet-v-mae-2027-goda-i-budet-prodavatsya-otdelno-za-usd40",
-            "urlToImage": "https://gamegpu.com/images/1_2026/NEWS/Q4/Dec/4/Image_hwk97zhwk97zhwk9_gpu.webp#joomlaImage://local-images/1_2026/NEWS/Q4/Dec/4/Image_hwk97zhwk97zhwk9_gpu.webp?width=1920&height=1080",
-            "publishedAt": "2026-12-05T09:55:14Z",
-            "content": "New details about Rockstar Games' GTA 6 Online multiplayer mode have surfaced online. According to recent insider reports, the multiplayer will be completely free for all purchasers of the base game … [+1605 chars]"
         }
     ]
 }
