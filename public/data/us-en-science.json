@@ -1,7 +1,85 @@
 {
     "status": "ok",
-    "totalResults": 188,
+    "totalResults": 186,
     "articles": [
+        {
+            "source": {
+                "id": null,
+                "name": "NPR"
+            },
+            "author": "Chandelis Duster",
+            "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it - NPR",
+            "description": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA.",
+            "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+            "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6560x3690+0+467/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F19%2Fd5%2Fe891d97449b29cf1d330a9f20891%2Fgettyimages-2251246446.jpg",
+            "publishedAt": "2026-12-12T20:20:28Z",
+            "content": "Stargazers will have a chance to see bright and fast streaks across the sky this weekend as the annual Geminids meteor shower reaches its peak.\r\nThe Geminids, which occur each year in December, will … [+3058 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "ScienceAlert"
+            },
+            "author": "Ivan Farkas",
+            "title": "A 66-Million-Year-Old Skull Fell Into a Scientist's Hand. It Turned Out to Be a New Species of Turtle. - Yahoo",
+            "description": "It may reveal an evolutionary paradox.",
+            "url": "https://www.sciencealert.com/a-66-million-year-old-skull-fell-into-a-scientists-hand-it-turned-out-to-be-a-new-species-of-turtle",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/e630e2dcd6fbc16f33bbc4d7b32cf8723a453932429bfd62b5801eaa00c32eb2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsciencealert_160%2F557fb3c30b0deb855286f156df7cd94e.png",
+            "publishedAt": "2026-12-12T16:00:00Z",
+            "content": "There's an old saying: what happens on islands stays on islands. \r\nEarth's beings are at the mercy of our restless planet's shifting surface, and evolution follows, birthing unique evolutionary linea… [+4135 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Futura"
+            },
+            "author": "Futura Team, Futura Team",
+            "title": "In an African desert, eagles kill full-grown baboons weighing up to 60 pounds. The skulls they leave behind suggest birds of prey could also have hunted early human ancestors - Futura, le média qui explore le monde",
+            "description": "For an olive baboon in the desert cliffs of northeastern Chad, an encounter with a hungry eagle may have ended fatally. For a team of scientists, the discovery of its remains offered unexpected evidence of what could have been a dramatic attack. Catherine Hob…",
+            "url": "https://www.futura-sciences.com/en/in-an-african-desert-eagles-kill-full-grown-baboons-weighing-up-to-60-pounds-the-skulls-they-leave-behind-suggest-birds-of-prey-could-also-have-hunted-early-human-ancestors_904216/",
+            "urlToImage": "https://www.futura-sciences.com/en/wp-content/uploads/2026/12/Liz-Leyden.jpg",
+            "publishedAt": "2026-12-12T14:22:48Z",
+            "content": "For an olive baboon in the desert cliffs of northeastern Chad, an encounter with a hungry eagle may have ended fatally. For a team of scientists, the discovery of its remains offered unexpected evide… [+4012 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Space.com"
+            },
+            "author": "Jeff Spry",
+            "title": "Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video) - Space",
+            "description": "'You really feel your place in the universe. How small of a speck we are in the universe.'",
+            "url": "https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video",
+            "urlToImage": "https://cdn.mos.cms.futurecdn.net/gjP5RDdRuctD9QMHivtxAL-1920-80.png",
+            "publishedAt": "2026-12-12T13:00:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Sci.news"
+            },
+            "author": "Enrico de Lazaro",
+            "title": "Spear-Snouted Marine Crocodile Cruised Colombia’s Cretaceous Seas - Sci.News",
+            "description": "A new genus and species of metriorhynchoid thalattosuchian crocodyliform has been identified from a relatively complete skull found nearly two decades ago in northern Colombia.",
+            "url": "https://www.sci.news/paleontology/supkwa-santanderensis-15259.html",
+            "urlToImage": "https://cdn.sci.news/images/2026/12/image_15259f-Supkwa-santanderensis.jpg",
+            "publishedAt": "2026-12-12T00:14:18Z",
+            "content": "A new genus and species of metriorhynchoid thalattosuchian has been identified from a relatively complete skull found nearly two decades ago in northern Colombia.\r\nLife reconstruction of Supkwa santa… [+3592 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Phys.Org"
+            },
+            "author": null,
+            "title": "Next-generation ALMA Band 6 receiver achieves first light - Phys.org",
+            "description": "The state-of-the-art Band 6 Version 2 receiver for the Atacama Large Millimeter/submillimeter Array (ALMA) has achieved first light. For the first time, the prototype detected radio signals from the sky on an ALMA antenna. The successful test marks a mileston…",
+            "url": "https://phys.org/news/2026-12-generation-alma-band.html",
+            "urlToImage": "https://scx2.b-cdn.net/gfx/news/2026/a-close-up-of-the-alma.jpg",
+            "publishedAt": "2026-12-11T22:00:04Z",
+            "content": "The state-of-the-art Band 6 Version 2 receiver for the Atacama Large Millimeter/submillimeter Array (ALMA) has achieved first light. For the first time, the prototype detected radio signals from the … [+4401 chars]"
+        },
         {
             "source": {
                 "id": null,
@@ -17,6 +95,19 @@
         },
         {
             "source": {
+                "id": null,
+                "name": "Phys.Org"
+            },
+            "author": null,
+            "title": "Electrons gain a speed limit as simulated graphene cools below 10 kelvin - Phys.org",
+            "description": "Solid-state physicist Lukas Janssen and his postdoctoral researcher Zi Hong Liu explore how electrons behave in solids. They simulated bilayer graphene: two stacked layers of carbon, each just one atom thick. When the simulated material is cooled below 10 kel…",
+            "url": "https://phys.org/news/2026-12-electrons-gain-limit-simulated-graphene.html",
+            "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/einstein-on-a-quantum.jpg",
+            "publishedAt": "2026-12-11T20:40:06Z",
+            "content": "Solid-state physicist Lukas Janssen and his postdoctoral researcher Zi Hong Liu explore how electrons behave in solids. They simulated bilayer graphene: two stacked layers of carbon, each just one at… [+3269 chars]"
+        },
+        {
+            "source": {
                 "id": "ars-technica",
                 "name": "Ars Technica"
             },
@@ -27,6 +118,58 @@
             "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-1152x648.jpg",
             "publishedAt": "2026-12-11T20:07:30Z",
             "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Jalopnik"
+            },
+            "author": "Nicholas Werner",
+            "title": "Just Like You, NASA Wants An Italian Villa (On The Moon) - Jalopnik",
+            "description": "Sadly for those astronauts, there will be fewer fountains and Ferraris, but a whole lot more scientific equipment.",
+            "url": "https://www.jalopnik.com/2342028/nasa-italian-villa-moonbase/",
+            "urlToImage": "https://www.jalopnik.com/img/gallery/just-like-you-nasa-wants-an-italian-villa-on-the-moon/l-intro-1796914664.jpg",
+            "publishedAt": "2026-12-11T19:25:00Z",
+            "content": "On Tuesday, NASA signed an agreement with its Italian counterpart ASI for the latter to create the Multi-Purpose Habitation module, the first lunar home announced for the Moon Base project. Yes, just… [+1534 chars]"
+        },
+        {
+            "source": {
+                "id": "wired",
+                "name": "Wired"
+            },
+            "author": "Jorge Garay",
+            "title": "Here’s How to Observe the Andromeda Galaxy This Weekend - WIRED",
+            "description": "This time of year provides ideal conditions to observe our galactic neighbor, which on dark nights such as those this weekend, can appear in the sky as large as the full moon.",
+            "url": "https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/",
+            "urlToImage": "https://media.wired.com/photos/6b1c387a9bc60733f9990d5f/191:100/w_1280,c_limit/1085291334",
+            "publishedAt": "2026-12-11T19:24:00Z",
+            "content": "The Andromeda galaxy is our close neighbor, in a cosmic sense. It is only 2.5 million light-years from Earth. Larger than our own, this neighboring galaxy is home to about one trillion stars. Scienti… [+3253 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Space.com"
+            },
+            "author": "Robert Lea",
+            "title": "Not guilty! Black holes may not kill their galaxies after all - Space",
+            "description": "\"If the central black holes were routinely clearing out the centers of their galaxies, we would expect to see galaxies with active black holes running low on gas. We don't.\"",
+            "url": "https://www.space.com/astronomy/black-holes/not-guilty-black-holes-may-not-kill-their-galaxies-after-all",
+            "urlToImage": "https://cdn.mos.cms.futurecdn.net/r4KHPv3XAqakKz9nbQsZX4-2000-80.png",
+            "publishedAt": "2026-12-11T17:00:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Futurism"
+            },
+            "author": "Joe Wilkins",
+            "title": "Congressional Report Finds That Trump Has Caused Profound, Long-Term Damage to NASA - Futurism",
+            "description": "Donald Trump's austerity regime has destroyed the trust once felt between NASA staffers and management, creating new risks for the agency.",
+            "url": "https://futurism.com/space/congressional-report-nasa-austerity-trump-regime",
+            "urlToImage": "https://futurism.com/wp-content/uploads/2026/12/congressional-report-trump-danger-nasa.jpg?w=1200",
+            "publishedAt": "2026-12-11T16:51:46Z",
+            "content": "Can’t-miss innovations from the bleeding edge of science and tech\r\nDonald Trump’s drastic cuts to NASA during his second administration have furloughed thousands of top researchers, shelved important… [+2255 chars]"
         },
         {
             "source": {
@@ -57,6 +200,19 @@
         {
             "source": {
                 "id": null,
+                "name": "Gizmodo.com"
+            },
+            "author": "Ellyn Lapointe",
+            "title": "Voyager 1 Is Finally Sending Data Back to Earth Again - Gizmodo",
+            "description": "After weeks of silence, Voyager 1 finally resumed sending engineering data back to Earth on Tuesday, a sign that engineers are getting to the bottom of what caused the communication blackout.",
+            "url": "https://gizmodo.com/voyager-1-has-finally-started-communicating-with-nasa-again-2000851746",
+            "urlToImage": "https://gizmodo.com/app/uploads/2026/12/voyager-1-1200x675.jpg",
+            "publishedAt": "2026-12-11T15:45:57Z",
+            "content": "It’s been an exciting yet harrowing few weeks for NASA’s Voyager 1 spacecraft. The interstellar probe recently became the first human-made object to reach a distance of one light-day from Earth, but … [+3050 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Abcnews.com"
             },
             "author": "ABC News - Breaking News, Latest News and Videos",
@@ -79,6 +235,19 @@
             "urlToImage": "https://cdn.mos.cms.futurecdn.net/JJvkU2yC3x3PsMuRQRuHB8-1920-80.png",
             "publishedAt": "2026-12-11T15:00:00Z",
             "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Futurism"
+            },
+            "author": "Victor Tangermann",
+            "title": "NASA Probe Detects Unknown Structures at Far Reaches of Solar System - Futurism",
+            "description": "NASA’s Interstellar Mapping and Acceleration Probe has made a baffling discovery while mapping the very edges of the solar system.",
+            "url": "https://futurism.com/artificial-intelligence/nasa-probe-unknown-structure-reaches-solar-system",
+            "urlToImage": "https://futurism.com/wp-content/uploads/2026/12/nasa-probe-unknown-structure-reaches-solar-system.jpg?w=1200",
+            "publishedAt": "2026-12-11T14:44:21Z",
+            "content": "Can’t-miss innovations from the bleeding edge of science and tech\r\nNASAs Interstellar Mapping and Acceleration Probe (IMAP), which has been orbiting the Sun a million miles from Earth for the last te… [+2981 chars]"
         },
         {
             "source": {
@@ -134,6 +303,32 @@
         },
         {
             "source": {
+                "id": null,
+                "name": "Futura"
+            },
+            "author": "Futura Team, Pia Gray, Futura Team and Pia Gray",
+            "title": "In 1962, a geologist lived two months in a cave with no clock. He came out thinking it was August - Futura, le média qui explore le monde",
+            "description": "Siffre originally went underground to study geology. In 1961, his group had discovered a subterranean glacier about 43 miles (70 kilometers) from Nice. He first planned a 15 day stay to examine the ice, he told Cabinet magazine in 2008, before realizing two w…",
+            "url": "https://www.futura-sciences.com/en/in-1962-a-geologist-lived-two-months-in-a-cave-with-no-clock-he-came-out-thinking-it-was-august-c1_904483/",
+            "urlToImage": "https://www.futura-sciences.com/en/wp-content/uploads/2026/12/jeromey-balderrama-rmFu1RUHCB0-unsplash.jpg",
+            "publishedAt": "2026-12-11T10:13:15Z",
+            "content": "Siffre originally went underground to study geology. In 1961, his group had discovered a subterranean glacier about 43 miles (70 kilometers) from Nice. He first planned a 15 day stay to examine the i… [+3574 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Oceanographic Magazine"
+            },
+            "author": "Rob Hutchins",
+            "title": "How much warming would tip Antarctica's largest ice shelves? - Oceanographic Magazine",
+            "description": "Antarctica's Ross and Filchner-Ronne ice shelves could hit tipping points at around 4°C and 5.5°C of warming.",
+            "url": "https://oceanographicmagazine.com/news/how-much-warming-would-tip-antarcticas-largest-ice-shelves/",
+            "urlToImage": "https://cdn.oceanographicmagazine.com/wp-content/uploads/2026/12/11085419/Pete-Bucktrout-scaled.jpg",
+            "publishedAt": "2026-12-11T10:09:02Z",
+            "content": "Antarctica's two largest ice shelves, the Ross and Filchner-Ronne, could reach tipping points at around 4°C and 5.5°C of warming, new research finds, but rapid emissions cuts could prevent it.\r\nAntar… [+1778 chars]"
+        },
+        {
+            "source": {
                 "id": "the-washington-post",
                 "name": "The Washington Post"
             },
@@ -170,6 +365,19 @@
             "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/astronomers-discover-d-1.jpg",
             "publishedAt": "2026-12-11T00:00:04Z",
             "content": "Astronomers using the W. M. Keck Observatory on Maunakea, Hawaii Island, have discovered a dark matterdominated galaxy at the western end of a trail of galaxies previously found to be deficient in da… [+6539 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Phys.Org"
+            },
+            "author": null,
+            "title": "Firing harpoons into a moon crater could build a giant radio telescope - Phys.org",
+            "description": "A radio telescope on the far side of the moon has been a favorite concept here at UT for a number of years now. There are so many advantages to such a system that it seems almost criminal not to consider one, especially before we start sending too many other …",
+            "url": "https://phys.org/news/2026-12-harpoons-moon-crater-giant-radio.html",
+            "urlToImage": "https://scx2.b-cdn.net/gfx/news/2026/artists-depiction-of-t.jpg",
+            "publishedAt": "2026-12-10T23:50:01Z",
+            "content": "A radio telescope on the far side of the moon has been a favorite concept here at UT for a number of years now. There are so many advantages to such a system that it seems almost criminal not to cons… [+6182 chars]"
         },
         {
             "source": {
@@ -421,6 +629,19 @@
         {
             "source": {
                 "id": null,
+                "name": "Discoverwildlife.com"
+            },
+            "author": "Melissa Hobson",
+            "title": "Something huge below the surface is pulling the Atlantic Ocean apart. Scientists are astonished by what this means - BBC Wildlife Magazine",
+            "description": "Stretching thousands of miles beneath the Atlantic Ocean, this vast underwater mountain range is slowly pushing four tectonic plates apart",
+            "url": "https://www.discoverwildlife.com/animal-facts/marine-animals/mid-atlantic-ridge",
+            "urlToImage": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/9ac494a4-627d-4fea-a827-dcf588dd6f96/70100b50-04b5-43b8-a396-3e11ad7ae7f1/thumbnails/4c2abcf5-02f7-4a6d-90e4-eb6624e5b778.jpg?appId=f347d34d-c1a6-4a00-b570-b78c2dcb3211&platform=WEB&w=1200",
+            "publishedAt": "2026-12-10T13:39:30Z",
+            "content": "Theres an underwater mountain in the middle of the Atlantic Ocean where tectonic plates are being torn apart and its making the ocean wider. The Mid-Atlantic Ridge is part of the worlds longest mount… [+4898 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "PetaPixel"
             },
             "author": "Matt Growcoot",
@@ -603,6 +824,19 @@
         {
             "source": {
                 "id": null,
+                "name": "Sci.news"
+            },
+            "author": "Enrico de Lazaro",
+            "title": "Neanderthals Rubbed Red Ochre into Animal Hides, Archaeologists Find - Sci.News",
+            "description": "Red ochre, an iron-rich earth material, has long fascinated archaeologists studying Neanderthals, who used it at least 250,000 years ago.",
+            "url": "https://www.sci.news/archaeology/neanderthal-red-ochre-15252.html",
+            "urlToImage": "https://cdn.sci.news/images/2013/10/image_1475f-Neanderthal.jpg",
+            "publishedAt": "2026-12-10T00:04:19Z",
+            "content": "Red ochre, an iron-rich earth material, has long fascinated archaeologists studying Neanderthals, who used it at least 250,000 years ago. But what they actually did with it has been a matter of specu… [+4698 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Phys.Org"
             },
             "author": null,
@@ -651,6 +885,19 @@
             "urlToImage": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11344-3/MediaObjects/41586_2026_11344_Fig1_HTML.png",
             "publishedAt": "2026-12-09T21:58:07Z",
             "content": "<li>mejkal, L., González-Hernández, R., Jungwirth, T. &amp; Sinova, J. Crystal time-reversal symmetry breaking and spontaneous Hall effect in collinear antiferromagnets. Sci. Adv.6, eaaz8809 (2020).\r… [+12120 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Nature.com"
+            },
+            "author": null,
+            "title": "Superbubble breakout shapes the Milky Way and the Radcliffe Wave - Nature",
+            "description": "A three-dimensional dust map shows that stellar feedback has fragmented the Milky Way into superbubbles, explaining local gas structures, including the Radcliffe Wave.",
+            "url": "https://www.nature.com/articles/s41586-026-11364-z",
+            "urlToImage": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11364-z/MediaObjects/41586_2026_11364_Fig1_HTML.png",
+            "publishedAt": "2026-12-09T21:58:04Z",
+            "content": "<li>Lin, C. &amp; Shu, F. H. On the spiral structure of disk galaxies. Astrophys. J.140, 646655 (1964).\r\nArticle \r\n MathSciNet \r\nGoogle Scholar \r\n</li><li>Shu, F. H. Six decades of spiral density wav… [+13793 chars]"
         },
         {
             "source": {
@@ -807,19 +1054,6 @@
             "urlToImage": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11385-8/MediaObjects/41586_2026_11385_Fig1_HTML.png",
             "publishedAt": "2026-12-09T16:40:46Z",
             "content": "<li>Sun, H. et al. Signatures of superconductivity near 80 K in a nickelate under high pressure. Nature621, 493498 (2023).\r\nArticle \r\n PubMed \r\nGoogle Scholar \r\n</li><li>Zhu, Y. et al. Superconductiv… [+9820 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Nature.com"
-            },
-            "author": null,
-            "title": "Superbubble breakout shapes the Milky Way and the Radcliffe Wave - Nature",
-            "description": "A three-dimensional dust map shows that stellar feedback has fragmented the Milky Way into superbubbles, explaining local gas structures, including the Radcliffe Wave.",
-            "url": "https://www.nature.com/articles/s41586-026-11364-z",
-            "urlToImage": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11364-z/MediaObjects/41586_2026_11364_Fig1_HTML.png",
-            "publishedAt": "2026-12-09T16:39:16Z",
-            "content": "<li>Lin, C. &amp; Shu, F. H. On the spiral structure of disk galaxies. Astrophys. J.140, 646655 (1964).\r\nArticle \r\n MathSciNet \r\nGoogle Scholar \r\n</li><li>Shu, F. H. Six decades of spiral density wav… [+13793 chars]"
         },
         {
             "source": {
@@ -1002,6 +1236,19 @@
             "urlToImage": "https://s.hdnux.com/photos/01/70/11/70/31497771/3/rawImage.jpg",
             "publishedAt": "2026-12-09T12:03:13Z",
             "content": "Few things scar the land as overtly and irrevocably as an asteroid impact. So extreme are the forces that shape these craters that some blasted out hundreds of millions of years ago remain visible to… [+8889 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Nature.com"
+            },
+            "author": null,
+            "title": "Observation of quantum entanglement between free electrons and photons - Nature",
+            "description": "Unlike other combinations of particles and excitations, electrons and photons have never been observed in an entangled state. Now, quantum entanglement between a free electron and the photon it generates is shown using an electron microscope.",
+            "url": "https://www.nature.com/articles/s41567-026-03508-9",
+            "urlToImage": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41567-026-03508-9/MediaObjects/41567_2026_3508_Fig1_HTML.png",
+            "publishedAt": "2026-12-09T11:43:33Z",
+            "content": "<li>Compton, A. H. A quantum theory of the scattering of X-rays by light elements. Phys. Rev.21, 483502 (1923).\r\nArticle \r\nGoogle Scholar \r\n</li><li>Fan, X., Myers, T. G., Sukra, B. A. D. &amp; Gabri… [+10107 chars]"
         },
         {
             "source": {
@@ -1997,6 +2244,19 @@
                 "name": "Nature.com"
             },
             "author": null,
+            "title": "AI agents for biology - Nature",
+            "description": "AI agents use large language models and scientific tools to help biologists conduct computational analysis, perform literature reviews and discover new biological insights.",
+            "url": "https://www.nature.com/articles/s41592-026-03418-x",
+            "urlToImage": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41592-026-03418-x/MediaObjects/41592_2026_3418_Fig1_HTML.png",
+            "publishedAt": "2026-12-07T10:36:14Z",
+            "content": "<li>Model Context Protocol Contributors. Model Context Protocol (MCP) specification. Version 2026-07-28. https://modelcontextprotocol.io/specification/2026-07-28 (2026).\r\n</li><li>Swanson, K., Wu, W.… [+850 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Nature.com"
+            },
+            "author": null,
             "title": "Nucleic acid sequence design and protein–DNA specificity prediction with NA-MPNN - Nature",
             "description": "NA-MPNN is a deep learning model that designs nucleic acid sequences compatible with target three-dimensional structures and predicts protein–DNA binding specificity.",
             "url": "https://www.nature.com/articles/s41592-026-03313-5",
@@ -2159,292 +2419,6 @@
             "urlToImage": "https://a-z-animals.com/media/2022/07/iStock-1240552656.jpg",
             "publishedAt": "2026-12-06T21:47:00Z",
             "content": "<ul><li>Pest controllers kept applying the right poison, yet the mice kept coming. A tail clip in the mail helped explain why.</li><li>Rats and mice share the same cities and the same poisons, but th… [+5903 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Science Daily"
-            },
-            "author": null,
-            "title": "Astronomers are running out of time to study a bizarre giant planet - Science Daily",
-            "description": "Astronomers have discovered an extreme planet that circles a scorching-hot star every two days in a bizarre orbit that hints at a violent cosmic past. The rare discovery could reveal how giant planets migrate and evolve, but scientists only have until around …",
-            "url": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm",
-            "urlToImage": "https://www.sciencedaily.com/images/1920/ultra-hot-jupiter-illustration.webp",
-            "publishedAt": "2026-12-06T21:14:44Z",
-            "content": "An international team of astronomers, including researchers from the University of Tokyo, has discovered a rare giant planet with an exceptionally unusual orbit. The planet, known as TOI-1355 b, race… [+3421 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "A-z-animals.com"
-            },
-            "author": "Jeremy Phillips",
-            "title": "Locusts eat a badly wounded neighbor when it gives off 10 times more of one smell, scientists found - A-Z Animals",
-            "description": "A badly wounded young locust gives off a scent made by bacteria in its blood, and starving neighbors follow it to eat the injured one, scientists reported in November 2026.",
-            "url": "https://a-z-animals.com/articles/locusts-eat-wounded-neighbor-smell/",
-            "urlToImage": "https://a-z-animals.com/media/2026/12/migratory-locust-on-branch.jpg",
-            "publishedAt": "2026-12-06T18:17:00Z",
-            "content": "<ul><li>A wounded locust's smell can mean help or a death sentence, depending on how deep the injury goes.</li><li>Eating a hurt neighbor may hand the cannibal an unexpected gift.</li><li>Crowded loc… [+7223 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Phys.Org"
-            },
-            "author": null,
-            "title": "Researchers gain rare access near Area 51 to search for Earth's earliest animals - Phys.org",
-            "description": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapon…",
-            "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html",
-            "urlToImage": "https://scx2.b-cdn.net/gfx/news/2026/researchers-gain-rare.jpg",
-            "publishedAt": "2026-12-06T17:30:01Z",
-            "content": "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest … [+4737 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Interesting Engineering"
-            },
-            "author": "Kaushal Kishore",
-            "title": "44 Byzantine gold coins hidden during war reveal fortune abandoned 1,400 years ago - Yahoo",
-            "description": "A hoard of 44 solid gold coins were apparently hidden in the foundations of an ancient stone structure in the northern Israeli town of Banias.",
-            "url": "https://interestingengineering.com/science/gold-hoard-byzantine-rule-ancient-banias",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/cdcc0745a52a803ff2f5fce438130415e2297422541eb914584a00dc38798e9a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finteresting_engineering_646%2Ff90bf591ab3239474f79335b50df5666.jpg",
-            "publishedAt": "2026-12-06T17:30:00Z",
-            "content": "Archaeologists have found a hoard of 44 solid gold coins weighing around six ounces (170 grams) which were apparently hidden in the foundations of an ancient stone structure in the northern Israeli t… [+3416 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "World Atlas"
-            },
-            "author": "Olivia Harper",
-            "title": "What A Clear-Cut Looks Like After 50 Years - WorldAtlas",
-            "description": "A Pacific Northwest clearcut looks like a forest again after 50 years, but its even-aged trees, bare floor, and thirsty streams are far from old growth.",
-            "url": "https://www.worldatlas.com/forests/what-a-clear-cut-looks-like-after-50-years.html",
-            "urlToImage": "https://www.worldatlas.com/r/w1200-q80/upload/03/86/79/shutterstock-2404997393-s3cdn.jpg",
-            "publishedAt": "2026-12-06T17:00:00Z",
-            "content": "Fifty years after loggers clear a hillside in the Pacific Northwest, the slope looks like a forest again. Douglas firs stand shoulder to shoulder, and on good ground many top 100 feet (30 meters). St… [+6229 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "ScienceAlert"
-            },
-            "author": "David Nield",
-            "title": "The Moon May Affect Your Sleep in a Way Scientists Didn't Expect - ScienceAlert",
-            "description": "Sleep is essential to survival, and evolution has made sure that we usually bank our shut-eye when being awake isn't really advantageous.",
-            "url": "https://www.sciencealert.com/the-moon-may-affect-your-sleep-in-a-way-scientists-didnt-expect",
-            "urlToImage": "https://www.sciencealert.com/images/2026/12/BrightMoon.jpg",
-            "publishedAt": "2026-12-06T15:01:30Z",
-            "content": "Sleep is essential to survival, and evolution has made sure that we usually bank our shut-eye when being awake isn't really advantageous. \r\nOur ancient ancestors wouldn't have been able to hunt, navi… [+4217 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Phys.Org"
-            },
-            "author": "Sandee Oster",
-            "title": "Rare Texas bison jump shows Southern Plains hunters drove herds off the same cliff for 3,000 years - Phys.org",
-            "description": "For thousands of years, groups of Native Americans would drive frenzied herds of bison over cliff edges to their deaths. The gory massacre below would become a bounty of meat, fat and other spoils. Called bison jumping, the phenomenon is well known in the Nor…",
-            "url": "https://phys.org/news/2026-11-rare-texas-bison-southern-plains.html",
-            "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/rare-texas-bison-jump.jpg",
-            "publishedAt": "2026-12-06T14:20:03Z",
-            "content": "For thousands of years, groups of Native Americans would drive frenzied herds of bison over cliff edges to their deaths. The gory massacre below would become a bounty of meat, fat and other spoils. C… [+4101 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Space.com"
-            },
-            "author": "Hanneke Weitering",
-            "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station - Space",
-            "description": "The STS-88 crew on shuttle Endeavour brought Unity to Zarya and connected the two components in orbit.",
-            "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026",
-            "urlToImage": "https://cdn.mos.cms.futurecdn.net/wzJPVDUxKAtPVHtcFsK5of-1920-80.jpg",
-            "publishedAt": "2026-12-06T14:07:22Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Southernliving.com"
-            },
-            "author": "https://www.facebook.com/SouthernLiving/",
-            "title": "Why Are Crows So Loud In The Morning? Here’s What All That Cawing Could Mean - Southern Living",
-            "description": "Why are crows so loud in the morning? Their cawing can signal social contact, territory, food, or nearby threats.",
-            "url": "https://www.southernliving.com/why-crows-seem-so-loud-in-the-morning-and-what-it-means-12338307",
-            "urlToImage": "https://www.southernliving.com/thmb/bCGy3tXeeDcSme_4f3Kmyrt21Mo=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-2211263841-925e226bc91b4422849bae5f252c5d8b.jpg",
-            "publishedAt": "2026-12-06T13:38:00Z",
-            "content": "Crows are one of the more vocal feathered friends that visit your yard. You may have even been woken by a chorus of cawing outside your window, particularly in the spring. Thats because crows arent e… [+4164 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "ScienceAlert"
-            },
-            "author": "Michael Irving",
-            "title": "These Mysterious Ancient Stones May Have Altered Human Evolution. Here's Why. - ScienceAlert",
-            "description": "In a cave in Israel, a strange assortment of colorful stones may be more important than we realize.",
-            "url": "https://www.sciencealert.com/these-mysterious-ancient-stones-may-have-altered-human-evolution-heres-why",
-            "urlToImage": "https://www.sciencealert.com/images/2026/12/human-keepsakes.jpg",
-            "publishedAt": "2026-12-06T13:03:27Z",
-            "content": "In a cave in Israel, a strange assortment of colorful stones may be more important than we realize.\r\nHundreds of thousands of years ago, these stones may just have altered the course of human evoluti… [+4867 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Forbes"
-            },
-            "author": "Forbes",
-            "title": "Close-Up Photographer Of The Year: Nature’s Secrets In 21 Shortlisted Photos - Forbes",
-            "description": null,
-            "url": "https://www.forbes.com/sites/ceciliarodriguez/2026/12/06/close-up-photographer-of-the-year-natures-secrets-in-21-shortlisted-photos/",
-            "urlToImage": null,
-            "publishedAt": "2026-12-06T13:00:32Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": "newsweek",
-                "name": "Newsweek"
-            },
-            "author": "Amanda Greenwood",
-            "title": "Scientific Breakthrough Could Slash Interstellar Travel to 20 Years - Newsweek",
-            "description": "Scientists have developed an ultrathin material that could help light-powered spacecraft reach Alpha Centauri in just 20 years.",
-            "url": "https://www.newsweek.com/scientific-breakthrough-could-slash-interstellar-travel-to-20-years-12798032",
-            "urlToImage": "https://assets.newsweek.com/wp-content/uploads/2026/12/Copy-of-3-2-image-2026-12-06T121056-583.png?w=1200&crop=1",
-            "publishedAt": "2026-12-06T12:43:00Z",
-            "content": "Scientists are developing an incredibly thin spacecraft that could one day make it possible to reach another star system in just over 20 years, potentially transforming the future of space exploratio… [+4598 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Jalopnik"
-            },
-            "author": "Jackson Lambros",
-            "title": "At The Edge Of Our Solar System, NASA's Voyager 1 Found A 'Wall Of Fire' - AOL.com",
-            "description": "Voyager 1 and 2 traveled billions of miles to reach the heliopause, showing how the Sun's magnetic influence marks the boundary of our solar system.",
-            "url": "https://www.jalopnik.com/2030006/nasa-voyager-1-finds-wall-of-fire-solar-system-edge/",
-            "urlToImage": "https://hermes.media.static.aol.com/media/2026/12/06/c6db2c14-6d1c-37e8-8e38-383720850480/ce8fae1b-5bc8-46f0-88a8-d294dc24400b.jpg",
-            "publishedAt": "2026-12-06T11:35:00Z",
-            "content": "Nothing manmade has reached further from Earth than the Voyager series of spacecraft. Hurtling away from the sun at 38,000 miles an hour, the duo have now traveled over 12 billion miles, with Voyager… [+3346 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Live Science"
-            },
-            "author": "Brandon Specktor",
-            "title": "Closest black hole to Earth uncovered in Gaia telescope's map of 2.8 billion Milky Way stars - Live Science",
-            "description": "Hidden in the Gaia space telescope's incredible new map of the Milky Way are 23 newfound \"dormant\" black holes, including the closest black hole to Earth ever detected.",
-            "url": "https://www.livescience.com/space/black-holes/closest-black-hole-to-earth-uncovered-in-record-breaking-map-of-milky-way-stars-space-photo-of-the-week",
-            "urlToImage": "https://cdn.mos.cms.futurecdn.net/HsWSuYG7p4KSPMXMqMHE2b-1999-80.jpg",
-            "publishedAt": "2026-12-06T11:00:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Space.com"
-            },
-            "author": "Keith Cooper",
-            "title": "Do black holes destroy information? - Space",
-            "description": "The universe needs to conserve information to satisfy quantum physics, and the loss of that information down black holes is a paradox that has puzzled theoretical physicists for decades.",
-            "url": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information",
-            "urlToImage": "https://cdn.mos.cms.futurecdn.net/B7hCh33mRC43LZBWJcduvd-1920-80.jpg",
-            "publishedAt": "2026-12-06T11:00:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": "newsweek",
-                "name": "Newsweek"
-            },
-            "author": "Amanda Greenwood",
-            "title": "Scientists Find Evidence of 4 Huge Hidden Tunnels on the Moon - Newsweek",
-            "description": "Scientists have found evidence of four possible tunnels beneath the Moon that could provide natural shelter for astronauts.",
-            "url": "https://www.newsweek.com/scientists-find-evidence-of-4-huge-hidden-tunnels-on-the-moon-12797948",
-            "urlToImage": "https://assets.newsweek.com/wp-content/uploads/2026/12/Copy-of-3-2-image-2026-12-06T101615-906.png?w=1200&crop=1",
-            "publishedAt": "2026-12-06T10:46:00Z",
-            "content": "Scientists believe they may have uncovered evidence that four enormous tunnels, known as lava tubes, are lying hidden beneath the Moon's surface, raising the possibility that these underground spaces… [+6465 chars]"
-        },
-        {
-            "source": {
-                "id": "wired",
-                "name": "Wired"
-            },
-            "author": "Perri Thaler",
-            "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed - WIRED",
-            "description": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
-            "url": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/",
-            "urlToImage": "https://media.wired.com/photos/6b0fee200f68a2c8b8582e86/191:100/w_1280,c_limit/Mapping-ISM-cr.NASA-Lede.jpg",
-            "publishedAt": "2026-12-06T10:30:00Z",
-            "content": "But the map didnt appear to be broken. Shelest saw no evidence of artifacts or random statistical noise in the 3D grid. Instead, the unstable ISM formed massive, coherent blankets that wrapped around… [+1603 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Live Science"
-            },
-            "author": "Skyler Ware",
-            "title": "How many black holes are in the Milky Way? - Live Science",
-            "description": "Scientists have observed only a tiny fraction of the black holes predicted to exist. How many are there in our galaxy?",
-            "url": "https://www.livescience.com/space/black-holes/how-many-black-holes-are-in-the-milky-way",
-            "urlToImage": "https://cdn.mos.cms.futurecdn.net/Nrq9EdQqhYjCe932B7jnnV-2546-80.jpg",
-            "publishedAt": "2026-12-06T10:00:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "ScienceAlert"
-            },
-            "author": "Esra Öz",
-            "title": "Scientists May Have Found The Brain's Hidden Sleep Switch – And How to Turn It Off - Yahoo",
-            "description": "Don't try this at home.",
-            "url": "https://www.sciencealert.com/scientists-may-have-found-the-brains-hidden-sleep-switch-and-how-to-turn-it-off",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/82b1c154d38342e967ce08f84b0417bb77f1da518cad2cafb87af14bd992c251/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsciencealert_160%2Ff8f64feceadd715c6fdfedf22388d9c2.jpg",
-            "publishedAt": "2026-12-06T10:00:00Z",
-            "content": "Adults are generally advised to get 7 to 9 hours of sleep each night. But what if 4 or 5 could leave us just as rested?\r\nScientists studying how the brain tracks our need for sleep found a clue in mi… [+4815 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "The List"
-            },
-            "author": "Kristin Conard",
-            "title": "Quote Of The Day By Albert Einstein: 'Men Are Like Bicycles. It's Only Easy To...' - The List",
-            "description": "As Albert Einstein once wrote to his son, who was struggling at the time, \"Men are like bicycles. It's only easy to keep your balance when you are on the move.\"",
-            "url": "https://www.thelist.com/2333278/quote-of-the-day-albert-einstein-men-are-like-bicycles/",
-            "urlToImage": "https://www.thelist.com/img/gallery/quote-of-the-day-by-albert-einstein-men-are-like-bicycles-its-only-easy-to/l-intro-1796207004.jpg",
-            "publishedAt": "2026-12-06T09:45:00Z",
-            "content": "There are few people throughout history whose ideas have redefined how we approach the way the world works like Albert Einstein. The renowned physicist's papers on the general theory of relativity, f… [+1485 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Science Daily"
-            },
-            "author": null,
-            "title": "The same physics that holds matter together could be driving the universe apart - Science Daily",
-            "description": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion …",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
-            "urlToImage": "https://www.sciencedaily.com/images/1920/astrophysics-atomic-physics.webp",
-            "publishedAt": "2026-12-06T07:35:13Z",
-            "content": "For almost 30 years, physicists have been searching for an explanation for one of the greatest mysteries in modern science: What is causing the expansion of the universe to accelerate?The phenomenon … [+4447 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "NASA"
-            },
-            "author": "Robert Nemiroff, Jerry Bonnell, Cecilia Chirenti, Keighley Rockcliffe",
-            "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind - NASA Science (.gov)",
-            "description": null,
-            "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-            "urlToImage": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=360&h=384&fit=clip",
-            "publishedAt": "2026-12-06T05:05:00Z",
-            "content": "Explanation: What does the solar wind sound like? A wind of fast moving particles blows out from our Sun, and although space transmits sound poorly, particle impact and variable-field data from NASA'… [+776 chars]"
         }
     ]
 }
