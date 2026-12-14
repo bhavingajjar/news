@@ -1,7 +1,150 @@
 {
     "status": "ok",
-    "totalResults": 333,
+    "totalResults": 343,
     "articles": [
+        {
+            "source": {
+                "id": null,
+                "name": "Windows Central"
+            },
+            "author": "Jez Corden",
+            "title": "Is 'The Simpsons Hit & Run' the end of \"day one\" with Xbox Game Pass? - Windows Central",
+            "description": "The new Simpsons: Hit & Run remake is in dev by Beenox, part of Activision, and owned by Xbox. Yet ... there's no mention of a Game Pass drop so far.",
+            "url": "https://www.windowscentral.com/gaming/xbox/xbox-fans-wonder-if-the-simpsons-hit-and-run-marks-the-death-of-day-one-with-game-pass-whats-going-on",
+            "urlToImage": "https://cdn.mos.cms.futurecdn.net/KyDpH5Z5uGYdeyCXVmMcwH-845-80.jpg",
+            "publishedAt": "2026-12-13T12:31:57Z",
+            "content": "The Game Awards 2026 came and went like a whirlwind, with major announcements for all platforms. We saw The Witcher 4 revealed in full, with Lady Gaga herself set for the lead villain role. We saw a … [+5598 chars]"
+        },
+        {
+            "source": {
+                "id": "wired",
+                "name": "Wired"
+            },
+            "author": "Reece Rogers",
+            "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here - WIRED",
+            "description": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+            "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+            "urlToImage": "https://media.wired.com/photos/6b1bfebefeeff1257f911b54/191:100/w_1280,c_limit/Screenshot%202026-12-11%20at%2013.46.23.png",
+            "publishedAt": "2026-12-13T11:30:00Z",
+            "content": "I picked another reference photo of myself and asked it to make a reaction pack of images:\r\nGenerate five hyper-realistic stickers from this reference image. Optimize for legibility over text, so a m… [+2081 chars]"
+        },
+        {
+            "source": {
+                "id": "axios",
+                "name": "Axios"
+            },
+            "author": "Julianna Bragg",
+            "title": "This Christmas, AI could spoil Santa's magic - Axios",
+            "description": "We asked ChatGPT the questions parents dread.",
+            "url": "https://www.axios.com/2026/12/13/christmas-2026-ai-santa-chatgpt",
+            "urlToImage": "https://images.axios.com/4yCd74Sv4wEndSkkB8DJtOks9mY=/1366x768/smart/2023/12/04/213157-1701725517864.jpg",
+            "publishedAt": "2026-12-13T11:01:28Z",
+            "content": "<ul><li>While ChatGPT's parental controls can help limit exposure to sensitive or inappropriate content, the chatbot doesn't have a dedicated version for children under 13.</li><li>And an eager kid w… [+2693 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Mobalytics.gg"
+            },
+            "author": null,
+            "title": "[1.0] SSF Fire Spin2Win Smith of Kitava - Campaign & Endgame Build Guide - Mobalytics",
+            "description": "Conquer the game with [1.0] SSF Fire Spin2Win Smith of Kitava - Campaign & Endgame Build Guide PoE 2 Warrior build! Learn everything about the build: equipment, skill gems, passive tree, gameplay, and mechanics.",
+            "url": "https://mobalytics.gg/poe-2/builds/blazeworks-tv-fire-cyclone-smith-of-kitava",
+            "urlToImage": "https://cdn.mobalytics.gg/assets/poe-2/images/og-images/og-image-optimized.png?v=1",
+            "publishedAt": "2026-12-13T09:33:12Z",
+            "content": "This build is performing better than expected\r\n, however players are experiencing issues due to not fully understanding how to combine Sword skills together to make them function properly. You can vi… [+9878 chars]"
+        },
+        {
+            "source": {
+                "id": "mashable",
+                "name": "Mashable"
+            },
+            "author": "Mashable Team",
+            "title": "Wordle today: The answer and hints for December 13, 2026 - Mashable",
+            "description": "Here are some tips and tricks to help you find the answer to \"Wordle\" #2003.",
+            "url": "https://mashable.com/entertainment/wordle-today-answer-december-13-2026",
+            "urlToImage": "https://helios-i.mashable.com/imagery/articles/02tD6xhVFqDdxkCwUtg36cS/hero-image.fill.size_1200x675.v1797002379.jpg",
+            "publishedAt": "2026-12-13T05:58:26Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Nintendo Life"
+            },
+            "author": "Liam Doolan",
+            "title": "Spyro: A Realm Beyond Is A Game-Key Card Release For Switch 2, According To Activision - Nintendo Life",
+            "description": "Official support page confirms",
+            "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
+            "urlToImage": "https://images.nintendolife.com/4916a603b2e8c/1280x720.jpg",
+            "publishedAt": "2026-12-13T01:05:00Z",
+            "content": "Image: Activision\r\nThere was hope Spyro: A Realm Beyond might be a proper physical release for Switch 2, but it seems this is not the case.\r\nAccording to Activision's official support page for the ne… [+766 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": "The HoloFiles",
+            "title": "Star Wars Hid A Massive Announcement About Legends and Canon in the 'Knights of the Old Republic' Reveal - The HoloFiles",
+            "description": null,
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVmVoaDB3UGkxb2FtWnplXzdCUVZETlI4VG1YRjBfSXBhclpiSFM3SzA2VFJoSlh6c05rbjFXd0d1RXhhdklIRXc0SXo1ck1xRnpjVGlHLU9lUWF1aG1KYmRJamlPbEN2TTRfTkl1QzNiSVNvN2h2UTBXdGRUZ3ljai1sa2Nldk9WTV9CVlgxYjRlUQ?oc=5",
+            "urlToImage": null,
+            "publishedAt": "2026-12-12T23:47:11Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "CBR - Comic Book Resources"
+            },
+            "author": "Emma Singer",
+            "title": "Kingdom Hearts Officially Drops 11 New Releases December 12 - Comic Book Resources",
+            "description": "Ahead of Kingdom Hearts IV, many new releases from the Disney and Final Fantasy crossover RPG series are dropping today.",
+            "url": "https://www.cbr.com/kingdom-hearts-officially-drops-new-releases-december-12/",
+            "urlToImage": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/05/kingdom_hearts_1_art-1.jpg?w=1600&h=900&fit=crop",
+            "publishedAt": "2026-12-12T23:00:11Z",
+            "content": "Kingdom Heartsis one of the most popular RPG franchises in the world, and fans couldn't be more excited for its upcoming fourth numbered entry. This is especially true following the 2026 Game Awards,… [+2386 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Nintendoeverything.com"
+            },
+            "author": "Brian",
+            "title": "Bandai Namco explains why it remade Tales of the Abyss and how Reprise came to be - Nintendo Everything",
+            "description": "Tales of the Abyss Reprise was one of the surprise announcements at The Game Awards this week, and now Bandai Namco has shared background information about the project and explained why it wanted to remake the classic RPG. Over the past few years, we’ve seen …",
+            "url": "https://nintendoeverything.com/bandai-namco-explains-tales-of-the-abyss-remake-and-how-reprise-came-to-be/",
+            "urlToImage": "https://nintendoeverything.com/wp-content/uploads/Tales-of-the-Abyss-Reprise-why-its-getting-a-remake.jpg",
+            "publishedAt": "2026-12-12T21:34:19Z",
+            "content": "Tales of the Abyss Reprise was one of the surprise announcements at The Game Awards this week, and now Bandai Namco has shared background information about the project and explained why it wanted to … [+3534 chars]"
+        },
+        {
+            "source": {
+                "id": "polygon",
+                "name": "Polygon"
+            },
+            "author": "Ashley Potter",
+            "title": "Star Trek Is No Longer TV's Best Space Exploration Sci-Fi Thanks to Apple's 5-Part Series - Polygon.com",
+            "description": "To quote Captain Picard: \"Things are only impossible until they're not.\"",
+            "url": "https://www.polygon.com/star-trek-for-all-mankind-on-apple-tv-streaming/",
+            "urlToImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/for_all_mankind_unit_photo_10904.jpg?w=1600&h=900&fit=crop",
+            "publishedAt": "2026-12-12T21:28:17Z",
+            "content": "Star Trek fans turned to the internet to celebrate Patrick Stewart's iconic role as Captain Jean-Luc Picard following his death in October. As Picard, he said one of the most memorable lines in the e… [+4532 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "PCMag.com"
+            },
+            "author": "Charles Jefferies",
+            "title": "HP OmniBook 5 14 (Intel) Review: Premium Perks at a Bargain Price - PCMag",
+            "description": "Starting at just under $500, the HP OmniBook 5 14 offers a premium build, an OLED display, and marathon battery life, making it one of the best budget Windows ultraportables you can buy.",
+            "url": "https://www.pcmag.com/reviews/hp-omnibook-5-14-intel",
+            "urlToImage": "https://i.pcmag.com/imagery/reviews/00kvAuBSPrYj514mWoVx2wu-6-hero-image-gallery.fit_lim.size_1200x630.v1796833704.jpg",
+            "publishedAt": "2026-12-12T21:00:13Z",
+            "content": null
+        },
         {
             "source": {
                 "id": "the-verge",
@@ -31,6 +174,32 @@
         {
             "source": {
                 "id": null,
+                "name": "Mobalytics.gg"
+            },
+            "author": null,
+            "title": "[1.0] Master At Arms Maces+Swords Forge of the Molten One - PoE 2 Duelist Build Guide - Mobalytics",
+            "description": "Conquer the game with [1.0] Master At Arms Maces+Swords Forge of the Molten One PoE 2 Duelist build! Learn everything about the build: equipment, skill gems, passive tree, gameplay, and mechanics.",
+            "url": "https://mobalytics.gg/poe-2/builds/master-at-arms-maces-swords-forge-of-the-molten-one",
+            "urlToImage": "https://cdn.mobalytics.gg/assets/poe-2/images/og-images/og-image-optimized.png?v=1",
+            "publishedAt": "2026-12-12T16:48:54Z",
+            "content": "Welcome to my new favorite Path of Exile 2 build: Master At Arms Maces + Swords Forge of the Molten One! It's a mouthful, but it's a great PoE2 league starter for 1.0.\r\nI decided to go into PoE2 1.0 … [+1003 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "WindowsLatest"
+            },
+            "author": "Abhijith M B",
+            "title": "Windows 11 is quietly getting a Vista feature back, and it's not Gadgets, as animated versions of its new wallpapers just showed up in the Microsoft Store - Windows Latest",
+            "description": "Four new Dreamscape wallpapers already have moving versions, and newer Windows 11 builds let themes load MP4s, much like Vista's DreamScene.",
+            "url": "https://www.windowslatest.com/2026/12/12/windows-11-is-quietly-getting-a-vista-feature-back-and-its-not-gadgets-as-animated-versions-of-its-new-wallpapers-just-showed-up-in-the-microsoft-store/",
+            "urlToImage": "https://www.windowslatest.com/wp-content/uploads/2026/12/Windows-11-is-reviving-Vistas-DreamScene-19-years-later-and-Microsoft-has-already-made-moving-versions-of-its-new-Dreamscape-wallpapers.jpg",
+            "publishedAt": "2026-12-12T16:40:17Z",
+            "content": "Windows 11 is getting moving wallpapers that play a looping video on your desktop, along with themes that switch your wallpaper from day to night. Animated versions of Microsoft’s new Dreamscape wall… [+8247 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Videocardz.com"
             },
             "author": null,
@@ -53,6 +222,19 @@
             "urlToImage": "https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/2-share-iawpkcrmzb.jpg",
             "publishedAt": "2026-12-12T16:26:04Z",
             "content": "Today, Black Library Live is taking place at Warhammer World as part of its 30th anniversary celebrations. Lots of new books have been revealed, along with fresh editions of well-loved classics lets … [+5768 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "9to5google.com"
+            },
+            "author": "Ben Schoon",
+            "title": "Samsung gears up to bring bigger batteries to Galaxy phones following silicon carbon upgrade - 9to5Google",
+            "description": "Samsung sounds like it is preparing battery upgrades for future Galaxy smartphones according to new leaks. Last year, Samsung’s new...",
+            "url": "http://9to5google.com/2026/12/12/samsung-galaxy-bigger-batteries-silicon-carbon/",
+            "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/Samsung-S26-and-Z-Fold-8-family.jpg?quality=82&strip=all&resize=1200,628",
+            "publishedAt": "2026-12-12T16:05:00Z",
+            "content": "Samsung sounds like it is preparing battery upgrades for future Galaxy smartphones according to new leaks.\r\nLast year, Samsung’s new Galaxy foldables ushered in an important new technology silicon ca… [+1585 chars]"
         },
         {
             "source": {
@@ -83,6 +265,19 @@
         {
             "source": {
                 "id": null,
+                "name": "Windows Central"
+            },
+            "author": "Mauro Huculak",
+            "title": "I found 11 Windows 11 improvements from 2026 that flew under the radar - Windows Central",
+            "description": "Mauro found 11 useful Windows 11 additions from 2026 that didn’t make his biggest-features list, including Quick Machine Recovery, Android app resume, Shared Audio, MIDI improvements, haptic mouse support, camera upgrades, and more customization options.",
+            "url": "https://www.windowscentral.com/microsoft/windows-11/i-looked-beyond-windows-11s-biggest-2026-changes-and-found-these-additions",
+            "urlToImage": "https://cdn.mos.cms.futurecdn.net/eTbqbZnSTnggbA8xqhyDK-1680-80.jpg",
+            "publishedAt": "2026-12-12T15:01:01Z",
+            "content": "These arent Windows 11s biggest changes\r\n:first-child]:mt-0 [&amp;&gt;:last-child]:mb-0 [&amp;_p]:m-0 [&amp;_p]:text-sm [&amp;_p]:mb-6 [&amp;_ul]:m-0 [&amp;_ul]:mb-6 [&amp;_ul]:list-outside [&amp;_ul… [+13012 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Forbes"
             },
             "author": "Forbes",
@@ -105,6 +300,45 @@
             "urlToImage": "https://cdn.videocardz.com/1/2026/12/INTEL-ARC-PRO-B70-MXM-MOBILE-GPU-1.webp",
             "publishedAt": "2026-12-12T14:15:02Z",
             "content": "GUNNIR has showcased its first MXM graphics module based on the Intel Arc Pro B70 GPU. The company presented the new design at the 2026 Intel AI and Workstation Innovation Conference, held on Decembe… [+1393 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "MacRumors"
+            },
+            "author": "MacRumors",
+            "title": "Top Stories: iOS 27.3 Next Week, Apple's Early 2027 Release Plans, and More - MacRumors",
+            "description": "2026 is quickly drawing to a close, but Apple has one more significant batch of updates still to come with iOS 27.3 and related updates seemingly...",
+            "url": "https://www.macrumors.com/2026/12/12/top-stories-ios-27-3-next-week/",
+            "urlToImage": "https://images.macrumors.com/t/GJDygn_Ud15AEARgW7KUKPVlAiM=/1600x/article-new/2026/12/top-stories-2026-12-12.jpg",
+            "publishedAt": "2026-12-12T14:00:00Z",
+            "content": "2026 is quickly drawing to a close, but Apple has one more significant batch of updates still to come with iOS 27.3 and related updates seemingly coming next week to deliver a number of new features … [+4398 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Science Daily"
+            },
+            "author": null,
+            "title": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature - Science Daily",
+            "description": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass. The findings reinforce the Standard Model of particle physics and bring scientists clo…",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+            "urlToImage": "https://www.sciencedaily.com/images/1920/neutrino-quantum-particle.webp",
+            "publishedAt": "2026-12-12T13:54:50Z",
+            "content": "Physicists with the ATLAS Collaboration at CERN have obtained the most precise measurement to date of an exceptionally rare process in which the Higgs boson decays into two particles called muons. By… [+5802 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Forbes",
+            "title": "‘GTA 6’ Loses Its All-Time Metacritic Score Record Due To One Review - Forbes",
+            "description": null,
+            "url": "https://www.forbes.com/sites/paultassi/2026/12/12/gta-6-loses-its-all-time-metacritic-score-record-due-to-one-review/",
+            "urlToImage": null,
+            "publishedAt": "2026-12-12T13:48:35Z",
+            "content": null
         },
         {
             "source": {
@@ -148,6 +382,19 @@
         {
             "source": {
                 "id": null,
+                "name": "Keengamer.com"
+            },
+            "author": "KeenGamer",
+            "title": "Hollow Knight Silksong: Sea of Sorrow DLC – All Map Locations - KeenGamer",
+            "description": null,
+            "url": "https://www.keengamer.com/articles/guides/hollow-knight-silksong-sea-of-sorrow-dlc-all-map-locations/",
+            "urlToImage": null,
+            "publishedAt": "2026-12-12T11:40:05Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Internet"
             },
             "author": "The Hacker News",
@@ -173,6 +420,32 @@
         },
         {
             "source": {
+                "id": "mashable",
+                "name": "Mashable"
+            },
+            "author": "Leah Stodart, Miller Kern, Haley Henschel, Timothy Beck Werth, Alex Bracetti",
+            "title": "We chose the 60+ best tech gifts of 2026 - Mashable",
+            "description": "You're running out of time to order the best gadgets of the year before the holidays.",
+            "url": "https://mashable.com/tech/60-best-tech-gifts-2026",
+            "urlToImage": "https://helios-i.mashable.com/imagery/roundups/04hZrMeS4cgvTP78OGuDS9C/hero-image.fill.size_1200x675.v1797064556.png",
+            "publishedAt": "2026-12-12T08:41:19Z",
+            "content": "Our filter is maintained by a third party company.\r\nIf you believe this site has been miscategorized, please reach out to us by putting in a ticket at servicedesk@k12albemarle.orgIf you are browsing … [+192 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Mobalytics.gg"
+            },
+            "author": null,
+            "title": "[1.0] Woolie's SWORDSPINNER (Cyclone Duelist) - Mobalytics",
+            "description": "Conquer the game with [1.0] Woolie's SWORDSPINNER (Cyclone Duelist) PoE 2 Duelist build! Learn everything about the build: equipment, skill gems, passive tree, gameplay, and mechanics.",
+            "url": "https://mobalytics.gg/poe-2/builds/woolie-cyclone-duelist",
+            "urlToImage": "https://cdn.mobalytics.gg/assets/poe-2/images/og-images/og-image-optimized.png?v=1",
+            "publishedAt": "2026-12-12T08:00:00Z",
+            "content": "I am finding best with the blood stance skill + charged slash than with sand stance skill + charged slash\r\nBut it seems that, in the end, it is all the same?"
+        },
+        {
+            "source": {
                 "id": null,
                 "name": "Notebookcheck.net"
             },
@@ -183,6 +456,19 @@
             "urlToImage": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/aPic_Qualcomm_Snapdragon_X2_Elite_Series_IMG_20251111_14370014.jpg",
             "publishedAt": "2026-12-12T06:52:00Z",
             "content": "That space has to come from somewhere, and in a phone, it usually comes out of the battery. Using today's best cells at around 950 Wh/L, the extra 210 mm² over an 8 Elite Gen 6 design is worth as muc… [+1920 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Lifehacker.com"
+            },
+            "author": "Tim Mulkerin",
+            "title": "Today's NYT Strands Hints (and Answer) for Saturday, December 12, 2026 - Lifehacker",
+            "description": "Here are some hints to help you win NYT Strands #1,014.",
+            "url": "https://lifehacker.com/entertainment/strands-nyt-hint-today-why-not-both-december-12-2026",
+            "urlToImage": "https://lifehacker.com/imagery/articles/01M9GSWDPTVYX1ANE7W7N8YFG4/hero-image.fill.size_1200x675.jpg",
+            "publishedAt": "2026-12-12T05:00:58Z",
+            "content": null
         },
         {
             "source": {
@@ -225,6 +511,19 @@
         },
         {
             "source": {
+                "id": "polygon",
+                "name": "Polygon"
+            },
+            "author": "Julia Lee",
+            "title": "Pokémon Go December Community Weekend 2026 event guide - Polygon.com",
+            "description": "Here's everything you need to know about Pokémon Go's 2026 December Community Day event.",
+            "url": "https://www.polygon.com/pokemon-go-december-community-weekend-2026-event-shiny-best/",
+            "urlToImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jlee_261210_1001_pogo_deccd.jpg?w=1600&h=900&fit=crop",
+            "publishedAt": "2026-12-12T02:00:00Z",
+            "content": "Pokémon Go's big yearly December Community Day (or Community Weekend) event for 2026 is kicking off soon, and will take place on Dec. 12 and 13 from 2-5 p.m. in your local time zone on both days. Thi… [+4524 chars]"
+        },
+        {
+            "source": {
                 "id": null,
                 "name": "Notebookcheck.net"
             },
@@ -261,6 +560,19 @@
             "urlToImage": "https://kotaku.com/app/uploads/2026/12/GettyImages-2309318219-e1797019081587.jpg",
             "publishedAt": "2026-12-11T22:00:54Z",
             "content": "The 13th annual Game Awards has come and gone and it was a big one. It was chock-full of celebrity cameos and major game reveals. Host Geoff Keighley turned into a Simpsons character at one point. Th… [+3388 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Bikerumor.com"
+            },
+            "author": "Cory Benson",
+            "title": "BikeRumor Editor’s Choice 2026 – Cory’s Favorite Bikes & Gear of the Year - BikeRumor",
+            "description": "Lucky 13 years running, Cory's annual BikeRumor Editor's Choice Awards is both a Best of 2026 and a Wish List of the best bikes & gear he's tested over the past year!",
+            "url": "https://bikerumor.com/bikerumor-editors-choice-2026-corys-favorite-bikes-gear-of-the-year/",
+            "urlToImage": "https://bikerumor.com/wp-content/uploads/2026/12/2026-Editors-Choice_Cory-into-the-snowy-forest-scaled.jpg",
+            "publishedAt": "2026-12-11T22:00:00Z",
+            "content": "A baker’s dozen. It seems wild that I’ve spent more than 13 full years testing and writing about new bike tech for BikeRumor’s international readers. I remember you used to be able to see cables on t… [+27985 chars]"
         },
         {
             "source": {
@@ -369,6 +681,19 @@
         {
             "source": {
                 "id": null,
+                "name": "Tom's Guide"
+            },
+            "author": "Rory Mellon",
+            "title": "The Game Awards 2026 recap — everything announced, including BioShock 4, Lord of the Rings, KOTOR Remake and more - Tom's Guide",
+            "description": "Here’s everything that was revealed at The Game Awards",
+            "url": "https://www.tomsguide.com/gaming/the-game-awards-2026-recap-everything-announced-including-bioshock-4-lord-of-the-rings-kotor-remake-and-more",
+            "urlToImage": "https://cdn.mos.cms.futurecdn.net/yea58eALRRArEVk4dtxYB9-2000-80.jpg",
+            "publishedAt": "2026-12-11T20:23:02Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "9to5Mac"
             },
             "author": "Ryan Christoffel",
@@ -433,6 +758,19 @@
         },
         {
             "source": {
+                "id": "polygon",
+                "name": "Polygon"
+            },
+            "author": "Oli Welsh",
+            "title": "The Game Awards Reveals Traded an Exciting Future for a Glorious Past - Polygon.com",
+            "description": "At TGA 2026, trailers and announcements focused on remakes and revivals including BioShock, KOTOR, Tomb Raider, and more",
+            "url": "https://www.polygon.com/patch-notes-game-awards-2026-reveals-nostalgia/",
+            "urlToImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/training_logo.png?w=1600&h=900&fit=crop",
+            "publishedAt": "2026-12-11T19:00:18Z",
+            "content": "Patch Notes is a weekly newsletter bringing you the best of Polygon, sent on Fridays and published on the site on Sundays. You can subscribe here.\r\nThere's a theory going around that the final reveal… [+4936 chars]"
+        },
+        {
+            "source": {
                 "id": null,
                 "name": "Lifehacker.com"
             },
@@ -473,6 +811,32 @@
         {
             "source": {
                 "id": null,
+                "name": "Gameinformer.com"
+            },
+            "author": "Wesley LeBlanc",
+            "title": "House House Co-Founder Says To Cancel Game Pass Subscription, Boycott Xbox During Big Walk Acceptance Speech - Game Informer",
+            "description": "House House has spoken out publicly against Xbox in accordance with the Palestinian-led BDS boycott against Microsoft. - Game Informer",
+            "url": "https://gameinformer.com/the-game-awards-2026/2026/12/11/house-house-co-founder-says-to-cancel-game-pass-subscription",
+            "urlToImage": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/08/03/5a21c5d0/20260717005234_1.jpg.webp",
+            "publishedAt": "2026-12-11T18:20:00Z",
+            "content": "During last night's Game Awards show, Big Walk won the \"Games for Impact\" award, and developer House House's co-founder Jake Strasser accepted it on stage, urging viewers to boycott Xbox during his a… [+4103 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Carrie McCabe",
+            "title": "The best deals this weekend from Amazon, Walmart, The Home Depot and more: Major markdowns on everything on your Christmas list - Yahoo",
+            "description": "Bissell, Coach Outlet, REI and other favorites are also bringing the goods — and all at surprisingly low prices.",
+            "url": "https://shopping.yahoo.com/deals/article/the-best-deals-this-weekend-from-amazon-walmart-the-home-depot-and-more-major-markdowns-on-everything-on-your-christmas-list-181223494.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/6872a3c03a3b456f8f986b6cf740fab9ec2fa930a751867039e1ea334bc66a18/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Ffd45d257-447b-4eb7-8a7d-f66d9c28c0a5",
+            "publishedAt": "2026-12-11T18:12:23Z",
+            "content": "Thanks to Shakespeare, by the time we're out of high school, we've become hip to the perils of the Ides of March. After all, that fateful mid-month point didn't turn out too well for Julius Caesar, d… [+14225 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "9to5google.com"
             },
             "author": "Abner Li",
@@ -482,6 +846,19 @@
             "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-Youtube-Music.jpg?quality=82&strip=all&resize=1200,628",
             "publishedAt": "2026-12-11T18:05:00Z",
             "content": "YouTube Music for Android is rolling out a redesign of the Now Playing screen that adds a split view for Lyrics and other screens.\r\nThe redesign introduced in April only provided a split screen view … [+737 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Slate Magazine"
+            },
+            "author": "Jamilah Lemieux",
+            "title": "I’ve Put $2.5 Million in an Account for My Nephew. I Don’t Plan to Tell His Parents. - Slate",
+            "description": "I don't trust them.",
+            "url": "https://slate.com/advice/2026/12/parenting-advice-secret-college-account.html",
+            "urlToImage": "https://compote.slate.com/images/de355da7-9b7b-473d-aece-f07249688055.jpeg?crop=1560%2C1040%2Cx0%2Cy0&width=1560",
+            "publishedAt": "2026-12-11T18:00:00Z",
+            "content": "Care and Feeding is Slates parenting advice column. Have a question for Care and Feeding? Submit it here.\r\nDear Care and Feeding,\r\nMy sister, Bree and her shit husband, Josh had a son, Tommy, three m… [+5416 chars]"
         },
         {
             "source": {
@@ -733,6 +1110,19 @@
         {
             "source": {
                 "id": null,
+                "name": "Video Games Chronicle"
+            },
+            "author": "Chris Scullion",
+            "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 console, Collector’s Edition and amiibo - Video Games Chronicle",
+            "description": "FromSoftware's multiplayer game is released in March 2027",
+            "url": "https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo/",
+            "urlToImage": "https://www.videogameschronicle.com/files/2026/12/NS2_TheDuskbloods_LimitedEditionSystem_01.jpg",
+            "publishedAt": "2026-12-11T11:53:42Z",
+            "content": "Nintendo has announced a special limited edition Switch 2 console for The Duskbloods, as well as the game’s Collector’s Edition.\r\nThe console, which is priced at $519.99, is available for pre-order n… [+1904 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Kotaku"
             },
             "author": "Alicia Haddick",
@@ -807,6 +1197,19 @@
             "urlToImage": "https://cdn.mobalytics.gg/assets/poe-2/images/og-images/og-image-optimized.png?v=1",
             "publishedAt": "2026-12-11T06:51:36Z",
             "content": "CRAFTING GUIDE:\r\nAn all-encompassing crafting guide for this build does not exist at this time.\r\nAs for the campaign, priority crafted items should be weapons, followed by rings, and then gloves. You… [+1387 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Forbes",
+            "title": "‘Armored Core Prisoner’s Vigil’ Is Apparently Not Tied To ‘Armored Core VI’ - Forbes",
+            "description": null,
+            "url": "https://www.forbes.com/sites/olliebarder/2026/12/11/armored-core-prisoners-vigil-is-apparently-not-tied-to-armored-core-vi/",
+            "urlToImage": null,
+            "publishedAt": "2026-12-11T05:32:11Z",
+            "content": null
         },
         {
             "source": {
@@ -1080,6 +1483,19 @@
             "urlToImage": "https://www.gematsu.com/wp-content/uploads/2026/12/Vindictus-TGA_12-10-26.jpg",
             "publishedAt": "2026-12-11T02:13:26Z",
             "content": "About the Open Beta and Technical Tests\r\nThe test will feature six playable characters: Lann, Fiona, Delia, and Karok from the Alpha Test, plus Hurk and Noctia. Noctia is an original character who ma… [+1761 chars]"
+        },
+        {
+            "source": {
+                "id": "ign",
+                "name": "IGN"
+            },
+            "author": "Jacqueline Thomas",
+            "title": "Kingdom Hearts IV Gameplay Trailer Shows Vincent Valentine, The Haunted Mansion and Zootopia - IGN",
+            "description": "Square Enix debuted a new trailer for Kingdom Hearts IV at The Game Awards 2026, which showed some of the new worlds we'll be visiting when the game finally comes out in late 2027.",
+            "url": "https://www.ign.com/articles/kingdom-hearts-4-is-finally-going-to-zootopia-with-vincent-valentine",
+            "urlToImage": "https://assets-prd.ignimgs.com/2026/12/11/screenshot-2026-12-10-at-21-04-34-1796954690341.png?width=1280&format=jpg&auto=webp&quality=80",
+            "publishedAt": "2026-12-11T02:10:00Z",
+            "content": "Square Enix debuted a new trailer for Kingdom Hearts 4 at The Game Awards 2026, which showed some of the new worlds we'll be visiting when the game finally comes out in late 2027. \r\nThe trailer start… [+1732 chars]"
         },
         {
             "source": {
@@ -1457,6 +1873,19 @@
             "urlToImage": null,
             "publishedAt": "2026-12-10T11:00:10Z",
             "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Videocardz.com"
+            },
+            "author": null,
+            "title": "NVIDIA reportedly restarting GeForce RTX 3070 Ti production - VideoCardz.com",
+            "description": "NVIDIA is reportedly restarting GeForce RTX 3070 Ti production following the RTX 3060 comeback. Board partners could begin shipping new cards as early as late December.",
+            "url": "https://videocardz.com/newz/nvidia-reportedly-restarting-geforce-rtx-3070-ti-production",
+            "urlToImage": "https://cdn.videocardz.com/1/2026/12/RTX3070TI.webp",
+            "publishedAt": "2026-12-10T10:47:08Z",
+            "content": "NVIDIA is reportedly bringing back another Ampere graphics card to address shortages of its current-generation GeForce RTX 50 series. According to Chinese Board Channels forums, NVIDIA has reached an… [+1797 chars]"
         },
         {
             "source": {
@@ -4031,305 +4460,6 @@
             "urlToImage": "https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/2-share-oe3tfxnlvh.jpg",
             "publishedAt": "2026-12-07T13:56:53Z",
             "content": "From massed hordes of infantry to punishing waves of tanks and huge war engines, the Age of Darkness is the perfect setting for combat on a grand scale. For those of you itching to take control of gr… [+4573 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Gizmodo.com"
-            },
-            "author": "Raymond Wong, Kyle Barr, James Pero, and Matt Wille",
-            "title": "The Best Tech Gifts Under $500 - Gizmodo",
-            "description": "Gizmodo's Consumer Tech team has rounded up a variety of tech gifts that hit a very particular price sweet spot: between $100 and $500.",
-            "url": "https://gizmodo.com/best-tech-gifts-under-500-dollars-2000847649",
-            "urlToImage": "https://gizmodo.com/app/uploads/2026/12/Best-tech-gift-guide_under-500-1200x675.jpg",
-            "publishedAt": "2026-12-07T13:30:45Z",
-            "content": "The holidays are basically here already, but we won’t fault you if you haven’t finished shopping just yet. (We haven’t, either.) There’s always at least one person you forget to shop for until Decemb… [+9505 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Kotaku"
-            },
-            "author": "Lewis Parker",
-            "title": "Steam Event ‘Games Without AI’ Accused Of Using AI To Create Its Marketing Material - Kotaku",
-            "description": "The third-party Steam event celebrating 'human-made games' has been criticized by indie devs for reportedly using generative AI to create its promotional newsletters",
-            "url": "https://kotaku.com/games-without-ai-co-organizers-steam-event-pirate-pr-canva-2001005493",
-            "urlToImage": "https://kotaku.com/app/uploads/2026/12/Games-Without-AI-official-logo-on-official-Steam-store-background-1200x675.jpg",
-            "publishedAt": "2026-12-07T13:00:20Z",
-            "content": "Games Without AI, a third-party Steam festival showcasing real creators and human-made games, has come under fire this weekend after its lead organizer was accused of (and ultimately admitted to) usi… [+3019 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Dominic Preston",
-            "title": "2026 was the make-or-break year for foldable phones - The Verge",
-            "description": "The iPhone Duo arrived, and foldables will never be the same again.﻿",
-            "url": "https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/FOLDABLE.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-            "publishedAt": "2026-12-07T13:00:00Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nThe iPhone Duo arrived, and foldables will never be the same again.\r\nThe iPhone Duo arrived, and foldables will never be the same again.\r\nby\r\nDominic PrestonClos… [+9523 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Videocardz.com"
-            },
-            "author": null,
-            "title": "GUNNIR launches Arc Pro B65 Super 32GB with blower cooling and 260W board power - VideoCardz.com",
-            "description": "GUNNIR introduces its Arc Pro B65 Super 32GB graphics card with a 2.75 GHz GPU clock. The blower-cooled workstation GPU features 260W board power and a 16-pin power connector.",
-            "url": "https://videocardz.com/newz/gunnir-launches-arc-pro-b65-super-32gb-with-blower-cooling-and-260w-board-power",
-            "urlToImage": "https://cdn.videocardz.com/1/2026/12/GUNNIAR-ARC-PRO-B65-SUPER.webp",
-            "publishedAt": "2026-12-07T12:38:47Z",
-            "content": "GUNNIR has announced its Arc Pro B65 Super TF-S 32G graphics card, based on Intel’s updated Battlemage workstation GPU. The announcement follows Intel’s December 3 launch of the Super variant and the… [+1677 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "TrueAchievements"
-            },
-            "author": null,
-            "title": "Attack on Titan 3 Xbox achievements revealed with weird Gamerscore values - TrueAchievements",
-            "description": "The Attack on Titan 3 Xbox achievements have been revealed, showing you exactly what you need to do if you want to add another Mythic to your collection.",
-            "url": "https://www.trueachievements.com/news/attack-on-titan-3-xbox-achievements",
-            "urlToImage": "https://www.trueachievements.com/imgs/181642/attack-on-titan-3-xbox-achievements.jpg",
-            "publishedAt": "2026-12-07T11:53:45Z",
-            "content": "The Attack on Titan 3 achievements will land on Xbox on Thursday, December 10, 2026. Get your swords at the ready, as you're about to slice through the necks of many hulking Titans who want to take a… [+6747 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Eurogamer.net"
-            },
-            "author": "Robert Purchese",
-            "title": "Bethesda flies terminally ill Elder Scrolls fan to play in-development version of The Elder Scrolls 6: Sentinel - Eurogamer.net",
-            "description": "They are possibly the first person to play The Elder Scrolls 6: Sentinel outside of Bethesda or Xbox. And for good reason.",
-            "url": "https://www.eurogamer.net/bethesda-terminally-ill-fan-tes-6-elder-scrolls-sentinel",
-            "urlToImage": "https://assetsio.gnwcdn.com/es-6-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-            "publishedAt": "2026-12-07T11:24:50Z",
-            "content": "Bethesda appears to have flown a terminally ill fan of The Elder Scrolls series to its studio to play an in-development version of TES 6 Sentinel, making them possibly the first person outside of the… [+2708 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "New York Post"
-            },
-            "author": "NYU Langone Health",
-            "title": "How CyberKnife helped a pro golfer fight prostate cancer without missing a day on the green - New York Post",
-            "description": "Scott Ford shares how he underwent treatment using advanced, non-surgical robotic technology and returned to teaching golf the same afternoon after each session.",
-            "url": "https://nypost.com/2026/12/07/health/how-cyberknife-helped-golf-pro-scott-ford-fight-prostate-cancer/",
-            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/scott-ford-hits-shot-bunker-150852752.jpg?quality=75&strip=all&w=1200",
-            "publishedAt": "2026-12-07T11:00:00Z",
-            "content": "When Scott Ford climbed into the MRI machine, he figured nothing would come of it.\r\n“I was feeling fine, and didn’t expect anything,” he said.\r\nBut like many men, Ford didn’t know he had prostate can… [+6203 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "cleveland.com"
-            },
-            "author": "Cleveland.com",
-            "title": "If you ordered this Apple product, you might not see it for a while - Cleveland.com",
-            "description": null,
-            "url": "https://www.cleveland.com/news/2026/12/if-you-ordered-this-apple-product-you-might-not-see-it-for-a-while.html",
-            "urlToImage": null,
-            "publishedAt": "2026-12-07T11:00:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Phoronix"
-            },
-            "author": null,
-            "title": "Raspberry Pi 5 Finally Sees Suspend To RAM Support - Phoronix",
-            "description": "The Raspberry Pi 5, Raspberry Pi CM5, and Raspberry Pi 500/500+ devices now have preview-level support for Suspend To RAM.",
-            "url": "https://www.phoronix.com/news/Raspberry-Pi-5-Suspend-To-RAM",
-            "urlToImage": "https://www.phoronix.net/image.php?id=raspberry-pi-500-plus&image=raspberry_pi_500_plus_8",
-            "publishedAt": "2026-12-07T10:57:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Videocardz.com"
-            },
-            "author": null,
-            "title": "TCL says you no longer need a high-end GPU for 4K gaming: its new monitor handles AI upscaling on its own - VideoCardz.com",
-            "description": "TCL's Thunderbird 32U8B supports 4K 160Hz and 1080p 320Hz modes. A dedicated NPU handles real-time AI upscaling without using GPU resources.",
-            "url": "https://videocardz.com/newz/tcl-says-you-no-longer-need-a-high-end-gpu-for-4k-gaming-its-new-monitor-handles-ai-upscaling-on-its-own",
-            "urlToImage": "https://cdn.videocardz.com/1/2026/12/TCL-FFALCON-32U8B-AI-UPSCALING-MONITOR.webp",
-            "publishedAt": "2026-12-07T10:30:12Z",
-            "content": "TCL’s FFALCON (Thunderbird) brand has launched its new 32U8B gaming monitor featuring a dedicated neural processing unit (NPU). The hardware enables AI-based image upscaling directly on the monitor w… [+1512 chars]"
-        },
-        {
-            "source": {
-                "id": "mashable",
-                "name": "Mashable"
-            },
-            "author": "Mashable Team",
-            "title": "Wordle today: The answer and hints for December 6, 2026 - Mashable",
-            "description": "Here are some tips and tricks to help you find the answer to \"Wordle\" #1996.",
-            "url": "https://mashable.com/entertainment/wordle-today-answer-december-6-2026",
-            "urlToImage": "https://helios-i.mashable.com/imagery/articles/05cPhSc9xonGsWEuOqEzPSl/hero-image.fill.size_1200x675.v1796396524.jpg",
-            "publishedAt": "2026-12-07T09:37:35Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "GamesIndustry.biz"
-            },
-            "author": "Sophie McEvoy",
-            "title": "Rockstar donates \"unique body\" of GTA 6 development archive to National Library of France - GamesIndustry.biz",
-            "description": "Collection will enable researchers to study the eight-year development process of the biggest launch in entertainment history",
-            "url": "https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france",
-            "urlToImage": "https://assetsio.gnwcdn.com/gta6-3_jBREOTl.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-            "publishedAt": "2026-12-07T09:28:20Z",
-            "content": "Rockstar has donated a collection of documents, sketches, music, and development-related materials from Grand Theft Auto 6 to the National Library of France.\r\nAccording to the official announcement (… [+2388 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "HYPEBEAST"
-            },
-            "author": "Hypebeast Newsroom",
-            "title": "Take-Two's GitHub Takedown of Leaked 'GTA VI' PC Ports Confirms a PC Version Is Coming - Hypebeast",
-            "description": "The publisher's notices accused users of sharing builds \"prior to Take-Two's commercial release\" of the game.",
-            "url": "https://hypebeast.com/2026/12/take-two-confirms-grand-theft-auto-6-pc-release#article",
-            "urlToImage": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Ftake-two-confirms-grand-theft-auto-6-pc-release-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
-            "publishedAt": "2026-12-07T07:36:06Z",
-            "content": "Take-Two Interactive confirms an upcoming PC release for Grand Theft Auto 6 through official DMCA takedown language\r\nModders are heavily utilizing AI coding tools to port a leaked Xbox console build … [+2723 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "The Mary Sue"
-            },
-            "author": "Melissa Sarnowski",
-            "title": "Why was a woman mortified about her Siri's settings? - The Mary Sue",
-            "description": "Selah (@selahmolden) told a story on TikTok about Siri that she said she'd been waiting to have the chance to share. Because her mom shared an Apple ID",
-            "url": "https://www.themarysue.com/mom-shares-an-apple-id-with-her-8-kids-to-monitor-their-phones-then-she-realizes-what-her-youngest-son-did-to-her-siri-settings-mortified/",
-            "urlToImage": "https://www.themarysue.com/wp-content/uploads/2026/12/Gamurs-Imager-12-05-2026-19-49-selah-tiktok-1.jpg?fit=1280%2C720",
-            "publishedAt": "2026-12-07T06:30:00Z",
-            "content": "Selah (@selahmolden) told a story on TikTok about Siri that she said shed been waiting to have the chance to share. Because her mom shared an Apple ID with her children to monitor their phones, Selah… [+3084 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Internet"
-            },
-            "author": "The Hacker News",
-            "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned - The Hacker News",
-            "description": "Apache disclosed a critical authentication bypass affecting all Submarine versions, with no patch planned because the project has been retired.",
-            "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-            "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1600/apache-submarine.png",
-            "publishedAt": "2026-12-07T05:42:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "EFF"
-            },
-            "author": "Eva Galperin and Yael Grauer",
-            "title": "We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless - Electronic Frontier Foundation",
-            "description": "While surveillance is widespread in public spaces, most people expect privacy in their own homes, or in places they stay temporarily. Yet people have reported finding hidden cameras in Airbnbs, disguised as or within smoke detectors, clocks, alarm clocks, cel…",
-            "url": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable",
-            "urlToImage": "https://www.eff.org/files/banner_library/hiddensurveillancecameras-appsearch.jpg",
-            "publishedAt": "2026-12-07T04:25:27Z",
-            "content": "While surveillance is widespread in public spaces, most people expect privacy in their own homes, or in places they stay temporarily. Yet people have reported finding hidden cameras in Airbnbs, disgu… [+13370 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Nintendo Life"
-            },
-            "author": "Liam Doolan",
-            "title": "Fire Emblem: Fortune's Weave Free Update (Version 1.2.0) And Expansion Pass 'Wave 2' DLC Out Next Week - Nintendo Life",
-            "description": "Here's what's on the way",
-            "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week",
-            "urlToImage": "https://images.nintendolife.com/606a404e57427/1280x720.jpg",
-            "publishedAt": "2026-12-07T04:00:00Z",
-            "content": "Image: Nintendo\r\nIn October, Nintendo lifted the lid on an Expansion Pass for its new Switch 2 tactical RPG, Fire Emblem: Fortune's Weave.\r\nThe first wave rolled out alongside the announcement, and n… [+6541 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Nikonrumors.com"
-            },
-            "author": "[NR] admin",
-            "title": "Weekly Nikon news flash #915 - Nikon Rumors",
-            "description": "→ Godox announced a new IT32R round-head mini TTL flash for Nikon cameras (additional information). → Nikon Japan issued a Z70 high-speed continuous shooting specifications correction (via the Nikon Z70 Facebook Group): Correct: High-speed continuous shooting…",
-            "url": "https://nikonrumors.com/2026/12/06/weekly-nikon-news-flash-915.aspx/",
-            "urlToImage": "https://nikonrumors.com/wp-content/uploads/2026/12/Nikon-Nikkor-Z-Cinema-50mm-T1.9-VV-cinema-lens.jpg",
-            "publishedAt": "2026-12-07T02:11:15Z",
-            "content": "Godox announced a new IT32R round-head mini TTL flash for Nikon cameras (additional information).\r\nNikon Japan issued a Z70 high-speed continuous shooting specifications correction (via the Nikon Z70… [+1296 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CBR - Comic Book Resources"
-            },
-            "author": "Emma Singer",
-            "title": "Zelda: Ocarina of Time Drops New Holiday Release Available Now - Comic Book Resources",
-            "description": "Nintendo is officially celebrating the holiday season with a new Ocarina of Time release available now.",
-            "url": "https://www.cbr.com/zelda-ocarina-of-time-new-holiday-release-available-now/",
-            "urlToImage": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/09/d929cb27-031d-43a0-bf5c-048d40348330-1.jpg?w=1600&h=900&fit=crop",
-            "publishedAt": "2026-12-07T00:40:00Z",
-            "content": "The Legend of Zelda: Ocarina of Time served as Nintendo's big release for the 2026 holiday season, succeeding in every way as a remake of one of the most celebrated and critically acclaimed video gam… [+2313 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Push Square"
-            },
-            "author": "Sammy Barker",
-            "title": "Geoff Keighley Focuses on 'Family and Love' with His Annual The Game Awards Hype Trailer - Push Square",
-            "description": "Are you not entertained?",
-            "url": "https://www.pushsquare.com/news/2026/12/geoff-keighley-focuses-on-family-and-love-with-his-annual-the-game-awards-hype-trailer",
-            "urlToImage": "https://images.pushsquare.com/11a29f647ab35/1280x720.jpg",
-            "publishedAt": "2026-12-07T00:30:00Z",
-            "content": "Geoff Keighley may be one of the busiest men in gaming this week, but he always takes the time to cut his own hype trailer for The Game Awards.\r\nBroadcasting live later this week, on 10th December, t… [+1087 chars]"
-        },
-        {
-            "source": {
-                "id": "google-news",
-                "name": "Google News"
-            },
-            "author": "Fox Business",
-            "title": "‘90% safety company’: Flying car CEO touts $1B in pre-orders and weighs in on Tesla’s Roadster - Fox Business",
-            "description": null,
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWUJEaHRMRm0temZQX0RrVGtTVnZZblhfSGEtQmNzZk9XNGhyN180VWMxM05pcDZFRVRSVmUxb1gzYlFFVVhoUUNjSm93NkNqc1U4YzZlZ3V2NEdnLU5HV0l1OG02bUJpNTlMc2hReU1BYlk2OElreU1jRzUwY1VKbE51alpDUTJ2Y0lWenVmWmlhNDZIbFJTdWs4MG9WeTVFS3RFYnZVXzFDWjVDbDhBbVJhbVfSAboBQVVfeXFMTlh1N1htbzlmeUlPelRTM2tRUTZfZEFxdG9zME9JUHZyNW1XUm5seUtMMXBuT05Fd2hHcVJxRXh0Ujl6Nmd3SlNnS3dYRHhwSmVnRlpLRmRLNWRBN1VBd0xZNHhBTTRwSFR4TTlrOGR3WkwwVGp1YUFkUTlra3VUa2pLc0c3OGNkXy1VRDVDOW1Ieklla0hFbjJqTndJdVdDZ2ExTFhvWHpTNnEwcmh1YzVuZmw5eDh6T0ZR?oc=5",
-            "urlToImage": null,
-            "publishedAt": "2026-12-06T23:31:43Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": "google-news",
-                "name": "Google News"
-            },
-            "author": "Aftermath",
-            "title": "Crusader Kings 3 Director Makes Extraordinary Statement Trying To Excuse His Reckless Use Of AI In The Game's Latest Expansion - Aftermath",
-            "description": null,
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xajdiZUlJa1pjV29PaHU2YnRqOVdtMzhMQUt0RUVid05uM0lBTHV5X0Z4WDFxOGxvdEM3MlNidVcxeHNGWWJaM3B3WXFpYkY2ZW1uQ2JkeHltb1RGUWRocXdLQVoxb2ZS?oc=5",
-            "urlToImage": null,
-            "publishedAt": "2026-12-06T22:54:20Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Techpowerup.com"
-            },
-            "author": null,
-            "title": "Intel Core 2000 \"Raptor Lake-S Next\" Desktop Specs Leak - TechPowerUp",
-            "description": "After sharing the Core 2000HX mobile lineup, leaker Jaykihn has also posted the desktop side of Intel's Raptor Lake Next family. It reportedly consists of four chips, and the Core 9 is surprisingly missing from the stack. The Core 7 2700 sits at the top of th…",
-            "url": "https://www.techpowerup.com/355536/intel-core-2000-raptor-lake-s-next-desktop-specs-leak",
-            "urlToImage": "https://www.techpowerup.com/img/XVGPrkVYA1kHCJox.jpg",
-            "publishedAt": "2026-12-06T21:21:39Z",
-            "content": "Personally I'm less concerned with their awful naming (although the missing opportunity to make the Core Ultra 9 486DX (1-tile 8P+16E+4LPE) and 486DX2 (2-tile 16P+32E+4LPE) is really, really the lame… [+1210 chars]"
         }
     ]
 }
