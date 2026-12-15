@@ -1,7 +1,644 @@
 {
     "status": "ok",
-    "totalResults": 444,
+    "totalResults": 420,
     "articles": [
+        {
+            "source": {
+                "id": null,
+                "name": "NBCSports.com"
+            },
+            "author": "Michael David Smith",
+            "title": "Matt LaFleur’s late punt showed he didn’t learn from how Dan Campbell beat him - NBC Sports",
+            "description": "In Sunday night's loss to the Bills, the Packers punted in the same situation when the Lions went for it to beat them earlier in the season.",
+            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleurs-late-punt-showed-he-didnt-learn-from-how-dan-campbell-beat-him",
+            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/111b339/2147483647/strip/true/crop/5407x3041+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd5%2F2a%2F3104a15c408d8e2d54df29eb7296%2F2309232778.jpg",
+            "publishedAt": "2026-12-14T11:34:51Z",
+            "content": "In the Week 7 Packers-Lions game, Detroit coach Dan Campbell went for it on fourth-and-1 from his own 24-yard line with 4:53 remaining in the fourth quarter of a close game. The Lions were stopped, a… [+1949 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Motorsport.com"
+            },
+            "author": "Lydia Mee",
+            "title": "What Fred Vasseur said about 2027 and Lewis Hamilton before Ferrari resignation - Motorsport.com",
+            "description": "Ferrari will consider internal and external candidates to replace Vasseur before the 2027 season",
+            "url": "https://www.motorsport.com/f1/news/what-fred-vasseur-said-about-2027-and-lewis-hamilton-before-ferrari-resignation/10882725/",
+            "urlToImage": "https://cdn-1.motorsport.com/images/amp/YN7vBdV6/s6/frederic-vasseur-ferrari-a10882725-b704-2.jpg",
+            "publishedAt": "2026-12-14T10:58:43Z",
+            "content": "Fred Vasseur's final week as Ferrari team principal was spent talking about building for the 2027 Formula 1 season and about Lewis Hamilton, eight days before his resignation.\r\nThe Maranello outfit a… [+2751 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "CBS Sports"
+            },
+            "author": null,
+            "title": "Atlanta Falcons vs. Cleveland Browns Live Score and Stats - December 13, 2026 Gametracker - CBS Sports",
+            "description": "Live NFL scores at CBSSports.com. Check out the NFL scoreboard, box scores, expert picks and game recaps.",
+            "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261213_ATL@CLE/",
+            "urlToImage": "https://sportsfly.cbsistatic.com/fly-929/bundles/sportsmediacss/images/fantasy/default-article-image-large.png",
+            "publishedAt": "2026-12-14T10:01:46Z",
+            "content": "CLEVELAND (AP) Shedeur Sanders saw his Hall of Fame father in the hallway after the latest impressive performance in the Cleveland Browns quarterback's suddenly blossoming career, and the two embrace… [+5271 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "CBS Sports"
+            },
+            "author": null,
+            "title": "Houston Texans vs. Washington Commanders Live Score and Stats - December 13, 2026 Gametracker - CBS Sports",
+            "description": "Live NFL scores at CBSSports.com. Check out the NFL scoreboard, box scores, expert picks and game recaps.",
+            "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261213_HOU@WAS/",
+            "urlToImage": "https://sportsfly.cbsistatic.com/fly-929/bundles/sportsmediacss/images/fantasy/default-article-image-large.png",
+            "publishedAt": "2026-12-14T06:27:25Z",
+            "content": "LANDOVER, Md. (AP) Jayden Daniels and the Washington Commanders have been trying to generate explosive plays for weeks. On Sunday against the Houston Texans, those plays took an unexpected form.\r\nWas… [+4317 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "NBCSports.com"
+            },
+            "author": "Myles Simmons",
+            "title": "James Cook ties NFL record with rushing TD, Bills down 30-27 at start of fourth quarter - NBC Sports",
+            "description": "Don’t look now, Packers fans.",
+            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-ties-nfl-record-with-rushing-td-bills-down-30-27-at-start-of-fourth-quarter",
+            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/cc1bf60/2147483647/strip/true/crop/5151x2897+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2F9c%2F6410552a4c2b807d302651c68332%2F2309764197.jpg",
+            "publishedAt": "2026-12-14T03:55:53Z",
+            "content": "Dont look now, Packers fans.\r\nIs Green Bay on the verge of another collapse?\r\nAfter an odd decision by Packers head coach Matt LaFleur, James Cook has scored a 34-yard touchdown to cut Green Bays lea… [+1164 chars]"
+        },
+        {
+            "source": {
+                "id": "fox-sports",
+                "name": "Fox Sports"
+            },
+            "author": null,
+            "title": "NFL Playoff Picture: AFC & NFC Seeds After Sunday's Week 14 Games - FOX Sports",
+            "description": "Here's what the NFL playoff picture looks like after Week 14 of the regular season.",
+            "url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-afc-nfc-seeds-week-14",
+            "urlToImage": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/1294/728/playoff-picture-16x9-nfl.jpg?ve=1&tl=1",
+            "publishedAt": "2026-12-14T03:25:44Z",
+            "content": "The NFL regular season is almost down to its final four weeks, and Week 14 brought the first division title of the season and a shake-up at the bottom of both playoff brackets.\r\nThe San Francisco 49e… [+2859 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Jori Epstein",
+            "title": "How meaningful was Bengals’ victory over Patrick Mahomes, Chiefs? Joe Burrow: ‘Everybody loves to be really dramatic’ - Yahoo Sports",
+            "description": "Burrow now leads 4-2 in matchups against Mahomes, including playoffs, but the Bengals are more concerned about the bigger picture and a postseason push.",
+            "url": "https://sports.yahoo.com/nfl/article/how-meaningful-was-bengals-victory-over-patrick-mahomes-chiefs-joe-burrow-everybody-loves-to-be-really-dramatic-025202703.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/342c2863c268cf5d8a2ca1608d8f5f6ec8639ccb36f50d654b07f0abb6ac4ace/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fac491946-e98d-4072-b48a-ddf29f30d253",
+            "publishedAt": "2026-12-14T02:52:00Z",
+            "content": "Joe Burrow wasn't buying it. \r\nThe Cincinnati Bengals quarterback wasn't conceding that his club's 30-20 win over the Kansas City Chiefs was necessary to prove the Bengals are contenders.\r\n\"I don't k… [+7606 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "The Seattle Times"
+            },
+            "author": "Bob Condotta",
+            "title": "Reporter Bob Condotta grades Seahawks’ win vs. Giants | Analysis - The Seattle Times",
+            "description": "You beat a team handily at home for the second time in six days, as the Seahawks did vs. the Giants, and you expect a report card that's practically perfect.",
+            "url": "https://www.seattletimes.com/sports/seahawks/reporter-bob-condotta-grades-seahawks-win-vs-giants-analysis/",
+            "urlToImage": "https://images.seattletimes.com/wp-content/uploads/2026/12/12132026_Grades_tzr_175337.jpg?d=1200x630",
+            "publishedAt": "2026-12-14T02:49:22Z",
+            "content": "For the second time in six days, the Seahawks played in a fashion not only worthy of a defending Super Bowl champion, but a future one, as well.\r\nTheir 38-10 win over the Giants six days after the Se… [+6636 chars]"
+        },
+        {
+            "source": {
+                "id": "espn",
+                "name": "ESPN"
+            },
+            "author": "Nick Wagoner",
+            "title": "49ers clinch NFC West, earliest they've wrapped up division since 2011 - ESPN",
+            "description": "The 49ers clinched the NFC West with their win Sunday against the Rams, the earliest they've wrapped up the division since 2011.",
+            "url": "https://www.espn.com/nfl/story/_/id/50776812/49ers-beat-rams-clinch-nfc-west-4-games-left",
+            "urlToImage": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759760_1296x729_16%2D9.jpg",
+            "publishedAt": "2026-12-14T02:42:00Z",
+            "content": "SANTA CLARA, Calif. -- Entering the 2026 season, the San Francisco 49ers heard all about how the Los Angeles Rams and Seattle Seahawks would battle for the NFC West crown as they jockeyed for playoff… [+4443 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "CBS Sports"
+            },
+            "author": "John Breech",
+            "title": "NFL Week 14 grades for every team: Giants fail in showdown with Seahawks, Browns earn 'A-' for big win - CBS Sports",
+            "description": "Based on the early slate's grades, the Cleveland Browns look like they have new life as a frisky wild-card threat.",
+            "url": "https://www.cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate/",
+            "urlToImage": "https://sportshub.cbsistatic.com/i/r/2026/12/14/54a3e989-7f59-4437-abea-c82db6a774d1/thumbnail/1200x675/09b5f88aa2f87604d4c16a8e72620667/browns-o.jpg",
+            "publishedAt": "2026-12-14T01:28:00Z",
+            "content": "Welcome to the Week 14 grades!\r\nWhen it comes to games with big playoff implications, there weren't many huge matchups this week, but the NFL more than made up for it with major drama on Sunday. Thre… [+2033 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Omaha World-Herald"
+            },
+            "author": "Evan Bland",
+            "title": "From shrill to silent: Inside the aftermath of Nebraska volleyball's 'bad' tourney ouster - Omaha World-Herald",
+            "description": "The decibel level dropped from shrill to silence in seconds. And that was only the beginning of the grief process for Nebraska volleyball following Sunday's upset loss.",
+            "url": "https://omaha.com/sports/huskers/volleyball/article_4ceeda72-3a70-4c26-ada6-2e6f34cb579b.html",
+            "urlToImage": "https://bloximages.newyork1.vip.townnews.com/omaha.com/content/tncms/assets/v3/editorial/4/ce/4ceeda72-3a70-4c26-ada6-2e6f34cb579b/6b1f4443c8fa8.preview.jpg?crop=1763%2C926%2C0%2C33&resize=1200%2C630&order=crop%2Cresize",
+            "publishedAt": "2026-12-14T01:21:00Z",
+            "content": "Nebraska's Andi Jackson (15), Bergen Reilly (2), Harper Murray (27) and Laney Choboy (6) react after falling to Penn State, 3-2, in a NCAA volleyball tournament regional final match at the Devaney Ce… [+40 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": "The New York Times",
+            "title": "Race to the No. 1 pick: Dolphins stand alone; Colts’ win likely eliminates Jets - The New York Times",
+            "description": null,
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbjh6TnRWbTBRd3ZrcktSUDUxSzMwZ09DQi1tNnZlUXBoS016enc1ZVFDelh1LXA5cHNzVW9UTzJVWEF6cG5UQUlEeUxnTmtWSml2WXJ1ZWI4ZENYbmo2MkY0WE55YjZfSDQyVzRPUmRJT3ZEVjdDRU5hMUc4Q1A3S0ZyeE5saFU2ZkdEVXRDMGEteEtJYzNSYjM0QW1lT3daaHBF?oc=5",
+            "urlToImage": null,
+            "publishedAt": "2026-12-14T01:15:44Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Bolts From The Blue"
+            },
+            "author": "Matt Warren",
+            "title": "The Chargers vs Raiders final score has never happened in NFL history - Bolts From The Blue",
+            "description": "The Chargers vs Raiders final score has never happened in NFL history.",
+            "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-news/67842/scorigami-chargers-final-score-has-never-happened-in-nfl-history",
+            "urlToImage": "https://platform.boltsfromtheblue.com/wp-content/uploads/sites/42/2026/12/gettyimages-2309756343.jpg?quality=90&strip=all&crop=0%2C10.742644075655%2C100%2C78.514711848689&w=1200",
+            "publishedAt": "2026-12-14T00:52:00Z",
+            "content": "It has been a banner year for Scorigamis in the NFL. In Week 14, we have our eighth unique final score in the history of the NFL as the Los Angeles Chargers defeated the Las Vegas Raiders with the fi… [+1872 chars]"
+        },
+        {
+            "source": {
+                "id": "espn",
+                "name": "ESPN"
+            },
+            "author": "Jeff Legwold",
+            "title": "Broncos stun Jets late, win 17th straight one-score game in regular season - ESPN",
+            "description": "Sunday was the 17th consecutive time the Broncos have won a one-score game in the regular season, something Sean Payton said isn't an accident.",
+            "url": "https://www.espn.com/nfl/story/_/id/50775781/broncos-win-17th-straight-one-score-game-regular-season",
+            "urlToImage": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759698_1296x729_16%2D9.jpg",
+            "publishedAt": "2026-12-14T00:45:00Z",
+            "content": "EAST RUTHERFORD, N.J. -- Once, twice, three times ... maybe that's lucky.\r\nBut Sunday was the 17th consecutive time the Denver Broncos have won a one-score game in the regular season -- this time a 2… [+4233 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Scott Pianowski",
+            "title": "Week 14 Fantasy Football Booms and Busts: Chuba Hubbard reminds everyone why he's been 2026's best pick - Yahoo Sports",
+            "description": "Scott Pianowski breaks down the players who delivered for fantasy managers and who came up short in the all-important Week 14.",
+            "url": "https://sports.yahoo.com/fantasy/article/week-14-fantasy-football-booms-and-busts-chuba-hubbard-reminds-everyone-why-hes-been-2026s-best-pick-004003958.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/534126462cbbc51671bd9e94186e5820102fd715c08f278f6cc3f1d1d2ae5f3c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F6c8364ff-c41e-4a3b-83f4-6efdc7c0da3c",
+            "publishedAt": "2026-12-14T00:40:00Z",
+            "content": "Think back to August and the draft picks that set you on the right path. Maybe you landed the No. 1 pick and secured generational star Jahmyr Gibbs. Perhaps you were a step ahead of the crowd on Kenn… [+7177 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Heat.com"
+            },
+            "author": "Associated Press",
+            "title": "Magic's Franz Wagner leaves game vs. 76ers with sprained left ankle, out 7-10 days - NBA.com",
+            "description": "Wagner was hurt on a drive down the lane in the third quarter and did not return; the Magic said he would be evaluated when the team returns to Orlando.",
+            "url": "https://www.nba.com/news/magic-franz-wagner-sprained-left-ankle",
+            "urlToImage": "https://cdn.nba.com/manage/2026/12/wagner-orl-1920-2309047216.jpg",
+            "publishedAt": "2026-12-14T00:21:00Z",
+            "content": "PHILADEPLHIA (AP) Orlando Magic leading scorer Franz Wagner left Saturday nights game against Philadelphia after he suffered a sprained left ankle in the third quarter.\r\nWagner had 18 points with six… [+663 chars]"
+        },
+        {
+            "source": {
+                "id": "espn",
+                "name": "ESPN"
+            },
+            "author": "Jamison Hensley",
+            "title": "Baker Mayfield stuns Ravens, throws 1st walk-off TD pass in Buccaneers' history - ESPN",
+            "description": "Mayfield made some dramatic history to keep the Buccaneers in the playoff hunt and extend the Ravens' misery in close games.",
+            "url": "https://www.espn.com/nfl/story/_/id/50775346/mayfield-throws-1st-walk-td-pass-buccaneers-history",
+            "urlToImage": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759689_1296x729_16%2D9.jpg",
+            "publishedAt": "2026-12-14T00:20:00Z",
+            "content": "BALTIMORE -- Baker Mayfield made some dramatic history to keep the Tampa Bay Buccaneers in the playoff hunt and extend the Baltimore Ravens' misery in close games.\r\nA scrambling Mayfield lifted Tampa… [+3858 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Jason Owens",
+            "title": "NFL-wide headset glitch causes coaches, QBs to go old-school with play calls, including Patrick Mahomes - Yahoo Sports",
+            "description": "The headset outage was captured on broadcast cameras as the Chiefs and Bucs both scrambled to get in play calls.",
+            "url": "https://sports.yahoo.com/nfl/breaking-news/article/nfl-wide-headset-glitch-causes-coaches-qbs-to-go-old-school-with-play-calls-including-patrick-mahomes-002620642.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/b686d8a66c89c10fa449adae471e0f0b57b63ecbbb933ff921d2fd630f81a9f0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F0e92225e-59b8-4624-9e23-1d4a0a6a396a",
+            "publishedAt": "2026-12-14T00:11:00Z",
+            "content": "The Kansas City Chiefs ran into some technical difficulties on the road Sunday in their 30-20 defeat against the Cincinnati Bengals.\r\nBut it wasn't due to any shenanigans in Cincinnati. The Chiefs we… [+1933 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Sports Illustrated"
+            },
+            "author": "Roberto Casillas",
+            "title": "Supercomputer Predicts Man Utd Final Premier League Standings After Crystal Palace Defeat - Sports Illustrated",
+            "description": "Manchester United suffered what could be a disastrous defeat against bottom-of-the-league Crystal Palace.",
+            "url": "https://www.si.com/soccer/supercomputer-predicts-man-utd-final-premier-league-standings-crystal-palace-defeat-12-13-26",
+            "urlToImage": "https://images2.minutemediacdn.com/image/upload/c_crop,x_66,y_0,w_937,h_527/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/si/01m9rsddeetmt6k130hw.jpg",
+            "publishedAt": "2026-12-13T23:58:57Z",
+            "content": "Just when you think things cant get worse for Manchester United, they find a new rock bottom. \r\nManchester United fell to league-worst Crystal Palace 21 on Sunday, and the Red Devils now find themsel… [+4640 chars]"
+        },
+        {
+            "source": {
+                "id": "usa-today",
+                "name": "USA Today"
+            },
+            "author": "Zach Kruse",
+            "title": "Packers vs. Bills: Who's in and who's out for SNF in Week 14? - Packers Wire",
+            "description": "Who's in and who's out for the Packers and Bills for \"Sunday Night Football\" in Week 14?",
+            "url": "https://packerswire.usatoday.com/story/sports/nfl/packers/2026/12/13/packers-vs-bills-whos-in-and-whos-out-for-snf-in-week-14/93217935007/",
+            "urlToImage": "https://packerswire.usatoday.com/gcdn/authoring/authoring-images/2026/12/13/SPAC/93217981007-20251102-t-205226-z-1775495270-mt-1-usatoday-27486486-rtrmadp-3-acloseupofa-1923-throwbackhelmetwornbygreenbay.JPG?crop=4517,2542,x0,y519&width=3200&height=1801&format=pjpg&auto=webp",
+            "publishedAt": "2026-12-13T23:56:00Z",
+            "content": "The Green Bay Packers and Buffalo Bills will announce their inactive players 90 minutes before kickoff on Sunday night, or around 5:50 p.m. CT. This post will update as more information on player ava… [+2266 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "CBS Sports"
+            },
+            "author": null,
+            "title": "New Orleans Saints vs. Carolina Panthers Live Score and Stats - December 13, 2026 Gametracker - CBS Sports",
+            "description": "Live NFL scores at CBSSports.com. Check out the NFL scoreboard, box scores, expert picks and game recaps.",
+            "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261213_NO@CAR/",
+            "urlToImage": "https://sportsfly.cbsistatic.com/fly-929/bundles/sportsmediacss/images/fantasy/default-article-image-large.png",
+            "publishedAt": "2026-12-13T23:47:48Z",
+            "content": "CHARLOTTE, N.C. (AP) Bryce Young admitted that sometimes after he hands the ball off to Chuba Hubbard, he'll just stand there and watch the running back do his thing.\r\nHe called it one of the best pa… [+4555 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Ryan Young",
+            "title": "LeBron James hits first career hole-in-one, erupts on tee box before sprinting to the green - Yahoo Sports",
+            "description": "LeBron James was playing with Grant Hill and Usher at Isleworth Country Club in Florida on Sunday between games against the Magic.",
+            "url": "https://sports.yahoo.com/nba/breaking-news/article/lebron-james-hits-first-career-hole-in-one-erupts-on-tee-box-before-sprinting-to-the-green-233007209.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/0b69234074a7d64afdb2e6776c9d5a5c3cb69cc500bc286652617edce2683a94/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-09%2F51af1f93-fe43-45fe-976b-cd9b5b815159",
+            "publishedAt": "2026-12-13T23:30:07Z",
+            "content": "LeBron James has accomplished something every golfer has dreamed about.\r\nThe Philadelphia 76ers star hit a hole-in-one on Sunday while playing at Isleworth Country Club outside of Orlando. He played … [+1462 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "mlive.com"
+            },
+            "author": "MLive.com",
+            "title": "‘Unbelievable’ consistency sees Amon-Ra St. Brown make NFL history - MLive.com",
+            "description": null,
+            "url": "https://www.mlive.com/lions/2026/12/unbelievable-consistency-sees-amon-ra-st-brown-make-nfl-history.html",
+            "urlToImage": null,
+            "publishedAt": "2026-12-13T23:19:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "NBCSports.com"
+            },
+            "author": "Nick Zaccardi",
+            "title": "Sofia Goggia wins ‘wildest’ super-G as Olympic medalists DNF in Beaver Creek - NBC Sports",
+            "description": "The women's Alpine skiing World Cup moves to Europe with live coverage on Peacock.",
+            "url": "https://www.nbcsports.com/olympics/news/sofia-goggia-alpine-ski-world-cup-beaver-creek-super-g",
+            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/495294d/2147483647/strip/true/crop/4250x2391+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb2%2F04%2F22b48bef45d9b49855663e6069f4%2F2026-12-12t165817z-1590192937-mt1usatoday30572683-rtrmadp-3-alpine-skiing-2026-stifel-birds-of-prey-audi-fis-alpine-ski-world-cup.jpg",
+            "publishedAt": "2026-12-13T22:44:17Z",
+            "content": "Italian Sofia Goggia won what she called the wildest super-G, a World Cup race that three Olympic medalists were unable to finish in Beaver Creek, Colorado, on Sunday.\r\nGoggia, the 2018 Olympic downh… [+2217 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Prideofdetroit.com"
+            },
+            "author": "Brandon Knapp",
+            "title": "7 takeaways from Lions’ close win against Titans - Pride Of Detroit",
+            "description": "The Detroit Lions defeated the Tennessee Titans in Week 14 on Sunday afternoon, 31-24. Here are seven takeaways from the win as Detroit improves to 10-3.",
+            "url": "https://www.prideofdetroit.com/detroit-lions-analysis/184949/detroit-lions-tennessee-titans-7-takeaways",
+            "urlToImage": "https://platform.prideofdetroit.com/wp-content/uploads/sites/127/2026/12/gettyimages-2309724021.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C78.534031413613&w=1200",
+            "publishedAt": "2026-12-13T22:40:00Z",
+            "content": "Detroit returned home from a trip to Georgia banged up and prepared to take on the Tennessee Titans. They were without starting left tackle Penei Sewell, and running back Jahmyr Gibbs was a game-day … [+7426 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Nbcsportsphiladelphia.com"
+            },
+            "author": "Dave Zangaro",
+            "title": "Eagles grades by position after shutout loss to Colts - NBC Sports Philadelphia",
+            "description": "Here’s a look at Eagles grades by position after their shutout loss to the Colts.",
+            "url": "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/eagles-grades-by-position-after-shutout-loss-to-colts/774311/",
+            "urlToImage": "https://media.nbcsportsphiladelphia.com/2026/12/Milton-J-USATSI-30583401.jpg?quality=85&strip=all&resize=1200%2C675",
+            "publishedAt": "2026-12-13T22:28:23Z",
+            "content": "That was embarrassing.\r\nIf you zoom out at the Eagles loss against the Colts on Sunday, its probably a good thing. Itll help improve their draft status for the 2027 season. But it didnt have to look … [+5185 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "NBCSports.com"
+            },
+            "author": "Josh Alper",
+            "title": "Bears LB Devin Bush on crutches after Sunday’s win, S Cam Lewis in a boot - NBC Sports",
+            "description": "The Bears got a win on Sunday, but they have a couple of injuries to defensive starters to monitor as they head into Week 15.",
+            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-lb-devin-bush-on-crutches-after-sundays-win-s-cam-lewis-in-a-boot",
+            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/7b4526c/2147483647/strip/true/crop/3879x2182+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0c%2F3a%2F132865a24b8f97e91251159038ac%2F2309710561.jpg",
+            "publishedAt": "2026-12-13T22:19:23Z",
+            "content": "The Bears got a win on Sunday, but they have a couple of injuries to defensive starters to monitor as they head into Week 15. \r\nLinebacker Devin Bush was carted off the field with a knee injury and r… [+379 chars]"
+        },
+        {
+            "source": {
+                "id": "associated-press",
+                "name": "Associated Press"
+            },
+            "author": "Pat Graham",
+            "title": "Lindsey Vonn announces in social media post she has cancer cells removed from under her eyelid - AP News",
+            "description": "Lindsey Vonn announced on social media Sunday that she underwent surgery to have cancerous cells removed from underneath her eyelid. The 42-year-old explained that basal cells were found after having a mole tested a few weeks ago. She said the cancer cells ne…",
+            "url": "https://apnews.com/article/lindsey-vonn-cancerous-cells-e5bb61e4f8e36bf54ea897b0bcefaa66",
+            "urlToImage": "https://dims.apnews.com/dims4/default/4f0bb92/2147483647/strip/true/crop/2931x1954+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fe0%2F2e%2F4083bd0bfe3ea10b7ecfdb846c08%2F3ac43fe3453b4d1cbf1ccc829e781153",
+            "publishedAt": "2026-12-13T22:03:00Z",
+            "content": "BEAVER CREEK, Colo. (AP) Lindsey Vonn announced on social media Sunday that she underwent surgery to have cancerous cells removed from underneath her eyelid.\r\nThe 42-year-old explained that basal cel… [+1591 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": "Browns Nation",
+            "title": "Kevin Stefanski Gives Shedeur Sanders The Ultimate Compliment - Browns Nation",
+            "description": null,
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWnpLbmVGNDZVQUpEYTJqWUJZVm1DLXVyTHB0U1RUSUh3blZ5c3hKN2dLRnNtSVVWMDFZRk1IRkNldjROUDMtUXlPeUFKT1lqa1ptUlphUV9DYlpwR0tlbHV5ZHVCVnVCdU8yZkVOdWktUzNQdmU0UXN5MVlVckQ3ZlhMNzN2V3Y1SE1OdFVLR1ZZMmpOekE?oc=5",
+            "urlToImage": null,
+            "publishedAt": "2026-12-13T21:47:04Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Chris Cwik",
+            "title": "Travis Kelce yells at Andy Reid, Eric Bieniemy on sideline; promptly scores milestone touchdown - Yahoo Sports",
+            "description": "Travis Kelce found a way to rally his team after a sluggish start.",
+            "url": "https://sports.yahoo.com/nfl/breaking-news/article/travis-kelce-yells-at-andy-reid-eric-bieniemy-on-sideline-promptly-scores-milestone-touchdown-203704597.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/aea1e23c67a14d48dfaf143371efc296b9983ae98b73520d39024363ae2b81f1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F8145f46e-f1a6-4114-b3ce-021a79884138",
+            "publishedAt": "2026-12-13T21:44:25Z",
+            "content": "Kansas City Chiefs tight end Travis Kelce has a way of knowing when it's appropriate to fire up his team. The future Hall of Famer famously got into it with head coach Andy Reid on the sideline durin… [+2182 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "CBS Sports"
+            },
+            "author": null,
+            "title": "Chicago Bears vs. Miami Dolphins Live Score and Stats - December 13, 2026 Gametracker - CBS Sports",
+            "description": "Live NFL scores at CBSSports.com. Check out the NFL scoreboard, box scores, expert picks and game recaps.",
+            "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261213_CHI@MIA/",
+            "urlToImage": "https://sportsfly.cbsistatic.com/fly-929/bundles/sportsmediacss/images/fantasy/default-article-image-large.png",
+            "publishedAt": "2026-12-13T21:41:52Z",
+            "content": "MIAMI GARDENS, Fla. (AP) For the Chicago Bears, it might have been the play of the year.\r\nIt certainly wasn't their game of the year, but it was good enough.\r\nCaleb Williams threw two touchdown passe… [+4623 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Ian Casselberry",
+            "title": "Rodney Rice leads No. 22 USC to upset win over No. 8 Texas Tech; Red Raiders take second loss of season - Yahoo Sports",
+            "description": "Rodney Rice scored 24 points to lead No. 22 USC to a win over No. 8 Texas Tech at the USLBM Coast to Coast Challenge in Fort Worth, Texas.",
+            "url": "https://sports.yahoo.com/mens-college-basketball/article/rodney-rice-leads-no-22-usc-to-upset-win-over-no-8-texas-tech-red-raiders-take-second-loss-of-season-211643304.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/b34c3f641bf265c07b04824db740d4d9328fe6049411eef6ff2fabc4b0197603/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fec9a2100-06f5-4731-9dad-f527be946f3a",
+            "publishedAt": "2026-12-13T21:17:03Z",
+            "content": "No. 22 USC handed No. 8 Texas Tech its second defeat of the season, winning 69-63 on Sunday at the USLBM Coast to Coast Challenge in Fort Worth, Texas.\r\nKJ Lewis converted a layup with 2:09 remaining… [+2110 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Skylinesportsmt.com"
+            },
+            "author": "Colter Nuanez",
+            "title": "BREAKING NEWS: Vigen headed to Colorado State as Bobcats chase back-to-back titles - Skyline Sports",
+            "description": "BOZEMAN — The most successful run in modern Montana State football history look like it might be writing a new chapter soon. Brent Vigen, who has led the Bobcats to the reigning FCS national champions",
+            "url": "https://skylinesportsmt.com/breaking-news-vigen-headed-to-colorado-state-as-bobcats-chase-back-to-back-titles/",
+            "urlToImage": "https://skylinesportsmt.com/wp-content/uploads/2026/12/Brent-Vigen-high-fives-Josh-Woodberry.jpeg",
+            "publishedAt": "2026-12-13T20:44:34Z",
+            "content": "BOZEMAN The most successful run in modern Montana State football history look like it might be writing a new chapter soon. \r\nBrent Vigen, who has led the Bobcats to the reigning FCS national champion… [+6860 chars]"
+        },
+        {
+            "source": {
+                "id": "espn",
+                "name": "ESPN"
+            },
+            "author": "Eric Woodyard",
+            "title": "Lions safety Chuck Clark ejected after throwing punches, then flips birds, chair - ESPN",
+            "description": "Lions safety Chuck Clark was ejected Sunday after throwing punches at Titans tackle JC Latham.",
+            "url": "https://www.espn.com/nfl/story/_/id/50771663/lions-safety-clark-ejected-throwing-punches",
+            "urlToImage": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1213%2Fr1759498_1296x729_16%2D9.jpg",
+            "publishedAt": "2026-12-13T19:59:00Z",
+            "content": "DETROIT -- It was a heated scene at Ford Field as Lions safety Chuck Clark was ejected from Detroit's 31-24 victory over the Titans after throwing punches at Tennessee offensive tackle JC Latham duri… [+3967 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "NBCSports.com"
+            },
+            "author": "Associated Press",
+            "title": "No. 16 Maryland women post NCAA’s first shutout half in 105-30 victory over Mount St. Mary’s - NBC Sports",
+            "description": "Trinity Jones and Oluchi Okananwa both scored 12 points in the first half and 16th-ranked Maryland posted the first shutout half in NCAA history.",
+            "url": "https://www.nbcsports.com/womens-college-basketball/news/no-16-maryland-women-post-first-shutout-half-in-ncaa-history",
+            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/c1db50b/2147483647/strip/true/crop/3631x2042+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F02%2Fb8%2Ffe30250c4d11a3f29919ce682eec%2F2026-12-05t231809z-1213157596-mt1usatoday30553966-rtrmadp-3-ncaa-womens-basketball-womens-champions-classic-connecticut-at-maryland.JPG",
+            "publishedAt": "2026-12-13T18:59:14Z",
+            "content": "Lea Bartelme scored 19 points off the bench and No. 16 Maryland became the first team in NCAA history to shut out an opponent through halftime in a 105-30 victory over Mount St. Marys on Sunday.\r\nBar… [+1588 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "CBS Sports"
+            },
+            "author": "Brad Crawford",
+            "title": "Julian Sayin to return to Ohio State: Buckeyes QB re-signs after elbow injury derailed offense this season - CBS Sports",
+            "description": "The former Heisman finalist missed the final five games of the season after fracturing his elbow against Indiana",
+            "url": "https://www.cbssports.com/college-football/news/julian-sayin-return-ohio-state-qb-buckeyes-elbow-injury-re-signs/",
+            "urlToImage": "https://sportshub.cbsistatic.com/i/r/2026/12/13/1c5cd15e-b3f6-4faf-a720-ed385cc2afab/thumbnail/1200x675/78df6af36172dcc396542a9e6b196b70/sayin.png",
+            "publishedAt": "2026-12-13T18:36:15Z",
+            "content": "Ohio State junior quarterback Julian Sayinannounced his return to the Buckeyes for 2027 on Sunday, an answer to a question many around the country have been asking since his season-ending elbow injur… [+3417 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Barca Blaugranes"
+            },
+            "author": "Gill Clark",
+            "title": "Disappointment for Ebrima Tunkara and Spain as Italy win Under-17 World Cup final - Barca Blaugranes",
+            "description": "The match also saw Jordi Pesquer sent off late on.",
+            "url": "https://www.barcablaugranes.com/barcelona-internationals/140790/ebrima-tunkara-spain-italy-win-under-17-world-cup-final",
+            "urlToImage": "https://platform.barcablaugranes.com/wp-content/uploads/sites/21/2026/12/gettyimages-2309697001.jpg?quality=90&strip=all&crop=0%2C10.745414497596%2C100%2C78.509171004808&w=1200",
+            "publishedAt": "2026-12-13T17:58:31Z",
+            "content": "Spains Under-17s suffered disappointment on Sunday as they were beaten 3-1 by Italy in the final of the U17 World Cup in Qatar.\r\nLa Masia was well represented in the starting XI, with Jordi Pesquer, … [+2362 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "NBCSports.com"
+            },
+            "author": "Kyle Dvorchak",
+            "title": "Bill Belichick could draw ‘significant’ interest - NBC Sports",
+            "description": "ESPN's Adam Schefter said one source of his believes Bill Belichick will draw \"significant\" interest from NFL teams this offseason.",
+            "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/schefter-belichick-will-draw-significant-interest",
+            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/3b0ef40/2147483647/strip/true/crop/100x56+0+39/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fplayers%2F19%2F8354.jpg",
+            "publishedAt": "2026-12-13T17:40:56Z",
+            "content": "A Division of NBCUniversal.\r\nDISCLAIMER: This site and the products offered are for entertainment purposes only, and there is no gambling offered on this site. This service is intended for adult audi… [+153 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Sports Illustrated"
+            },
+            "author": "Kaleb Henry",
+            "title": "Oh!-KC: Husker Fans Take Over Another Arena in Major Matchup with SEC Opponent - Sports Illustrated",
+            "description": "In shades of the NCAA Tournament game against Vanderbilt back in March, Nebrasketball fans again went south and made a neutral site a de facto home game for the Big Red.",
+            "url": "https://www.si.com/college/nebraska/basketball/oh-kc-husker-fans-take-over-another-arena-in-major-matchup-with-sec-opponent-2026",
+            "urlToImage": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_207,w_3658,h_2057/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/all_huskers/01m9r4s6bkw111kcsqzh.jpg",
+            "publishedAt": "2026-12-13T17:38:43Z",
+            "content": "You just can't stop Husker Nation.\r\nYou might be able to hold Pryce Sandfort off for a while. The Nebraska junior went 0-for-6 from deep in the first half.\r\nYou might be able to build a massive lead … [+4288 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "The Action Network"
+            },
+            "author": "Charlie Disturco",
+            "title": "Bucs vs Ravens Predictions, Prop Picks, Odds, Inactives - Action Network",
+            "description": "The Tampa Bay Buccaneers (4-8) and Baltimore Ravens (4-8) meet today in NFL Week 14 action. Kickoff is set for 1:00 p.m. ET from M&T Bank",
+            "url": "https://www.actionnetwork.com/nfl/tampa-bay-buccaneers-vs-baltimore-ravens-prediction-pick-odds-nfl-week-14-december-13",
+            "urlToImage": "https://images.actionnetwork.com/blog/2026/12/Bucs-vs-Ravens.png",
+            "publishedAt": "2026-12-13T17:16:00Z",
+            "content": "The Tampa Bay Buccaneers (4-8) and Baltimore Ravens (4-8) meet today in NFL Week 14 action. Kickoff is set for 1:00 p.m. ET from M&amp;T Bank Stadium in Baltimore, Md. The game will broadcast live on… [+6135 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gophersports.com"
+            },
+            "author": null,
+            "title": "Jason Williams Named Minnesota Volleyball Head Coach - University of Minnesota Athletics - University of Minnesota Athletics",
+            "description": "University of Minnesota Thomas O. Moe Director of Athletics Mark Coyle announced today that Jason Williams has been named head volleyball coach.",
+            "url": "https://gophersports.com/news/2026/12/13/athletics-jason-williams-named-minnesota-volleyball-head-coach",
+            "urlToImage": "https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fgophersports.com%2Fimages%2F2025%2F5%2F7%2FVB_MaturiPavilion_Wide_2.jpg&width=1600&type=jpeg",
+            "publishedAt": "2026-12-13T17:02:54Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Bloody Elbow"
+            },
+            "author": null,
+            "title": "Alex Pereira gets called out by another top-5 heavyweight after already rejecting Josh Hokit - Bloody Elbow",
+            "description": "Is Alex Pereira vs Alexander Volkov the fight to make after UFC 335? 🤔",
+            "url": "https://bloodyelbow.com/2026/12/13/alex-pereira-gets-called-out-by-another-top-5-heavyweight-after-already-rejecting-josh-hokit/",
+            "urlToImage": "https://cdn1.bloodyelbow.com/uploads/1/2026/12/GettyImages-2309602715-scaled.jpg",
+            "publishedAt": "2026-12-13T17:00:00Z",
+            "content": "Josh Hokit is not the only man looking to secure a showdown with Alex Pereira in 2027.\r\nPoatan was among the biggest winners to emerge from Saturdays UFC 335 event in Las Vegas, as the promotions fin… [+1741 chars]"
+        },
+        {
+            "source": {
+                "id": "espn",
+                "name": "ESPN"
+            },
+            "author": "Mike Reiss",
+            "title": "Sources: Patriots QB Tommy DeVito dealing with painful rib injury - ESPN",
+            "description": "Patriots quarterback Tommy DeVito is dealing with a rib injury, sources told NFL Network's Ian Rapoport and Mike Garafolo.",
+            "url": "https://www.espn.com/nfl/story/_/id/50770379/sources-patriots-qb-tommy-devito-dealing-rib-injury",
+            "urlToImage": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1213%2Fr1759458_1296x729_16%2D9.jpg",
+            "publishedAt": "2026-12-13T16:59:00Z",
+            "content": "FOXBOROUGH, Mass. -- New England Patriots quarterback Tommy DeVito suffered a painful injury to his ribs, sources told NFL Network's Ian Rapoport and Mike Garofolo, putting his status in some doubt f… [+2247 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Chris Cwik",
+            "title": "Michigan reportedly reached out to Mike Tomlin for opening, but former Steelers coach turned them down - Yahoo Sports",
+            "description": "Mike Tomlin is expected to draw interest from NFL teams this offseason.",
+            "url": "https://sports.yahoo.com/nfl/breaking-news/article/michigan-reportedly-reached-out-to-mike-tomlin-for-opening-but-former-steelers-coach-turned-them-down-163119670.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/7370c2574044903cc261df312da2a07675bc48eb738010eae69dfc1d911f88a1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F730842ca-5e8b-48bc-a4ad-529b583c3860",
+            "publishedAt": "2026-12-13T16:31:19Z",
+            "content": "If former Pittsburgh Steelers coach Mike Tomlin is going to return to the sideline, it doesn't sound like it will happen in college. Michigan reportedly reached out to Tomlin for the team's head-coac… [+3608 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "RotoBaller"
+            },
+            "author": "Scott Engel - RotoBaller",
+            "title": "Key Fantasy Football Starts and Sits For Week 14 (2026) - RotoBaller",
+            "description": "Scott Engel features fantasy football lineup starts/sits for Week 14 (2026). He focuses on key NFL players who are creating tough lineup decisions.",
+            "url": "https://www.rotoballer.com/key-fantasy-football-starts-and-sits-for-week-14-2026/2020096",
+            "urlToImage": "https://www.rotoballer.com/wp-content/uploads/2026/11/Luther-Burden-III-Fantasy-Football-Rankings-NFL-DFS-Picks-NFL-Injury-News-icon-rotoballer-1220x813.jpeg",
+            "publishedAt": "2026-12-13T16:30:00Z",
+            "content": "Scott Engel features fantasy football lineup starts/sits for Week 14 (2026). He focuses on key NFL players who are creating tough lineup decisions.\r\nOur Key Starters and Tough Calls feature for Week … [+9102 chars]"
+        },
+        {
+            "source": {
+                "id": "espn",
+                "name": "ESPN"
+            },
+            "author": "Pamela Maldonado, Matt Bowen",
+            "title": "Bills-Packers betting preview: Tips, analysis and our top prop plays - ESPN",
+            "description": "Odds, analysis and recommended plays to help you bet Sunday night's Bills-Packers game.",
+            "url": "https://www.espn.com/espn/betting/story/_/id/50672064/nfl-week-14-odds-bills-packers-betting-preview-props",
+            "urlToImage": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1213%2Fr1759351_2_1296x729_16%2D9.jpg",
+            "publishedAt": "2026-12-13T15:36:00Z",
+            "content": "Dec 13, 2026, 10:36 AM ET\r\nThe NFL's most run-heavy offense gets the league's worst run defense Sunday night when the Buffalo Bills visit the Green Bay Packers at Lambeau Field.\r\nJames Cook III has a… [+4796 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "CBS Sports"
+            },
+            "author": "Brandon Marcello",
+            "title": "Power conferences prepare to police themselves as the college sports bill hangs on a Hail Mary - CBS Sports",
+            "description": "Time is running out on the Protect College Sports Act",
+            "url": "https://www.cbssports.com/college-football/news/power-conferences-protect-college-sports-act-ncaa/",
+            "urlToImage": "https://sportshub.cbsistatic.com/i/r/2026/12/13/44e24947-e594-4492-9fcd-b697f83a8212/thumbnail/1200x675/7fba00a779f38b58385cb38d6a65d324/pcsa.jpg",
+            "publishedAt": "2026-12-13T15:00:00Z",
+            "content": "LAS VEGAS Jere Morehead knew what he said on stage here last week might someday be used in a lawsuit.\r\nWith the Protect College Sports Act in limbo on Capitol Hill, and power conferences preparing se… [+9977 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "NBCSports.com"
+            },
+            "author": "Josh Alper",
+            "title": "Bengals are expected to play in the rain for fourth straight week - NBC Sports",
+            "description": "The Bengals are in for another wet one on Sunday.",
+            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-are-expected-to-play-in-the-rain-for-fourth-straight-week",
+            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/d1ac9c0/2147483647/strip/true/crop/4670x2627+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2Fb2%2F009533f2469fbe29d2f92c8f7e8d%2F2307158255.jpg",
+            "publishedAt": "2026-12-13T14:51:33Z",
+            "content": "The Bengals are in for another wet one on Sunday. \r\nForecasts for their game against the Chiefs in Cincinnati call for rain throughout the afternoon, which is nothing new for the Bengals. Their last … [+542 chars]"
+        },
+        {
+            "source": {
+                "id": "nfl-news",
+                "name": "NFL News"
+            },
+            "author": "Around the NFL Staff",
+            "title": "NFL Week 14 injuries to monitor for Sunday's games: D'Andre Swift, Josh Jacobs, Mike Evans updates - NFL.com",
+            "description": "NFL.com keeps you up to date with all of the latest injury updates ahead of Week 14's Sunday games.",
+            "url": "https://www.nfl.com/news/week-14-injuries-sunday-pregame-2026-nfl-season",
+            "urlToImage": "https://static.www.nfl.com/image/upload/t_editorial_landscape_12_desktop/league/blv2c04rcgk5k4gfejyy",
+            "publishedAt": "2026-12-13T14:35:23Z",
+            "content": "© 2026 NFL Enterprises LLC. NFL and the NFL shield design are registered trademarks of the National Football League. The team names, logos and uniform designs are registered trademarks of the teams i… [+124 chars]"
+        },
         {
             "source": {
                 "id": null,
@@ -14,6 +651,19 @@
             "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/e3c0f80/2147483647/strip/true/crop/8211x4619+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F93%2F0d314c9b41558f2699ca2df0d3f9%2F2309539490.jpg",
             "publishedAt": "2026-12-13T14:14:16Z",
             "content": "The instant success of former Ravens coach John Harbaugh with the Giants should make any team in need of an organizational reset interested in trying to hire former Steelers coach Mike Tomlin. Howeve… [+4341 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "NBCSports.com"
+            },
+            "author": "Mike Florio",
+            "title": "Report: Jahmyr Gibbs unlikely to play with ankle injury - NBC Sports",
+            "description": "Lions running back Jahmyr Gibbs remains on pace for 2,661 yards from scrimmage, which would break Chris Johnson's 17-year-old record of 2,509 yards.",
+            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-jahmyr-gibbs-unlikely-to-play-with-ankle-injury",
+            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/36a2ab2/2147483647/strip/true/crop/3549x1996+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc1%2Fdd%2F5a101ae546b3886982f48dce13f5%2F2026-12-06t215428z-141792750-mt1usatoday30531317-rtrmadp-3-detroit-lions-running-back-jahmyr-gibbs-0-runs-against.jpg",
+            "publishedAt": "2026-12-13T13:32:56Z",
+            "content": "Lions running back Jahmyr Gibbs remains on pace for 2,661 yards from scrimmage, which would break Chris Johnsons 17-year-old record of 2,509 yards. That pace could be different after Sunday.\r\nVia ESP… [+1238 chars]"
         },
         {
             "source": {
@@ -70,6 +720,32 @@
         {
             "source": {
                 "id": null,
+                "name": "Fantasylife.com"
+            },
+            "author": "Peter Overzet",
+            "title": "Last-Minute Week 14 Fantasy Football Lineup Advice - FantasyLife",
+            "description": "In today's Fantasy Life Newsletter, presented by Tenex.AI.",
+            "url": "https://www.fantasylife.com/articles/fantasy/last-minute-week-14-fantasy-football-lineup-advice",
+            "urlToImage": "https://cdn.fantasylife.com/assets/content/large_week_14_nl_b3490a048f.webp",
+            "publishedAt": "2026-12-13T09:01:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Rochester Democrat and Chronicle"
+            },
+            "author": "Ryan Miller",
+            "title": "Bills fans face a Week 14 dilemma. Here's who to root for - Democrat and Chronicle",
+            "description": "Buffalo could clinch a playoff spot this week. Here's who Bills fans should root for in Week 14.",
+            "url": "https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/13/bills-rooting-interests-week-14-who-to-root-for/93169511007/",
+            "urlToImage": "https://www.democratandchronicle.com/gcdn/authoring/authoring-images/2026/12/10/PROC/93169789007-getty-images-2308599571-1.jpg?crop=4798,2700,x0,y53&width=3200&height=1801&format=pjpg&auto=webp",
+            "publishedAt": "2026-12-13T08:00:00Z",
+            "content": "The Buffalo Bills could use a little help this weekend.\r\nThey just might have to root for a few teams they'd rather see lose.\r\nPatrick Mahomes and the Kansas City Chiefs? Maybe.\r\nThe New York Jets? A… [+6293 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "San Francisco Chronicle"
             },
             "author": "Luca Evans",
@@ -79,6 +755,32 @@
             "urlToImage": "https://s.hdnux.com/photos/01/70/14/64/31509786/3/rawImage.jpg",
             "publishedAt": "2026-12-13T07:47:59Z",
             "content": "Warriors forward Yaxel Lendeborg over Clevelands Norchad Omier during the first quarter at Rocket Arena on Saturday. \r\nJason Miller/Getty Images\r\nWarriors guard Stephen Curry shoots while being guard… [+12284 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Andscape.com"
+            },
+            "author": "William C. Rhoden",
+            "title": "'This team ain't collapsing': Prairie View A&M's Tremaine Jackson can roar after Celebration Bowl win - Andscape",
+            "description": "A year after their Celebration Bowl implosion, Tremaine Jackson and Prairie View A&M made a case for themselves as an elite program.",
+            "url": "https://andscape.com/features/this-team-aint-collapsing-prairie-view-ams-tremaine-jackson-can-roar-after-celebration-bowl-win/",
+            "urlToImage": "https://andscape.com/wp-content/uploads/2026/12/GettyImages-2309554846-e1797128283524.jpg?w=7057",
+            "publishedAt": "2026-12-13T07:01:40Z",
+            "content": "ATLANTA Tremaine Jackson was on fire late Saturday afternoon.\r\nThe 43-year-old Prairie View A&amp;M head coach had just watched his team beat South Carolina State 51-34 to earn its first Celebration … [+6480 chars]"
+        },
+        {
+            "source": {
+                "id": "associated-press",
+                "name": "Associated Press"
+            },
+            "author": "Mark Anderson",
+            "title": "Diego Lopes knocks out Charles Oliveira in 58 seconds to win the BMF title at UFC 335 - AP News",
+            "description": "Diego Lopes knocked out Charles Oliveira with a left uppercut just 58 seconds into the first round to take his fellow Brazilian’s BMF championship in an emphatic manner Saturday night at UFC 335. Lopes delivered the kind of performance expected of the ceremon…",
+            "url": "https://apnews.com/article/ufc-335-oliveira-lopes-13e59dc12b67f05f8fbf8c7e8125df99",
+            "urlToImage": "https://dims.apnews.com/dims4/default/85f101a/2147483647/strip/true/crop/5124x3378+0+0/resize/1200x791!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F67%2Fda%2Faca3ce9b1164c1f6b54a4ee6358b%2F8ec269e215b24abfb814124d00bb86e0",
+            "publishedAt": "2026-12-13T06:54:00Z",
+            "content": "LAS VEGAS (AP) It took less than a minute to inject life back into the BMF title that the UFC created seven years ago to award the fighter who best combined skills and excitement.\r\nDiego Lopes looked… [+3595 chars]"
         },
         {
             "source": {
@@ -118,6 +820,19 @@
             "urlToImage": "https://www.dkpittsburghsports.com/files/Dejan/brayden-site-stuff-16x9.jpg",
             "publishedAt": "2026-12-13T05:01:19Z",
             "content": "Privacy ManagerPrivacy Policy\r\n© 2026 DK Pittsburgh Sports | Steelers, Penguins, Pirates coverage"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Posting and Toasting"
+            },
+            "author": "Russell Richardson",
+            "title": "Heat 104, Knicks 98: “A 9-24 from JB is hard to overcome” - Posting and Toasting",
+            "description": "New York rallies from 17 down to come within two but lose steam against Giannis and the hot Heat.",
+            "url": "https://www.postingandtoasting.com/knicks-scores-results/92247/heat-104-knicks-98-a-9-24-from-jb-is-hard-to-overcome",
+            "urlToImage": "https://platform.postingandtoasting.com/wp-content/uploads/sites/125/2026/12/gettyimages-2309048591.jpg?quality=90&strip=all&crop=0%2C6.6532579955379%2C100%2C41.889003560879&w=1200",
+            "publishedAt": "2026-12-13T04:46:03Z",
+            "content": "After over three weeks, the Knicks (13-12) had all their starters back, and theyd need them against a Heat (16-8) team that leads the league in scoring and pace and beat the Bockers by three last mon… [+6014 chars]"
         },
         {
             "source": {
@@ -187,19 +902,6 @@
         {
             "source": {
                 "id": null,
-                "name": "Heat.com"
-            },
-            "author": "Associated Press",
-            "title": "Magic's Franz Wagner leaves game vs. 76ers with sprained left ankle - NBA.com",
-            "description": "Wagner was hurt on a drive down the lane in the third quarter and did not return; the Magic said he would be evaluated when the team returns to Orlando.",
-            "url": "https://www.nba.com/news/magic-franz-wagner-sprained-left-ankle",
-            "urlToImage": "https://cdn.nba.com/manage/2026/12/GettyImages-2309047216-e1797129901732.jpg",
-            "publishedAt": "2026-12-13T02:55:21Z",
-            "content": "Franz Wagner had 18 points and six assists before leaving the game in the third quarter.\r\nPHILADEPLHIA (AP) Orlando Magic leading scorer Franz Wagner left Saturday nights game against Philadelphia af… [+381 chars]"
-        },
-        {
-            "source": {
-                "id": null,
                 "name": "Bloody Elbow"
             },
             "author": "https://www.facebook.com/JordanEllisSports",
@@ -222,6 +924,19 @@
             "urlToImage": "https://mmajunkie.usatoday.com/gcdn/authoring/authoring-images/2026/12/13/SMMA/93212465007-20261212-t-205423-z-41921679-mt-1-usatoday-30576161-rtrmadp-3-mmaufc-335.JPG?crop=4800,2700,x0,y160&width=3200&height=1800&format=pjpg&auto=webp",
             "publishedAt": "2026-12-13T01:35:00Z",
             "content": "Cover your ears and eyes, UFC fans. One of the most gruesome moments of the year in MMA occurred on Saturday's UFC 335 prelims.\r\nMichelle Montague vs. Jacqueline Cavalcanti ended in an audible arm sn… [+726 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Heisman.com"
+            },
+            "author": null,
+            "title": "Ohio State Wide Receiver Jeremiah Smith Wins 2026 Heisman Trophy - Heisman",
+            "description": "Wide receiver Jeremiah Smith from Ohio State was announced as the 92nd winner of the Heisman Memorial Trophy.",
+            "url": "https://www.heisman.com/articles/ohio-state-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy/",
+            "urlToImage": "https://www.heisman.com/wp-content/uploads/2026/12/HeismanWinner_Smith_1075x572.jpg-HeismanWinner_Smith_4x5-1-1.jpg",
+            "publishedAt": "2026-12-13T01:06:24Z",
+            "content": "Wide receiver Jeremiah Smith from The Ohio State University was announced as the 92nd winner of the Heisman Memorial Trophy during ABCs 2026 Heisman Trophy Ceremony Presented by Nissan on Saturday (D… [+3134 chars]"
         },
         {
             "source": {
@@ -300,6 +1015,19 @@
             "urlToImage": "https://cdn1.thecomeback.com/wp-content/uploads/sites/94/2026/12/IMG_5544.jpeg",
             "publishedAt": "2026-12-13T00:02:29Z",
             "content": "Netflix had a historic Friday, reportedly securing the U.S. English- and Spanish-language television rights to the 2030 and 2034 FIFA Men’s World Cups. At nearly the same time, Netflix began its firs… [+8674 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Lombardi Ave"
+            },
+            "author": "Luke Norris",
+            "title": "Predicting the Packers' final five games as Green Bay fights for a playoff spot - Lombardi Ave",
+            "description": "The Green Bay Packers won't have it easy over the final five games of the 2026 NFL regular season.",
+            "url": "https://lombardiave.com/green-bay-packers-schedule-prediction-results-nfl-playoffs-01m9hhs55c1x",
+            "urlToImage": "https://images2.minutemediacdn.com/image/upload/c_crop,x_945,y_0,w_2124,h_1194/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/51/01m9hjyn2d7qwt5acagr.jpg",
+            "publishedAt": "2026-12-13T00:00:00Z",
+            "content": "Desperately needing a win this past Sunday to avoid falling to .500 for the first time since Week 4, and more importantly, to keep pace in the NFC playoff picture, the Green Bay Packers got the job d… [+7110 chars]"
         },
         {
             "source": {
@@ -4733,1046 +5461,6 @@
             "urlToImage": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0813%2Fr1701264_1296x729_16%2D9.jpg",
             "publishedAt": "2026-12-08T14:11:00Z",
             "content": "Jeremiah Smith is nearly certain to win the Heisman Trophy on Saturday night according to the betting odds, but several sportsbooks will be hoping for an improbable upset with much of the public back… [+3089 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Sports Illustrated"
-            },
-            "author": "Chris Mannix",
-            "title": "The Nuggets’ Clock Is Ticking to Find Answers for Nikola Jokić - Sports Illustrated",
-            "description": "It’s way too early for Joker trade rumors, but if Denver continues to struggle that noise will only get louder.",
-            "url": "https://www.si.com/nba/nuggets/nuggets-clock-is-ticking-to-find-answers-for-nikola-jokic",
-            "urlToImage": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_1599,h_899/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/si/01m9axqdn0pwxsqgnpdy.jpg",
-            "publishedAt": "2026-12-08T13:42:18Z",
-            "content": "Nikola Joki dove across the baseline, a 6' 11\", 284-pound Serbian missile reaching to knock a loose ball back into play. Joki has made hustle plays before but this, early in the first quarter of Sund… [+5634 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CBS Sports"
-            },
-            "author": "Gary Parrish",
-            "title": "College basketball rankings: Houston vs. Alabama, Duke vs. Georgia headline Top 25 & 1 Jimmy V Classic games - CBS Sports",
-            "description": "The Cougars and Blue Devils will get tested on Tuesday night in Madison Square Garden",
-            "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-top-25-1-houston-duke-jimmy-v-classic/",
-            "urlToImage": "https://sportshub.cbsistatic.com/i/r/2026/12/08/4716d8c5-0a7f-40f4-9bfa-5adfca4c77e1/thumbnail/1200x675/d249f687a2958402d761a15a77c30207/duke-rankings.png",
-            "publishedAt": "2026-12-08T13:41:00Z",
-            "content": "We're still in early December, so ridiculous mismatches continue to pop up on the schedules of notable college basketball programs. As evidence, I submit that there are nine teams in Tuesday morning'… [+1904 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "SB Nation"
-            },
-            "author": "Ricky O'Donnell",
-            "title": "College basketball’s 8 undefeated men’s teams, ranked by who will remain unbeaten the longest - SB Nation",
-            "description": "Let’s rank the eight undefeated teams in men’s college basketball",
-            "url": "https://www.sbnation.com/college-basketball/1138794/college-basketball-undefeated-teams-mens-ranked-indiana-texas-pitt",
-            "urlToImage": "https://platform.sbnation.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303258504.jpg?quality=90&strip=all&crop=0%2C1.6219003421928%2C100%2C78.534031413613&w=1200",
-            "publishedAt": "2026-12-08T13:00:00Z",
-            "content": "The dream of the undefeated season lives fast and dies hard in mens college basketball. The 2015 Kentucky Wildcats came close by carrying an undefeated record into the Final Four, and the 2021 Gonzag… [+10414 chars]"
-        },
-        {
-            "source": {
-                "id": "cbs-news",
-                "name": "CBS News"
-            },
-            "author": "Jake  Rosenwasser, David  Scott",
-            "title": "VIP host who squeezed big bucks from NBA's Jontay Porter claims betting apps feast on addicts - CBS News",
-            "description": "FanDuel calls former VIP host disgruntled; says it invests in responsible gaming programs.",
-            "url": "https://www.cbsnews.com/news/jontay-porter-fanduel-vip-host-gambling/",
-            "urlToImage": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/08/2008c17d-4e9b-4619-8a89-f953cd47c92d/thumbnail/1200x630/3b693d8a5dee5165e77ae4f08a2fd022/1796732851713.png",
-            "publishedAt": "2026-12-08T12:34:00Z",
-            "content": "A onetime VIP host for some of online sports gambling's biggest bettors told CBS News that the industry's success relies on extreme losses from highly addicted bettors like the man he courted to cont… [+7126 chars]"
-        },
-        {
-            "source": {
-                "id": "bleacher-report",
-                "name": "Bleacher Report"
-            },
-            "author": "Kristopher Knox",
-            "title": "Predicting the Next NFL Coaching Dominoes to Fall After Chargers Fire OC Mike McDaniel - Bleacher Report",
-            "description": "We've reached Week 14 without a single NFL head coach being fired. However, we have seen a few coaching dominoes fall in 2026, and the Los Angeles Chargers' firing of offensive coordinator Mike McDaniel is the latest.",
-            "url": "https://bleacherreport.com/articles/25542682-predicting-next-nfl-coaching-dominoes-fall-after-chargers-fire-oc-mike-mcdaniel",
-            "urlToImage": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/ap_images/2026-12/b00b375f483941639baf845c35817ff7/MIKE_MCDANIEL_35_5__4832x2718_(0,124).jpg?w=1120&h=630",
-            "publishedAt": "2026-12-08T12:24:19Z",
-            "content": "1 of 7On Monday's episode of The Pat McAfee Show, ESPN insider Adam Schefter said he expects to see multiple coaching changes in the offseason. \r\n\"I think we're looking at six to seven changes this y… [+1057 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Maize n Brew"
-            },
-            "author": "Scotty White",
-            "title": "Recruiting Roundup: Michigan Football signees react to Kyle Whittingham’s firing - Maize n Brew",
-            "description": "Michigan Football is undergoing another coaching change, and it could shake things with some recruits that just signed with the Wolverines last week:",
-            "url": "https://www.maizenbrew.com/michigan-football-recruiting/130889/michigan-football-recruiting-kyle-whittingham-jakari-lipsey-louis-esposito-troy-bowens-antjuan-wilkes",
-            "urlToImage": "https://platform.maizenbrew.com/wp-content/uploads/sites/102/2026/12/gettyimages-2307133140.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-            "publishedAt": "2026-12-08T12:00:00Z",
-            "content": "Welcome to the Recruiting Roundup, our twice-per-week series breaking down the latest developments on the recruiting trail for the Michigan Wolverines. Well keep you up to date on the top targets, th… [+3866 chars]"
-        },
-        {
-            "source": {
-                "id": "espn",
-                "name": "ESPN"
-            },
-            "author": "Ben Solak",
-            "title": "Seven things Solak thinks for NFL Week 14: Takes on Justin Herbert, Dak Prescott - ESPN",
-            "description": "Kick off Week 14 with takes on the Chargers' next steps after firing Mike McDaniel, just how bad things are getting in Dallas, a great Rams-49ers matchup and more.",
-            "url": "https://www.espn.com/nfl/story/_/id/50716537/week-14-seven-things-solak-thinks-chargers-cowboys",
-            "urlToImage": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1208%2Fr1757146_1296x729_16%2D9.jpg",
-            "publishedAt": "2026-12-08T11:45:00Z",
-            "content": "Are you excited for NFL Week 14? It's our final week of byes -- that's right, there are Week 14 byes! Can you imagine being the Cardinals, fresh off a preposterous win featuring your fifth starting q… [+44795 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Inside the Hall"
-            },
-            "author": "Ian Plaskoff",
-            "title": "'The best feeling in the world': Indiana empties Carver-Hawkeye Arena early in blowout of Iowa - Inside the Hall",
-            "description": "IOWA CITY, Iowa - The sea of gold in the Carver-Hawkeye Arena crowd thins.",
-            "url": "https://www.insidethehall.com/2026/12/08/the-best-feeling-in-the-world-indiana-empties-carver-hawkeye-arena-early-in-blowout-of-iowa/",
-            "urlToImage": "https://www.insidethehall.com/wp-content/uploads/2026/12/DRM_3796.jpeg",
-            "publishedAt": "2026-12-08T11:05:48Z",
-            "content": "IOWA CITY, Iowa – The sea of gold in the Carver-Hawkeye Arena crowd thins.\r\nCarver Cones are being finished. Belongings are being gathered. Backs turn toward the court. Fans are walking up the ramps … [+4612 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "NBCSports.com"
-            },
-            "author": "Mike Florio",
-            "title": "Dak Prescott opts for diplomacy when asked about impact of bad defense on the Dallas offense - NBC Sports",
-            "description": "After Monday night's 36-10 blowout loss to the Seahawks in Seattle, Cowboys quarterback Dak Prescott received a direct, simple, and pointed question.",
-            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dak-prescott-opts-for-diplomacy-when-asked-about-impact-of-bad-defense-on-the-dallas-offense",
-            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/bb736bb/2147483647/strip/true/crop/4141x2329+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2e%2Ff5%2F0743ad1b4e32a4ba8fe3227f6fd8%2F2308245890.jpg",
-            "publishedAt": "2026-12-08T11:00:49Z",
-            "content": "After Monday nights 36-10 blowout loss to the Seahawks in Seattle, Cowboys quarterback Dak Prescott received a direct, simple, and pointed question. He took a little time to choose his words carefull… [+2155 chars]"
-        },
-        {
-            "source": {
-                "id": "espn",
-                "name": "ESPN"
-            },
-            "author": "Nick Suss",
-            "title": "What's going on with Josh Allen? And can the Bills' QB return to MVP form? - ESPN",
-            "description": "The production of Buffalo's quarterback is down after a hot start to the season.",
-            "url": "https://www.espn.com/nfl/story/_/id/50716418/bills-josh-allen-struggles-december-production",
-            "urlToImage": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fallen_16x9.jpg",
-            "publishedAt": "2026-12-08T11:00:00Z",
-            "content": "ORCHARD PARK, N.Y. -- Josh Allen is going to start playing like himself again soon, right?\r\nRight?\r\nYes, the Buffalo Bills have the best record in the AFC (10-2) and the inside track to home-field ad… [+7871 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "PennLive"
-            },
-            "author": "PennLive.com",
-            "title": "Jalen Hurts seeks legal counsel amid Eagles blood clot controversy: What does it mean? - PennLive.com",
-            "description": null,
-            "url": "https://www.pennlive.com/philadelphiaeagles/2026/12/jalen-hurts-seeks-legal-counsel-amid-eagles-blood-clot-controversy-what-does-it-mean.html",
-            "urlToImage": null,
-            "publishedAt": "2026-12-08T10:00:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Russian Machine Never Breaks"
-            },
-            "author": "Chris Cerullo",
-            "title": "Capitals keep on rolling out west with continued improved play: numbers for the morning after - RMNB",
-            "description": "Capitals at Canucks advanced stats breakdown. Chris Cerullo delivers Numbers for the Morning After, analyzing Expected Goals (xG), shot attempts (Corsi), ice time, and more.",
-            "url": "https://russianmachineneverbreaks.com/2026/12/08/capitals-keep-rolling-out-west-continued-improved-play-numbers-for-the-morning-after/",
-            "urlToImage": "https://i0.wp.com/russianmachineneverbreaks.com/wp-content/uploads/2024/01/headline-nftma.jpg?fit=1200%2C800&ssl=1&original",
-            "publishedAt": "2026-12-08T09:49:11Z",
-            "content": "RMNB is not associated with the Washington Capitals; Monumental Sports, the NHLPA, the NHL, or its properties. Not even a little bit.\r\nAll original content on russianmachineneverbreaks.com is license… [+299 chars]"
-        },
-        {
-            "source": {
-                "id": "the-washington-post",
-                "name": "The Washington Post"
-            },
-            "author": "Dan Diamond",
-            "title": "Trump gets Knicks championship ring as players are set to skip White House - The Washington Post",
-            "description": "James Dolan, the owner of the defending NBA champions, gave the ring and a customized jersey to the president on Monday.",
-            "url": "https://www.washingtonpost.com/politics/2026/12/07/dolan-gives-trump-knicks-finals-ring-players-set-skip-white-house/",
-            "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/LWMHUO3ALCKCD5MTQQXDSS4I5Y_size-normalized.jpg&w=1440",
-            "publishedAt": "2026-12-08T06:07:25Z",
-            "content": "President Donald Trump received a New York Knicks championship ring and customized jersey on Monday from team owner James Dolan, even as Knicks players appear set to skip a visit with the president.\r… [+206 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "NBCSports.com"
-            },
-            "author": "Kurt Helin",
-            "title": "Buss family reportedly agrees to sell its shares of Lakers to incoming Kushner/Isner owners - NBC Sports",
-            "description": "Josh Kushner will take over as team governor, but Jeanie Buss will still have a role with the team.",
-            "url": "https://www.nbcsports.com/nba/news/buss-family-reportedly-agrees-to-sell-its-shares-of-lakers-to-incoming-kushner-isner-owners",
-            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/a34a474/2147483647/strip/true/crop/7008x3942+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc6%2F16%2Fabc047f4494daecf4e45a793d78d%2F2026-02-23t010518z-1974762808-mt1usatoday28317307-rtrmadp-3-nba-los-angeles-lakers-pat-riley-statue-unveiling.jpg",
-            "publishedAt": "2026-12-08T05:10:35Z",
-            "content": "When the sale of the Lakers to the new Josh Kushner group goes through (it has yet to close officially), the Buss family will join the sale and sell their remaining 17.8% of the team, according to mu… [+1703 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CBS Sports"
-            },
-            "author": "Zachary Pereles",
-            "title": "Six lessons learned, NFL Week 13: Brock Purdy is MVP, Broncos find WR1, Bengals have glaring defensive problem - CBS Sports",
-            "description": "Plus, why Mason Rudolph might actually be a better fit for the Steelers than Aaron Rodgers",
-            "url": "https://www.cbssports.com/nfl/news/six-lessons-learned-nfl-week-13-brock-purdy-mvp-broncos-find-wr1/",
-            "urlToImage": "https://sportshub.cbsistatic.com/i/r/2026/12/07/31ccfd5d-3984-412b-a97c-9d6f08c73546/thumbnail/1200x675/4fc8e4092ca2fa6fffc326b9466a06cf/brock-purdy-49ers-6.jpg",
-            "publishedAt": "2026-12-08T04:46:22Z",
-            "content": "On a Sunday in which many of the AFC's top contenders struggled with midseason doldrums, the NFC-leading San Francisco 49ers just kept rolling. Josh Allen's turnover-filled midseason slide continued.… [+9737 chars]"
-        },
-        {
-            "source": {
-                "id": "espn",
-                "name": "ESPN"
-            },
-            "author": "Anthony Slater",
-            "title": "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win - ESPN",
-            "description": "Stephen Curry, back from a nine-game absence because of a torn right oblique muscle, scored 47 points Monday night, and the Golden State Warriors held off a hard-charging Zion Williamson and the New Orleans Pelicans 120-119 at Smoothie King Center.",
-            "url": "https://www.espn.com/nba/story/_/id/50719655/stephen-curry-scores-47-return-warriors-top-pelicans",
-            "urlToImage": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1208%2Fr1757141_1296x729_16%2D9.jpg",
-            "publishedAt": "2026-12-08T04:42:00Z",
-            "content": "NEW ORLEANS -- After missing nearly a month to rehabilitate his torn oblique, Golden State Warriors guard Stephen Curry returned and erupted for 47 points Monday night to immediately revitalize a sta… [+3484 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CBS Sports"
-            },
-            "author": "Carter Bahns",
-            "title": "NFL playoff picture, standings: Seahawks gets huge win; Broncos, Chiefs inch closer to AFC's No. 1 seed - CBS Sports",
-            "description": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
-            "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/",
-            "urlToImage": "https://sportshub.cbsistatic.com/i/r/2026/12/07/fde41d0b-2bf7-4982-ab5f-52128436b13c/thumbnail/1200x675/8e2c511d4f13a50ddf30e5a6eae6fcc5/gettyimages-2308592340-2.jpg",
-            "publishedAt": "2026-12-08T04:19:00Z",
-            "content": "The hunt for a first-round bye in both of the NFL's conferences will come down to the final week of the regular season at this rate. The NFC was already a tight, one-game battle between the San Franc… [+11662 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "NBCSports.com"
-            },
-            "author": "Charean Williams",
-            "title": "Monday Night Football: Seahawks embarrass Cowboys 36-10 - NBC Sports",
-            "description": "The Seahawks rushed for 208 yards and forced three Dak Prescott turnovers.",
-            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-seahawks-embarrass-cowboys-36-10",
-            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/ba39087/2147483647/strip/true/crop/3843x2162+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2Ff3%2F8c0ac1954f44badc750299bf840f%2F2308761408.jpg",
-            "publishedAt": "2026-12-08T04:12:35Z",
-            "content": "The Cowboys were just the opponent the Seahawks needed to get right. They smoked Dallas, scoring on their first five possessions and seven of eight for the game to win easily, 36-10.\r\nThe Seahawks mo… [+1807 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Sports Illustrated"
-            },
-            "author": "Gilberto Manzano",
-            "title": "Jerry Jones Should Hand Mike Tomlin a Blank Check - Sports Illustrated",
-            "description": "If the Cowboys fire Brian Schottenheimer, their owner should pay up to lure a Super Bowl–winning coach away from his TV job.",
-            "url": "https://www.si.com/nfl/jerry-jones-should-hand-mike-tomlin-blank-check",
-            "urlToImage": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_73,w_3000,h_1687/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/si/01m99ttxr2hwen39h0j0.jpg",
-            "publishedAt": "2026-12-08T04:06:34Z",
-            "content": "It was a gloomy sight watching a Cowboys defense with a handful of notable names showing very little fight against a Seahawks offense that had struggled for weeks. \r\nI did a roll call on one of the m… [+5106 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Yahoo Entertainment"
-            },
-            "author": "Ryan Young",
-            "title": "Stephen Curry erupts in return from oblique injury, drops 47 points to lead Warriors past Pelicans - Yahoo Sports",
-            "description": "Stephen Curry missed nine games for the Warriors due to an oblique injury.",
-            "url": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-erupts-in-return-from-oblique-injury-drops-47-points-to-lead-warriors-past-pelicans-034734023.html",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/03fa167b10ad79592faed13026aca7011baa053d62f4994b100d89c8c2e68741/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F734230e5-bc5c-45c8-a9fa-2cf5f70278c5",
-            "publishedAt": "2026-12-08T04:03:00Z",
-            "content": "Stephen Curry needed just 35 seconds to announce his return on Monday night. \r\nThe Golden State Warriors star expertly snuck behind Herb Jones and completed an and-one off a perfect pass from Draymon… [+3300 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Heat.com"
-            },
-            "author": null,
-            "title": "Golden State Warriors vs New Orleans Pelicans Dec 7, 2026 Play-by-Play - NBA.com",
-            "description": "Golden State Warriors vs New Orleans Pelicans Dec 7, 2026 game play-by-play",
-            "url": "https://www.nba.com/game/gsw-vs-nop-0022601215/play-by-play",
-            "urlToImage": "https://cdn.nba.com/logos/nba/fallback/NBA.Com-National-Basketball-Association.png",
-            "publishedAt": "2026-12-08T03:25:14Z",
-            "content": "Monday, December 7th, 2026"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "The Boston Globe"
-            },
-            "author": null,
-            "title": "Bills were rolling to the AFC’s top seed until they faced the Patriots again, and other Week 13 takeaways - The Boston Globe",
-            "description": "Another win over the Bills kept the Patriots in the No. 7 seed. Another loss to the Patriots left Buffalo staring down a pivotal three weeks.",
-            "url": "https://www.bostonglobe.com/2026/12/08/sports/nfl-week-13-in-review/",
-            "urlToImage": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/AUEJ7AQG3BCG5J5V2W4Z2EEH24.jpg?auth=ba699a216df42540490ca1ba37161a68c99f898ad71ef8fd076f89ec4ef2787e&width=1440",
-            "publishedAt": "2026-12-08T03:00:00Z",
-            "content": "If the Bills even get to that point. They first have to play at the 7-5 Packers Sunday night, then the 10-2 Bears on a short week on a Saturday night, then at the Broncos on another short week. Its a… [+4985 chars]"
-        },
-        {
-            "source": {
-                "id": "usa-today",
-                "name": "USA Today"
-            },
-            "author": "Isaiah Hole",
-            "title": "Rich Eisen unloads on Kyle Whittingham after Michigan football firing - Wolverines Wire",
-            "description": "Eisen delivers a scathing assessment of Whittingham's disastrous tenure and sends a passionate message to whoever takes over in Ann Arbor.",
-            "url": "https://wolverineswire.usatoday.com/story/sports/college/wolverines/football/2026/12/07/rich-eisen-blasts-kyle-whittingham-sets-bar-for-michigans-next-coach/93134130007/",
-            "urlToImage": "https://wolverineswire.usatoday.com/gcdn/authoring/authoring-images/2025/07/03/SUOM/84454865007-michigan-football-v-tcu-7976.jpg?crop=4809,2705,x0,y90&width=3200&height=1800&format=pjpg&auto=webp",
-            "publishedAt": "2026-12-08T02:48:00Z",
-            "content": "Michigan football fans desperately wanted to move on from coach Kyle Whittingham in recent weeks. It wasn't limited to just the average fans in and around Ann Arbor; it was the entire fan base. You c… [+8513 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Yahoo Entertainment"
-            },
-            "author": "Chris Cwik",
-            "title": "Kalen DeBoer to stay at Alabama despite Michigan interest; OC Ryan Grubb is fired - Yahoo Sports",
-            "description": "Kalen DeBoer once again spurned Michigan to stay with Alabama.",
-            "url": "https://sports.yahoo.com/college-football/breaking-news/article/kalen-deboer-to-stay-at-alabama-despite-michigan-interest-oc-ryan-grubb-is-fired-020530379.html",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/4afd4cda26dcee003ab56ae372761b909c28e7aea1168f06637ed1e128309c6e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F5af52ad7-f036-44eb-9f10-84c4d3aeee5c",
-            "publishedAt": "2026-12-08T02:05:00Z",
-            "content": "Kalen DeBoer passed up the Michigan job last offseason, paving the way for the team to hire Kyle Whittingham. It was a decision the school wound up regretting, as Whittingham was fired after just one… [+2950 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Roll Bama Roll"
-            },
-            "author": "Joshua Chatham",
-            "title": "Kalen DeBoer fires Ryan Grubb - Roll 'Bama Roll",
-            "description": "Alabama will have a new playcaller in 2027.",
-            "url": "https://www.rollbamaroll.com/alabama-crimson-tide-football/87738/alabama-football-kalen-deboer-fires-ryan-grubb",
-            "urlToImage": "https://platform.rollbamaroll.com/wp-content/uploads/sites/138/2026/12/gettyimages-2302721248.jpg?quality=90&strip=all&crop=0%2C12.601819285804%2C100%2C74.796361428391&w=1200",
-            "publishedAt": "2026-12-08T01:55:00Z",
-            "content": "Be respectful in your interactions with contributors and fellow fans.Go here to read our community guidelines.Trolling of any sort, especially going to rival sites and trolling, is expressly against … [+454 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "NBCSports.com"
-            },
-            "author": "Zachary Krueger",
-            "title": "Gibbs considered day-to-day with low ankle sprain - NBC Sports",
-            "description": "ESPN's Adam Schefter reports Jahmyr Gibbs is considered day-to-day with a low ankle sprain.",
-            "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-07/gibbs-considered-day-to-day-with-low-ankle-sprain",
-            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/765219e/2147483647/strip/true/crop/2486x1398+0+979/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F52%2F41%2F201e880c4e5bab1602c96045f4a0%2Fgibbs-jahmyr.jpg",
-            "publishedAt": "2026-12-08T01:53:32Z",
-            "content": "A Division of NBCUniversal.\r\nDISCLAIMER: This site and the products offered are for entertainment purposes only, and there is no gambling offered on this site. This service is intended for adult audi… [+153 chars]"
-        },
-        {
-            "source": {
-                "id": "usa-today",
-                "name": "USA Today"
-            },
-            "author": "Lorenzo Reyes",
-            "title": "Knicks owner James Dolan presents NBA championship ring to Donald Trump - USA Today",
-            "description": "New York Knicks owner James Dolan presented a championship ring and jersey to Donald Trump. The ring was displayed on the president's desk.",
-            "url": "https://www.usatoday.com/story/sports/nba/knicks/2026/12/07/knicks-james-dolan-donald-trump-championship-ring-jersey/93133468007/",
-            "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/07/USAT/93135245007-knicks-ring.JPG?crop=4948,2785,x0,y517&width=3200&height=1802&format=pjpg&auto=webp",
-            "publishedAt": "2026-12-08T01:46:00Z",
-            "content": "New York Knicks owner James Dolan presented a 2026 NBA Finals championship ring and commemorative jersey to President Donald Trump on Monday, Dec. 7  in the Oval Office.\r\nAs Trump honored recipients … [+3453 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CBS Sports"
-            },
-            "author": "Brandon Marcello",
-            "title": "Michigan coaching candidates: 7 names Wolverines could pursue after Kalen DeBoer doubles down with Alabama - CBS Sports",
-            "description": "Here's where the Michigan coaching search could go next after DeBoer released a statement saying he has 'no interest' in jobs outside of Alabama",
-            "url": "https://www.cbssports.com/college-football/news/michigan-coaching-candidates-7-kalen-deboer-alabama/",
-            "urlToImage": "https://sportshub.cbsistatic.com/i/r/2026/12/08/18b5cb59-28c8-4657-bdd5-f72a86fcd0f3/thumbnail/1200x675/60a91a92c9cbf27e095542004ca5f6cf/dickert-michigan-1.jpg",
-            "publishedAt": "2026-12-08T01:37:17Z",
-            "content": "However indirect it was, Kalen DeBoer said no to Michigan again.\r\nThis time his answer came through Alabama's NIL collective. \"I have no interest in leaving the University of Alabama for any other jo… [+7020 chars]"
-        },
-        {
-            "source": {
-                "id": "espn",
-                "name": "ESPN"
-            },
-            "author": "Lizzy Becherano",
-            "title": "Messi excited about 2027 MLS sprint season amid possible move reports - ESPN",
-            "description": "Lionel Messi confirmed his commitment to Inter Miami for the 2027 sprint season, targeting two titles, including the Concacaf Champions Cup, early next year.",
-            "url": "https://www.espn.com/soccer/story/_/id/50718135/messi-reaffirms-inter-miami-commitment-2027-sprint-season",
-            "urlToImage": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1208%2Fr1757072_1296x729_16%2D9.jpg",
-            "publishedAt": "2026-12-08T01:20:00Z",
-            "content": "Lionel Messi said the 2027 Major League Soccer sprint season could be an opportunity for Inter Miami CF to win two titles, reaffirming his commitment to the Herons amid reports of a possible move to … [+2391 chars]"
-        },
-        {
-            "source": {
-                "id": "associated-press",
-                "name": "Associated Press"
-            },
-            "author": "Larry Neumeister",
-            "title": "Cleveland Guardians pitchers Emmanuel Clase and Luis Ortiz convicted in gambling conspiracy - AP News",
-            "description": "Cleveland Guardians pitcher Emmanuel Clase has been convicted of conspiring with sports gamblers by purposely throwing certain pitches outside the strike zone while pitcher Luis Ortiz was convicted on a money laundering count but acquitted of other conspiracy…",
-            "url": "https://apnews.com/article/cleveland-guardians-emmanuel-clase-luis-ortiz-8580ab93003cd45d5545e7ec89fe205c",
-            "urlToImage": "https://dims.apnews.com/dims4/default/aa6e6bd/2147483647/strip/true/crop/3459x2313+0+0/resize/1200x802!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fc4%2Ff8%2F6a218fdfe066c178af8542062639%2F5ec1691369434db0a3dd358e0ba6e1c6",
-            "publishedAt": "2026-12-08T01:02:00Z",
-            "content": "NEW YORK (AP) Cleveland Guardians star relief pitcher Emmanuel Clase was convicted Monday of conspiring with sports gamblers to help them win bets by purposely throwing pitches outside the strike zon… [+6102 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Nbcsportsbayarea.com"
-            },
-            "author": "Dylan Grausz",
-            "title": "Jenna and Brock Purdy share adorable photos, announce name of new baby girl - NBC Sports Bay Area & California",
-            "description": "San Francisco 49ers quarterback Brock Purdy and his wife, Jenna, revealed the name of their newborn baby girl in an Instagram post on Monday.",
-            "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-jenna-purdy-new-baby-name/1986591/",
-            "urlToImage": "https://media.nbcsportsbayarea.com/2026/12/PurdyNewBabyName.jpg?quality=85&strip=all&resize=1200%2C675",
-            "publishedAt": "2026-12-08T00:50:55Z",
-            "content": "Brock Purdy led the 49ers to another win in Week 13 of the 2026 NFL season, throwing four touchdown passes to help the team improve to 11-1. His big game came in the midst of an eventful weekend, one… [+1526 chars]"
-        },
-        {
-            "source": {
-                "id": "espn",
-                "name": "ESPN"
-            },
-            "author": null,
-            "title": "Raptors 117-111 Hornets (Dec 7, 2026) Final Score - ESPN",
-            "description": "Live scores for every 2026-27 NBA season game on ESPN. Includes box scores, video highlights, play breakdowns and updated odds.",
-            "url": "http://www.espn.com/nba/scoreboard",
-            "urlToImage": "https://a.espncdn.com/i/teamlogos/leagues/500/nba.png",
-            "publishedAt": "2026-12-08T00:49:44Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Deseret News"
-            },
-            "author": "Jay Drew",
-            "title": "‘A lot of respect for that program’: What Indiana coach Curt Cignetti said about facing No. 8 BYU in CFP - Deseret News",
-            "description": "Angered by Indiana's placement in the College Football Playoff, coach Curt Cignetti previewed the matchup with BYU on Monday in weekly press briefing",
-            "url": "https://www.deseret.com/sports/2026/12/07/byu-football-presser-curt-cignetti-indiana-coach-doubles-down-cfp-committee/",
-            "urlToImage": "https://www.deseret.com/resizer/v2/N22FFTR2VNCJVDNSH3AEYGKGDA.jpg?focal=2073%2C654&auth=71693ce48d5cb8db36b9c3cc0c13b5954e9eb0800c970d97357f1a84b7b5f2a0&width=630&height=331",
-            "publishedAt": "2026-12-08T00:21:00Z",
-            "content": "A day after sending out the now-famous corrupted and rigged tweet to express his displeasure over defending national champion Indianas seeding in the College Football Playoff and having to face No. 8… [+4971 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Yahoo Entertainment"
-            },
-            "author": "Chris Cwik",
-            "title": "NBA disputes Jontay Porter's claim that league knew about his gambling before he signed with Raptors - Yahoo Sports",
-            "description": "Jontay Porter said no one from the NBA got in touch with him when he signed with the Raptors.",
-            "url": "https://sports.yahoo.com/nba/article/nba-disputes-jontay-porters-claim-that-league-knew-about-his-gambling-before-he-signed-with-raptors-000741290.html",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/c6d2dbee0a9b942bc2d3fa82baf3b66c25703a8f3b1657eabd7ae138a38210e1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2024-03%2F9e2778c0-eaf8-11ee-b3f7-0ad46d48094c",
-            "publishedAt": "2026-12-08T00:07:00Z",
-            "content": "In April 2024, the NBA handed former Toronto Raptors forward Jontay Porter a lifetime ban from the sport due to violating the league's gambling rules. In his first major TV interview since that ban, … [+2187 chars]"
-        },
-        {
-            "source": {
-                "id": "bleacher-report",
-                "name": "Bleacher Report"
-            },
-            "author": "Timothy Rapp",
-            "title": "Heisman Race 2026 List of Finalists for Coveted Trophy Announced - Bleacher Report",
-            "description": "The Heisman Trophy finalists are official.",
-            "url": "https://bleacherreport.com/articles/25540223-heisman-race-2026-list-finalists-coveted-trophy-announced",
-            "urlToImage": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/getty_images/2026-12/2306774213_large_cropped.jpg?w=1120&h=630",
-            "publishedAt": "2026-12-08T00:03:38Z",
-            "content": "The Heisman Trophy finalists are official.\r\nOhio State wideout Jeremiah Smith, Utah quarterback Devon Dampier, Miami quarterback Darian Mensah and Wake Forest quarterback Gio Lopez are the final four… [+1401 chars]"
-        },
-        {
-            "source": {
-                "id": "nfl-news",
-                "name": "NFL News"
-            },
-            "author": "Around the NFL Staff",
-            "title": "Week 13 Monday night inactives: Dallas Cowboys at Seattle Seahawks - NFL.com",
-            "description": "The official inactives for Cowboys-Seahawks on \"Monday Night Football.\"",
-            "url": "https://www.nfl.com/news/week-13-monday-night-inactives-dallas-cowboys-at-seattle-seahawks",
-            "urlToImage": "https://static.www.nfl.com/image/upload/t_editorial_landscape_12_desktop/league/gg9797aehhnzi3bysm2d",
-            "publishedAt": "2026-12-07T23:49:42Z",
-            "content": "© 2026 NFL Enterprises LLC. NFL and the NFL shield design are registered trademarks of the National Football League. The team names, logos and uniform designs are registered trademarks of the teams i… [+124 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Bleeding Green Nation"
-            },
-            "author": "Brandon Lee Gowton",
-            "title": "Jalen Hurts update: Eagles quarterback showing “positive progress” - Bleeding Green Nation",
-            "description": "Good to hear that the Eagles’ Super Bowl MVP is trending in the right direction.",
-            "url": "https://www.bleedinggreennation.com/news/192934/jalen-hurts-update-eagles-quarterback-showing-positive-progress",
-            "urlToImage": "https://platform.bleedinggreennation.com/wp-content/uploads/sites/36/2026/12/gettyimages-2225901746.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-            "publishedAt": "2026-12-07T23:45:57Z",
-            "content": "Word on Jalen Hurts recovery from season-ending blood clots has been very quiet until now!\r\nHurts agent, Nicole Lynn, shared the following statement on social media:\r\nJalen underwent additional routi… [+861 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "The Mercury News"
-            },
-            "author": "Michael Nowels",
-            "title": "49ers give positive update on two injured defensive starters - The Mercury News",
-            "description": "West went down in the fourth quarter defending a run play by Giants receiver Xavier Gipson. He walked off the field with the help of trainers by his side, but he was in tears as he exited.",
-            "url": "https://www.mercurynews.com/2026/12/07/49ers-malik-mustapha-cj-west-injuries/",
-            "urlToImage": "https://www.mercurynews.com/wp-content/uploads/2026/09/BNG-L-49ERS-0921-112.jpg?w=6660&h=4440",
-            "publishedAt": "2026-12-07T23:32:25Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Prideofdetroit.com"
-            },
-            "author": "Ryan Mathews",
-            "title": "Detroit Lions’ defensive effort no match for the sky falling around them - Pride Of Detroit",
-            "description": "Detroit Lions move to 9-3 after beating the Atlanta Falcons as Penei Sewell faces a potential regular-season ending MCL injury.",
-            "url": "https://www.prideofdetroit.com/detroit-lions-analysis/184164/detroit-lions-defensive-effort-atlanta-falcons-overlooked-injuries",
-            "urlToImage": "https://platform.prideofdetroit.com/wp-content/uploads/sites/127/2026/12/gettyimages-2308574513.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-            "publishedAt": "2026-12-07T23:30:00Z",
-            "content": "A couple of weeks ago, Dan Campbell said he wasnt going to waste his time staying up at night, feeling sorry for himself because of the injuries piling up for the Detroit Lions.\r\nI think theres times… [+4338 chars]"
-        },
-        {
-            "source": {
-                "id": "google-news",
-                "name": "Google News"
-            },
-            "author": "Yahoo Sports",
-            "title": "'Dumbest thing we could ever do' — While House tries to push through PCSA bill, college sports leaders' Plan B isn't ideal either - Yahoo Sports",
-            "description": null,
-            "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNVlU0cV9NZ0psbkpfRGhHYUlENi1hTERuYkZNeG8xUl9ucHdacXZ0Q0w2STFlNGtxMnVHMzYtckFoQUVrdGk0ejNYSDg0TGJqcTNfV0lob2Qzb0pNRWl6NXprMUxEdVI2cmhUUzRibVNkRlhXSERiM08xUjY3djlHMnVITmdRZzdVTFZ0TWZXR2ZVWHRxMW5FcXNITDBlejI2amVmWnM3TzgydnhSbktwZGF3emNtd0ZZcmFHV1FYb3d3cC1BQzRhNjFBQ3lab3c1VDBhSWdjbTh1UHUtcTktS2lSa1NxT2FOSW9iWmxRMkd1amotTjRvVkZHREZ5TTVIZE1fZ3NyTkRCd2JGWVhBaVBvb2U2bFE?oc=5",
-            "urlToImage": null,
-            "publishedAt": "2026-12-07T23:00:11Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": "espn",
-                "name": "ESPN"
-            },
-            "author": "Max Olson",
-            "title": "Sources: Missouri quarterback Austin Simmons, 21, declares for NFL draft - ESPN",
-            "description": "Missouri quarterback Austin Simmons, 21, who ranked third in the SEC with 3,078 passing yards, 28 touchdowns and six interceptions this season, is declaring for the NFL draft, sources told ESPN's Adam Schefter on Monday.",
-            "url": "https://www.espn.com/college-football/story/_/id/50717033/missouri-qb-austin-simmons-declares-nfl-draft",
-            "urlToImage": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1757018_1296x729_16%2D9.jpg",
-            "publishedAt": "2026-12-07T22:35:00Z",
-            "content": "Missouri quarterback Austin Simmons is declaring for the NFL draft, sources told ESPN's Adam Schefter on Monday.\r\nSimmons, 21, re-signed in November to return to Missouri for a fifth year, but has em… [+1263 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "cleveland.com"
-            },
-            "author": "Cleveland.com",
-            "title": "Would the Browns be better than 7-5 had Shedeur Sanders started over Deshaun Watson from Week 1? Mary Kay Cabot - Cleveland.com",
-            "description": null,
-            "url": "https://www.cleveland.com/browns/2026/12/would-the-browns-be-better-than-7-5-had-shedeur-sanders-started-over-deshaun-watson-from-week-1-mary-kay-cabot.html",
-            "urlToImage": null,
-            "publishedAt": "2026-12-07T22:21:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "The Big Lead"
-            },
-            "author": null,
-            "title": "Sen. Bernie Sanders proposes ‘better idea’ for MLB than salary cap - The Big Lead",
-            "description": "The senator voiced his support for the MLB Players Association less than one week into the MLB-imposed lockout",
-            "url": "https://www.thebiglead.com/sen-bernie-sanders-proposes-better-idea-for-mlb-than-salary-cap/",
-            "urlToImage": "https://www.thebiglead.com/wp-content/uploads/2026/12/USA-TODAY-Network-141.jpg",
-            "publishedAt": "2026-12-07T22:19:57Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "PBS"
-            },
-            "author": null,
-            "title": "Two Cleveland Guardians pitchers convicted in gambling conspiracy - PBS",
-            "description": "Cleveland Guardians pitcher Emmanuel Clase has been convicted of conspiring with sports gamblers by purposely throwing certain pitches outside the strike zone while pitcher Luis Ortiz was convicted on a money laundering count but acquitted of other conspiracy…",
-            "url": "https://www.pbs.org/newshour/nation/two-cleveland-guardians-pitchers-convicted-in-gambling-conspiracy",
-            "urlToImage": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26338041932163-1024x685.jpg",
-            "publishedAt": "2026-12-07T22:13:02Z",
-            "content": "NEW YORK (AP) Cleveland Guardians star closer Emmanuel Clase was convicted Monday of conspiring with sports gamblers to help them win bets by purposely throwing pitches outside the strike zone while … [+7073 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "247Sports"
-            },
-            "author": "Connor Goodson",
-            "title": "Report: Arkansas parting ways with three additional offensive assistants - 247Sports",
-            "description": "Arkansas footballs staff shakeup continued on Monday afternoon as multiple reports indicated that the Razorbacks have parted ways with three offensive assistants",
-            "url": "https://247sports.com/college/arkansas/article/arkansas-football-three-offensive-assistants-fired-coaches-ryan-silverfield-294071819/",
-            "urlToImage": "https://s3media.247sports.com/Uploads/Assets/553/579/14579553.JPG?width=1200&height=628&crop=1.91:1&fit=cover",
-            "publishedAt": "2026-12-07T21:37:20Z",
-            "content": "The Arkansas football staff shakeup continued on Monday afternoon as multiple reports indicated the Razorbacks have parted ways with tight ends coach Morgan Turner, quarterback coach Mitch Stewart an… [+2662 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Hogs Haven"
-            },
-            "author": "Scott Bair",
-            "title": "Commanders injury update: Jayden Daniels receives great news after MRI - Hogs Haven",
-            "description": "The MRI on Jayden Daniels’ injured ankle came back clean, and the Commanders QB is expected to play Houston Texans",
-            "url": "https://www.hogshaven.com/washington-commanders-injuries/460513/commanders-injury-update-jayden-daniels-mri-ankle-texans-dan-quinn",
-            "urlToImage": "https://platform.hogshaven.com/wp-content/uploads/sites/92/2026/12/gettyimages-2308560239.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-            "publishedAt": "2026-12-07T20:32:45Z",
-            "content": "The Commanders got some good, borderline great news on Jayden Daniels.\r\nThe franchise quarter suffered an ankle injury that took him out of Sundays game against the Tennessee Titans, but a Monday MRI… [+1820 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "NBCSports.com"
-            },
-            "author": "Michael David Smith",
-            "title": "Kellen Moore says he has begun the appeal process after NFL fined him $100,000 - NBC Sports",
-            "description": "Saints coach Kellen Moore was fined $100,000 by the NFL after the league ruled that quarterback Tyler Shough was told to delay the game by kneeling on the ground when he injured his shoulder against the Bengals.",
-            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kellen-moore-says-he-has-begun-the-appeal-process-after-nfl-fined-him-100-000",
-            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/9fc36d4/2147483647/strip/true/crop/6000x3375+0+312/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb6%2Fd0%2F61d5016443debf50adfa96706ba5%2F2308694240.jpg",
-            "publishedAt": "2026-12-07T20:02:33Z",
-            "content": "Saints coach Kellen Moore was fined $100,000 by the NFL after the league ruled that quarterback Tyler Shough was told to delay the game by kneeling on the ground when he injured his shoulder against … [+996 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Bleeding Green Nation"
-            },
-            "author": "Brandon Lee Gowton",
-            "title": "Eagles-Cardinals snap counts: Johnny Mundt and Grant Calcaterra were the top 2 tight ends - Bleeding Green Nation",
-            "description": "Week 13 playing time tracker.",
-            "url": "https://www.bleedinggreennation.com/philadelphia-eagles-analysis/192902/eagles-cardinals-snap-counts-johnny-mundt-and-grant-calcaterra-were-the-top-2-tight-ends",
-            "urlToImage": "https://platform.bleedinggreennation.com/wp-content/uploads/sites/36/2026/12/gettyimages-2295351896.jpg?quality=90&strip=all&crop=0%2C10.735518466521%2C100%2C78.528963066958&w=1200",
-            "publishedAt": "2026-12-07T19:50:23Z",
-            "content": "Be respectful in your interactions with contributors and fellow fans.Go here to read our community guidelines.Trolling of any sort, especially going to rival sites and trolling, is expressly against … [+454 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Bring Me The News"
-            },
-            "author": "Bring Me The News",
-            "title": "Kirk Cousins made one of his best throws ever in Vikings’ win over Panthers - Bring Me The News",
-            "description": null,
-            "url": "https://bringmethenews.com/minnesota-sports/kirk-cousins-made-one-of-his-best-throws-ever-in-vikings-win-over-panthers",
-            "urlToImage": null,
-            "publishedAt": "2026-12-07T19:43:29Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Yahoo Entertainment"
-            },
-            "author": "Teddy Ricketson",
-            "title": "What would 24-team College Football Playoff look like following conference championship weekend? - Yahoo Sports",
-            "description": "The SEC would have 8 teams, while the Big Ten would have 7 in the 24-team field.",
-            "url": "https://sports.yahoo.com/college-football/article/what-would-24-team-college-football-playoff-look-like-after-conference-championship-weekend-193959312.html",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/43b6a1a3782ee9ce0e52fc18a1e367c2504ec343bca9f9f9a8ca84941f9260a0/lightyear_networkapi/resizefill_w1080_h1350%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fsm-120626-cfp-projected24teambracket_9045.jpg",
-            "publishedAt": "2026-12-07T19:39:59Z",
-            "content": "The final 12-team College Football Playoff rankings have dropped, and we are officially entering the 24-team CFP era.\r\nWhile this weekend was all about the final Power Four conference championship ga… [+2737 chars]"
-        },
-        {
-            "source": {
-                "id": "associated-press",
-                "name": "Associated Press"
-            },
-            "author": "Aaron Beard",
-            "title": "Illinois jumps to No. 2 behind Houston, 3 new teams in top 10 as AP Top 25 gets a wild shakeup - AP News",
-            "description": "Illinois has climbed to No. 2 in the AP Top 25 men's college basketball poll, just behind Houston. The rankings, released Monday, show Illinois rising after a big win against UConn. St. John's has jumped into the top 10, while Virginia and Louisville have fal…",
-            "url": "https://apnews.com/article/college-basketball-rankings-0acd594b4b0e461428fded98bc1ae1cc",
-            "urlToImage": "https://dims.apnews.com/dims4/default/6a63249/2147483647/strip/true/crop/4888x3259+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fb2%2Ff3%2Fc1387c8aa81c0512c1233f48aef2%2F18f47183e83d400dbc5208e8fd0a96c8",
-            "publishedAt": "2026-12-07T19:27:00Z",
-            "content": "Illinois rose to No. 2 behind Houston in the AP Top 25 mens college basketball poll released Monday after a second lopsided win against a marquee opponent, St. Johns jumped into the top 10, and Virgi… [+3369 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "AL.com"
-            },
-            "author": "AL.com",
-            "title": "SEC school ‘expected to pursue’ South Alabama head coach to be OC, report says - AL.com",
-            "description": null,
-            "url": "https://www.al.com/sports/2026/12/sec-school-expected-to-pursue-south-alabama-head-coach-to-be-oc-report-says.html",
-            "urlToImage": null,
-            "publishedAt": "2026-12-07T19:21:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Sports Illustrated"
-            },
-            "author": "Albert Breer",
-            "title": "Mike Evans Explains What Brock Purdy Has in Common With Tom Brady - Sports Illustrated",
-            "description": "The 49ers’ receiver won a Super Bowl with the GOAT in Tampa Bay, and he’s eyeing another one in San Francisco.",
-            "url": "https://www.si.com/nfl/mike-evans-explains-what-brock-purdy-has-common-with-tom-brady",
-            "urlToImage": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_5100,h_2868/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/si/01m98yg58v8wb0y1b464.jpg",
-            "publishedAt": "2026-12-07T19:14:04Z",
-            "content": "Brock Purdy told me a story from the summer of 2022 a few years ago, where he was trailing Trent Williams and Fred Warner out of a training camp practice. The veterans didnt know the then rookie was … [+4230 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Sfstandard.com"
-            },
-            "author": "https://sfstandard.com/author/kevin-v-nguyen/",
-            "title": "Lurie pitches the 49ers on a San Francisco homecoming with a new training facility - The San Francisco Standard",
-            "description": "The mayor and developer Fifth Space are teaming up to lure the team to a mixed-use project in District 10, against competition from Santa Clara and San Jose.",
-            "url": "https://sfstandard.com/2026/12/07/lurie-pitches-49ers-san-francisco-homecoming-its-new-training-facility/",
-            "urlToImage": "https://assets2.sfstandard.com/image/994911177489/image_724s6lkgd53q5f1art74pq532p/-S1200x630-FPNG",
-            "publishedAt": "2026-12-07T19:06:00Z",
-            "content": "The 49ers are exploring development opportunities in San Francisco and other cities, the team said, more than a decade after leaving Candlestick Park for Levis Stadium in Santa Clara.\r\nCEO Al Guido s… [+2454 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Yahoo Entertainment"
-            },
-            "author": "Justin Boone",
-            "title": "Week 14 Fantasy Football Waiver Wire: Pat Bryant, Sione Vaki among top pickups to consider - Yahoo Sports",
-            "description": "Justin Boone takes you through his top players to add at each position off the waiver wire for Week 14 fantasy football.",
-            "url": "https://sports.yahoo.com/fantasy/article/week-14-fantasy-football-waiver-wire-pat-bryant-sione-vaki-among-top-pickups-to-consider-190052993.html",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/56c18d7ce902402e46b65df83d69112d0cc6b160cec4936b229b67024dee2995/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fe9c99b5d-61c4-4ab5-a353-8f915af8f9ab",
-            "publishedAt": "2026-12-07T19:00:52Z",
-            "content": "Every Monday during the season, Justin Boone breaks down the recommended waiver-wire pickups.\r\nRoster percentages are generated from Yahoo leagues. Free-Agent Budget (FAB) amounts are based on a $100… [+18360 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "BBC News"
-            },
-            "author": "BBC Sport",
-            "title": "FA Cup third round: Who your Premier League team has drawn - BBC",
-            "description": "FA Cup third round: Who your Premier League team has drawn",
-            "url": "https://www.bbc.com/sport/football/articles/cw1435vd5ejyo",
-            "urlToImage": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f170/live/4c988e40-f239-11f1-9cef-c73695e27e64.jpg",
-            "publishedAt": "2026-12-07T18:57:48Z",
-            "content": "<li>Brentford v Hull City\r\n</li><li>Sunderland v Middlesbrough\r\n</li><li>Ipswich Town v Bournemouth\r\n</li><li>Nottingham Forest v Liverpool\r\n</li><li>Leeds United v Crystal Palace\r\n</li><li>Wolverham… [+323 chars]"
-        },
-        {
-            "source": {
-                "id": "nfl-news",
-                "name": "NFL News"
-            },
-            "author": "Kevin Patra",
-            "title": "NFL Week 13 Sunday aftermath: Analyzing Joe Brady's 4th-down decision; Shedeur Sanders wows - NFL.com",
-            "description": "Kevin Patra breaks down the key storylines from Sunday's 13 action, including Joe Brady's fourth-down decision in New England and Justin Jefferson's vintage performance in Minnesota.",
-            "url": "https://www.nfl.com/news/nfl-week-13-sunday-aftermath-joe-brady-justin-jefferson-shedeur-sanders",
-            "urlToImage": "https://static.www.nfl.com/image/upload/t_editorial_landscape_12_desktop/league/r5thhltor0eknop1tvc9",
-            "publishedAt": "2026-12-07T18:16:42Z",
-            "content": "On Friday, star quarterback Brock Purdy was downgraded to questionable and didnt travel with the 49ers to New York due to a personal matter.\r\nThe reason: Jenna, his wife, was having the couples secon… [+1616 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "NBCSports.com"
-            },
-            "author": "Josh Alper",
-            "title": "Report: Tests show low-ankle sprain for Jahmyr Gibbs - NBC Sports",
-            "description": "Word on Sunday was that Lions running back Jahmyr Gibbs avoided a major ankle injury, but he still went for tests to confirm that feeling on Monday.",
-            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-tests-show-low-ankle-sprain-for-jahmyr-gibbs",
-            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/3cdc9cb/2147483647/strip/true/crop/2987x1680+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc3%2F28%2Fcfb3668b44c1bd80513b0a689267%2F2308069945.jpg",
-            "publishedAt": "2026-12-07T18:05:42Z",
-            "content": "Word on Sunday was that Lions running back Jahmyr Gibbs avoided a major ankle injury, but he still went for tests to confirm that feeling on Monday. \r\nThe tests have reportedly come back with the sam… [+578 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "NBCSports.com"
-            },
-            "author": "Patrick Daugherty",
-            "title": "Sunday Aftermath: The Bills’ speed bump, Shedeur Sanders’ big day, and more - NBC Sports",
-            "description": "Breaking down all of the NFL's biggest Week 13 storylines, including the Bills' shaky play on offense.",
-            "url": "https://www.nbcsports.com/fantasy/football/news/sunday-aftermath-the-bills-speed-bump-shedeur-sanders-big-day-and-more",
-            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/7627243/2147483647/strip/true/crop/3066x1725+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0e%2Ff8%2F3f4394694e6cb6b78894a1bb4294%2F2308156378.jpg",
-            "publishedAt": "2026-12-07T17:54:33Z",
-            "content": "What have they done to our beautiful Buffalo Bills? Josh Allen entered Week 13 as merely the QB11 by average fantasy points over the past five weeks, so his QB6 finish against the Patriots was actual… [+10989 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CBS Sports"
-            },
-            "author": "Isabel Gonzalez",
-            "title": "Women's college basketball rankings: Texas up to No. 3 after statement week, Duke tumbles amid losing streak - CBS Sports",
-            "description": "Elsewhere, Notre Dame surged into the top 10 ahead of a faceoff with UConn on Wednesday",
-            "url": "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-rankings-texas-up-to-no-3-duke-tumbles/",
-            "urlToImage": "https://sportshub.cbsistatic.com/i/r/2026/12/07/6c2b6ea9-1bc1-482c-a4fc-8def24d0b51f/thumbnail/1200x675/0c9d24704926d0cda24e4c3754b1b022/texas-womens-basketball.png",
-            "publishedAt": "2026-12-07T17:45:40Z",
-            "content": "Texas moved up to No. 3 in the AP Top 25 after taking down Louisville during the SEC/ACC challenge. The Cardinals  jumped to No. 3 mid-November after a win over UConn, but the Longhorns gave them a t… [+3941 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Yahoo Entertainment"
-            },
-            "author": "Teddy Ricketson",
-            "title": "Chargers fire OC Mike McDaniel after failed pairing with Jim Harbaugh, Justin Herbert - Yahoo Sports",
-            "description": "Mike McDaniel was in his first season as the Chargers' OC after being fired as the Dolphins' head coach.",
-            "url": "https://sports.yahoo.com/nfl/breaking-news/article/chargers-fire-oc-mike-mcdaniel-after-failed-pairing-with-jim-harbaugh-justin-herbert-170947913.html",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/ee0c77b7331ab99739340a44b46daa331656827d04434c3c08fbc84000a04c6a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-10%2Fe11b6efc-ce64-4b5b-927d-9f0cd69c99aa",
-            "publishedAt": "2026-12-07T17:33:33Z",
-            "content": "The Los Angeles Chargers have fired offensive coordinator Mike McDaniel, the team announced Monday.\r\nPass game coordinator and quarterback coach Shane Day is expected to be promoted to interim offens… [+2614 chars]"
-        },
-        {
-            "source": {
-                "id": "espn",
-                "name": "ESPN"
-            },
-            "author": "Greg Wyshynski",
-            "title": "Simon Edvinsson says dispute with Red Wings was personal - ESPN",
-            "description": "Red Wings defenseman Simon Edvinsson said a personal issue with management led to his requesting a trade. Detroit matched a Seattle offer sheet to retain him.",
-            "url": "https://www.espn.com/nhl/story/_/id/50715118/simon-edvinsson-says-dispute-red-wings-was-personal",
-            "urlToImage": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1207%2Fr1756907_1296x729_16%2D9.jpg",
-            "publishedAt": "2026-12-07T17:33:00Z",
-            "content": "Detroit Red Wings defenseman Simon Edvinsson said a personal issue with team management led to his requesting a trade and eventually signing an offer sheet with the Seattle Kraken.\r\nEdvinsson signed … [+4123 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Andscape.com"
-            },
-            "author": "William C. Rhoden",
-            "title": "Shedeur Sanders crushes first test. 5 more to go. - Andscape",
-            "description": "Shedeur Sanders had his best game as a pro Sunday, when the Browns needed it the most. To make the playoffs, he can't afford a drop-off.",
-            "url": "https://andscape.com/features/shedeur-sanders-browns-bengals-playoff-chances-deshaun-watson/",
-            "urlToImage": "https://andscape.com/wp-content/uploads/2026/12/Bengals-Browns-Football_153949475-e1796652526774.jpg",
-            "publishedAt": "2026-12-07T17:22:10Z",
-            "content": "CLEVELAND In the days leading up to Sunday’s showdown with the AFC North-leading Cincinnati Bengals, the question facing the Cleveland Browns was whether quarterback Shedeur Sanders could meet the mo… [+6442 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "NBCSports.com"
-            },
-            "author": "Kurt Helin",
-            "title": "Michael Jordan donates $20 million to NBA Players Legacy Fund, setting up ‘Jordan assist’ - NBC Sports",
-            "description": "\"I have always had tremendous respect for the players who came before me, paved the way and helped make the game of basketball what it is today.\"",
-            "url": "https://www.nbcsports.com/nba/news/michael-jordan-donates-20-million-to-nba-players-legacy-fund-setting-up-jordan-assist",
-            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/7a0a624/2147483647/strip/true/crop/3434x1932+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff6%2Fdc%2F035235d54e69978b87468c76cb91%2F2026-09-13t214604z-1358807194-mt1usatoday29815057-rtrmadp-3-nascar-nascar-cup-series-race-at-world-wide-technology-raceway.jpg",
-            "publishedAt": "2026-12-07T17:13:03Z",
-            "content": "Michael Jordan hasnt set foot on an NBA court in more than two decades, but hes still picking up an assist maybe a more important one than he ever got as a player.\r\nJordan has donated $20 million to … [+2409 chars]"
-        },
-        {
-            "source": {
-                "id": "espn",
-                "name": "ESPN"
-            },
-            "author": "ESPN",
-            "title": "Breaking down the women's AP Top 25 basketball poll following Week 5 - ESPN",
-            "description": "How did the AP Top 25 change following Week 5?",
-            "url": "https://www.espn.com/womens-college-basketball/story/_/id/50707328/ap-womens-top-25-poll-reaction-2026-27-week-5",
-            "urlToImage": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1206%2Fr1756572_1296x729_16%2D9.jpg",
-            "publishedAt": "2026-12-07T17:00:00Z",
-            "content": "Stat to know: USC has won five straight road games at Washington.What's next: Tuesday vs. Grambling, 10 p.m., Big Ten PlusStat to know: Louisville's win over Eastern Kentucky was its thirdgame with 1… [+4000 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CBS Sports"
-            },
-            "author": "Brandon Marcello",
-            "title": "College Football Playoff Power Rankings: Georgia on top, Wake Forest moves up after CFP field set - CBS Sports",
-            "description": "The Bulldogs lead our power rankings of the 12-team field that will battle it out for the CFP title",
-            "url": "https://www.cbssports.com/college-football/news/cfp-playoff-ncaa-power-rankings-georgia-wake-forest-notre-dame/",
-            "urlToImage": "https://sportshub.cbsistatic.com/i/r/2026/12/07/71a0600c-4eb7-43e3-a09c-99b92f404370/thumbnail/1200x675/54fb93e65babe144686e05706b9a6774/power-rankings-cfb-16x9.png",
-            "publishedAt": "2026-12-07T16:47:00Z",
-            "content": "The last 12-team College Football Playoff field is set, and thankfully there's little to no outrage. I dare say this was our least dramatic reveal in history, something I predicted a week ago on the … [+9862 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CBS Sports"
-            },
-            "author": "David Cobb",
-            "title": "Winners and losers from NCAA's debut NET/WAB rankings: Pac-12 starts strong as SEC's depth shines - CBS Sports",
-            "description": "On Monday, the NCAA dropped its first major data dump of the 2026-27 college basketball season. Here are the major takeaways",
-            "url": "https://www.cbssports.com/college-basketball/news/net-wab-rankings-debut-winners-losers-pac-12-utah-state-sec/",
-            "urlToImage": "https://sportshub.cbsistatic.com/i/r/2026/12/07/b62799f5-6a43-4f30-8caf-6311c49d189d/thumbnail/1200x675/91b6a17420e453f042e36a44b3a847df/gettyimages-2307545130.jpg",
-            "publishedAt": "2026-12-07T16:41:00Z",
-            "content": "The Pac-12 has returned to college basketball with a force through five weeks of the 2026-27 season. Of the league's nine teams, five landed inside the top-45 of the debut NET rankings on Monday. Mos… [+5960 chars]"
-        },
-        {
-            "source": {
-                "id": "espn",
-                "name": "ESPN"
-            },
-            "author": null,
-            "title": "RB J.K. Dobbins signing one-year deal with Jaguars - ESPN",
-            "description": "The Jaguars signed running back J.K. Dobbins to a one-year contract.",
-            "url": "https://www.espn.com/nfl/story/_/id/50714612/agents-rb-jk-dobbins-signing-one-year-deal-jaguars",
-            "urlToImage": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1124%2Fr1750794_1296x729_16%2D9.jpg",
-            "publishedAt": "2026-12-07T16:08:00Z",
-            "content": "Dec 7, 2026, 11:08 AM ET\r\nThe Jacksonville Jaguars signed veteran running back J.K. Dobbins to a one-year contract Monday with their leading rusher currently sidelined.\r\nDobbins joins a depleted Jagu… [+1537 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CBS Sports"
-            },
-            "author": "Ryan Wilson",
-            "title": "Wilson's 2027 NFL mock draft: CJ Carr is QB1, Cards trade up for a passer, Eagles load up on offense - CBS Sports",
-            "description": "Jets, Titans, and Browns all have multiple first-round picks, while the Cardinals trades back into the first round to get their quarterback of the future amid historic turnover at the position.",
-            "url": "https://www.cbssports.com/nfl/draft/news/wilsons-2027-nfl-mock-draft-cj-carr-qb1-cards-trade-up-passer-eagles-offense/",
-            "urlToImage": "https://sportshub.cbsistatic.com/i/r/2026/12/07/05e58111-6b23-4bb1-baf1-f15a92f13760/thumbnail/1200x675/0c8014dbfe3c4a2eb3b8090c86497c1d/cj-carr.jpg",
-            "publishedAt": "2026-12-07T15:56:00Z",
-            "content": "The college football regular season is officially over, so what better time to roll out mock draft 3.0. I have four quarterbacks going in the first round (down from five in mock draft 2.0) and three … [+1757 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "New York Post"
-            },
-            "author": "Bridget Reilly",
-            "title": "Ex-LIV golf star Joaquin Niemann immediately suspended after winning Australian Open - New York Post",
-            "description": "He got his hands on a trophy — and a suspension soon after.",
-            "url": "https://nypost.com/2026/12/07/sports/joaquin-niemann-immediately-suspended-after-winning-australian-open/",
-            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-sxubjbpr9-1796655840613.jpg?quality=75&strip=all&1796637875&w=1200",
-            "publishedAt": "2026-12-07T15:45:00Z",
-            "content": "Joaquin Niemann got his hands on a trophy and a suspension soon after.\r\nFollowing his Australian Open win on Sunday, the DP World Tour slapped the golfer with a two-week ban for violating the Europea… [+1957 chars]"
-        },
-        {
-            "source": {
-                "id": "usa-today",
-                "name": "USA Today"
-            },
-            "author": "Zach Kruse",
-            "title": "Studs and duds from Packers' win over Saints in Week 13 - Packers Wire",
-            "description": "Highlighting the studs and duds from the Packers' win over the Saints.",
-            "url": "https://packerswire.usatoday.com/story/sports/nfl/packers/2026/12/07/studs-and-duds-from-packers-win-over-saints-in-week-13/93127977007/",
-            "urlToImage": "https://packerswire.usatoday.com/gcdn/authoring/authoring-images/2026/12/07/SPAC/93122202007-micahparson-w-13.png?crop=1919,1079,x0,y0&width=1919&height=1079&format=pjpg&auto=webp",
-            "publishedAt": "2026-12-07T15:39:00Z",
-            "content": "The Green Bay Packers got a much-needed win over the New Orleans Saints on Sunday at the Superdome. The Saints rushed for 246 yards, but the Packers got 344 passing yards and three touchdowns from Jo… [+4963 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Arizona Sports"
-            },
-            "author": "Tyler Drake",
-            "title": "Cardinals run game finding its identity behind 'Superman' Tyler Allgeier, continuity - Arizona Sports",
-            "description": "It's a bird! It's a plane! It's Tyler Allgeier and the Cardinals' run game bullying the opposition in recent weeks!",
-            "url": "https://arizonasports.com/nfl/arizona-cardinals/cardinals-run-game-finding-its-identity-behind-superman-tyler-allgeier",
-            "urlToImage": "https://arizonasports.com/wp-content/uploads/2026/12/tyler-allgeier-cardinals-run-game-e1796627630402.jpg",
-            "publishedAt": "2026-12-07T15:32:02Z",
-            "content": "GLENDALE — Entering the year, it wouldn’t have been all that surprising if Jeremiyah Love earned some kind of super-human nickname given his first-round pedigree and freakish abilities.\r\nBut 13 weeks… [+3049 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "NBCSports.com"
-            },
-            "author": "Mike Florio",
-            "title": "Ben Johnson used kicker, punter, long snapper for victory formation - NBC Sports",
-            "description": "The creativity of Bears coach Ben Johnson isn't limited to periodic trick plays that dazzle the mind and tantalize the eye.",
-            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-used-kicker-punter-long-snapper-for-victory-formation",
-            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/02c9a46/2147483647/strip/true/crop/6761x3803+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2d%2Fac%2F0019cacd4f769ad7b01ec47548c0%2F2026-12-06t183819z-600640426-mt1usatoday30528716-rtrmadp-3-nfl-jacksonville-jaguars-at-chicago-bears.jpg",
-            "publishedAt": "2026-12-07T15:08:26Z",
-            "content": "The creativity of Bears coach Ben Johnson isnt limited to periodic trick plays that dazzle the mind and tantalize the eye. Hes also willing to think differently when it comes to involving the guys wh… [+1031 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Yahoo Entertainment"
-            },
-            "author": "Matt Russell",
-            "title": "Cowboys-Seahawks Monday Night Football betting odds, picks and predictions: Best bets, player props - Yahoo Sports",
-            "description": "Our NFL handicapper break downs his favorite bets in the Cowboys-Seahawks Monday Night Football matchup.",
-            "url": "https://sports.yahoo.com/nfl/betting/article/cowboys-seahawks-monday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-145347619.html",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/f8909bdfef2ee572ee8a27cfbe291b51cf9eb001126d5f72be453ee62aaa5106/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7808b8d9-9594-4f3c-86da-94f7b78acb9a",
-            "publishedAt": "2026-12-07T14:53:47Z",
-            "content": "Week 13 wraps up with a game that is likely more intriguing than it is relevant this late in the season. \r\nBy December, already locked-in primetime matchups can get squirrely due to quarterback injur… [+7216 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "On3.com"
-            },
-            "author": "Jamie Shaw",
-            "title": "College Basketball Top 25 Rankings: Houston, Illinois hold firm as eight top-10 spots change - On3",
-            "description": "Eight of the top 10 spots have changed, and two new teams enter the rankings. A look at where things stand entering Week 6 of the college basketball season.",
-            "url": "https://www.on3.com/news/college-basketball-top-25-rankings-houston-illinois-hold-firm-as-eight-top-10-spots-change/",
-            "urlToImage": "https://on3static.com/cdn-cgi/image/height=675,width=1200,quality=90,fit=cover,gravity=0.5x0.5,format=auto,metadata=none/uploads/dev/assets/cms/2026/12/06231914/IMG_5555.png",
-            "publishedAt": "2026-12-07T14:41:07Z",
-            "content": "Another week of upsets brought plenty of movement across the college basketball landscape. Houston and Illinois hold steady at Nos. 1 and 2, respectively, but the rest of the top 10 looks considerabl… [+3738 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CBS Sports"
-            },
-            "author": "Gary Parrish",
-            "title": "College basketball rankings: Kansas notches dominating win over Missouri without Bill Self on the sideline - CBS Sports",
-            "description": "The Jawhawks check in at No. 7 in Monday's Top 25 And 1",
-            "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-top-25-1-kansas-missouri-bill-self/",
-            "urlToImage": "https://sportshub.cbsistatic.com/i/r/2026/12/07/2c8fc341-d667-476e-bb83-55a55f3ef508/thumbnail/1200x675/7d831ff337dc9bf70af55362e780ef67/kansas-top-25-and-1.jpg",
-            "publishedAt": "2026-12-07T14:34:00Z",
-            "content": "Toward the end of Sunday night's episode of the Eye on College Basketball Podcast, per usual, Matt Norlander and I predicted how Monday's Associated Press Top 25 poll will look. We agreed Houston wil… [+3183 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CBS Sports"
-            },
-            "author": "Cameron Salerno",
-            "title": "First college basketball NET rankings released by NCAA: Illinois debuts at No. 1 ahead of Houston, Vanderbilt - CBS Sports",
-            "description": "The Fighting Illini and Cougars are at the top of the NCAA's metric for evaluating teams for the NCAA Tournament",
-            "url": "https://www.cbssports.com/college-basketball/news/net-ncaa-tournament-rankings-illinois-houston/",
-            "urlToImage": "https://sportshub.cbsistatic.com/i/r/2026/12/07/8966ce31-9ca5-4e35-8b14-8e00c9f24326/thumbnail/1200x675/2549d97cb981633c232c0c3473f566a2/untitled-design-88.png",
-            "publishedAt": "2026-12-07T14:34:00Z",
-            "content": "The first official men's college basketball NET rankings a ranking system utilized as a sorting tool for the NCAA Tournament selection committee that factors in winning percentage, game results, stre… [+5868 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "RotoBaller"
-            },
-            "author": "Alex Roberts",
-            "title": "Biggest Busts: Fantasy Football Week 13 Disappointments (2026) - RotoBaller",
-            "description": "Several NFL players underwhelmed in Week 13 of the 2026 fantasy football season. Andersen Pickard identifies busts at each position and if they'll bounce back.",
-            "url": "https://www.rotoballer.com/biggest-busts-fantasy-football-week-13-disappointments-2026/2012992",
-            "urlToImage": "https://www.rotoballer.com/wp-content/uploads/2025/12/Chris-Olave-Fantasy-Football-Rankings-DFS-Props-Picks-Injury-News-icon-rotoballer-1220x803.jpeg",
-            "publishedAt": "2026-12-07T14:22:00Z",
-            "content": "Several NFL players underwhelmed in Week 13 of the 2026 fantasy football season. Andersen Pickard identifies busts at each position and if they'll bounce back.\r\nWeek 13 of the 2026 NFL season deliver… [+10739 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Andscape.com"
-            },
-            "author": "Marc J. Spears",
-            "title": "Michael Jordan donating $20 million to assist former pro players - Andscape",
-            "description": "Michael Jordan made a $20M donation to the NBA Players Legacy Fund, offering ex-players cash, medical assistance, career counseling and more.",
-            "url": "https://andscape.com/features/michael-jordan-donation-assist-charity-nba-players-legacy-fund/",
-            "urlToImage": "https://andscape.com/wp-content/uploads/2026/12/GettyImages-2181373681-e1796651331969.jpg",
-            "publishedAt": "2026-12-07T14:00:51Z",
-            "content": "Michael Jordan had 5,633 assists during arguably the greatest career in NBA history. On Monday, the six-time NBA champion is assisting again with the launch of the Jordan Assist, a $20 million gift t… [+2701 chars]"
-        },
-        {
-            "source": {
-                "id": "bleacher-report",
-                "name": "Bleacher Report"
-            },
-            "author": "Joe Tansey",
-            "title": "NFL Playoff Picture 2026 Week 14 Standings, Super Bowl Odds, Wild Card Bracket Hunt - Bleacher Report",
-            "description": "The NFL wild-card races are realistically down to just a few teams in each conference with one game left in Week 13.",
-            "url": "https://bleacherreport.com/articles/25542407-nfl-playoff-picture-2026-week-14-standings-super-bowl-odds-wild-card-bracket-hunt",
-            "urlToImage": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/2026-12/nfl-bracket---16x9,-3x2-copy-1920x1080-px-(5)_0.jpg?w=1120&h=630",
-            "publishedAt": "2026-12-07T13:58:21Z",
-            "content": "NFC Standings\r\n3 of 3Division Leaders\r\n1 San Francisco (11-1)\r\n2. Chicago (10-2)\r\n3. New York Giants (7-4-1)\r\n4. Carolina (6-6)\r\nWild-Card Race\r\n5. Detroit (9-3)\r\n6. Minnesota (9-3)\r\n7. Los Angeles R… [+1132 chars]"
         }
     ]
 }
