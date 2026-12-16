@@ -1,7 +1,449 @@
 {
     "status": "ok",
-    "totalResults": 302,
+    "totalResults": 305,
     "articles": [
+        {
+            "source": {
+                "id": null,
+                "name": "9to5Mac"
+            },
+            "author": "Zac Hall",
+            "title": "Apple releases iOS 27.4 beta 1 for iPhone developers - 9to5Mac",
+            "description": "Apple has released iOS 27.4 beta 1 for iPhone. If last year is any indication, developers could be waiting until January for the second beta.",
+            "url": "https://9to5mac.com/2026/12/15/apple-releases-ios-27-4-beta-1-for-iphone/",
+            "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-b1.jpg?quality=82&strip=all&resize=1200,628",
+            "publishedAt": "2026-12-15T18:06:00Z",
+            "content": "Apple has released the first iOS 27.4 developer beta for iPhone. The new beta comes after the release of iOS 27.3 to everyone. \r\nAs for what to expect, there’s at least Siri Recap and Rewind audio in… [+551 chars]"
+        },
+        {
+            "source": {
+                "id": "ars-technica",
+                "name": "Ars Technica"
+            },
+            "author": "Ryan Whitwam",
+            "title": "Google announces Lyria 4 music AI with more \"creative control\" - Ars Technica",
+            "description": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+            "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+            "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
+            "publishedAt": "2026-12-15T18:00:31Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Hackaday"
+            },
+            "author": "Maya Posch",
+            "title": "How TV Manufacturers Are Detecting TV Reviewers - Hackaday",
+            "description": "It’s no surprise that manufacturers love to have their product shine in a review, but to go a step beyond merely sending so-called ‘golden samples’ and actively cheating on the te…",
+            "url": "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/",
+            "urlToImage": "https://hackaday.com/wp-content/uploads/2026/12/lg_g6_fake_test_rtings_youtube.jpg",
+            "publishedAt": "2026-12-15T18:00:00Z",
+            "content": "It’s no surprise that manufacturers love to have their product shine in a review, but to go a step beyond merely sending so-called ‘golden samples’ and actively cheating on the tests is a whole other… [+1597 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "9to5Mac"
+            },
+            "author": "Ryan Christoffel",
+            "title": "Apple Home gets upgraded in two ways with iOS 27.3 - 9to5Mac",
+            "description": "iOS 27.3 launched this week with many new features, including two changes that make Apple Home even better. Here's what's new.",
+            "url": "https://9to5mac.com/2026/12/15/apple-home-gets-upgraded-in-two-ways-with-ios-27-3/",
+            "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/home-ios-27-app-icon.jpg?quality=82&strip=all&resize=1200,628",
+            "publishedAt": "2026-12-15T17:59:00Z",
+            "content": "iOS 27.3 launched this week with many new features, including two changes that make Apple Home even better. Here’s what’s new.\r\nIf you’re an Apple Home user, I suspect your feature wishlist has long … [+1264 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "TODAY"
+            },
+            "author": "A. Pawlowski",
+            "title": "The No. 1 Best Fruits to Help Lower Your Risk of Heart Disease, Dementia and Cancer - TODAY.com",
+            "description": "Fruit has health benefits due to fiber, prebiotics, flavonoids and omega-3 fatty acids. These fruits can lower the risk of heart disease, dementia and cancer.",
+            "url": "https://www.today.com/health/diet-fitness/best-fruits-reduce-heart-disease-risk-cancer-dementia-high-cholesterol-rcna614575",
+            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/rockcms/2026-09/heart-healthy-fruits-mh-09292026-308c9b.jpg",
+            "publishedAt": "2026-12-15T17:39:36Z",
+            "content": "Fruit has superpowers to boost health with benefits for the heart, brain and every other important organ in the body.\r\nIts a tasty way to add fiber to your diet and support a healthy gut. The vitamin… [+5221 chars]"
+        },
+        {
+            "source": {
+                "id": "the-verge",
+                "name": "The Verge"
+            },
+            "author": "Brad Bourque",
+            "title": "Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now - The Verge",
+            "description": "While it resembles the original Switch Pro Controller, the updated model features extra buttons and a 3.5mm audio jack; it can also wake the Switch 2 from sleep.",
+            "url": "https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026",
+            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257769_Switch_2_AKrales_0363_95dd31.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "publishedAt": "2026-12-15T17:36:09Z",
+            "content": "<ul><li></li><li></li><li></li></ul>\r\nWoot is slashing prices on a range of gadgets, but the latest Pro Controller remains one of the better offers.\r\nWoot is slashing prices on a range of gadgets, bu… [+2257 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "9to5google.com"
+            },
+            "author": "Abner Li",
+            "title": "Gemini for Mac gets Messages, Mail, & other Apple integrations as computer use goes free - 9to5Google",
+            "description": "Following yesterday’s Gemini agent announcement, Google is rolling out big updates for the Gemini app on Mac and Windows.",
+            "url": "http://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
+            "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/04/Gemini-app-Mac-cover.jpg?quality=82&strip=all&resize=1200,628",
+            "publishedAt": "2026-12-15T17:36:00Z",
+            "content": "Following yesterdays Gemini agent announcement, Google is rolling out big updates for the Gemini app on Mac and Windows.\r\nAs we previously spotted, Gemini for Mac can now directly connect with Apple … [+2041 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Videocardz.com"
+            },
+            "author": null,
+            "title": "GTA VI now has a working PlayStation 2 emulator on PS5 - VideoCardz.com",
+            "description": "Modder Sword demonstrates GTA: Vice City Stories running inside GTA VI using a PS2 emulator, complete with controller support and memory card saves.",
+            "url": "https://videocardz.com/newz/gta-vi-now-has-a-working-playstation-2-emulator-on-ps5",
+            "urlToImage": "https://cdn.videocardz.com/1/2026/12/PS6SX2-HERO.webp",
+            "publishedAt": "2026-12-15T17:31:07Z",
+            "content": "Just days after we reported on a mod that allows players to run the original GTA: Vice City on the GTA VI in-game smartphone, another developer has found a way to play older GTA games without leaving… [+1900 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Kotaku"
+            },
+            "author": "Zack Zwiezen",
+            "title": "GTA 6's Vignette Explained: What Is It And Can You Turn It Off - Kotaku",
+            "description": "That dark vignette at the top of the screen in GTA 6 isn't there because Jason and Lucia need to sleep",
+            "url": "https://kotaku.com/trying-to-get-to-the-bottom-of-one-of-gta-6s-most-debated-features-2001009336",
+            "urlToImage": "https://kotaku.com/app/uploads/2026/12/vignettegta6-1200x675.jpg",
+            "publishedAt": "2026-12-15T17:30:28Z",
+            "content": "Grand Theft Auto 6 is one of the best-reviewed games of all time and is breaking sales records left and right. It’s a massive hit with both fans and critics. But that doesn’t mean GTA 6 is perfect. A… [+4725 chars]"
+        },
+        {
+            "source": {
+                "id": "polygon",
+                "name": "Polygon"
+            },
+            "author": "Patricia Hernandez",
+            "title": "GTA 6's Out of Control Mods Have Pirates Feeling Smug - Polygon.com",
+            "description": "GTA 6 mods on PC and PS5 have some fans gloating about port naysayers, or to Rockstar parent company Take-Two",
+            "url": "https://www.polygon.com/gta-6-pc-ps5-mod-menu-leonida-fitgirlrepack-reddit-mildfrumple/",
+            "urlToImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6mod1.JPG?w=1600&h=900&fit=crop",
+            "publishedAt": "2026-12-15T17:21:12Z",
+            "content": "Ever since Grand Theft Auto 6leaker Cyberleek released an apparent build of Rockstar Games' open-world game on the internet, it's like all hell has broken loose. Savvy hackers who are reverse enginee… [+7992 chars]"
+        },
+        {
+            "source": {
+                "id": "the-verge",
+                "name": "The Verge"
+            },
+            "author": "Jennifer Pattison Tuohy",
+            "title": "I tried Apple’s new indoor security camera - The Verge",
+            "description": "The new security camera is designed for Apple’s HomeKit Secure Video and offers exclusive features in the Home app.",
+            "url": "https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on",
+            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Indoor-Cam-Shelf.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "publishedAt": "2026-12-15T17:00:20Z",
+            "content": "First Look<ul><li></li><li></li><li></li></ul>\r\nI tried Apples new indoor security camera\r\nA first look at LGs Indoor Cam, which tilts for privacy, and the rest of the Apple Home Collection.\r\nby\r\nJen… [+7348 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BleepingComputer"
+            },
+            "author": "Bill Toulas",
+            "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks - BleepingComputer",
+            "description": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds.",
+            "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+            "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/12/15/microsoft365.jpg",
+            "publishedAt": "2026-12-15T16:18:25Z",
+            "content": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds.\r\nHostile Ha… [+3425 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "9to5google.com"
+            },
+            "author": "Damien Wilde",
+            "title": "A new NVIDIA Shield TV could be coming soon - 9to5Google",
+            "description": "After seven long years, we could finally get a follow-up to the NVIDIA Shield TV ready to take on the living room once again.",
+            "url": "http://9to5google.com/2026/12/15/a-new-nvidia-shield-tv-could-be-coming-soon/",
+            "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2024/04/Nvidia-Shield-TV-Pro-3.jpg?quality=82&strip=all&resize=1200,628",
+            "publishedAt": "2026-12-15T16:05:00Z",
+            "content": "After seven long years, we could finally get a follow-up to the NVIDIA Shield TV ready to take on the living room once again.\r\nAccording to a couple of reports from Android Authority, code in the You… [+1846 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": "ExtremeTech",
+            "title": "Gmail Will Close the Door on Outside Mailboxes Next Month - ExtremeTech",
+            "description": null,
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSlRWdU1TVDM5eU42TnJkRUFKZllZQm9MdWRUMlBWYm93MThaQzVzdUUwcTUtLXVxV29yM3hGcGxPNWp5NjFqa3N0UVBNU3h0N2ExVlBLellUbUpadHFIWmlRVktlV0hhYks5aWxnYlhJM1JUc2E0b0tYMEp1N1gtUE1nVnpBeW54bXN6NWdvTnV6UHNmeUY2WWZR?oc=5",
+            "urlToImage": null,
+            "publishedAt": "2026-12-15T16:02:54Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "9to5Mac"
+            },
+            "author": "Ryan Christoffel",
+            "title": "Apple Music’s latest feature in iOS 27.3 requires newer iPhone model - 9to5Mac",
+            "description": "iOS 27.3 gives Apple Music subscribers a new feature called Selfie Sing, but it requires a newer iPhone model. Here's every supported model.",
+            "url": "https://9to5mac.com/2026/12/15/apple-musics-latest-feature-in-ios-27-3-requires-newer-iphone-model/",
+            "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/selfie-sing-apple-music-ios-27-3.jpg?quality=82&strip=all&resize=1200,628",
+            "publishedAt": "2026-12-15T16:02:00Z",
+            "content": "iOS 27.3 launched this week with a pair of Apple Music upgrades, including the new Selfie Sing feature. But as Apple notes in a press release today, Selfie Sing has a fairly strict hardware requireme… [+1436 chars]"
+        },
+        {
+            "source": {
+                "id": "ign",
+                "name": "IGN"
+            },
+            "author": "Ryan McCaffrey",
+            "title": "Tainted Grail: A King Foretold, the Final Game in the \"True RPG\" Series, Announced for PC - IGN",
+            "description": "Tainted Grail: A King Foretold, the third and final game in the PC \"true RPG\" series that started back in 2020 with Tainted Grail: Conquest and was followed by the 1.0 release of Tainted Grail: Fall of Avalon in 2025, has been announced for PC. The games are …",
+            "url": "https://www.ign.com/articles/tainted-grail-a-king-foretold-announced-for-pc-ps5-and-xbox",
+            "urlToImage": "https://assets-prd.ignimgs.com/2026/12/14/taintedgrail-blogroll-1797287436184.jpg?width=1280&format=jpg&auto=webp&quality=80",
+            "publishedAt": "2026-12-15T16:00:00Z",
+            "content": "Tainted Grail: A King Foretold, the third and final game in the PC \"true RPG\" series that started back in 2020 with Tainted Grail: Conquest and was followed by the 1.0 release of Tainted Grail: Fall … [+1487 chars]"
+        },
+        {
+            "source": {
+                "id": "ign",
+                "name": "IGN"
+            },
+            "author": "Chris Reed",
+            "title": "007 First Light Is Now Available on Amazon Luna — So Is Luna an Awesome Game Streaming Service Now? - IGN",
+            "description": null,
+            "url": "https://www.ign.com/articles/has-amazon-luna-quietly-become-an-awesome-game-streaming-service",
+            "urlToImage": "https://assets-prd.ignimgs.com/2026/12/15/007-first-light-amazon-luna-1797346971236.jpg?width=1280&format=jpg&auto=webp&quality=80",
+            "publishedAt": "2026-12-15T15:33:35Z",
+            "content": "Amazon has just added 007 First Light to its game-streaming service Amazon Luna. It's a Game of the Year contender that's only been out for a few months. And because Luna is a free Prime benefit, now… [+2516 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "9to5Mac"
+            },
+            "author": "Ben Lovejoy",
+            "title": "Here’s a potential way to make sense of the iPhone 20 Pro rumors - 9to5Mac",
+            "description": "Confusing and conflicting rumors about the iPhone 20 Pro continue, but one particular post does provide a potential way to...",
+            "url": "https://9to5mac.com/2026/12/15/heres-a-potential-way-to-make-sense-of-the-iphone-20-pro-rumors/",
+            "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2025/05/iphone-20th-anniversary.jpg?quality=82&strip=all&resize=1200,628",
+            "publishedAt": "2026-12-15T15:27:00Z",
+            "content": "Confusing and conflicting rumors about the iPhone 20 Pro continue, but one particular post does provide a potential way to make sense of it all.\r\nWeve already pointed to a possible explanation for co… [+2898 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "9to5Mac"
+            },
+            "author": "Ryan Christoffel",
+            "title": "iOS 27.3 gives Siri AI these 30+ new app actions, as revealed by Apple - 9to5Mac",
+            "description": "iOS 27.3 is here with big upgrades for Siri AI, including many new actions for Apple apps. Here are 30+ new actions Apple says are supported.",
+            "url": "https://9to5mac.com/2026/12/15/ios-27-3-gives-siri-ai-these-30-new-app-actions-as-revealed-by-apple/",
+            "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/siri-ai-app-ios-27-new.jpg?quality=82&strip=all&resize=1200,628",
+            "publishedAt": "2026-12-15T15:09:00Z",
+            "content": "iOS 27.3 is officially here, with big upgrades for Siri AI including many new actions for Apple apps. Here are 30+ new actions Apple says are now supported.\r\nYesterday after iOS 27.3 launched, Apple … [+3606 chars]"
+        },
+        {
+            "source": {
+                "id": "polygon",
+                "name": "Polygon"
+            },
+            "author": "Willa Rowe",
+            "title": "Nintendo Officially Announces First Nintendo Direct of 2027 - Polygon.com",
+            "description": "Nintendo is finally feeding Metroid Ravenous fans with a new Direct all about Samus’ next game in January 2027",
+            "url": "https://www.polygon.com/nintendo-direct-metroid-ravenous-announced-january-2027/",
+            "urlToImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/metroid-ravenous.png?w=1600&h=900&fit=crop",
+            "publishedAt": "2026-12-15T14:54:32Z",
+            "content": "As December winds down, Nintendo is preparing to shed light on its plans for 2027. The company has announced its first Nintendo Direct for the new year, and it'll focus entirely onMetroid Ravenous. S… [+2043 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Nintendoeverything.com"
+            },
+            "author": "Brian",
+            "title": "Nintendo Today getting a refresh, 5.0 update revealed - Nintendo Everything",
+            "description": "A new version 5.0 update has been revealed for Nintendo Today app, bringing a refresh to the app. It will be going live on December 16, 2026 (PST). The update adds more ways for users to follow, browse, and collect content about their favorite Nintendo series…",
+            "url": "https://nintendoeverything.com/nintendo-today-getting-a-refresh-5-0-update-revealed/",
+            "urlToImage": "https://nintendoeverything.com/wp-content/uploads/Nintendo-Today-5.0-update-scaled.jpg",
+            "publishedAt": "2026-12-15T14:41:35Z",
+            "content": "A new version 5.0 update has been revealed for Nintendo Today app, bringing a refresh to the app. It will be going live on December 16, 2026 (PST).\r\nThe update adds more ways for users to follow, bro… [+692 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Warhammer-community.com"
+            },
+            "author": null,
+            "title": "Astartes II ready to make its debut on Warhammer TV - Warhammer Community",
+            "description": "The action-packed Warhammer 40,000 animation Astartes II is released this week!",
+            "url": "https://www.warhammer-community.com/articles/jlqnjkyy/astartes-ii-ready-to-make-its-debut-on-warhammer-tv",
+            "urlToImage": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/whplus-dec15-2-share-xyac4omivd.jpg",
+            "publishedAt": "2026-12-15T14:35:09Z",
+            "content": "The pack includes a Mark VII helmet, a chest piece, and a left pauldron, each with Retributors insignia. Does this mean one of the indomitable Deathwatch Terminators is from the Retributors Chapter? … [+3618 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Forbes",
+            "title": "Epic Exec Says No ‘GTA 6’ Features Are ‘Out Of Reach Of AI’ - Forbes",
+            "description": null,
+            "url": "https://www.forbes.com/sites/paultassi/2026/12/15/epic-exec-says-no-gta-6-features-are-out-of-reach-of-ai/",
+            "urlToImage": null,
+            "publishedAt": "2026-12-15T12:55:22Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Eurogamer.net"
+            },
+            "author": "Connor Makar",
+            "title": "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence - Eurogamer.net",
+            "description": "Fresh executive producer Ion Hazzikostas has pointed to a desire to prioritise quality over quantity as justification for the decision.",
+            "url": "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence",
+            "urlToImage": "https://assetsio.gnwcdn.com/Ion-WoW.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "publishedAt": "2026-12-15T12:51:30Z",
+            "content": "World of Warcraft's new executive producer Ion Hazzikostas has announced an end to the 8-week update cadence that has been in place for Blizzard's popular MMO. This comes following consecutive update… [+1925 chars]"
+        },
+        {
+            "source": {
+                "id": "the-verge",
+                "name": "The Verge"
+            },
+            "author": "Andrew Liszewski",
+            "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame - The Verge",
+            "description": "The Toast is Insta360’s new 3.7-inch digital photo frame that uses a low-power color E Ink screen so it can display your photos for months between charges.",
+            "url": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
+            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/toast1.jpg?quality=90&strip=all&crop=0%2C10.717271201674%2C100%2C78.565457596651&w=1200",
+            "publishedAt": "2026-12-15T12:00:00Z",
+            "content": "<ul><li></li><li></li><li></li></ul>\r\nWith its 3.7-inch screen, you can display the Toast on a desk, stick it to the fridge, or hang it off your bag.\r\nWith its 3.7-inch screen, you can display the To… [+2837 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Warhammer-community.com"
+            },
+            "author": null,
+            "title": "The Rumour Engine – 15th of December - Warhammer Community",
+            "description": "What could it be?",
+            "url": "https://www.warhammer-community.com/articles/l1ko06rq/the-rumour-engine-15th-of-december",
+            "urlToImage": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/rumourengine-dec15-1-feature-wx3lfkyont.jpg",
+            "publishedAt": "2026-12-15T11:56:05Z",
+            "content": "© Copyright Games Workshop Limited 2026. GW, Games Workshop, Citadel, White Dwarf, Space Marine, 40K, Warhammer, Warhammer 40,000, the Aquila Double-headed Eagle logo, Warhammer Age of Sigmar, Battle… [+1391 chars]"
+        },
+        {
+            "source": {
+                "id": "business-insider",
+                "name": "Business Insider"
+            },
+            "author": "Georgia Hennessy",
+            "title": "Iron Man memes and astonishment: The first reactions are in for Skydive, OpenAI’s ‘game-changer’ new release - Business Insider",
+            "description": "OpenAI's Skydive lets users control Macs by voice. Early reactions include Iron Man jokes, glowing praise and concerns about costs and major mistakes.",
+            "url": "https://www.businessinsider.com/openai-skydive-chatgpt-reactions-iron-man-memes-praise-warnings-2026-12#article",
+            "urlToImage": "https://i.insider.com/6b2124861d46fc6a7bdf8127?width=1200&format=jpeg",
+            "publishedAt": "2026-12-15T11:53:00Z",
+            "content": "OpenAI's latest release has made a Stark impression.\r\nEarly users of Skydive, its new tool for controlling a Mac by voice, are comparing the experience to Iron Man's AI assistant, Jarvis. Others are … [+5619 chars]"
+        },
+        {
+            "source": {
+                "id": "the-verge",
+                "name": "The Verge"
+            },
+            "author": "Jess Weatherbed",
+            "title": "Fujifilm issues warning as vibe-coded firmware goes viral - The Verge",
+            "description": "Custom camera firmware has exploded in popularity with the advent of AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend.",
+            "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/gfx100rf.webp?quality=90&strip=all&crop=0,10.879685472671,100,78.240629054658",
+            "publishedAt": "2026-12-15T11:30:59Z",
+            "content": "<ul><li></li><li></li><li></li></ul>\r\nInstalling anything besides official software may damage your camera, Fujifilm says.\r\nInstalling anything besides official software may damage your camera, Fujif… [+3227 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "YourTango"
+            },
+            "author": "Ruby Miranda",
+            "title": "3 Zodiac Signs See Proof Everything’s Started Falling Into Place Since Mars Entered Virgo - YourTango",
+            "description": "Since Mars entered Virgo in November 2026, things have finally started falling into place for three zodiac signs. Taurus, Scorpio, and Capricorn are finally seeing proof life's getting better.",
+            "url": "https://www.yourtango.com/zodiac/zodiac-see-proof-everythings-falling-place-mars-virgo",
+            "urlToImage": "https://www.yourtango.com/sites/default/files/image_blog/2026-12/zodiac-signs-proof-things-falling-place-mars-virgo-december-2026.png",
+            "publishedAt": "2026-12-15T10:05:50Z",
+            "content": "Everything's been falling into place for five zodiac signs since Mars first entered Virgo in November. They're finally seeing some proof that things are finally coming together.\r\nMars is the planet o… [+3546 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Nintendo Life"
+            },
+            "author": "Ollie Reynolds",
+            "title": "Stage Tour Updated On \"All Platforms Except Nintendo Switch 2\" - Nintendo Life",
+            "description": "Well that's good, isn't it",
+            "url": "https://www.nintendolife.com/news/2026/12/stage-tour-updated-on-all-platforms-except-nintendo-switch-2",
+            "urlToImage": "https://images.nintendolife.com/1ab3768bd5fb0/1280x720.jpg",
+            "publishedAt": "2026-12-15T09:45:00Z",
+            "content": "Image: RedOctane Games\r\nRedOctane Games has released a hotfix for Stage Tour following a rocky, disappointing launch. The catch, however, is that it's available on \"all platforms except Nintendo Swit… [+2596 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Wccftech"
+            },
+            "author": "Omar Sohail",
+            "title": "Seagate Recycled A Customer’s Limited-Edition FireCuda 520 Cyberpunk 2077 SSD Despite Weeks Of Emails Promising Its Return; Company Offering Zero Compensation - Wccftech",
+            "description": "A customer shows emails from Seagate confirming a customer’s limited-edition FireCuda 520 Cyberpunk 2077 SSD heatsink was recycled despite repeated assurances",
+            "url": "https://wccftech.com/seagate-recycled-limited-edition-firecuda-520-cyberpunk-2077-ssd/",
+            "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Seagate-520-FireCuda-Cyberpunk-2077-limited-edition-SSD.jpg",
+            "publishedAt": "2026-12-15T09:25:49Z",
+            "content": "Seagate is facing intense backlash from PC hardware enthusiasts after allegedly recycling a customers rare, limited-edition FireCuda 520 Cyberpunk 2077 NVMe SSD and its custom yellow heatsink during … [+2727 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BleepingComputer"
+            },
+            "author": "Sergiu Gatlan",
+            "title": "Microsoft pushes emergency hotpatch for Windows startup issues - BleepingComputer",
+            "description": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed.",
+            "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+            "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows-headpic.jpg",
+            "publishedAt": "2026-12-15T08:47:51Z",
+            "content": "​Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed.\r\nThe known issue … [+2379 chars]"
+        },
+        {
+            "source": {
+                "id": "mashable",
+                "name": "Mashable"
+            },
+            "author": "Mashable Team",
+            "title": "Wordle today: The answer and hints for December 15, 2026 - Mashable",
+            "description": "Here are some tips and tricks to help you find the answer to \"Wordle\" #2005.",
+            "url": "https://mashable.com/entertainment/wordle-today-answer-december-15-2026",
+            "urlToImage": "https://helios-i.mashable.com/imagery/articles/04oyIzZhupv7l4j0VK1r0ai/hero-image.fill.size_1200x675.v1797010604.jpg",
+            "publishedAt": "2026-12-15T03:24:21Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": "mashable",
+                "name": "Mashable"
+            },
+            "author": "Amanda Yeo",
+            "title": "Xbox's AI mod banned 'GTA 6' players who earned an achievement - Mashable",
+            "description": "The AI moderator reportedly identified the achievement's name as violating its community guidelines.",
+            "url": "https://mashable.com/entertainment/gta-6-xbox-ban-achievement",
+            "urlToImage": "https://helios-i.mashable.com/imagery/articles/05vZRqrcXViZ5kYwzhDNWau/hero-image.fill.size_1200x675.v1797302173.jpg",
+            "publishedAt": "2026-12-15T03:23:09Z",
+            "content": null
+        },
         {
             "source": {
                 "id": null,
@@ -14,6 +456,19 @@
             "urlToImage": "https://news.tfw2005.com/wp-content/uploads/sites/10/2026/12/SnapInsta.to_933424787_1601025815240242_9073261612455180458_n.jpg",
             "publishedAt": "2026-12-15T02:33:07Z",
             "content": "Hello, total newb here. What's the difference between Yolopark and Blokees?\r\nBlokees are more authentic model kits, get the sprue, pop out the parts, they'll have a more lightweight feel to it.\r\nYolo… [+336 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Windows Central"
+            },
+            "author": "Jez Corden",
+            "title": "Xbox on PC now has a Rust version in testing — with huge performance gains - Windows Central",
+            "description": "I visited Microsoft HQ in Seattle a short while ago and was teased about Xbox's interest in Rust's potential ... here's the first salvo.",
+            "url": "https://www.windowscentral.com/gaming/xbox/xbox-on-pc-now-has-a-rust-version-in-testing-with-huge-performance-gains",
+            "urlToImage": "https://cdn.mos.cms.futurecdn.net/7eCS2E7SruTrggeUfV4ci-2383-80.jpg",
+            "publishedAt": "2026-12-15T02:03:51Z",
+            "content": "This one definitely Seems Faster! Xbox has joined in on the Rust hype with a new version of the Xbox PC app, rebuilt in a shiny new codebase.\r\nOne of the biggest criticisms of Xbox on PC is the app i… [+3388 chars]"
         },
         {
             "source": {
@@ -147,6 +602,19 @@
         },
         {
             "source": {
+                "id": "polygon",
+                "name": "Polygon"
+            },
+            "author": "Patricia Hernandez",
+            "title": "'GTA 6' Fans Are Using Poop Sprays To Pull Off Perfect Robberies - Polygon.com",
+            "description": "Using farm manure is the latest OP strategy for GTA 6 robberies and heists",
+            "url": "https://www.polygon.com/gta-6-poop-manure-heist-robbery-trick-method-where-to-find-tractor/",
+            "urlToImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ambrosia_06.jpg?w=1600&h=900&fit=crop",
+            "publishedAt": "2026-12-14T20:48:47Z",
+            "content": "A successful robbery in Grand Theft Auto 6requires controlling crowds, managing alarm systems, minimizing casualties, and destroying any incriminating footage. Most of us fulfill these requirements b… [+2686 chars]"
+        },
+        {
+            "source": {
                 "id": "ars-technica",
                 "name": "Ars Technica"
             },
@@ -225,6 +693,32 @@
         },
         {
             "source": {
+                "id": "ign",
+                "name": "IGN"
+            },
+            "author": "Jacqueline Thomas",
+            "title": "Wizards of the Coast Just Issued the Biggest Commander Rules Change in Years - IGN",
+            "description": "At the beginning of 2025, Wizards of the Coast introduced the bracket system to the popular Commander format. giving players a common way to communicate the power levels of their decks. But just two years later, the company has completely upended the bracket …",
+            "url": "https://www.ign.com/articles/wizards-of-the-coast-just-issued-the-biggest-commander-rules-change-in-years",
+            "urlToImage": "https://assets-prd.ignimgs.com/2025/07/10/ign-mtglobstercheflead-1752163435885.jpg?width=1280&format=jpg&auto=webp&quality=80",
+            "publishedAt": "2026-12-14T18:47:08Z",
+            "content": "At the beginning of 2025, Wizards of the Coast introduced the bracket system to the popular Commander format, giving players a common way to communicate the power levels of their decks. Just two year… [+4934 chars]"
+        },
+        {
+            "source": {
+                "id": "cnn",
+                "name": "CNN"
+            },
+            "author": "Rikka Altland",
+            "title": "Amazon’s annual Holiday Sale just went live with deals on last-minute gifts and more - CNN",
+            "description": "Amazon’s annual Holiday Sale is packed with deals on gifts for everyone on your list, including yourself.",
+            "url": "https://www.cnn.com/cnn-underscored/deals/amazon-holiday-deals-2026-12-14",
+            "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/rikka-anker-maggo-pro-2.jpg?c=16x9&q=w_800,c_fill",
+            "publishedAt": "2026-12-14T18:43:00Z",
+            "content": "The clock on gifting season is winding down as shipping windows close and the night of Santas journey quickly approaches. Amazon is giving you one last chance to lock-in last-minute gifts for everyon… [+10598 chars]"
+        },
+        {
+            "source": {
                 "id": "the-verge",
                 "name": "The Verge"
             },
@@ -277,6 +771,32 @@
         },
         {
             "source": {
+                "id": "techcrunch",
+                "name": "TechCrunch"
+            },
+            "author": "Sarah Perez",
+            "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams - TechCrunch",
+            "description": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.",
+            "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+            "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/11/ms-outage-hero-2304360163.jpg?resize=1200,894",
+            "publishedAt": "2026-12-14T17:49:03Z",
+            "content": "The tech outages are now arriving back-to-back, it seems. After Microsoft just resolved a weekend outage with its cloud computing service Azure on Monday, the company says that it’s investigating a n… [+1894 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "MacRumors"
+            },
+            "author": "Juli Clover",
+            "title": "Verizon Now Supports iPhone Handoff for $10 a Month - MacRumors",
+            "description": "Verizon today added support for iPhone Handoff, a feature that allows one phone number to be shared across two iPhones.   Apple introduced iPhone...",
+            "url": "https://www.macrumors.com/2026/12/14/verizon-iphone-handoff/",
+            "urlToImage": "https://images.macrumors.com/t/jG4b-VKd9y8S2sNqme6nXQKRHkY=/1672x/article-new/2026/09/iPhone-Handoff-Feature.jpeg",
+            "publishedAt": "2026-12-14T17:42:47Z",
+            "content": "Verizon today added support for iPhone Handoff, a feature that allows one phone number to be shared across two iPhones.\r\nApple introduced iPhone Handoff with iOS 27. Along with a main iPhone, users c… [+988 chars]"
+        },
+        {
+            "source": {
                 "id": null,
                 "name": "TrueAchievements"
             },
@@ -300,6 +820,19 @@
             "urlToImage": null,
             "publishedAt": "2026-12-14T17:18:30Z",
             "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Video Games Chronicle"
+            },
+            "author": "Andy Robinson",
+            "title": "Larian sets Divinity gameplay reveal, says it ‘makes Baldur’s Gate 3 look like a linear game’ - Video Games Chronicle",
+            "description": "90 minutes of Divinity gameplay will be shown at PAX East",
+            "url": "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/",
+            "urlToImage": "https://www.videogameschronicle.com/files/2025/12/Divinity-1.jpg",
+            "publishedAt": "2026-12-14T17:06:04Z",
+            "content": "Larian Studios will premiere the first Divinity gameplay in April, more than a year after the RPG was revealed at The Game Awards 2025.\r\n90 minutes of footage will be shown to attendees at PAX East i… [+1655 chars]"
         },
         {
             "source": {
@@ -378,6 +911,19 @@
             "urlToImage": "https://kotaku.com/app/uploads/2026/11/scooter-brosss-1200x675.jpg",
             "publishedAt": "2026-12-14T16:15:39Z",
             "content": "A very important in-game app in Grand Theft Auto 6 is named Scooter Bros. This app lets you instantly summon a personal vehicle or even repair a damaged ride in seconds. It’s extremely useful. Also, … [+1745 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Xbox.com"
+            },
+            "author": "Mike Nelson, XBOX Wire Editor",
+            "title": "Star Wars: Knights of the Old Republic — Jennifer Hale Returns to Voice Bastila Shan in Upcoming Remake - XBOX Wire",
+            "description": "One of the most memorable characters to come from KOTOR is Bastila Shan, the heroic and levelheaded Jedi Knight who played a pivotal role throughout the game. So it’s fitting that at The Game Awards, it was revealed that Jennifer Hale will reprise her charact…",
+            "url": "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns/",
+            "urlToImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/2-9f53c15cdfa643e5e9a9.jpg",
+            "publishedAt": "2026-12-14T16:00:36Z",
+            "content": "The original Star Wars: Knights of the Old Republic is one of the most iconic games to launch on the original XBOX, full of memorable characters, cinematic battles, and a dramatic story. It reinvente… [+6388 chars]"
         },
         {
             "source": {
@@ -498,6 +1044,19 @@
         },
         {
             "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": "Push Square",
+            "title": "Path of Exile 2's 1.0 Release Reaches Ridiculous Player Count Across PS5 and Other Platforms - Push Square",
+            "description": null,
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUzFfbWRXN0stOERyMWxMNlJZUWNyM0M1SkNzMDUwMVhRT2lMQ0JwbnJ6VU1JMlRnVTkxV0Y2THU3YjkwbG9qZzl2UXRSbmxVLVlQWENROXBjcE9vS1dSalA2VEFLalp5NlA5ZkJBMXF3WUd2ZjFJblFieHBUZl8wMFJJLWpONV9iRzFyVUwyVnNxYlJwakdoejBzYmtXQ1FqWEZvcDFlczhWNzFobkJnTmpkLTUwTDEtQVUya0ZkSzRSS2xwanFEdHpZdw?oc=5",
+            "urlToImage": null,
+            "publishedAt": "2026-12-14T14:00:00Z",
+            "content": null
+        },
+        {
+            "source": {
                 "id": null,
                 "name": "Warhammer-community.com"
             },
@@ -577,6 +1136,19 @@
         {
             "source": {
                 "id": null,
+                "name": "Kotaku"
+            },
+            "author": "Alicia Haddick",
+            "title": "Armored Core: Prisoner's Vigil's Director Shares More About FromSoftware's New Mecha Game - Kotaku",
+            "description": "The latest Armored Core is designed to be an entry point for new players",
+            "url": "https://kotaku.com/armored-core-prisoners-vigils-fromsoftware-new-mecha-game-2001008354",
+            "urlToImage": "https://kotaku.com/app/uploads/2026/12/Armored-Core-Prisinors-Vigil.jpg",
+            "publishedAt": "2026-12-14T11:30:08Z",
+            "content": "After its reveal at The Game Awards last week, the director and producer of FromSoftwares Armored Core: Prisoners Vigilsat down with IGN to discuss the ideas driving the latest entry in the adored me… [+3059 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Windows Central"
             },
             "author": "Zac Bowden",
@@ -586,6 +1158,19 @@
             "urlToImage": "https://cdn.mos.cms.futurecdn.net/fh7u4RnKyzUx65ho3475sG-2560-80.jpg",
             "publishedAt": "2026-12-14T11:27:15Z",
             "content": "Microsoft has unveiled a wave of new default wallpapers for Windows 11 PCs that are designed to evolve the original \"Bloom\" wallpaper that debuted with Windows 11 in 2021.\r\n\"Today, we need Bloom to w… [+2847 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "PhoneArena"
+            },
+            "author": "PhoneArena",
+            "title": "I think Qualcomm is about to make a big mistake with the Snapdragon 8 Elite Extreme Gen 7 - PhoneArena",
+            "description": null,
+            "url": "https://www.phonearena.com/news/qualcomm-is-about-to-make-a-big-mistake-with-the-snapdragon-8-elite-extreme-gen-7_id185552",
+            "urlToImage": null,
+            "publishedAt": "2026-12-14T09:33:59Z",
+            "content": null
         },
         {
             "source": {
@@ -629,6 +1214,19 @@
         {
             "source": {
                 "id": null,
+                "name": "ScienceAlert"
+            },
+            "author": "Ivan Farkas",
+            "title": "A Third Type of Magnetism Switches 1,000 Times Faster Than Regular Magnets. Here's How. - ScienceAlert",
+            "description": "For about 100 years now, the type of magnetism we're most familiar with has come in two flavors, ferromagnetic or antiferromagnetic, giving us a utilitarian, bicolored chocolate-vanilla pairing.  But as of 2024, scientists confirmed a third major type of magn…",
+            "url": "https://www.sciencealert.com/these-strange-balloon-animals-reveal-how-mysterious-third-type-of-magnetism-actually-works",
+            "urlToImage": "https://www.sciencealert.com/images/2026/12/Magnetism-1200x675.png",
+            "publishedAt": "2026-12-14T06:03:17Z",
+            "content": "For about 100 years now, the type of magnetism we're most familiar with has come in two flavors, ferromagnetic or antiferromagnetic, giving us a utilitarian, bicolored chocolate-vanilla pairing. \r\nBu… [+5964 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Automaton-media.com"
             },
             "author": "Amber V",
@@ -651,6 +1249,19 @@
             "urlToImage": "https://lifehacker.com/imagery/articles/01M9JVFPVTEHKK655ZSWF56Z66/hero-image.fill.size_1200x675.jpg",
             "publishedAt": "2026-12-14T05:00:00Z",
             "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "GSMArena.com"
+            },
+            "author": "Vlad",
+            "title": "Samsung Galaxy XCover8 and Galaxy A18 5G get FCC certified - GSMArena.com news - GSMArena.com",
+            "description": "Both phones showed up in US and global versions. Samsung launched the Galaxy XCover7 back in January 2024, and its successor is now going through...",
+            "url": "https://www.gsmarena.com/samsung_galaxy_xcover8_and_galaxy_a18_5g_get_fcc_certified-news-75887.php",
+            "urlToImage": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-xcover8-a18-5g-fcc/-952x498w6/gsmarena_000.jpg",
+            "publishedAt": "2026-12-14T04:33:02Z",
+            "content": "Samsung launched the Galaxy XCover7 back in January 2024, and its successor is now going through certifications. The Galaxy XCover8 has been approved by the FCC with the model number SM-G586U. The U … [+1325 chars]"
         },
         {
             "source": {
@@ -3355,578 +3966,6 @@
             "urlToImage": "https://kotaku.com/app/uploads/2026/03/marios.jpg",
             "publishedAt": "2026-12-09T21:00:37Z",
             "content": "The Switch 2 was the hottest-selling video game console of Black Friday 2026 in the U.S. According to retail tracking firm Circana, Nintendo’s device accounted for 45 percent of gaming hardware sold … [+1551 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Kotaku"
-            },
-            "author": "Zack Zwiezen",
-            "title": "Sources: Grand Theft Auto 6′ s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later - Kotaku",
-            "description": "The next version of GTA Online is still being developed and isn't ready to launch soon, according to multiple sources",
-            "url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
-            "urlToImage": "https://kotaku.com/app/uploads/2026/01/gta6-1200x675.jpg",
-            "publishedAt": "2026-12-09T19:30:55Z",
-            "content": "When Grand Theft Auto 6 launched last month, it did so as a single-player open-world game. And unlike GTA Online, which launched shortly after GTA V, and Red Dead Online, which launched not long afte… [+3544 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "9to5google.com"
-            },
-            "author": "Abner Li",
-            "title": "New Google Home Speaker and Nest Wifi Pro firmware updates rolling out - 9to5Google",
-            "description": "With the latest Google Home release notes, there are new firmware updates for the Google Home Speaker, Nest Mini, Nest Wifi Pro, and...",
-            "url": "http://9to5google.com/2026/12/09/nest-wifi-pro-firmware-update-dec-26/",
-            "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/06/Google-Home-Speaker-12.jpg?quality=82&strip=all&resize=1200,628",
-            "publishedAt": "2026-12-09T19:18:00Z",
-            "content": "With the latest Google Home release notes, there are new firmware updates for the Google Home Speaker, Nest Mini, Nest Wifi Pro, and Nest Protect.\r\nThe Google Home Speaker and Nest Mini benefit from … [+1389 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Huaweicentral.com"
-            },
-            "author": "Huawei Central",
-            "title": "Huawei Widen the Wow launch event: These devices launching tomorrow - Huawei Central",
-            "description": null,
-            "url": "https://www.huaweicentral.com/huawei-widen-the-wow-launch-event-these-devices-launching-tomorrow/",
-            "urlToImage": null,
-            "publishedAt": "2026-12-09T18:27:49Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Xbox.com"
-            },
-            "author": "Will Fulton, XBOX Wire Editor",
-            "title": "EA SPORTS Week Returns to XBOX - XBOX Wire",
-            "description": "EA SPORTS Week returns to XBOX on December 8 with three ways to try new games and pick them up for you and your squad.",
-            "url": "https://news.xbox.com/en-us/2026/12/09/ea-sports-week/",
-            "urlToImage": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/EASW-Hero-image-ec4c558796d4f9523339.jpg",
-            "publishedAt": "2026-12-09T18:00:48Z",
-            "content": "Pedri, Trey McBride and Chad Johnson go to dramatic lengths to bring missing teammates back. Play free December 1013, save up to 60% on the latest EA SPORTSgames, and get bonus rewards with eligible … [+3337 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Gematsu"
-            },
-            "author": "Sal Romano",
-            "title": "Salt and Sacrilege announced for PS5, Xbox Series, Switch 2, Switch, and PC - Gematsu",
-            "description": "Ska Studios and Devoured Studios have announced Salt and Sacrilege, the third entry in its millions-plus-selling Soulslike series. It will launch for PlayStation 5, Xbox Series, Switch 2, Switch, a…",
-            "url": "https://www.gematsu.com/2026/12/salt-and-sacrilege-announced-for-ps5-xbox-series-switch-2-switch-and-pc",
-            "urlToImage": "https://www.gematsu.com/wp-content/uploads/2026/12/Salt-Sacrilege-Announce_12-09-26.jpg",
-            "publishedAt": "2026-12-09T17:57:10Z",
-            "content": "“Salt and Sacrilege was born from an idea I had all the way back in 2010 and represents the culmination of everything we’ve learned as developers over the last few decades,” said Ska Studios founder … [+2826 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Tom Warren",
-            "title": "Xbox now lets you create custom Dynamic Backgrounds with a Windows app - The Verge",
-            "description": "Microsoft is releasing a Windows app that has plenty of features for creating Xbox Dynamic Backgrounds.",
-            "url": "https://www.theverge.com/news/1053008/xbox-custom-dynamic-backgrounds-app-windows",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/1.-Dynamic-backgrounds-editor-0b78724e21f04a86abe8_a1effe.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-            "publishedAt": "2026-12-09T17:48:20Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nMicrosoft is releasing a Windows app that has plenty of features for creating Xbox Dynamic Backgrounds.\r\nMicrosoft is releasing a Windows app that has plenty of … [+2632 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "TrueAchievements"
-            },
-            "author": null,
-            "title": "Morrowind Xbox achievements revealed as classic RPG gets 1,000 Gamerscore to earn - TrueAchievements",
-            "description": "The Elder Scrolls III: Morrowind now has Xbox achievements. Here is the full list of and what you'll need to do to unlock its 1,000 Gamerscore.",
-            "url": "https://www.trueachievements.com/news/morrowind-xbox-achievements",
-            "urlToImage": "https://www.trueachievements.com/imgs/181707/morrowind-xbox-achievements-revealed-as-classic-rpg-gets-1000-gamerscore-to-earn.jpg",
-            "publishedAt": "2026-12-09T17:37:30Z",
-            "content": "Xbox has announced that Morrowind, Crimson Skies, and Fuzion Frenzy are the next original Xbox games to receive achievement support, and we can now reveal the Morrowind achievement list! For those un… [+6030 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Tom Warren",
-            "title": "More Xbox games arrive on PC. - The Verge",
-            "description": "",
-            "url": "https://www.theverge.com/news/1052965/xbox-back-compat-games-pc",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/xboxpc.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
-            "publishedAt": "2026-12-09T17:15:57Z",
-            "content": "Posted Dec 9, 2026 at 5:15 PM UTC\r\nMore Xbox games arrive on PC.\r\nMicrosoft is adding MX Unleashed, Sphinx and the Cursed Mummy, and Gladius to back compat on PC. Achievements are also being enabled … [+1423 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Cybersecuritydive.com"
-            },
-            "author": "David Jones",
-            "title": "Attackers pounce on critical Microsoft vulnerability within hours of disclosure - Cybersecurity Dive",
-            "description": "Hundreds of organizations are already impacted and researchers warn that secrets have been targeted for theft.",
-            "url": "https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/",
-            "urlToImage": "https://imgproxy.divecdn.com/TdkWLzuvSB73h9Jv5F_OjkCQ5UlMG_5OYasDVUHZY_A/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDIxMDMwODAzLmpwZw==.webp",
-            "publishedAt": "2026-12-09T16:59:34Z",
-            "content": "Attackers actively exploited a critical vulnerability in Microsoft Internet Information Services less than 24 hours after the company disclosed the defect.\r\nThe code-injection vulnerability, dubbed N… [+2199 chars]"
-        },
-        {
-            "source": {
-                "id": "polygon",
-                "name": "Polygon"
-            },
-            "author": "Austin Manchester",
-            "title": "PlayStation Plus Officially Adds 2024's Game of the Year in December - Polygon.com",
-            "description": "PlayStation adds new games each month to its PS Plus Games Catalog for subscribers to enjoy. Here's what Extra/Premium users get in December 2026.",
-            "url": "https://www.polygon.com/ps-plus-game-catalog-december-2026-update/",
-            "urlToImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23592187/playstation_plus_stock.jpg?w=1600&h=900&fit=crop",
-            "publishedAt": "2026-12-09T16:49:50Z",
-            "content": "On Wednesday, Sony Interactive Entertainment revealed the lineup of games joining the PlayStation Plus Game Catalog in December. Astro Bot, Mass Effect: Legendary Edition, and more will be available … [+1709 chars]"
-        },
-        {
-            "source": {
-                "id": "ign",
-                "name": "IGN"
-            },
-            "author": "Kirk McKeand",
-            "title": "Crimson Desert Dev's Cutesy Open World Creature Collecting Game DokeV Reemerges With Gameplay Teaser Reveal - IGN",
-            "description": "Pearl Abyss is almost ready to show more of DokeV, its cutesy open world creature collecting sim it announced seven years ago, but it won’t be at The Game Awards. The Crimson Desert developer put out a little teaser ahead of a full gameplay trailer coming lat…",
-            "url": "https://www.ign.com/articles/crimson-desert-dev-teases-dokev-gameplay-2026",
-            "urlToImage": "https://assets-prd.ignimgs.com/2026/12/09/dokev-1796834307103.png?width=1280&format=jpg&auto=webp&quality=80",
-            "publishedAt": "2026-12-09T16:40:31Z",
-            "content": "Pearl Abyss is almost ready to show more of DokeV\r\n, its cutesy open world creature collecting sim it announced seven years ago, but it wont be at The Game Awards. The Crimson Desert developer put ou… [+1836 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Push Square"
-            },
-            "author": "Sammy Barker",
-            "title": "9 PS Plus Extra, Premium Games for December 2026 Announced - Push Square",
-            "description": "Critically acclaimed games included",
-            "url": "https://www.pushsquare.com/news/2026/12/9-ps-plus-extra-premium-games-for-december-2026-announced",
-            "urlToImage": "https://images.pushsquare.com/ac196be0327fa/1280x720.jpg",
-            "publishedAt": "2026-12-09T16:30:00Z",
-            "content": "Sony has revealed the remaining PS Plus Extra and PS Plus Premium games for 2026. This is the final update of the year, so is it going out with a bang?\r\nHeres the lineup in full, with further informa… [+1849 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "9to5Mac"
-            },
-            "author": "Chance Miller",
-            "title": "Apple reveals this year’s most downloaded apps for iPhone and iPad - 9to5Mac",
-            "description": "Apple reveals the most downloaded apps and games of 2026 in the U.S. ChatGPT led free iPhone apps, while YouTube topped the iPad list.",
-            "url": "https://9to5mac.com/2026/12/09/apple-reveals-this-years-most-downloaded-apps-for-iphone-and-ipad/",
-            "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/app-store-awards-2026.jpg?quality=82&strip=all&resize=1200,628",
-            "publishedAt": "2026-12-09T16:22:00Z",
-            "content": "After announcing the App Store Awards winners last week, Apple today has revealed the most downloaded apps and games of the year in the United States. In a shocking turn of events, this year’s top fr… [+3431 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Bethesda.net"
-            },
-            "author": null,
-            "title": "A Wasteland Full of Cats is Out Now! - Bethesda.net",
-            "description": "A Wasteland Full of Cats, created by Devcats in collaboration with Bethesda, is out now on Steam! Explore a Fallout-inspired world, rescue Fofiño's missing friends, and help real cats find homes along the way.",
-            "url": "https://fallout.bethesda.net/news/a-wasteland-full-of-cats-is-out-now",
-            "urlToImage": "https://res.cloudinary.com/dewzjk72j/image/authenticated/s--AqsRCu4d--/c_lfill,w_1200,h_630/f_auto:image,q_auto/v1/cms/Wasteland-Key-Art.jpg-f336ec8c75274a7189d27902315a26d2",
-            "publishedAt": "2026-12-09T16:10:50Z",
-            "content": "Rescue the Wasteland, one cute cat at a time in A Wasteland Full of Cats, created by Devcats in collaboration with Bethesda. A Wasteland Full of Cats is available now on Steam, bringing a cozy, hidde… [+6992 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "GameSpot"
-            },
-            "author": "Jason Rodriguez",
-            "title": "The Gliding Man Is One Of GTA 6’s Biggest Mysteries, And No One’s Solved It Yet - GameSpot",
-            "description": "A dark entity known as The Gliding Man will surely make your spine tingle in Grand Theft Auto 6.",
-            "url": "https://www.gamespot.com/articles/gta-6-gliding-man-firewatch-towers-lummox-county/",
-            "urlToImage": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-gliding-man-firewatch-towers-lummox-county-.jpg",
-            "publishedAt": "2026-12-09T16:09:07Z",
-            "content": "GameSpot may receive revenue from affiliate and advertising partnerships for sharing this content and from purchases through links.\r\nThe state of Leonida in Grand Theft Auto 6 might as well be one bi… [+11142 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "PetaPixel"
-            },
-            "author": "Matt Growcoot",
-            "title": "Google’s Nano Banana 3 Can Edit Layers Like a Professional Image Editor - PetaPixel",
-            "description": "Google's latest Nano Banana AI model introduces layer-based editing, object selection, transparent backgrounds, and SVG exports, bringing its image generation technology closer to professional photo editing software.",
-            "url": "https://petapixel.com/2026/12/09/googles-nano-banana-3-can-edit-layers-like-a-professional-image-editor/",
-            "urlToImage": "https://petapixel.com/assets/uploads/2026/12/Nano-Banana-3.jpg",
-            "publishedAt": "2026-12-09T16:02:06Z",
-            "content": "Nano Banana 3 can break images down into editable layers.\r\nGoogle has released the latest version of Nano Banana, its AI image model, that takes aim at professional image editing apps by introducing … [+1774 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Defector.com"
-            },
-            "author": "John Semley",
-            "title": "‘GTA VI’ Was Made For Couples - Defector",
-            "description": "A couple or 20 hours into Grand Theft Auto VI, I began “Breakfast Run”: a mission that defines the game’s sense of ambition, surprise, and sheer joy. In it, lovers-on-the-run Jason and Lucia shore up their dwindling coffers by knocking off a string of dinky d…",
-            "url": "https://defector.com/gta-vi-was-made-for-couples",
-            "urlToImage": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2305277909.jpg",
-            "publishedAt": "2026-12-09T16:01:00Z",
-            "content": "A couple or 20 hours into Grand Theft Auto VI, I began Breakfast Run: a mission that defines the games sense of ambition, surprise, and sheer joy. In it, lovers-on-the-run Jason and Lucia shore up th… [+9925 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Kotaku"
-            },
-            "author": "Kenneth Shepard",
-            "title": "EA Can’t Stop Looting BioWare’s Corpse - Kotaku",
-            "description": "The body’s not even cold and the publisher just can’t help itself",
-            "url": "https://kotaku.com/bioware-closure-ea-dragon-age-mass-effect-solas-merchandise-2001006651",
-            "urlToImage": "https://kotaku.com/app/uploads/2024/11/6cc971b6c453556a631443bb881f44eb.jpg",
-            "publishedAt": "2026-12-09T16:00:51Z",
-            "content": "EA has long been a depraved publisher, but the closure of BioWare has really put a spotlight on how shamelessly its willing to profit from the work of people whose lives it upended in pursuit of anot… [+2368 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Tom Warren",
-            "title": "Microsoft is on a mission to improve PC gaming with Windows - The Verge",
-            "description": "After a year of Windows 11 improvements, more are on the way for 2027.",
-            "url": "https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/STK109_WINDOWS_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-            "publishedAt": "2026-12-09T16:00:00Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nAfter a year of Windows 11 improvements, more are on the way for 2027.\r\nAfter a year of Windows 11 improvements, more are on the way for 2027.\r\nby\r\nTom WarrenClo… [+6801 chars]"
-        },
-        {
-            "source": {
-                "id": "ign",
-                "name": "IGN"
-            },
-            "author": "Matt Purslow, Simon Cardy",
-            "title": "IGN Game Awards 2026 Live: All the Winners As They Happen - IGN",
-            "description": "Join us live for IGN's Game Awards 2026, celebrating the best of the year's video games and the reveal of our GOTY.",
-            "url": "https://www.ign.com/articles/ign-game-awards-2026-live",
-            "urlToImage": "https://assets-prd.ignimgs.com/2026/12/09/ign-game-awards-live-blog-1796817204138.jpg?width=1280&format=jpg&auto=webp&quality=80",
-            "publishedAt": "2026-12-09T15:32:32Z",
-            "content": "Welcome to the IGN Game Awards 2026! Today we revealed the winners of our end-of-year awards for video games, including the all-important Best Game of 2026. At 7am PT/10am ET/3pm UK, we announced our… [+4294 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Wccftech"
-            },
-            "author": "Sebastian Castellanos",
-            "title": "Windows 11’s Final Major Update Of 2026 Brings Faster Search, A Modernized Run Dialog & Over 1,300 Security Vulnerabilities Addressed Across Microsoft Products - Wccftech",
-            "description": "The Windows 11 December 2026 update brings faster Search, a modern Run dialog, gaming improvements, bug fixes, and critical security updates.",
-            "url": "https://wccftech.com/windows-11s-final-major-update-of-2026-brings-faster-search-a-modernized-run-dialog-over-1300-security-vulnerabilities-addressed-across-microsoft-products/",
-            "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-4.jpg",
-            "publishedAt": "2026-12-09T15:16:00Z",
-            "content": "Microsoft is wrapping up 2026 with a particularly substantial Windows 11 update. Released on December 8 as part of the company's final Patch Tuesday of the year, the cumulative update KB5135566 bring… [+4007 chars]"
-        },
-        {
-            "source": {
-                "id": "ign",
-                "name": "IGN"
-            },
-            "author": "Simon Cardy",
-            "title": "'Nothing Was Feeling Right' — Rockstar Reveals GTA 6 Chapter 2 Originally Started Very Differently - IGN",
-            "description": "Rockstar has revealed that GTA 6 Chapter 2 originally started very differently. Here's what might have been.",
-            "url": "https://www.ign.com/articles/gta-6-chapter-2-originally-started-very-differently-rockstar-reveals",
-            "urlToImage": "https://assets-prd.ignimgs.com/2026/12/09/gtavi-35-1796829013516.jpg?width=1280&format=jpg&auto=webp&quality=80",
-            "publishedAt": "2026-12-09T15:10:26Z",
-            "content": "Warning! Spoilers for the beginning of GTA 6's Chapter 2 follow.\r\nChapter 2 of GTA 6 turns the game on its head. The opening hours of Rockstars latest lulls you into a quiet ocean-side life in Key Le… [+3603 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "The Ringer"
-            },
-            "author": null,
-            "title": "The Best Video Games of 2026 - The Ringer",
-            "description": "Yes, ‘Grand Theft Auto VI’ finally came out—but we also got many great games before ‘GTA VI.’ Here are the best of a busy year.",
-            "url": "https://www.theringer.com/2026/12/09/video-games/best-video-games-2026-top-10-gta-vi-big-walk-star-wars-capcom-007",
-            "urlToImage": "https://wp.theringer.com/wp-content/uploads/2026/12/cropped-Bestvideogames2026_2_bandaiNamco_Annapurna-Interactive-scaled-1.jpg",
-            "publishedAt": "2026-12-09T14:47:52Z",
-            "content": "Ah, another year, anotheryear-endlist in which we ask the video game industry, Why cant you just be normal? Of course, upheaval has always beennormal in a medium thats constantly overturned by techno… [+22993 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "PetaPixel"
-            },
-            "author": "Matt Growcoot",
-            "title": "Canon Photo Contest Winner in Japan Dogged by AI Accusations - PetaPixel",
-            "description": "A Japanese photographer's family photo sparked accusations of AI fakery after winning an honorable mention in Canon's 60th Photo Contest. Canon has stepped in to defend the image.",
-            "url": "https://petapixel.com/2026/12/09/canon-photo-contest-winner-in-japan-dogged-by-ai-accusations/",
-            "urlToImage": "https://petapixel.com/assets/uploads/2026/12/Canon-Photo-Contest-Winner-AI-Accusation.jpg",
-            "publishedAt": "2026-12-09T14:35:52Z",
-            "content": "It should have been a crowning moment. But for one Japanese photographer, a place among the winners of Canon’s 60th photo contest has turned into an ordeal after they faced accusations online that th… [+2117 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Forbes"
-            },
-            "author": "Forbes",
-            "title": "Listen To The ‘GTA 6’ Creepy Radio Message And New Unsolved Mystery - Forbes",
-            "description": null,
-            "url": "https://www.forbes.com/sites/paultassi/2026/12/09/listen-to-the-gta-6-creepy-radio-message-and-new-unsolved-mystery/",
-            "urlToImage": null,
-            "publishedAt": "2026-12-09T14:30:32Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "GTPlanet"
-            },
-            "author": "Andrew Evans",
-            "title": "Gran Turismo 7 Spec IV Part 2 Lands Tomorrow: Autumn Ring Reverse Confirmed, Shuffle/Family Modes - GTPlanet",
-            "description": "The long wait is almost over, with the second part of the unusually bifurcated Gran Turismo 7 Spec IV update set to hit in less than 24 hours to bring all the remaining content and features...",
-            "url": "https://www.gtplanet.net/gran-turismo-7-spec-iv-part-2-lands-tomorrow-autumn-ring-reverse-confirmed-shuffle-family-modes-20261209/",
-            "urlToImage": "https://www.gtplanet.net/wp-content/uploads/2026/12/gt7-update173-feature-001-20261209.jpg",
-            "publishedAt": "2026-12-09T14:30:32Z",
-            "content": "The long wait is almost over, with the second part of the unusually bifurcated Gran Turismo 7 Spec IV update set to hit in less than 24 hours to bring all the remaining content and features.\r\nIt’s be… [+9429 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Gematsu"
-            },
-            "author": "Sal Romano",
-            "title": "New DokeV gameplay to premiere on December 16 - Gematsu",
-            "description": "Pearl Abyss will premiere new gameplay for open-world action adventure game DokeV on December 16 at 6:00 a.m. PT / 9:00 a.m. ET, the company teased. You will be able to watch it on YouTube.",
-            "url": "https://www.gematsu.com/2026/12/new-dokev-gameplay-to-premiere-on-december-16",
-            "urlToImage": "https://www.gematsu.com/wp-content/uploads/2026/12/DokeV-Tease_12-09-26.jpg",
-            "publishedAt": "2026-12-09T14:24:52Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Forbes"
-            },
-            "author": "Paul Tassi",
-            "title": "‘Marathon’ Sees 10x Playercount Jump With PvE, TDM Symbiosis Launch - Forbes",
-            "description": "'Marathon' has launched Symbiosis which adds PvE and Team Deathmatch to the game. Early numbers and sentiment are great.",
-            "url": "https://www.forbes.com/sites/paultassi/2026/12/09/marathon-sees-10x-playercount-jump-with-pve-tdm-symbiosis-launch/",
-            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/6b195d1216a14b1d97ec78d8/0x0.jpg?format=jpg&height=900&width=1600&fit=bounds",
-            "publishedAt": "2026-12-09T14:00:48Z",
-            "content": "Marathon is no longer just an extraction shooter. The Bungie title thats currently one of Sonys only active live services has taken a huge, almost unprecedented swing to expand its genre in two addit… [+3210 chars]"
-        },
-        {
-            "source": {
-                "id": "polygon",
-                "name": "Polygon"
-            },
-            "author": "Austin Manchester",
-            "title": "The Status of Every 2025 Game Awards Reveal, One Year Later - Polygon.com",
-            "description": "Ahead of The Game Awards 2026, we check in on every \"world premiere\" from the 2025 awards show, including a few games that are already out.",
-            "url": "https://www.polygon.com/game-awards-2025-every-announcement-one-year-later/",
-            "urlToImage": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/lara-croft-in-tomb-raider-catalyst-teaser.jpg?w=1600&h=900&fit=crop",
-            "publishedAt": "2026-12-09T14:00:17Z",
-            "content": "The Game Awards crowns the biggest and best games each year. Grand Theft Auto 6, The Legend of Zelda: Ocarina of Time, Resident Evil: Requiem, and more great titles are vying for top honors and more … [+5245 chars]"
-        },
-        {
-            "source": {
-                "id": "techcrunch",
-                "name": "TechCrunch"
-            },
-            "author": "Amanda Silberling",
-            "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else's, too - TechCrunch",
-            "description": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
-            "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-            "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?resize=1200,675",
-            "publishedAt": "2026-12-09T14:00:00Z",
-            "content": "My pretty pink surveillance device is getting to know me well.\r\n“Her relationship with writing-as-identity is under visible strain,” the device tells me in a string of insights called ‘Grow,’ which i… [+7674 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "John Higgins",
-            "title": "It’s not just burn-in. Some OLED TVs can get edge rot, too - The Verge",
-            "description": "Fifteen of 19 OLEDs in a three-year stress test developed clusters of dead pixels around the edges.",
-            "url": "https://www.theverge.com/tech/1052468/oled-edge-rot-rtings-longevity-test",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/edge-rot-featured-1.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-            "publishedAt": "2026-12-09T14:00:00Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nFifteen of 19 OLEDs in a three-year stress test developed clusters of dead pixels around the edges.\r\nFifteen of 19 OLEDs in a three-year stress test developed cl… [+6997 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Wccftech"
-            },
-            "author": "Alessio Palumbo",
-            "title": "Path of Exile 2’s Director Says Hundreds of Cut Areas and Bosses Missed 1.0 Due to Limited Time, but Will Return Eventually - Wccftech",
-            "description": "Jonathan Rogers, Game Director of Path of Exile 2, revealed that a mountain of content didn't make the cut for version 1.0 but might be added.",
-            "url": "https://wccftech.com/path-of-exile-2-cut-areas-bosses-missed-1-0-return-later/",
-            "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/b296094e47884c47adf6d475-HD-1920x1080.jpeg",
-            "publishedAt": "2026-12-09T14:00:00Z",
-            "content": "The only remaining big game to launch in 2026 is Path of Exile 2. After two years of paid early access, the sequel to the popular isometric action RPG is getting version 1.0 and switching to the free… [+2663 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "AppleInsider"
-            },
-            "author": "William Gallagher",
-            "title": "Confessions of a reluctant iPhone Duo buyer - working with just it, for a week - AppleInsider",
-            "description": "Previously, I stood in the rain outside an Apple Store to get an iPhone Duo after my pre-order went wrong. Now I've had time to consider buyer's remorse after trying to use it for every single thing I create in a week.",
-            "url": "https://appleinsider.com/articles/26/12/09/confessions-of-a-reluctant-iphone-duo-buyer---working-with-just-it-for-a-week",
-            "urlToImage": "https://media.appleinsider.com/gallery/70061-147671-888-Stream-Deck-xl.jpg",
-            "publishedAt": "2026-12-09T13:54:00Z",
-            "content": "So, yes, that is an iPhone Duo propped up on a $300+ Stream Deck, plus a $10 Apple microfiber cleaning cloth, but look what it's doing. That's video editing on a phone.\r\nPreviously, I stood in the ra… [+13013 chars]"
-        },
-        {
-            "source": {
-                "id": "google-news",
-                "name": "Google News"
-            },
-            "author": "GameSpot",
-            "title": "PlayStation Wrap-Up 2026 Is Here To Judge Your Questionable Gaming Habits - GameSpot",
-            "description": null,
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSlR3cEhLSzhSYWhKY0FxeUw5RVFsTTFTanotdko5ajg5Z29tX2I4d1ZpbDBaLUxHeVZNYkhuZjY4ZTZZZk5pTTZhSWgyVEpYUWpFWWFCRkFyd3hhM19KemRPX3FTNXJyNjlYM3JCcnR3QTI1dHNpYzREVWg0ZnF6OTZSNW9EMjktUlMzVHEzZ1Jlb1JyRVdnd1VsdXBrdzdFZW1tcUFVcXFfaW5R?oc=5",
-            "urlToImage": null,
-            "publishedAt": "2026-12-09T13:25:05Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "GameSpot"
-            },
-            "author": "Darryn Bonthuys",
-            "title": "PlayStation Wrap-Up 2026 Is Here To Judge Your Questionable Gaming Habits - GameSpot",
-            "description": "How much time did you spend playing that one game in your library? HOW MUCH?",
-            "url": "https://www.gamespot.com/articles/playstation-wrap-up-2026-is-here-to-judge-your-questionable-gaming-habits/",
-            "urlToImage": "https://www.gamespot.com/wp-content/uploads/2026/12/PS-Wrap-Up.jpg",
-            "publishedAt": "2026-12-09T13:25:05Z",
-            "content": "GameSpot may receive revenue from affiliate and advertising partnerships for sharing this content and from purchases through links.\r\nIt’s that time of year once again, as you can look back on 2026 an… [+1645 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Kotaku"
-            },
-            "author": "Rebekah Valentine",
-            "title": "I Went To A 'Parents Should Know Before You Buy GTA 6' Talk This Weekend - Kotaku",
-            "description": "Everything old is new again",
-            "url": "https://kotaku.com/i-went-to-a-parents-should-know-before-you-buy-gta-6-talk-2001006171",
-            "urlToImage": "https://kotaku.com/app/uploads/2026/11/gta-6-live-blog.jpg",
-            "publishedAt": "2026-12-09T13:00:22Z",
-            "content": "When I was in eighth grade, we had to do “Culminating Projects” that we worked on for half the year on a “controversial” subject. Mine, drawn randomly yet weirdly prophetically, was “Censorship in Mu… [+12999 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "TrueAchievements"
-            },
-            "author": null,
-            "title": "Xbox's new achievement rules cap short games at 250G and introduce \"silent achievements\" - TrueAchievements",
-            "description": "Xbox has unveiled sweeping new achievement rules to curb shovelware, banning post-launch Gamerscore additions on short games and limiting releases.",
-            "url": "https://www.trueachievements.com/news/new-xbox-achievement-rules-250-gamerscore-cap-silent-achievements",
-            "urlToImage": "https://www.trueachievements.com/imgs/181699/xboxs-new-achievement-rules-cap-short-games-at-250g-and-introduce-silent-achievements.jpg",
-            "publishedAt": "2026-12-09T12:58:42Z",
-            "content": "Last week, Xbox announced it was cracking down on triple-stack achievement lists and shovelware, and confirmed that major changes were coming to the achievements system. Now, Xbox revealed in detail … [+4322 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Push Square"
-            },
-            "author": "Liam Croft",
-            "title": "Sony Puts 128GB of Storage into New Japanese PS Portal - Push Square",
-            "description": "But what's it for?",
-            "url": "https://www.pushsquare.com/news/2026/12/sony-puts-128gb-of-storage-into-new-japanese-ps-portal",
-            "urlToImage": "https://images.pushsquare.com/c40239b5b2a19/1280x720.jpg",
-            "publishedAt": "2026-12-09T12:15:00Z",
-            "content": "Sony is launching a new version of its handheld PS Portal device exclusively in Japan tomorrow, 10th December, and it's got one new feature: major internal storage.\r\nThe streaming system has always h… [+2169 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Gamingbible.com"
-            },
-            "author": "Kate Harrold",
-            "title": "PlayStation nabs exclusive rights for free RPG dubbed 'GTA 6 rival' ahead of January launch - GAMINGbible",
-            "description": "The exclusive window runs for a limited period of time.",
-            "url": "https://www.gamingbible.com/news/platform/playstation/playstation-ananta-exclusive-free-rpg-dubbed-gta-6-rival-760119-20261209",
-            "urlToImage": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltbc1876152fcd9f07/bltc3c1074f8487ff34/6b1929723e89dc3d0625bd04/anantaps5_(1).png",
-            "publishedAt": "2026-12-09T12:00:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Eurogamer.net"
-            },
-            "author": "Sherif Saed",
-            "title": "It's now possible to play GTA 6 on Samsung TVs without owning a console, and Xbox Cloud Gaming is the reason why - Eurogamer.net",
-            "description": "Those of you with a Samsung smart TV made in 2021 or more recently, can now play Grand Theft Auto 6 directly on it, without needing a console.",
-            "url": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
-            "urlToImage": "https://assetsio.gnwcdn.com/ULTIMATE_EDITION_STOCK_305_01.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-            "publishedAt": "2026-12-09T11:33:50Z",
-            "content": "Up until this point, owning a gaming console was the only way to play Grand Theft Auto 6. While you could stream the game through the cloud on Xbox consoles - including last-gen console Xbox One - th… [+1814 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Wccftech"
-            },
-            "author": "Omar Sohail",
-            "title": "Intel’s Core Ultra 9 4950K Nova Lake-S Desktop CPU Obtains Up To A 13% Multi-Core Lead Over Core Ultra 9 285K And Ryzen 9 9950X In New Geekbench Leak - Wccftech",
-            "description": "Intel’s 28-core Core Ultra 9 4950K Nova Lake-S desktop CPU scores 2,643 in single-core and 28,588 in multi-core on Geekbench 5, outpacing the Core Ultra 9 285K and Ryzen 9 9950X",
-            "url": "https://wccftech.com/intel-core-ultra-9-4950k-obtains-up-to-13-percent-lead-over-285k-9950x/",
-            "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Intel-Core-Ultra-9-4950K-desktop-CPU.jpg",
-            "publishedAt": "2026-12-09T11:09:40Z",
-            "content": "Intels upcoming flagship desktop processor, the Core Ultra 9 4950K built on the Nova Lake-S architecture, was recently spotted in a Geekbench AI leak, and now, the CPUs Geekbench 5 scores for single-… [+3943 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Warhammer-community.com"
-            },
-            "author": null,
-            "title": "Warhammer 40,000: December update – Xenos armies - Warhammer Community",
-            "description": "There are big updates afoot – see how they’ll impact your armies.",
-            "url": "https://www.warhammer-community.com/articles/zc6wtedd/warhammer-40000-december-update-xenos-armies",
-            "urlToImage": "https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/40k_xenosupdate-dec09-2-share-pcyyoqbbog.jpg",
-            "publishedAt": "2026-12-09T10:31:55Z",
-            "content": "© Copyright Games Workshop Limited 2026. GW, Games Workshop, Citadel, White Dwarf, Space Marine, 40K, Warhammer, Warhammer 40,000, the Aquila Double-headed Eagle logo, Warhammer Age of Sigmar, Battle… [+1391 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "NPR"
-            },
-            "author": "James Perkins Mastromarino",
-            "title": "The best games of 2026, picked by NPR's staff - NPR",
-            "description": "NPR staff round up their favorite games from a year defined by Grand Theft Auto 6's titanic release.",
-            "url": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
-            "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3118x1754+2+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd5%2F3e%2F2b760e1b4472a80a04de32ec0a6d%2Fgames-we-love-20261209.jpg",
-            "publishedAt": "2026-12-09T10:00:00Z",
-            "content": "Grand Theft Auto VI didn't just break video game records it may go down as the most lucrative entertainment product in history. But before its release consumed the industry's attention, 2026 bristled… [+894 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Gematsu"
-            },
-            "author": "Sal Romano",
-            "title": "Echoes of Aincrad: Sword Art Online DLC ‘Genesis Maidens’ launches December 18 - Gematsu",
-            "description": "Echoes of Aincrad: Sword Art Online downloadable content “Genesis Maidens” will launch on December 18, publisher Bandai Namco and developer Game Studio announced.",
-            "url": "https://www.gematsu.com/2026/12/echoes-of-aincrad-sword-art-online-dlc-genesis-maidens-launches-december-18",
-            "urlToImage": "https://www.gematsu.com/wp-content/uploads/2026/12/SAO-DLC_12-09-26.jpg",
-            "publishedAt": "2026-12-09T09:10:25Z",
-            "content": "Echoes of Aincrad: Sword Art Online downloadable content “Genesis Maidens” will launch on December 18, publisher Bandai Namco and developer Game Studioannounced. \r\nHere is an overview of the download… [+990 chars]"
         }
     ]
 }

@@ -1,7 +1,332 @@
 {
     "status": "ok",
-    "totalResults": 234,
+    "totalResults": 228,
     "articles": [
+        {
+            "source": {
+                "id": "cnn",
+                "name": "CNN"
+            },
+            "author": "Brian Stelter",
+            "title": "Why CNBC’s Becky Quick had to turn down Warren Buffett’s highly unusual gift - CNN",
+            "description": "Becky Quick was so close with Warren Buffett that she was given a heads-up before his death was announced on December 1.",
+            "url": "https://www.cnn.com/2026/12/15/media/cnbc-becky-quick-warren-buffett-trust-fund",
+            "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1541102972.jpg?c=16x9&q=w_800,c_fill",
+            "publishedAt": "2026-12-15T19:29:47Z",
+            "content": "Summary\r\n<ul><li>CNBC's Becky Quick stood to benefit from a $20 million emergency medical trust fund Warren Buffett set up for named beneficiaries.</li><li>Quick had no choice but to decline Buffett'… [+5818 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Nick Bromberg",
+            "title": "After NCAA wins appeal of injunction, Texas Tech QB Thomas Castellanos is now ineligible just days before College Football Playoff - Yahoo Sports",
+            "description": "Castellanos has thrown 20 TDs to just three interceptions and took over as Tech's starter midway through the season.",
+            "url": "https://sports.yahoo.com/college-football/breaking-news/article/after-ncaa-wins-appeal-of-injunction-texas-tech-qb-thomas-castellanos-is-now-ineligible-just-days-before-college-football-playoff-192228440.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/4292968338c0c186ea5267c70c38614ee1f2319dddedeaabe50f45723232f518/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fb2ed4233-62e9-4ce2-9605-4963f0bf95f5",
+            "publishedAt": "2026-12-15T19:21:55Z",
+            "content": "Could Texas Tech be without Thomas Castellanos for the College Football Playoff?\r\nThe NCAA has won its appeal of an injunction from a Kentucky court that allowed Castellanos and others basketball pla… [+3330 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Variety"
+            },
+            "author": "Clayton Davis",
+            "title": "Oscars Shortlists: ‘The Odyssey’ Leads With Seven Mentions as Taylor Swift Advances and ‘Avengers: Doomsday’ Misses (Full List) - Variety",
+            "description": "The Academy has announced 2027 Oscars shortlists in 12 categories, including original score, original song, visual effects and international feature.",
+            "url": "https://variety.com/2026/film/awards/oscars-shortlists-2027-full-list-1236975202/",
+            "urlToImage": "https://variety.com/wp-content/uploads/2026/11/MCDODYS_UV018.jpg?w=1000&h=563&crop=1",
+            "publishedAt": "2026-12-15T19:03:00Z",
+            "content": "The Academy of Motion Picture Arts and Sciences has unveiled its shortlists in 12 categories for the 99th Oscars, offering the first official look at which films are still standing as awards season h… [+17132 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BuffaloBills.com"
+            },
+            "author": "Alec White",
+            "title": "Top media reactions to Bills' comeback win at Lambeau against Packers - Buffalo Bills",
+            "description": "Social media praise for Josh Allen, James Cook and Joe Brady",
+            "url": "https://www.buffalobills.com/news/top-media-reactions-to-bills-comeback-win-at-lambeau-against-packers",
+            "urlToImage": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bills/ustefmgbnzih2ykfdnfn",
+            "publishedAt": "2026-12-15T18:24:10Z",
+            "content": "One of the most consequential plays of Bills-Packers was DJ Moore getting tackled at the 13 instead of the 10.\r\nA 1st &amp; goal situation would have virtually guaranteed Green Bay another possession… [+159 chars]"
+        },
+        {
+            "source": {
+                "id": "cbs-news",
+                "name": "CBS News"
+            },
+            "author": "Kaia  Hubbard",
+            "title": "Mike Johnson says he leaves with \"no regrets\" in final speech as House speaker - CBS News",
+            "description": "Rep. Mike Johnson delivered his final address as House speaker on Tuesday, capping his time leading the chamber through what he called \"more than three of the most consequential years of our nation's history.\"",
+            "url": "https://www.cbsnews.com/news/mike-johnson-no-regrets-final-speech-house-speaker/",
+            "urlToImage": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/15/9347f837-0eaf-42eb-b179-2ff52e05ac38/thumbnail/1200x630g2/e8a5acd51e49a9c74ea619dbc6c11601/gettyimages-2309407990.jpg",
+            "publishedAt": "2026-12-15T18:13:00Z",
+            "content": "Washington — Rep. Mike Johnson of Louisiana delivered his final address as House speaker on Tuesday, capping his time leading the chamber through what he called \"more than three of the most consequen… [+3648 chars]"
+        },
+        {
+            "source": {
+                "id": "ars-technica",
+                "name": "Ars Technica"
+            },
+            "author": "Ryan Whitwam",
+            "title": "Google announces Lyria 4 music AI with more \"creative control\" - Ars Technica",
+            "description": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+            "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+            "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
+            "publishedAt": "2026-12-15T18:00:31Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": "usa-today",
+                "name": "USA Today"
+            },
+            "author": "Alexandra Frost",
+            "title": "What is holiday heart syndrome? - USA Today",
+            "description": "Beware of holiday heart syndrome, which can cause irregular heartbeat after heavy drinking.",
+            "url": "https://www.usatoday.com/story/life/health-wellness/what-is-holiday-heart-syndrome/93182872007/",
+            "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/11/USAT/93182914007-getty-images-1178292794.jpg?crop=2120,1193,x0,y0&width=2120&height=1193&format=pjpg&auto=webp",
+            "publishedAt": "2026-12-15T17:37:00Z",
+            "content": "'Tis the season to celebrate. And for many, the holidays and alcohol simply go hand in hand. A few holiday cocktails turn into some wine with dinner, and before you know it you have a holiday hangove… [+4500 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "WGHP FOX 8 Greensboro"
+            },
+            "author": "Elise Waller",
+            "title": "‘Ozempic breast’: Surgeons report changes in GLP-1 patients - FOX8 WGHP",
+            "description": "Plastic surgeons report breast sagging and volume loss in patients taking GLP-1 weight-loss drugs such as Ozempic.",
+            "url": "https://myfox8.com/news/ozempic-breast-surgeons-report-changes-in-glp-1-patients/",
+            "urlToImage": "https://myfox8.com/wp-content/uploads/sites/17/2026/12/breast-surgey-e1797352803418.jpg?w=1280",
+            "publishedAt": "2026-12-15T17:15:27Z",
+            "content": "(NewsNation) A new side effect is emerging among plastic surgeons treating patients who have lost significant weight while taking GLP-1 medications, with British surgeons referring to the changes as … [+2730 chars]"
+        },
+        {
+            "source": {
+                "id": "al-jazeera-english",
+                "name": "Al Jazeera English"
+            },
+            "author": "Al Jazeera Staff",
+            "title": "Trump says Turkiye’s purchase of F-35s ‘all set to go’ - Al Jazeera",
+            "description": "The fighter jets will be ‘delivered quickly’, says US President Trump.",
+            "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go",
+            "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261215__E2JF2T3__v4__HighRes__TopshotUsPoliticsDiplomacyG20-1-1797354682.jpg?resize=1920%2C1313",
+            "publishedAt": "2026-12-15T17:13:47Z",
+            "content": "United States President Donald Trump has said a deal for Turkiye to buy F-35 and F-16 fighter jets will proceed, a day after he said Ankara agreed to get rid of its Russian S-400 missile defences.\r\nS… [+2280 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Forbes",
+            "title": "Trump Media Shares Hit Another All-Time Low After Shareholders Approve Merger - Forbes",
+            "description": null,
+            "url": "https://www.forbes.com/sites/saradorn/2026/12/15/trump-media-plunges-to-new-all-time-low-again-despite-nuclear-fusion-merger-deal/",
+            "urlToImage": null,
+            "publishedAt": "2026-12-15T17:11:19Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "NPR"
+            },
+            "author": "Deepa Shivaram",
+            "title": "Trump puts himself at the center of G20 in Miami - NPR",
+            "description": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+            "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+            "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5878x3306+0+306/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbf%2Fe6%2Fe9b6b71d4094bcc3ef3f4dfd4a3b%2Fgettyimages-2310033668.jpg",
+            "publishedAt": "2026-12-15T17:01:00Z",
+            "content": "Dozens of leaders representing the world's leading economies will wrap up the G20 summit in Miami today after discussions about Russia's war in Ukraine, artificial intelligence and trade. But from th… [+2385 chars]"
+        },
+        {
+            "source": {
+                "id": "the-verge",
+                "name": "The Verge"
+            },
+            "author": "Jennifer Pattison Tuohy",
+            "title": "I tried Apple’s new indoor security camera - The Verge",
+            "description": "The new security camera is designed for Apple’s HomeKit Secure Video and offers exclusive features in the Home app.",
+            "url": "https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on",
+            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Indoor-Cam-Shelf.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "publishedAt": "2026-12-15T17:00:20Z",
+            "content": "First Look<ul><li></li><li></li><li></li></ul>\r\nI tried Apples new indoor security camera\r\nA first look at LGs Indoor Cam, which tilts for privacy, and the rest of the Apple Home Collection.\r\nby\r\nJen… [+7348 chars]"
+        },
+        {
+            "source": {
+                "id": "nbc-news",
+                "name": "NBC News"
+            },
+            "author": "David K. Li",
+            "title": "Gov. Kathy Hochul boosts subway security amid concerns of NYC violence - NBC News",
+            "description": "New York state will invest $350 million to beef up city subway security, officials said Tuesday, amid growing safety fears following the brutal death of Brooklyn cook Jacky Liang who was attacked while riding the train home.",
+            "url": "https://www.nbcnews.com/news/us-news/gov-kathy-hochul-boosts-subway-security-concerns-nyc-violence-rcna614709",
+            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261215-nypd-rs-8a60ab.jpg",
+            "publishedAt": "2026-12-15T16:58:23Z",
+            "content": "New York state will invest $350 million to beef up city subway security, officials said Tuesday, amid growing safety fears following the brutal death of Brooklyn cook Jacky Liang who was attacked whi… [+1695 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Rani Molla",
+            "title": "Oracle stock jumps after beat on earnings and revenue - Yahoo Finance",
+            "description": "Oracle Q2 reported FY 2027 earnings after the bell.",
+            "url": "https://finance.yahoo.com/markets/stocks/article/oracle-stock-jumps-after-beat-on-earnings-and-revenue-132151584.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/6aad92b9a541e340492a7ec63b681d79b51bda5c504fba63df9d958c0d4adf94/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F42564b00-7e46-4228-8717-21569f7266d9",
+            "publishedAt": "2026-12-15T16:08:42Z",
+            "content": "Oracle (ORCL) stock rose over 9% in morning trading on Tuesday after the database and cloud computing giant reported fiscal second quarter revenue of $22.09 billion, above Wall Street's expectations … [+1753 chars]"
+        },
+        {
+            "source": {
+                "id": "nfl-news",
+                "name": "NFL News"
+            },
+            "author": "Nick Shook",
+            "title": "NFL Power Rankings, Week 15: Top five packed with NFC North trio; Chiefs plummet to No. 11 - NFL.com",
+            "description": "Nick Shook's updated Power Rankings feature three top-five teams from the same division. Meanwhile, the Chiefs have fallen out of the top 10. Check out the full pecking order, 1-32, entering Week 15 of the 2026 season.",
+            "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season",
+            "urlToImage": "https://static.www.nfl.com/image/upload/t_editorial_landscape_12_desktop/league/yxvgjbjxz7a9z5rhjjh9",
+            "publishedAt": "2026-12-15T15:55:43Z",
+            "content": "Week 14 spawned some much-needed -- and, at times, uncomfortable -- reflection.\r\nThe Giants, who have spent most of the 2026 season playing above expectation, revealed they might not be as good as th… [+483 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "DW (English)"
+            },
+            "author": "Richard Connor",
+            "title": "Russia and Ukraine exchange more than 3,400 prisoners of war - DW.com",
+            "description": "Russia and Ukraine are holding their biggest prisoner swap since the full-scale invasion in 2022. Elsewhere, Donald Trump has singled out Friedrich Merz's unusually direct rebuke of Russia at the G20.",
+            "url": "https://www.dw.com/en/russia-and-ukraine-stage-largest-prisoner-exchange/live-80226795",
+            "urlToImage": "https://static.dw.com/image/80231741_6.jpg",
+            "publishedAt": "2026-12-15T15:26:47Z",
+            "content": "Artificial intelligence (AI) giants OpenAI, Anthropic and Meta said on Tuesday that they had jointly exposed a Russian disinformation campaign which used AI tools to scam young men into fighting for … [+1858 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "9to5Mac"
+            },
+            "author": "Ryan Christoffel",
+            "title": "iOS 27.3 gives Siri AI these 30+ new app actions, as revealed by Apple - 9to5Mac",
+            "description": "iOS 27.3 is here with big upgrades for Siri AI, including many new actions for Apple apps. Here are 30+ new actions Apple says are supported.",
+            "url": "https://9to5mac.com/2026/12/15/ios-27-3-gives-siri-ai-these-30-new-app-actions-as-revealed-by-apple/",
+            "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/siri-ai-app-ios-27-new.jpg?quality=82&strip=all&resize=1200,628",
+            "publishedAt": "2026-12-15T15:09:00Z",
+            "content": "iOS 27.3 is officially here, with big upgrades for Siri AI including many new actions for Apple apps. Here are 30+ new actions Apple says are now supported.\r\nYesterday after iOS 27.3 launched, Apple … [+3606 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Variety"
+            },
+            "author": "Kate Aurthur",
+            "title": "Julianne Moore and Andrew Scott Cry Together Discussing 'The Debut' - Variety",
+            "description": "Julianne Moore and Andrew Scott fight back tears during an emotional 'Actors on Actors' conversation about 'The Debut,' 'Elsinore' and more.",
+            "url": "https://variety.com/2026/film/features/julianne-moore-andrew-scott-cry-the-debut-elsinore-1236966537/",
+            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/Andrew-Scott-Julianne-Moore-Actors-on-Actors.jpg?crop=0px%2C75px%2C1200px%2C676px&resize=1000%2C563",
+            "publishedAt": "2026-12-15T14:00:00Z",
+            "content": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel, starting at 4 p.m. ET.\r\n… [+12539 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Wealthofgeeks.com"
+            },
+            "author": null,
+            "title": "Justin Timberlake Admits He ‘Lost His Mind’ for Five Years After Becoming a First-Time Dad - Yahoo",
+            "description": "Justin Timberlake remembers feeling so unprepared for fatherhood that he questioned why anyone had trusted him with a newborn.",
+            "url": "https://wealthofgeeks.com/justin-timberlake-admits-he-lost-his-mind-for-five-years-after-becoming-a-first-time-dad/",
+            "urlToImage": "https://wealthofgeeks.com/wp-content/uploads/2026/12/NMVI-2026-12-14T225842.687.jpg",
+            "publishedAt": "2026-12-15T13:30:20Z",
+            "content": "Justin Timberlake remembers feeling so unprepared for fatherhood that he questioned why anyone had trusted him with a newborn.\r\nThe 45-year-old singer discussed that adjustment on the December 14 epi… [+2131 chars]"
+        },
+        {
+            "source": {
+                "id": "the-washington-post",
+                "name": "The Washington Post"
+            },
+            "author": "Dan Diamond",
+            "title": "Justice Dept. asks appeals court to allow Trump’s arch, citing ‘risks of harm and death’ - The Washington Post",
+            "description": "In a remarkable legal filing, administration lawyers claimed that Washington is vulnerable without the 250-foot-tall arch.",
+            "url": "https://www.washingtonpost.com/politics/2026/12/15/justice-dept-asks-appeals-court-allow-trumps-arch-citing-risks-harm-death/",
+            "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/E2SSI2GX3R2ABNKBEH2ITXWJLY.JPG&w=1440",
+            "publishedAt": "2026-12-15T12:32:11Z",
+            "content": "The Trump administration on Monday night urged a federal appeals court to allow work to begin on President Donald Trumps triumphal arch, arguing that the nations capital is totally vulnerable to atta… [+13 chars]"
+        },
+        {
+            "source": {
+                "id": "espn",
+                "name": "ESPN"
+            },
+            "author": "Bobby Marks",
+            "title": "NBA trade season preview: Key decisions and deals to watch for all 30 teams - ESPN",
+            "description": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
+            "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+            "urlToImage": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fnba_bobby_marks_trade_preview_new_16x9.jpg",
+            "publishedAt": "2026-12-15T12:00:00Z",
+            "content": "NBA trade season has been off and running since early November, when the Oklahoma City Thunder acquired guard Nique Clifford from the Sacramento Kings. (And there have been two trades since.)\r\nBut th… [+66292 chars]"
+        },
+        {
+            "source": {
+                "id": "business-insider",
+                "name": "Business Insider"
+            },
+            "author": "Georgia Hennessy",
+            "title": "Iron Man memes and astonishment: The first reactions are in for Skydive, OpenAI’s ‘game-changer’ new release - Business Insider",
+            "description": "OpenAI's Skydive lets users control Macs by voice. Early reactions include Iron Man jokes, glowing praise and concerns about costs and major mistakes.",
+            "url": "https://www.businessinsider.com/openai-skydive-chatgpt-reactions-iron-man-memes-praise-warnings-2026-12#article",
+            "urlToImage": "https://i.insider.com/6b2124861d46fc6a7bdf8127?width=1200&format=jpeg",
+            "publishedAt": "2026-12-15T11:53:00Z",
+            "content": "OpenAI's latest release has made a Stark impression.\r\nEarly users of Skydive, its new tool for controlling a Mac by voice, are comparing the experience to Iron Man's AI assistant, Jarvis. Others are … [+5619 chars]"
+        },
+        {
+            "source": {
+                "id": "al-jazeera-english",
+                "name": "Al Jazeera English"
+            },
+            "author": "Simon Speakman Cordall",
+            "title": "Netanyahu mobilises supporters against Israel’s new Eisenkot government - Al Jazeera",
+            "description": "Former PM is turning street violence into a weapon against the fragile arithmetic of Israel’s new government.",
+            "url": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot",
+            "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-1212-israel-protests-1797130218.png?resize=1920%2C1080&quality=80",
+            "publishedAt": "2026-12-15T11:06:34Z",
+            "content": "More than 40 right-wing protesters were arrested in Tel Aviv over the weekend during demonstrations, which broke out into violence, against the newly established government of Prime Minister Gadi Eis… [+6135 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "NPR"
+            },
+            "author": "The Associated Press",
+            "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine - NPR",
+            "description": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+            "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+            "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3159+0+293/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F0e%2Faa2e0a614a76a579ee9402473a71%2Fap26348614770317.jpg",
+            "publishedAt": "2026-12-15T10:16:20Z",
+            "content": "DORAL, Fla. Russian President Vladimir Putin told the world's top economies Monday that Moscow is open to a peaceful settlement with Ukraine, but he faced harsh criticism from European leaders who ch… [+5547 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Phys.Org"
+            },
+            "author": null,
+            "title": "Stepping stone to amino acids discovered on Titan - Phys.org",
+            "description": "For the first time, astronomers have detected the prebiotic molecule methanimine in the atmosphere of Titan using the Atacama Large Millimeter/submillimeter Array (ALMA). The results have been published in The Astrophysical Journal Letters. Molecules like thi…",
+            "url": "https://phys.org/news/2026-12-stone-amino-acids-titan.html",
+            "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/an-illustration-of-the-3.jpg",
+            "publishedAt": "2026-12-15T09:33:58Z",
+            "content": "For the first time, astronomers have detected the prebiotic molecule methanimine in the atmosphere of Titan using the Atacama Large Millimeter/submillimeter Array (ALMA). The results have been publis… [+6280 chars]"
+        },
         {
             "source": {
                 "id": "associated-press",
@@ -274,6 +599,19 @@
             "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261214-Mike-DeWine-measles-ew-444p-74f376.jpg",
             "publishedAt": "2026-12-14T22:07:39Z",
             "content": "Ohio reported its first measles-related death in decades this weekend, as the state approaches 500 cases, the highest count since 1990.\r\nThe death was in a 17-year-old individual who was unvaccinated… [+3351 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Umn.edu"
+            },
+            "author": null,
+            "title": "Unvaccinated teen in Ohio dies from measles complications, the state's first such death in decades - CIDRAP",
+            "description": "The teen's death is the 18th measles-related fatality reported by states this year.",
+            "url": "https://www.cidrap.umn.edu/measles/unvaccinated-teen-ohio-dies-measles-complications-states-first-such-death-decades",
+            "urlToImage": "https://www.cidrap.umn.edu/sites/default/files/styles/layout_large/public/article/Ohio_welcome_sign_%282019%29.jpg?itok=NvjJ01bH",
+            "publishedAt": "2026-12-14T22:02:00Z",
+            "content": "A 17-year-old in Ohio has died from measles-related complications, according to the Ohio Department of Health (ODH), which says this is the state's first measles-associated death in decades.\r\nThe tee… [+1917 chars]"
         },
         {
             "source": {
@@ -2627,422 +2965,6 @@
             "urlToImage": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/07/timothee-chalamet-in-dune-3.jpg?w=1600&h=900&fit=crop",
             "publishedAt": "2026-12-09T22:43:39Z",
             "content": "Less than two weeks remain until Denis Villeneuve returns to theaters with the third movie in his epic intergalactic sci-fi trilogy, Dune: Part Three. Based largely on Frank Herbert's Dune Messiah, t… [+2658 chars]"
-        },
-        {
-            "source": {
-                "id": "politico",
-                "name": "Politico"
-            },
-            "author": "Mia McCarthy, Jennifer Scholtes",
-            "title": "House passes shutdown patch as Senate negotiations on larger package flounder - Politico",
-            "description": "Top senators are holding out hope they can land a deal on a sweeping year-end bill instead.",
-            "url": "https://www.politico.com/live-updates/2026/12/09/congress/house-passes-shutdown-patch-as-senate-negotiations-on-larger-package-flounder-01201983",
-            "urlToImage": "https://www.politico.com/dims4/default/09004ef/2147483647/resize/1200x/quality/90/?url=https%3A%2F%2Fstatic.politico.com%2Ff3%2Ff9%2Fd2d5edb24dc583dd455b3d5c04fa%2Fu-s-congress-33894.jpg",
-            "publishedAt": "2026-12-09T20:01:31Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": "the-washington-post",
-                "name": "The Washington Post"
-            },
-            "author": "Mohamad El Chamaa",
-            "title": "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power - The Washington Post",
-            "description": "The Kingdom Tower is one of the most famous landmarks in the Saudi capital. The attack damaged its facade and injured 13 people, Saudi authorities said.",
-            "url": "https://www.washingtonpost.com/world/2026/12/09/riyadh-landmark-kingdom-tower-damaged-houthi-attack/",
-            "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/SN3JXT3UPMWGTQHR4QFQENH2OE_size-normalized.jpg&w=1440",
-            "publishedAt": "2026-12-09T19:50:34Z",
-            "content": "Saudi Arabias landmark Kingdom Tower, a 99-story skyscraper that has adorned the Saudi capitals skyline for more than two decades, was damaged in an overnight strike, the latest in a string of Houthi… [+63 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Page Six"
-            },
-            "author": "Riley Cardoza",
-            "title": "Jennifer Lopez makes rare comment on her twins’ feelings about Ben Affleck divorce - Page Six",
-            "description": "The “Let’s Get Loud” hitmaker, who split from Affleck in 2024, appeared on Michelle Obama and Craig Robinson’s “IMO” podcast Wednesday.",
-            "url": "https://pagesix.com/2026/12/09/parents/jennifer-lopez-makes-rare-comment-on-her-twins-feelings-about-ben-affleck-divorce/",
-            "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/jlo-2.jpg?quality=75&strip=all&w=1200",
-            "publishedAt": "2026-12-09T19:49:00Z",
-            "content": "Jennifer Lopez’s divorce from Ben Affleck left her twins “sobbing and crying,” she revealed Wednesday.\r\nThe singer shared 18-year-old Max and Oskar‘s reactions to the 2024 breakup on the latest episo… [+3735 chars]"
-        },
-        {
-            "source": {
-                "id": "nbc-news",
-                "name": "NBC News"
-            },
-            "author": "Lawrence Hurley",
-            "title": "Supreme Court scrutinizes Trump’s policy of deporting people to ‘third countries’ - NBC News",
-            "description": "The Supreme Court on Wednesday considers the lawfulness of a Trump administration policy that has sent almost 30,000 immigrants to “third countries” they have little or no connection to.",
-            "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235",
-            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261209-deportations-rs-4721ab.jpg",
-            "publishedAt": "2026-12-09T19:27:01Z",
-            "content": "WASHINGTON Members of the Supreme Court on Wednesday questioned whether some immigrants are receiving constitutionally required due process as they considered a Trump administration policy that has s… [+5174 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "9to5google.com"
-            },
-            "author": "Abner Li",
-            "title": "New Google Home Speaker and Nest Wifi Pro firmware updates rolling out - 9to5Google",
-            "description": "With the latest Google Home release notes, there are new firmware updates for the Google Home Speaker, Nest Mini, Nest Wifi Pro, and...",
-            "url": "http://9to5google.com/2026/12/09/nest-wifi-pro-firmware-update-dec-26/",
-            "urlToImage": "https://9to5google.com/wp-content/uploads/sites/4/2026/06/Google-Home-Speaker-12.jpg?quality=82&strip=all&resize=1200,628",
-            "publishedAt": "2026-12-09T19:18:00Z",
-            "content": "With the latest Google Home release notes, there are new firmware updates for the Google Home Speaker, Nest Mini, Nest Wifi Pro, and Nest Protect.\r\nThe Google Home Speaker and Nest Mini benefit from … [+1389 chars]"
-        },
-        {
-            "source": {
-                "id": "the-washington-post",
-                "name": "The Washington Post"
-            },
-            "author": "John Woodrow Cox",
-            "title": "Inside Trump’s DOJ, judges describe threats, orders to lie, pressure to deport - The Washington Post",
-            "description": "The government insists its immigration judges have complete independence to rule. These judges say interference became the norm after the president returned to office.",
-            "url": "https://www.washingtonpost.com/nation/2026/12/09/inside-trumps-doj-judges-describe-threats-orders-lie-pressure-deport/",
-            "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/5NTDVTXYVBI3IMBYHWRQRAATNQ.jpg&w=1440",
-            "publishedAt": "2026-12-09T19:02:25Z",
-            "content": "As the Justice Department tried to rush a migrants case through the system, the presiding immigration judge in Virginiainsisted that would violate his constitutional right to due process. Soon after,… [+75 chars]"
-        },
-        {
-            "source": {
-                "id": "associated-press",
-                "name": "Associated Press"
-            },
-            "author": "Julie Carr Smyth",
-            "title": "An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter - AP News",
-            "description": "Police in Ohio say a shooting outside an elementary school that left two girls dead happened during a fight at a bus stop. They say the fight stemmed from an ongoing dispute. A defense attorney for the woman charged in the shooting of the two girls ages 12 an…",
-            "url": "https://apnews.com/article/columbus-ohio-girls-shot-fight-school-8eb1da1277befba5de34af017cc783bd",
-            "urlToImage": "https://dims.apnews.com/dims4/default/9cf09aa/2147483647/strip/true/crop/2000x1128+0+0/resize/1200x677!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F9f%2Fe2%2Fca44471f158d3fca89cd81007e06%2F7acbf029bab04bc4a21079616e862121",
-            "publishedAt": "2026-12-09T18:28:00Z",
-            "content": "COLUMBUS, Ohio (AP) A mother charged with fatally shooting two girls ages 12 and 14 outside an Ohio elementary school opened fire because several girls were attacking her daughter, the womans defense… [+3653 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Newsday"
-            },
-            "author": "Maureen Mullarkey and Michael Sicoli",
-            "title": "North Shore High School teacher, coach Mike Bishop killed by LIRR train while trying to cross tracks during morning run, MTA says - Newsday",
-            "description": "Mike Bishop crossed the tracks after a train had passed in the eastbound direction but was struck by a westbound train, the MTA said.",
-            "url": "https://www.newsday.com/long-island/transportation/lirr-fatal-glen-head-cdwcb03g",
-            "urlToImage": "https://cdn.newsday.com/ace/c:NTUwYjk5ZjAtNDdjZS00:YWRlNDA2Y2YtZWRmZS00/landscape/1280",
-            "publishedAt": "2026-12-09T18:21:58Z",
-            "content": "A longtime North Shore High School teacher and coach killed early Tuesday was attempting to jog across the railroad tracks when he was struck by an LIRR train.\r\nMike Bishop, an English teacher and a … [+3334 chars]"
-        },
-        {
-            "source": {
-                "id": "the-wall-street-journal",
-                "name": "The Wall Street Journal"
-            },
-            "author": "Alexander Osipovich",
-            "title": "Major U.S. Stock Indexes Down Ahead of Fed Decision - WSJ",
-            "description": "Quarter-point rate hike widely expected today",
-            "url": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71",
-            "urlToImage": "https://images.wsj.net/im-47944815/social",
-            "publishedAt": "2026-12-09T18:01:02Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "DW (English)"
-            },
-            "author": "Dmytro Hubenko, Roshni Majumdar",
-            "title": "Germany: Merz vows to protect rights of everyone, including minorities - DW.com",
-            "description": "Chancellor Friedrich Merz promised to protect the rights of everyone in Germany after the AfD's Ulrich Siegmund settled into his seat as premier of Saxony-Anhalt. Follow DW for more.",
-            "url": "https://www.dw.com/en/germany-merz-vows-to-protect-rights-of-everyone-including-minorities/live-80174550",
-            "urlToImage": "https://static.dw.com/image/80181303_6.jpg",
-            "publishedAt": "2026-12-09T17:57:05Z",
-            "content": "German President Frank-Walter Steinmeier assured the public at a ceremony that their rights would be protected following the rise of the far-right to a premiership in Saxony-Anhalt.\r\n\"No one may be d… [+2392 chars]"
-        },
-        {
-            "source": {
-                "id": "cbs-news",
-                "name": "CBS News"
-            },
-            "author": "Kaia  Hubbard",
-            "title": "McConnell speaks on Senate floor for first time since hospitalization - CBS News",
-            "description": "GOP Sen. Mitch McConnell of Kentucky delivered remarks on the Senate floor on Wednesday for the first time since he was hospitalized over the summer.",
-            "url": "https://www.cbsnews.com/news/mitch-mcconnell-senate-floor-speech/",
-            "urlToImage": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/09/dec5052b-55e5-49f0-936d-08f4e8d3a8d7/thumbnail/1200x630/3bd479b6dab52ccd14ad208f8821cd57/screenshot-2026-12-09-at-11-53-18-am.png",
-            "publishedAt": "2026-12-09T17:37:51Z",
-            "content": "Washington — GOP Sen. Mitch McConnell of Kentucky delivered remarks on the Senate floor on Wednesday for the first time since he was hospitalized over the summer. \r\nIn brief remarks, McConnell thanke… [+1503 chars]"
-        },
-        {
-            "source": {
-                "id": "axios",
-                "name": "Axios"
-            },
-            "author": "Barak Ravid, Marc Caputo",
-            "title": "Scoop: FBI director Kash Patel makes an unusual visit to Moscow - Axios",
-            "description": "An earlier trip by Patel was postponed.",
-            "url": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow",
-            "urlToImage": "https://images.axios.com/rlR2tiJgYQrOPiDyAAY0P9esdHo=/0x0:5616x3159/1366x768/2026/12/08/1796742641580.jpeg",
-            "publishedAt": "2026-12-09T17:35:07Z",
-            "content": "<ul><li>The visit, which was not announced by the FBI or Justice Department, appears to be another step in the warming of relations between the U.S. and Russia since President Trump assumed office. <… [+1920 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Variety"
-            },
-            "author": "Matt Donnelly",
-            "title": "Sundance Lineup 2027: Connor Storrie, Amanda Seyfried Head to Boulder - Variety",
-            "description": "The 2027 Sundance Film Festival unveils the lineup for its first year in Boulder, Colorado.",
-            "url": "https://variety.com/2026/film/news/sundance-lineup-2027-connor-storrie-amanda-seyfried-boulder-1236969654/",
-            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/sundance-lineup.jpg?w=1000&h=563&crop=1",
-            "publishedAt": "2026-12-09T17:00:00Z",
-            "content": "Who’s heading to Boulder?\r\nThe Sundance Film Festival unveiled its 2027 programmatic lineup on Wednesday, and with it a list of stars who will grace the event’s first year in its new home in Boulder,… [+14365 chars]"
-        },
-        {
-            "source": {
-                "id": "fox-news",
-                "name": "Fox News"
-            },
-            "author": null,
-            "title": "Minnesota Dems told ICE to ‘get the f--- out’ — Now they’re silent as illegal immigrant held in police slaying - Fox News",
-            "description": "ICE lodged a detainer for the Mexican national accused of killing Chief Craig Bell of the Elko New Market Police Department outside his Minneapolis home.",
-            "url": "https://www.foxnews.com/politics/minnesota-dems-told-ice-get-f-now-silent-illegal-immigrant-held-police-slaying",
-            "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/walz-rodriguez-nicholas-frey-3-split.jpg",
-            "publishedAt": "2026-12-09T16:44:54Z",
-            "content": "Top Minnesota Democrats who spent the year demanding federal immigration agents stay out of the Twin Cities including Minneapolis Mayor Jacob Frey, who told ICE to \"get the f--- out of Minneapolis\" o… [+6816 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "9to5Mac"
-            },
-            "author": "Chance Miller",
-            "title": "Apple reveals this year’s most downloaded apps for iPhone and iPad - 9to5Mac",
-            "description": "Apple reveals the most downloaded apps and games of 2026 in the U.S. ChatGPT led free iPhone apps, while YouTube topped the iPad list.",
-            "url": "https://9to5mac.com/2026/12/09/apple-reveals-this-years-most-downloaded-apps-for-iphone-and-ipad/",
-            "urlToImage": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/app-store-awards-2026.jpg?quality=82&strip=all&resize=1200,628",
-            "publishedAt": "2026-12-09T16:22:00Z",
-            "content": "After announcing the App Store Awards winners last week, Apple today has revealed the most downloaded apps and games of the year in the United States. In a shocking turn of events, this year’s top fr… [+3431 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Nature.com"
-            },
-            "author": null,
-            "title": "The oldest known elephant butchery event - Nature",
-            "description": "Around 2.6 million years ago, hominins in present-day Ethiopia transported stones to the site of a large elephant carcass, knapped tools at the carcass itself and used these tools&nbsp;to butcher it, while fending off other carnivores.",
-            "url": "https://www.nature.com/articles/s41586-026-11386-7",
-            "urlToImage": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11386-7/MediaObjects/41586_2026_11386_Fig1_HTML.png",
-            "publishedAt": "2026-12-09T16:05:56Z",
-            "content": "<li>Harmand, S. et al. 3.3-million-year-old stone tools from Lomekwi 3, West Turkana, Kenya. Nature521, 310315 (2015).\r\nArticle \r\n CAS \r\n PubMed \r\nGoogle Scholar \r\n</li><li>Villmoare, B. et al. Early… [+12316 chars]"
-        },
-        {
-            "source": {
-                "id": "the-washington-post",
-                "name": "The Washington Post"
-            },
-            "author": "Lena H. Sun",
-            "title": "Babies traveling in U.S. may need early measles shots, doctors say - The Washington Post",
-            "description": "The American Academy of Pediatrics is making its most significant revision to measles vaccination guidance in nearly three decades as outbreaks spread across the country.",
-            "url": "https://www.washingtonpost.com/health/2026/12/09/babies-traveling-us-may-need-early-measles-shots-doctors-say/",
-            "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/S4UPYD3RXI6C6RRLMV3G7ZHPNI_size-normalized.jpg&w=1440",
-            "publishedAt": "2026-12-09T16:02:05Z",
-            "content": "The nations leading pediatrician group is recommending parents consider an early dose of the measles vaccine for babies as young as 6 months old if they plan to travel long distances in the United St… [+27 chars]"
-        },
-        {
-            "source": {
-                "id": "associated-press",
-                "name": "Associated Press"
-            },
-            "author": "Jill Lawless",
-            "title": "UK prosecutors charge influencer Andrew Tate with 4 new counts of sexual activity - AP News",
-            "description": "British prosecutors have charged influencer Andrew Tate with four new counts of sexual activity with a 15-year-old girl. The Crown Prosecution Service says the offenses are alleged to have taken place in 2012. Andrew Tate and his brother Tristan are currently…",
-            "url": "https://apnews.com/article/andrew-tate-criminal-sexual-charges-uk-4d195c1e61c4b0136c064019cad880d4",
-            "urlToImage": "https://dims.apnews.com/dims4/default/a723f8c/2147483647/strip/true/crop/4800x3201+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F15%2F73%2Fede6ea0aebafdd4fecbe59527da8%2F36390e22bed744e39cb04508fe935ab0",
-            "publishedAt": "2026-12-09T15:22:00Z",
-            "content": "LONDON (AP) British prosecutors charged social media manosphere influencer Andrew Tate on Wednesday with four new counts of sexual activity with a 15-year-old girl, on top of the multiple rape and se… [+2361 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Wccftech"
-            },
-            "author": "Sebastian Castellanos",
-            "title": "Windows 11’s Final Major Update Of 2026 Brings Faster Search, A Modernized Run Dialog & Over 1,300 Security Vulnerabilities Addressed Across Microsoft Products - Wccftech",
-            "description": "The Windows 11 December 2026 update brings faster Search, a modern Run dialog, gaming improvements, bug fixes, and critical security updates.",
-            "url": "https://wccftech.com/windows-11s-final-major-update-of-2026-brings-faster-search-a-modernized-run-dialog-over-1300-security-vulnerabilities-addressed-across-microsoft-products/",
-            "urlToImage": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Feature-4.jpg",
-            "publishedAt": "2026-12-09T15:16:00Z",
-            "content": "Microsoft is wrapping up 2026 with a particularly substantial Windows 11 update. Released on December 8 as part of the company's final Patch Tuesday of the year, the cumulative update KB5135566 bring… [+4007 chars]"
-        },
-        {
-            "source": {
-                "id": "fox-news",
-                "name": "Fox News"
-            },
-            "author": null,
-            "title": "Presley Gerber boasted of 'last hurrah' in chilling video hours before suspected overdose death - Fox News",
-            "description": "Presley Gerber's final hours appear in a self-recorded video showing him under the influence just before his death at a Santa Monica sober living facility.",
-            "url": "https://www.foxnews.com/entertainment/presley-gerber-boasted-last-hurrah-chilling-video-hours-before-suspected-overdose-death",
-            "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/09/presley-walker-gerber-infinite-icon-visual-memoir.jpg",
-            "publishedAt": "2026-12-09T15:08:10Z",
-            "content": "Presley Gerber's last night at a sober living facility in Santa Monica has been revealed in \"TMZ Investigates: Presley Gerber: Final Hours, Last Words.\"\r\nTMZ executive producers Harvey Levin and Char… [+4272 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Arrowhead Pride"
-            },
-            "author": "Dakota Watson",
-            "title": "Week 14 AP NFL Power Rankings: Bills and Bengals slide after upset losses - Arrowhead Pride",
-            "description": "The Arrowhead Pride team ranks the league from top to bottom.",
-            "url": "https://www.arrowheadpride.com/kansas-city-chiefs-power-rankings/212361/week-14-ap-nfl-power-rankings-bills-bengals-slide-after-upset-losses",
-            "urlToImage": "https://platform.arrowheadpride.com/wp-content/uploads/sites/12/2026/12/gettyimages-2308188666.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C78.525214299948&w=1200",
-            "publishedAt": "2026-12-09T15:00:00Z",
-            "content": "The NFL season is a marathon, not a sprint. Going with that analogy, we are now entering the home stretch. Those last few miles, where you either find that adrenaline to push to the end or fall flat … [+4311 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CBS Sports"
-            },
-            "author": "Brad Crawford",
-            "title": "Which CFP teams fit the championship-winning mold? Five traits that narrow the field - CBS Sports",
-            "description": "A decade of championship trends helps separate contenders from pretenders, leaving only a few teams that check every box",
-            "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-national-champion-traits/",
-            "urlToImage": "https://sportshub.cbsistatic.com/i/r/2026/12/07/7ff1b1e2-6a8b-4008-a93e-c01ddc5158fc/thumbnail/1200x675/aedf192435bd31bcbb2e8282e8fc7d3f/talyntaylor.png",
-            "publishedAt": "2026-12-09T14:22:13Z",
-            "content": "The College Football Playoff bracket is set, and now comes the fun part -- figuring out which team is built to win the national championship in January. \r\nThe selection committee spent six weeks sort… [+7792 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CNBC"
-            },
-            "author": "Jeff Cox",
-            "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus - CNBC",
-            "description": "Follow live updates on the Federal Reserve's December interest rate decision, economic projections and what they mean for markets and consumers.",
-            "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-            "urlToImage": "https://image.cnbcfm.com/api/v1/image/108364335-1789647767748-US_Federal_Reserve_Chair_Kevin_Warsh_Holds_Press_C-2295666677-Getty.jpg?v=1796761281&w=1920&h=1080",
-            "publishedAt": "2026-12-09T14:17:31Z",
-            "content": "A plot twist to Wednesday's proceedings emerged late last night when CNBC reported exclusively that Natalie Harp, an aide to Trump, had emailed members of the Fed's Board of Governors over the weeken… [+1427 chars]"
-        },
-        {
-            "source": {
-                "id": "nbc-news",
-                "name": "NBC News"
-            },
-            "author": "Steve Kopack",
-            "title": "Megaspeed denies working with Chinese national charged with chip smuggling - NBC News",
-            "description": "Megaspeed International said Wednesday that a Chinese executive who was charged with conspiring to divert Nvidia’s AI chips to China has never been an employee of the Singapore-based company or been authorized to work on its behalf.",
-            "url": "https://www.nbcnews.com/business/corporations/megaspeed-denies-working-chinese-national-charged-chip-smuggling-rcna613664",
-            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261209-Shao-Liaw-rs-5e6b40.jpg",
-            "publishedAt": "2026-12-09T14:05:18Z",
-            "content": "Megaspeed International said Wednesday that a Chinese executive who was charged with conspiring to divert Nvidias AI chips to China has never been an employee of the Singapore-based company or been a… [+3313 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "TODAY"
-            },
-            "author": "Scott Stump",
-            "title": "EXCLUSIVE: Jalen Brunson Named TIME’s 2026 Athlete of the Year - TODAY.com",
-            "description": "In a sports year that featured the spectacle of a Winter Olympics and a World Cup, it was an undersized point guard on the New York Knicks who shined the brightest.",
-            "url": "https://www.today.com/news/sports/jalen-brunson-time-athlete-of-the-year-2026-rcna613531",
-            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/rockcms/2026-12/jalen-brunson-me-261209-86bd98.jpg",
-            "publishedAt": "2026-12-09T14:01:40Z",
-            "content": "In a sports year that featured the spectacle of a Winter Olympics and a World Cup, it was an undersized point guard on the New York Knicks who shined the brightest. \r\nJalen Brunson cemented his place… [+4562 chars]"
-        },
-        {
-            "source": {
-                "id": "techcrunch",
-                "name": "TechCrunch"
-            },
-            "author": "Amanda Silberling",
-            "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else's, too - TechCrunch",
-            "description": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
-            "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-            "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?resize=1200,675",
-            "publishedAt": "2026-12-09T14:00:00Z",
-            "content": "My pretty pink surveillance device is getting to know me well.\r\n“Her relationship with writing-as-identity is under visible strain,” the device tells me in a string of insights called ‘Grow,’ which i… [+7674 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "The Dallas Morning News"
-            },
-            "author": "Sarah Bahari",
-            "title": "COVID surging across U.S.: What to know about new ‘perijove’ variant - The Seattle Times",
-            "description": "The variant's nickname comes from a point on Jupiter’s orbit nicknamed PJ. The mutation was detected in May in Canada and has since been found in 18 countries.",
-            "url": "https://www.dallasnews.com/news/public-health/article/new-covid-variant-surge-22568522.php?utm_term=344578&#038;utm_medium=New%20COVID%20variant%20surges%20in%20Texas&#038;utm_source=pushly&#038;utm_content=28d063a8-80d3-4352-9ee8-0a8daf976b04&#038;utm_campaign=214177612",
-            "urlToImage": "https://images.seattletimes.com/wp-content/uploads/2019/06/HPV-vaccine-TZR.jpg?d=780x501",
-            "publishedAt": "2026-12-09T13:40:12Z",
-            "content": "Cases of COVID-19 are surging, driven by a new variant spreading across much of the country.\r\nPJ.2.1, nicknamed perijove, is the fastest growing variant and accounts for about one in five of all COVI… [+1757 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Meduza"
-            },
-            "author": "Meduza",
-            "title": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost - Meduza",
-            "description": "The Trump administration does not want Ukraine to win its war with Russia. The U.S. understands that if we win, Russia loses, and it doesn’t know what would come next. Trump’s team believes that letting us win this war would amount to escalation. That’s why w…",
-            "url": "https://meduza.io/en/feature/2026/12/09/zelensky-says-trump-administration-doesn-t-want-ukraine-to-win-the-war-because-it-fears-what-would-happen-if-russia-lost",
-            "urlToImage": "https://meduza.io/imgly/share/1796822074/en/feature/2026/12/09/zelensky-says-trump-administration-doesn-t-want-ukraine-to-win-the-war-because-it-fears-what-would-happen-if-russia-lost",
-            "publishedAt": "2026-12-09T13:14:00Z",
-            "content": "This is a summary of an interview Ukrainian President Volodymyr Zelensky gave to Politico. You can watch the full interview here or read a condensed version here.\r\nMany of the statements have been re… [+2007 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Space.com"
-            },
-            "author": "Brett Tingley",
-            "title": "NASA's Mars Odyssey orbiter ends its record-setting 25-year mission at the Red Planet - Space",
-            "description": "Odyssey was the longest-running spacecraft ever to operate at Mars.",
-            "url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
-            "urlToImage": "https://cdn.mos.cms.futurecdn.net/XSFinYL8EUbVn7vAnd8ETF-1920-80.jpg",
-            "publishedAt": "2026-12-09T13:00:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": "espn",
-                "name": "ESPN"
-            },
-            "author": "Andres Ferrari",
-            "title": "Tyson Fury vs. Anthony Joshua: 16 numbers to know before Friday's title fight - ESPN",
-            "description": "What the numbers tell us about the highly anticipated heavyweight matchup between Tyson Fury and Anthony Joshua.",
-            "url": "https://www.espn.com/boxing/story/_/id/50721966/fury-joshua-boxing-numbers-data",
-            "urlToImage": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1209%2Fr1757545_1296x729_16%2D9.jpg",
-            "publishedAt": "2026-12-09T12:49:00Z",
-            "content": "In a long-awaited heavyweight showdown, Tyson Fury and Anthony Joshua will finally meet with the vacant WBA title on the line Friday at Principality Stadium in Cardiff, Wales (Netflix, 6 p.m. ET).\r\nF… [+5008 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Futura"
-            },
-            "author": "Futura Team, Futura Team",
-            "title": "NASA's Roman telescope sent its first images. One mosaic of the Milky Way's core holds 300 million stars - Futura, le média qui explore le monde",
-            "description": "NASA released the first images from the Nancy Grace Roman Space Telescope on December 7, 2026, at the American Geophysical Union’s annual meeting in San Francisco, according to a NASA statement. The set includes seven images, from nebulas in the Milky Way to …",
-            "url": "https://www.futura-sciences.com/en/nasas-roman-telescope-sent-its-first-images-one-mosaic-of-the-milky-ways-core-holds-300-million-stars-c1_904290/",
-            "urlToImage": "https://www.futura-sciences.com/en/wp-content/uploads/2026/12/1809x2000-e1796812323811.jpg",
-            "publishedAt": "2026-12-09T10:45:29Z",
-            "content": "NASA released the first images from the Nancy Grace Roman Space Telescope on December 7, 2026, at the American Geophysical Union’s annual meeting in San Francisco, according to a NASA statement. The … [+3242 chars]"
-        },
-        {
-            "source": {
-                "id": "nbc-news",
-                "name": "NBC News"
-            },
-            "author": "The Associated Press",
-            "title": "ICE faces scrutiny from Texas Democrats after witnesses say an officer shot a fleeing man - NBC News",
-            "description": "U.S. Immigration and Customs Enforcement has been largely silent about last week’s shooting in San Antonio of a Honduran man who his family and lawyers say was headed to a painting job.",
-            "url": "https://www.nbcnews.com/news/us-news/ice-faces-scrutiny-texas-democrats-shot-san-antonio-rcna613638",
-            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261207-san-antonio-ice-shooting-mn-1500-c74268.jpg",
-            "publishedAt": "2026-12-09T08:58:58Z",
-            "content": "U.S. Immigration and Customs Enforcement has been largely silent about last weeks shooting in San Antonio of a Honduran man who his family and lawyers say was headed to a painting job. Democrats in T… [+5895 chars]"
         }
     ]
 }

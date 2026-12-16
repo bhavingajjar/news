@@ -1,7 +1,345 @@
 {
     "status": "ok",
-    "totalResults": 339,
+    "totalResults": 322,
     "articles": [
+        {
+            "source": {
+                "id": null,
+                "name": "wwe.com"
+            },
+            "author": null,
+            "title": "WrestleMania 43 set for Saturday, April 10 and Sunday, April 11 in Riyadh, Saudi Arabia - WWE",
+            "description": "",
+            "url": "https://www.wwe.com/wrestlemania-43-april-10-11-riyadh-saudi-arabia",
+            "urlToImage": "https://www.wwe.com/f/styles/og_image/public/2026/12/20261214_WM43_DATE_Announcement_16x9.jpg",
+            "publishedAt": "2026-12-15T19:37:03Z",
+            "content": "WWE, in partnership with the General Entertainment Authority (GEA), on behalf of HE Turki Alalshikh, today announced that WrestleMania 43 will take place on Saturday, April 10 and Sunday, April 11, 2… [+771 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Variety"
+            },
+            "author": "Clayton Davis",
+            "title": "Oscars Shortlists: ‘The Odyssey’ Leads With Seven Mentions as Taylor Swift Advances and ‘Avengers: Doomsday’ Misses (Full List) - Variety",
+            "description": "The Academy has announced 2027 Oscars shortlists in 12 categories, including original score, original song, visual effects and international feature.",
+            "url": "https://variety.com/2026/film/awards/oscars-shortlists-2027-full-list-1236975202/",
+            "urlToImage": "https://variety.com/wp-content/uploads/2026/11/MCDODYS_UV018.jpg?w=1000&h=563&crop=1",
+            "publishedAt": "2026-12-15T19:03:00Z",
+            "content": "The Academy of Motion Picture Arts and Sciences has unveiled its shortlists in 12 categories for the 99th Oscars, offering the first official look at which films are still standing as awards season h… [+17132 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "KATU"
+            },
+            "author": "KATU Staff",
+            "title": "Waterfront Blues Festival ends nearly 40-year run in downtown Portland - KATU",
+            "description": "The Waterfront Blues Festival, Portland’s longest-running music festival and a summertime staple on the Fourth of July weekend, has announced it will not be coming back for its 40th year this summer.",
+            "url": "https://katu.com/news/local/waterfront-blues-festival-ends-nearly-40-year-run-in-downtown-portland-park-music-event-canceled-fest-oregon",
+            "urlToImage": "https://katu.com/resources/media2/16x9/1280/1320/center/90/c1615ebe-aa1e-4046-b49e-6b1dfbe3d4f7-WaterfrontBluesFestivalSPE07052025_0009_frame_114.jpeg",
+            "publishedAt": "2026-12-15T18:03:57Z",
+            "content": "PORTLAND, Ore. (KATU) The Waterfront Blues Festival, Portlands longest-running music festival and a summertime staple, has announced it will not be coming back for its 40th year this summer.\r\nOfficia… [+3163 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "New York Post"
+            },
+            "author": "Ronny Reyes",
+            "title": "Ex-Hamas hostage dating former CNN anchor after she interviewed him: ‘I have a great love’ - New York Post",
+            "description": "A former Hamas hostage says he is dating an ex-CNN anchor after she interviewed him for a story.",
+            "url": "https://nypost.com/2026/12/15/us-news/ex-hamas-hostage-dating-former-cnn-anchor-after-she-interviewed-him/",
+            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/hostage-comp.jpg?quality=75&strip=all&w=1200",
+            "publishedAt": "2026-12-15T17:36:00Z",
+            "content": "A former Hamas hostage who endured nearly 500 days in captivity revealed that he is now dating former CNN anchor Alisyn Camerota after she interviewed him for a story.\r\nEli Sharabi, 53 who lost his w… [+2481 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Page Six"
+            },
+            "author": "Nicki Gostin",
+            "title": "Jerry O’Connell and Rebecca Romijn’s twin daughters, 17, put on statuesque display at ‘Avengers: Doomsday’ premiere - Page Six",
+            "description": "The 17-year-old twins almost eclipse mom Rebecca Romijn’s 5″11 height.",
+            "url": "https://pagesix.com/2026/12/15/parents/jerry-oconnell-and-rebecca-romijns-twin-daughters-17-put-on-statuesque-display-at-avengers-doomsday-premiere/",
+            "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/152243114.jpg?quality=75&strip=all&w=1200",
+            "publishedAt": "2026-12-15T17:21:00Z",
+            "content": "Rebecca Romijn and Jerry O’Connell’s twin daughters, Charlie and Dolly, shined at the Los Angeles premiere of “Avengers: Doomsday” on Monday night.\r\nThe 17-year-olds posed with their parents at the p… [+2112 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Page Six"
+            },
+            "author": "Sara Nathan",
+            "title": "Exclusive | Carré Otis closer to justice over man she alleges kept her ‘drugged day and night’ and raped her at 17 - Page Six",
+            "description": "After a five-year legal battle, the supermodel successfully served former Elite modeling boss Gérald Marie with papers.",
+            "url": "https://pagesix.com/2026/12/15/celebrity-news/carre-otis-closer-to-justice-over-man-she-alleges-kept-her-drugged-day-and-night-and-raped-her-at-17/",
+            "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/newspress-collage-nn5wfv5u5-1797354813726.jpg?quality=75&strip=all&1797336932&w=1200",
+            "publishedAt": "2026-12-15T17:19:00Z",
+            "content": "When supermodel Carré Otis learned that Gérald Marie, the man she alleges repeatedly raped her as a teenager, had finally been served with legal papers, there was no champagne, no celebration.Instead… [+8344 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "HuffPost"
+            },
+            "author": null,
+            "title": "Jake Reiner Says Mom’s Final Text Debunks Rumor About Parents’ Last Night Alive - HuffPost",
+            "description": "“Didn’t happen,” the 35-year-old said.",
+            "url": "https://www.huffpost.com/entry/jake-reiner-mom-final-text_n_6b2158b9e4b06df78a81f153",
+            "urlToImage": "https://img.huffingtonpost.com/asset/6b216d701800002cffd9b3a7.jpeg?cache=AJfl2zPyO1&ops=500_281%2Cscalefit_1200_630",
+            "publishedAt": "2026-12-15T17:16:56Z",
+            "content": "Jake Reiner opened up about the horrific night one year ago when his brother, Nick, was arrested in connection with the death of his parents, beloved director Rob Reiner and his wife, photographer an… [+1782 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "TheWrap"
+            },
+            "author": "Andi Ortiz",
+            "title": "‘The View’: Whoopi Reveals One of Her Employees ‘Was Disappeared’ 3 Weeks Ago by ICE - TheWrap",
+            "description": "\"He was legal,\" the ABC moderator says",
+            "url": "https://www.thewrap.com/creative-content/tv-shows/whoopi-goldberg-employee-disappeared-by-ice/",
+            "urlToImage": "https://www.thewrap.com/wp-content/uploads/2025/09/whoopi-the-view.jpg",
+            "publishedAt": "2026-12-15T16:30:19Z",
+            "content": "“The View” moderator Whoopi Goldberg stunned both her co-hosts and the audience on Tuesday morning, when she revealed that one of her employees “was disappeared” by ICE a few weeks ago.To kick off th… [+1308 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Eonline.com"
+            },
+            "author": null,
+            "title": "How Kelly Clarkson Helped Her Kids Navigate \"Powerful\" Grief After Brandon Blackstock's Death - E! News",
+            "description": "Kelly Clarkson shared how she has helped her kids River and Remington as they've navigated life after the death of their dad Brandon Blackstock following a cancer battle.",
+            "url": "https://www.eonline.com/news/1438845/kelly-clarkson-details-her-kids-grief-after-brandon-blackstocks-death",
+            "urlToImage": "https://akns-images.eonline.com/eol_images/Entire_Site/20201024/rs_1200x1200-201124144800-1200-kelly-clarkson.cm.112420.jpg?fit=around%7C1200:1200&output-quality=90&crop=1200:1200;center,top",
+            "publishedAt": "2026-12-15T16:24:00Z",
+            "content": "Kelly Clarksonis trying her best to keep her kids out of the darkness and into the sun.\r\nMore than a year after the death of the \"Stronger\" singer's ex-husband Brandon Blackstock following a battle w… [+712 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Variety"
+            },
+            "author": "K.J. Yossman",
+            "title": "'Harry Potter' Series: HBO's 10-Year Plan, J.K. Rowling Controversy - Variety",
+            "description": "Inside the \"Harry Potter\" series, HBO's biggest gamble yet on a 10-year series amid J.K. Rowling controversy, hiring security for actors and more.",
+            "url": "https://variety.com/2026/tv/features/harry-potter-series-hbo-10-year-plan-jk-rowling-controversy-1236974336/",
+            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/Harry-Potter-Illustration.jpg?crop=0px%2C375px%2C1200px%2C674px&resize=1000%2C563",
+            "publishedAt": "2026-12-15T16:00:00Z",
+            "content": "With its colossal oak doors and medieval tapestries, Hogwarts School of Witchcraft and Wizardry looks as though it’s stood for at least a millennium. But the entire set — one of 207 created at the U.… [+18137 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Page Six"
+            },
+            "author": "Eric Todisco",
+            "title": "Channing Tatum poses with daughter Everly, 13, at 'Avengers: Doomsday' premiere - Page Six",
+            "description": "Tatum, who shares Everly with ex-wife Jenna Dewan, revealed on the red carpet how his daughter convinced him to do “Avengers: Doomsday.”",
+            "url": "https://pagesix.com/2026/12/15/parents/channing-tatum-poses-with-daughter-everly-13-at-avengers-doomsday-premiere/",
+            "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/tatum-04.jpg?quality=75&strip=all&w=1200",
+            "publishedAt": "2026-12-15T15:43:00Z",
+            "content": "Girl dad goals.\r\nChanning Tatum brought his lookalike daughter Everly, 13, as his date to the “Avengers: Doomsday” premiere in Los Angeles on Monday night.\r\nThe duo posed on the red carpet, with Tatu… [+3614 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Consequence.net"
+            },
+            "author": "Spencer Kaufman",
+            "title": "Axl Rose Irked by Fan During Photo Op: “Don’t F**kin’ Do That S**t” - Consequence of Sound",
+            "description": "Axl Rose took the time to pose with a fan in Australia, where Guns N' Roses were wrapping up a tour, but something happened that caused the singer to lash out at the fan.",
+            "url": "https://consequence.net/2026/12/axl-rose-fan-photo-op/",
+            "urlToImage": "https://consequence.net/wp-content/uploads/2026/12/Axl-Rose.jpeg",
+            "publishedAt": "2026-12-15T15:07:50Z",
+            "content": "Axl Rose took the time to pose with a fan outside a hotel on Tuesday in Australia, where Guns N’ Roses were wrapping up a tour, but something happened that caused the singer to lash out at the fan.\r\n… [+1087 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Page Six"
+            },
+            "author": "Leah Bitsky",
+            "title": "Exclusive | Carey Hart makes calculated move in Pink divorce as $250M fortune hangs in the balance - Page Six",
+            "description": "The “Just Like a Pill” singer, 47, filed for an uncontested divorce from Hart, 51, in New York Supreme Court last week, Page Six confirmed.",
+            "url": "https://pagesix.com/2026/12/15/celebrity-news/carey-hart-makes-calculated-move-in-pink-divorce-as-250m-fortune-hangs-in-the-balance/",
+            "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/152242221.jpg?quality=75&strip=all&w=1200",
+            "publishedAt": "2026-12-15T15:02:00Z",
+            "content": "Carey Hart has lawyered up with a prominent divorce attorney known for handling multimillion-dollar marital estates, one week after Pink filed to end their 20-year marriage.\r\nThe motocross rider has … [+3218 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Page Six"
+            },
+            "author": "Riley Cardoza, Sophia Melissa Caraballo Piñeiro",
+            "title": "Rob Lowe breaks his silence on 13-year-old niece Fiona’s tragic death: ‘We face that tragedy as a family’ - Page Six",
+            "description": "Chad and his wife, Kim Painter, confirmed their “smart” and “creative” 13-year-old’s heartbreaking passing in a statement on Sept. 29.",
+            "url": "https://pagesix.com/2026/12/15/celebrity-news/rob-lowe-breaks-his-silence-on-13-year-old-niece-fionas-tragic-death-we-face-that-tragedy-as-a-family/",
+            "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/09/robe-lowe-mourns-niece.jpg?quality=75&strip=all&w=1200",
+            "publishedAt": "2026-12-15T14:55:00Z",
+            "content": "Rob Lowe broke his silence on his 13-year-old niece Fiona’s devastating death on Tuesday.\r\n“We face that tragedy as a family,” the actor told People. I always try to look for, even in the unimaginabl… [+3394 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "InStyle"
+            },
+            "author": "https://www.facebook.com/InStyle",
+            "title": "Kelly Ripa Shares a Peek Inside Her $27 Million NYC Townhouse as She Unveils Her Giant Christmas Tree - InStyle",
+            "description": "Kelly Ripa shared a glimpse of her Christmas decorations, including a giant Christmas tree, on social media. The post also showed fans the inside of her huge $27 million New York City townhouse.",
+            "url": "https://www.instyle.com/kelly-ripa-peek-home-christmas-decorations-12381866",
+            "urlToImage": "https://www.instyle.com/thmb/Vrg-s2L2iZfABobd6zOTnHrzzbE=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/kelly2-6c9fad87c08043c984f323db8cfddcf3.jpg",
+            "publishedAt": "2026-12-15T14:25:43Z",
+            "content": "Its beginning to look a lot like Christmas in the Ripa-Consuelos household. Kelly Ripa just unveiled her massive Christmas treeand, in the process, she gave fans a little glimpse inside her grand New… [+1366 chars]"
+        },
+        {
+            "source": {
+                "id": "usa-today",
+                "name": "USA Today"
+            },
+            "author": "Sameen Chaudhry",
+            "title": "Zendaya shares her 'ongoing battle' with Tom Holland - USA Today",
+            "description": "Zendaya is settling a score with husband Tom Holland over who has the tougher time suiting up for work.",
+            "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/15/zendaya-tom-holland-dune-costume/93243324007/",
+            "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/15/USAT/93243465007-getty-images-2288192280.jpg?crop=4652,2618,x0,y269&width=3200&height=1801&format=pjpg&auto=webp",
+            "publishedAt": "2026-12-15T14:22:00Z",
+            "content": "Zendaya is settling a score with husband Tom Holland over who has the tougher time suiting up for work.\r\nThe \"Dune: Part Three\" star, 30, revealed that her movie costumes have fueled a friendly rival… [+2322 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Rogerebert.com"
+            },
+            "author": null,
+            "title": "The 25 Best TV Shows of 2026 - Roger Ebert",
+            "description": "The best TV shows of 2026.",
+            "url": "https://www.rogerebert.com/streaming/the-25-best-tv-shows-of-2026",
+            "urlToImage": "https://www.rogerebert.com/wp-content/uploads/2026/12/2.jpg",
+            "publishedAt": "2026-12-15T14:01:24Z",
+            "content": "It’s been years since the grip on TV dominance once held by broadcast networks like NBC and ABC ceded control of the form to, first, cable, and then streaming. HBO, FX, Apple, and Netflix dominate ou… [+32906 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Variety"
+            },
+            "author": "Kate Aurthur",
+            "title": "Julianne Moore and Andrew Scott Cry Together Discussing 'The Debut' - Variety",
+            "description": "Julianne Moore and Andrew Scott fight back tears during an emotional 'Actors on Actors' conversation about 'The Debut,' 'Elsinore' and more.",
+            "url": "https://variety.com/2026/film/features/julianne-moore-andrew-scott-cry-the-debut-elsinore-1236966537/",
+            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/Andrew-Scott-Julianne-Moore-Actors-on-Actors.jpg?crop=0px%2C75px%2C1200px%2C676px&resize=1000%2C563",
+            "publishedAt": "2026-12-15T14:00:00Z",
+            "content": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel, starting at 4 p.m. ET.\r\n… [+12539 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Wealthofgeeks.com"
+            },
+            "author": null,
+            "title": "Justin Timberlake Admits He ‘Lost His Mind’ for Five Years After Becoming a First-Time Dad - Yahoo",
+            "description": "Justin Timberlake remembers feeling so unprepared for fatherhood that he questioned why anyone had trusted him with a newborn.",
+            "url": "https://wealthofgeeks.com/justin-timberlake-admits-he-lost-his-mind-for-five-years-after-becoming-a-first-time-dad/",
+            "urlToImage": "https://wealthofgeeks.com/wp-content/uploads/2026/12/NMVI-2026-12-14T225842.687.jpg",
+            "publishedAt": "2026-12-15T13:30:20Z",
+            "content": "Justin Timberlake remembers feeling so unprepared for fatherhood that he questioned why anyone had trusted him with a newborn.\r\nThe 45-year-old singer discussed that adjustment on the December 14 epi… [+2131 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "AL.com"
+            },
+            "author": "AL.com",
+            "title": "Legendary singer moved to ICU after hospitalization - AL.com",
+            "description": null,
+            "url": "https://www.al.com/life/2026/12/legendary-singer-moved-to-icu-after-hospitalization.html",
+            "urlToImage": null,
+            "publishedAt": "2026-12-15T13:01:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Variety"
+            },
+            "author": "Giana Levy",
+            "title": "‘Narnia: The Magician’s Nephew’ Trailer: Meryl Streep’s Aslan Voice and Full Look Is Revealed - Variety",
+            "description": "Netflix's 'Narnia: The Magician's Nephew' movie from Greta Gerwig gets a new trailer.",
+            "url": "https://variety.com/2026/film/news/narnia-magicians-nephew-trailer-meryl-streep-aslan-voice-1236414275/",
+            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/narnia.png?w=1000&h=563&crop=1",
+            "publishedAt": "2026-12-15T13:01:00Z",
+            "content": "It’s almost time to head back to Narnia as Netflix has unveiled the official trailer for Greta Gerwig‘s “Narnia: The Magician’s Nephew.” The footage finally reveals Meryl Streep’s Aslan after the tea… [+1459 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Playbill.com"
+            },
+            "author": "",
+            "title": "Buena Vista Social Club Recoups Initial Investment on Broadway - Playbill",
+            "description": "The musical will finish its run at the Gerald Schoenfeld Theatre January 17, 2027.",
+            "url": "https://playbill.com/article/buena-vista-social-club-recoups-initial-investment",
+            "urlToImage": "https://assets.playbill.com/editorial/_facebookOpenGraph/Bernie-Williams-in-Buena-Vista-Social-Club-Photo-By-Andy-Henderson-1.jpg",
+            "publishedAt": "2026-12-15T12:59:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": "fox-news",
+                "name": "Fox News"
+            },
+            "author": null,
+            "title": "Terrence Howard regrets blaming parents in Jacky Liang killing while Azealia Banks doubles down on racist rant - Fox News",
+            "description": "Terrence Howard apologized after blaming parents of teens charged in Jacky Liang's subway beating, while Azealia Banks' Sony Hall concert was canceled due to her racist tirade.",
+            "url": "https://www.foxnews.com/entertainment/terrence-howard-regrets-blaming-parents-jacky-liang-killing-azealia-banks-doubles-down-racist-rant",
+            "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/terrence-howard-azealia-banks.jpg",
+            "publishedAt": "2026-12-15T12:00:28Z",
+            "content": "Terrence Howard and Azealia Banks are facing intense scrutiny over their responses to the fatal New York City subway beating of Brooklyn chef Jie Cai \"Jacky\" Liang.\r\nThe 57-year-old actor issued two … [+10187 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Tom Parfitt",
+            "title": "Who won 'The Voice' Season 30? A teenage country singer takes the title. - Yahoo",
+            "description": "The winning singer grew up singing in church and had never performed a paid gig before joining the show.",
+            "url": "https://www.yahoo.com/entertainment/tv/article/who-won-the-voice-season-30-a-teenage-country-singer-takes-the-title-103538619.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/c46b6ac93abad345feaca45d7970a48bfe729d18aa0d4f54045bd5c67dfac23e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fthe-voice-season-30-finale-lead_0897.jpg",
+            "publishedAt": "2026-12-15T11:12:54Z",
+            "content": "The Voice has a new champion after a Season 30 finale that put two of the show's most successful coaches up against two newcomers.\r\nFive singers competed for the title on Monday night, each performin… [+3246 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Variety"
+            },
+            "author": "Elsa Keslassy",
+            "title": "‘Emily in Paris’ Says Au Revoir With a Tearful Lily Collins, Glamorous Runway Show and Darren Star’s Hope to Make Another Series in the City - Variety",
+            "description": "Netflix celebrated the final season of Darren Star's 'Emily in Paris' with a fashion show and live performances in the French capital.",
+            "url": "https://variety.com/2026/tv/global/emily-in-paris-final-season-premiere-fashion-show-lily-collins-1236974963/",
+            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/20261214_EIPTHELASTRUNWAY_PARIS_PHOTOCALL_TALENTS_JEREMY_JOSSELIN__DSC0390_V2.jpg?w=1000&h=563&crop=1",
+            "publishedAt": "2026-12-15T09:52:00Z",
+            "content": "Lily Collins and Ashley Park held hands and wiped away tears, sitting in the front row at Paris’ Grand Palais on Monday evening, as Netflix celebrated the sixth and final season of “Emily in Paris” w… [+6592 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Lithub.com"
+            },
+            "author": null,
+            "title": "The 34 Best (Old) Books We Read in 2026 - Literary Hub",
+            "description": "At the end of the year, everyone still writing about books on the internet can’t help but round up their favorites of the year. It’s tradition, after all. Of course, we are not immune, …",
+            "url": "https://lithub.com/the-34-best-old-books-we-read-in-2026/",
+            "urlToImage": "https://s26162.pcdn.co/wp-content/uploads/2026/12/bookworm.jpg",
+            "publishedAt": "2026-12-15T09:21:40Z",
+            "content": "At the end of the year, everyone still writing about books on the internet can’t help but round up their favorites of the year. It’s tradition, after all. Of course, we are not immune, but here at Li… [+40014 chars]"
+        },
         {
             "source": {
                 "id": null,
@@ -14,6 +352,32 @@
             "urlToImage": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD051_5dbbd3.jpg?w=1000&h=563&crop=1",
             "publishedAt": "2026-12-15T06:27:00Z",
             "content": "“Avengers: Doomsday” has finally premiered, and the first reactions to Marvel’s latest tentpole are calling it a “perfectly entertaining,” “action-packed spectacle,” even if it does mostly consist of… [+7674 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Rolling Stone"
+            },
+            "author": "Charisma Madarang",
+            "title": "The Killers' Dave Keuning Shares Video After Wife Jumped From Window With Baby to Escape Burglars - Rolling Stone",
+            "description": "The Killers' guitarist Dave Keuning shared an update after his wife jumped out of a window with their 3-month-old in her arms to escape home intruders",
+            "url": "http://www.rollingstone.com/music/music-news/the-killers-dave-keuning-wife-jumped-window-burglars-1235676156/",
+            "urlToImage": "https://www.rollingstone.com/wp-content/uploads/2026/12/Wife-of-Killers-guitarist-burglary.jpg?w=1600&h=900&crop=1",
+            "publishedAt": "2026-12-15T05:56:14Z",
+            "content": "Dave Keuning, the Killers’ lead guitarist, shared an update days after his wife, Emilie, jumped out of their home’s second-story window with their three-month-old daughter in her arms to escape intru… [+2296 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Raj Prashad",
+            "title": "John Cena Classic takeaways: Was WWE's first-ever JCC a pass or fail? - Yahoo Sports",
+            "description": "Given an opportunity to do something unique or different, WWE instead played it safe Monday night at the inaugural John Cena Classic. But did it all still wo...",
+            "url": "https://sports.yahoo.com/wrestling/article/john-cena-classic-takeaways-was-wwes-first-ever-jcc-a-pass-or-fail-053748813.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/25e2c82f26fbb0f9039557a26f3733a3ca4e63d49144632a217fb8053dea7dd4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F6a7ed6f0-e3af-45b1-9723-0d73c1e65e11",
+            "publishedAt": "2026-12-15T05:37:48Z",
+            "content": "Kelani Jordan and Zilla Fatu were crowned John Cena Classic Champions at the first-ever John Cena Classic from Orlando, Florida. Up-and-comers Shiloh Hill, Kendal Grey, Izzi Dame, and Romeo Moreno we… [+7425 chars]"
         },
         {
             "source": {
@@ -57,6 +421,19 @@
         {
             "source": {
                 "id": null,
+                "name": "PEOPLE"
+            },
+            "author": "Angelique Brenes",
+            "title": "Jenny Mollen Sparks Online Debate After Calling Out a Restaurant Server for Offering Her Kids Juice, Comparing It to ‘Cocaine’ - AOL.com",
+            "description": "The actress and author shared a fiery take on the standard restaurant practice in a candid Instagram post on Monday, Dec. 14",
+            "url": "https://people.com/jenny-mollen-says-waiters-offering-her-kids-juice-is-the-bane-of-my-existence-12380472",
+            "urlToImage": "https://hermes.media.static.aol.com/media/2026/12/15/9a8bebaa-a3d0-3abd-8bb9-6a1b655f4d51/578b0adc-6860-4ecb-9257-aa73183c7cd2.jpg",
+            "publishedAt": "2026-12-15T04:13:00Z",
+            "content": "<ul><li>Jenny Mollen said servers offering her kids juice at restaurants is the bane of my existence\r\n</li><li>The actress shared a candid Instagram video on Monday, Dec. 14, and compared giving chil… [+3535 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Rolling Stone"
             },
             "author": "Charisma Madarang",
@@ -66,6 +443,19 @@
             "urlToImage": "https://www.rollingstone.com/wp-content/uploads/2026/12/jc-chasez-new-music-pw.jpg?w=1600&h=900&crop=1",
             "publishedAt": "2026-12-15T04:08:00Z",
             "content": "JC Chasez joined The Voice Season 30 finale as this year’s finalists — Connor Closs, Kyle Davis, Koumba Diallo, Joe Henley, and Mia Knight — took to the stage to sing NSync’s holiday track, “Merry Ch… [+1759 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Entertainment Weekly"
+            },
+            "author": "https://www.facebook.com/entertainmentweekly",
+            "title": "Justin Timberlake was ‘angry’ to be asked about Britney Spears after her memoir, doc director says - Entertainment Weekly",
+            "description": "While filming his docuseries, Justin Timberlake was ‘reading a lot of the stuff online’ about Britney Spears’ unfiltered memoir, which made him ‘angry,’ says director Fisher Stevens.",
+            "url": "https://ew.com/why-justin-timberlake-angry-asked-about-britney-spears-doc-12380557",
+            "urlToImage": "https://ew.com/thmb/U3vkYUAd4Vk80R2Zesx6PfXM5PM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/justin-timberlake-britney-spears-121426-4b3acb2ad5084d7ab2bcc415938b702b.jpg",
+            "publishedAt": "2026-12-15T03:59:49Z",
+            "content": "Justin Timberlake was once in love with Britney Spears. Now he doesnt even like talking about her.\r\nThough the pop stars and former Mouseketeers only dated from 1999 to 2002, their high-profile relat… [+2904 chars]"
         },
         {
             "source": {
@@ -83,6 +473,32 @@
         {
             "source": {
                 "id": null,
+                "name": "Suntimes.com"
+            },
+            "author": "Ambar Colón",
+            "title": "All Well in West Loop earns Michelin star: Here's the full list of Chicago's 2026 starred restaurants - Chicago Sun-Times",
+            "description": "The restaurant from the chef team behind two Michelin-starred Oriole garners the coveted designation just months after opening.",
+            "url": "https://chicago.suntimes.com/food-drink/2026/12/14/michelin-stars-chicago-restaurants-all-well-smyth-alinea-ever-oriole-kasama",
+            "urlToImage": "https://cst.brightspotcdn.com/dims4/default/547e5bb/2147483647/strip/true/crop/7940x4532+0+382/resize/1461x834!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2F62%2Fac%2Fa413f16245b4823ad78fa972d3ce%2Fmichelin-2612160004.jpg",
+            "publishedAt": "2026-12-15T03:00:00Z",
+            "content": "Chicagos list of Michelin starred restaurants is a bit shorter this year. But All Well, which opened in April, has gained its first star.\r\nThe Chicago awards were revealed during a Monday night cerem… [+4792 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Billboard"
+            },
+            "author": "Frank Rojas",
+            "title": "Dionne Warwick Announces Retirement From Performing After 66 Years: ‘Over & Out’ - Billboard",
+            "description": "Dionne Warwick shared on Instagram that she is retiring from live performances after a career of over 60 years.",
+            "url": "http://www.billboard.com/music/rb-hip-hop/dionne-warwick-retires-performing-statement-1236406648/",
+            "urlToImage": "https://www.billboard.com/wp-content/uploads/media/Dionne-Warwick-2019-cr-David-Nathan-billboard-1548.jpg?w=1024",
+            "publishedAt": "2026-12-15T01:23:17Z",
+            "content": "Dionne Warwick is saying goodbye to the stage. \r\nIn a statement shared on her Instagram titled “Over &amp; Out” the legendary singer announced her retirement from performing after a career spanning m… [+1594 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Hollywood Reporter"
             },
             "author": "Scott Feinberg",
@@ -92,6 +508,19 @@
             "urlToImage": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/WHN-01464_V1-SPLASH-2026.jpg?w=1440&h=810&crop=1",
             "publishedAt": "2026-12-15T01:20:59Z",
             "content": "Frontrunners1. NAZA (Neon/The Guardian/MK2/mTuckman Media, Oct. 9, THR review) Yuval Abraham &amp; Rachel Szor2. Once Upon a Time in Harlem (Neon, Oct. 16, THR review) David Greaves &amp; William Gre… [+6627 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Page Six"
+            },
+            "author": "Vanessa Serna",
+            "title": "Journey drummer Deen Castronovo’s sister said he was ‘doing so well’ just before sudden death at 62 - Page Six",
+            "description": "The musician went into cardiac arrest while performing at a private event in Arizona on Saturday.",
+            "url": "https://pagesix.com/2026/12/14/celebrity-news/journey-drummer-deen-castronovos-sister-said-he-was-doing-so-well-just-before-death-at-62/",
+            "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/152175823.jpg?quality=75&strip=all&w=1200",
+            "publishedAt": "2026-12-15T01:15:00Z",
+            "content": "Journey Drummer Deen Castronovo’s sister, Lori, shared he was “doing so well” days before he died at the age of 62.\r\n“Deen, and his family, are so grateful for the outpouring of love and support he h… [+3365 chars]"
         },
         {
             "source": {
@@ -122,6 +551,45 @@
         {
             "source": {
                 "id": null,
+                "name": "Entertainment Weekly"
+            },
+            "author": "https://www.facebook.com/entertainmentweekly",
+            "title": "Tiffani Thiessen fans are going insane over video of her licking a blood orange martini off the counter - Entertainment Weekly",
+            "description": "‘Saved by the Bell’ alum Tiffani Thiessen licked a holiday martini off the counter, and her fans couldn’t handle it.",
+            "url": "https://ew.com/tiffani-thiessen-fans-react-after-she-licks-martini-off-counter-12379762",
+            "urlToImage": "https://ew.com/thmb/HMKf_Ro-RPo1q0RR60RwKfdjARM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/tiffani-thiessen-1-78ee69c3cff1404db442382d6b05b70a.jpg",
+            "publishedAt": "2026-12-15T00:19:50Z",
+            "content": "Well, thats one way to get into the holiday spirit!\r\nTiffani Thiessen, 52, shared a video showing her spilling a blood orange martini on the counter and proceeding to lick it up, like a cat, while Do… [+2187 chars]"
+        },
+        {
+            "source": {
+                "id": "usa-today",
+                "name": "USA Today"
+            },
+            "author": "Moises Mendez II",
+            "title": "The flying balloon house from ‘Up’ finally came true. Here’s how | Exclusive - USA Today",
+            "description": "Michelle Khare successfully recreated the floating house from \"Up,\" and gave an exclusive interview with USA TODAY about how it came together.",
+            "url": "https://www.usatoday.com/story/entertainment/internet-culture/creators-influencers/2026/12/14/michelle-khare-flying-balloon-house-up-pixar-movie-interview-exclusive/93228680007/",
+            "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/14/USAT/93228701007-khare-up-house-web-12.jpg?crop=1364,768,x1,y565&width=1364&height=768&format=pjpg&auto=webp",
+            "publishedAt": "2026-12-14T23:51:00Z",
+            "content": "There was a strange sight in the Southern California sky on Friday, Dec. 11, that caught the eyes of millions. In the town of Temecula, a house resembling the one in Pixars movie Up was hoisted into … [+6786 chars]"
+        },
+        {
+            "source": {
+                "id": "associated-press",
+                "name": "Associated Press"
+            },
+            "author": "Mike Stobbe",
+            "title": "Study inspired by ‘This is Spinal Tap’ finds drummers don’t die at a higher rate - AP News",
+            "description": "More than 40 years after “This is Spinal Tap,” researchers investigate if heavy metal drummers die at a higher rate than other band members. It turns out, they don’t. Actually, vocalists die at a higher rate than drummers, guitarists and bass players — at lea…",
+            "url": "https://apnews.com/article/heavy-metal-drummer-deaths-spinal-tap-ff6946df9e2c642c11c25c072c141b69",
+            "urlToImage": "https://dims.apnews.com/dims4/default/02faf0a/2147483647/strip/true/crop/3752x2532+0+0/resize/1200x810!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F91%2F85%2F5f09127096e755294ebd55cc8805%2F1cc6503eb53e4cce95b5c65393e8d763",
+            "publishedAt": "2026-12-14T23:45:00Z",
+            "content": "NEW YORK (AP) One died in a bizarre gardening accident. Another choked on vomit (not his). Two more spontaneously combusted.\r\nThe series of short-lived drummers was a running gag in This is Spinal Ta… [+4157 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "TMZ"
             },
             "author": "TMZ Staff",
@@ -131,6 +599,32 @@
             "urlToImage": "https://imagez.tmz.com/image/4b/16by9/2026/12/14/4b7bbfd74f5d4e9b8fcf2223f163b000_xl.jpg",
             "publishedAt": "2026-12-14T23:40:20Z",
             "content": "Following Chantal Danielle's tragic death, her boyfriend is trying to make sure that her daughter's taken care of ... so he's crowdfunding.\r\nBig Keat launched a GoFundMe in Chantal's memory Monday, h… [+622 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Empire"
+            },
+            "author": "empire",
+            "title": "Alex Kurtzman To Exit As Head Of Star Trek On TV At The End Of 2026 - Empire",
+            "description": "Alex Kurtzman is leaving CBS Studios — and his post as head of the TV side of Star Trek — at the end of 2026. Read more at Empire.",
+            "url": "https://www.empireonline.com/tv/news/alex-kurtzman-to-exit-as-head-of-star-trek-on-tv-at-the-end-of-2026/",
+            "urlToImage": "https://images.bauerhosting.com/digital-publishing/sites/42/2026/12/Alex-Kurtzman-Star-Trek.jpg?ar=16%3A9&fit=crop&crop=top&auto=format&w=undefined&q=80",
+            "publishedAt": "2026-12-14T23:05:30Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "PEOPLE"
+            },
+            "author": "Michelle Lee",
+            "title": "Susan Boyle, 65, Looks Unrecognizable in Sequins and Festive Glam During Rare Red Carpet Appearance for Her New Documentary - AOL.com",
+            "description": "Boyle, who also wore sneakers, was the woman of the hour at a screening for ‘There’s Only One Susan Boyle’",
+            "url": "https://people.com/susan-boyle-unrecognizable-festive-glam-rare-red-appearance-12379391",
+            "urlToImage": "https://hermes.media.static.aol.com/media/2026/12/14/0f5c2b7d-b284-31c0-89f1-64c27acf5a51/3295be3e-31c6-46f9-be60-2d5855838839.jpg",
+            "publishedAt": "2026-12-14T23:03:50Z",
+            "content": "<ul><li>Susan Boyle attended the screening of her new documentary Theres Only One Susan Boyle in Glasgow, Scotland, on Monday, Dec. 14\r\n</li><li>The singer, who shot to fame after auditioning for Bri… [+3161 chars]"
         },
         {
             "source": {
@@ -225,6 +719,19 @@
         },
         {
             "source": {
+                "id": "ars-technica",
+                "name": "Ars Technica"
+            },
+            "author": "Jennifer Ouellette",
+            "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man - Ars Technica",
+            "description": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
+            "url": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
+            "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/majors9-1152x648-1797279441.jpg",
+            "publishedAt": "2026-12-14T21:00:25Z",
+            "content": null
+        },
+        {
+            "source": {
                 "id": null,
                 "name": "Deadline"
             },
@@ -293,6 +800,19 @@
                 "id": null,
                 "name": "Variety"
             },
+            "author": "Jack Dunn",
+            "title": "‘Avengers: Doomsday’ Cast React to Kai Cenat’s Livestream: Sebastian Stan Says It Felt Like a ‘Party or a Funeral’ as Anthony Mackie Admits He ‘Didn’t Know What the Hell Was Going On’ - Variety",
+            "description": "\"Avengers: Doomsday\" star Sebastian Stan says Kai Cenat’s livestream interview felt like a 'funeral,' while Anthony Mackie admits he was clueless.",
+            "url": "https://variety.com/2026/film/news/avengers-doomsday-cast-kai-cenat-livestream-backlash-1236974082/",
+            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/MixCollage-14-Dec-2026-10-40-AM-7036.jpg?crop=0px%2C125px%2C1200px%2C675px&resize=1000%2C563",
+            "publishedAt": "2026-12-14T19:07:00Z",
+            "content": "The cast of “Avengers: Doomsday” shared their thoughts about joining Kai Cenat’s livestream on Saturday during a recent conversation with Pop Base. When asked if it was “the most unique stop” on thei… [+2606 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Variety"
+            },
             "author": "Joe Otterson",
             "title": "‘Walking Dead: Dead City’ Will Not Return for Season 4 at AMC, Negan Spinoff in the Works - Variety",
             "description": "\"The Walking Dead: Dead City\" is officially done at AMC after three seasons.",
@@ -300,6 +820,19 @@
             "urlToImage": "https://variety.com/wp-content/uploads/2026/12/TWDDC_302_RC_03515-RT.jpg?w=1000&h=563&crop=1",
             "publishedAt": "2026-12-14T18:35:00Z",
             "content": "“The Walking Dead: Dead City” is officially done at AMC after three seasons. \r\nVariety has confirmed that the “Walking Dead” spinoff starring Lauren Cohan and Jeffrey Dean Morgan will not be back for… [+1586 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Rolling Stone"
+            },
+            "author": "Jaeden Pinder",
+            "title": "Andy Serkis Admires His Precious in 'The Lord of the Rings: The Hunt for Gollum' Teaser Trailer - Rolling Stone",
+            "description": "'The Lord of the Rings: The Hunt for Gollum' hits theaters on Dec. 17, 2027, and stars Kate Winslet, Anya Taylor-Joy, and Andy Serkis.",
+            "url": "http://www.rollingstone.com/tv-movies/tv-movie-news/the-lord-of-the-rings-the-hunt-for-gollum-teaser-trailer-1235675697/",
+            "urlToImage": "https://www.rollingstone.com/wp-content/uploads/2026/12/The-Hunt-for-Gollum-trailer.jpg?w=1600&h=900&crop=1",
+            "publishedAt": "2026-12-14T18:27:27Z",
+            "content": "The first official teaser trailer for The Lord of the Rings: The Hunt for Gollum is here, and with it OG cast members Andy Serkis, Ian McKellan, Elijah Wood, and Lee Pace return to reprise their role… [+1327 chars]"
         },
         {
             "source": {
@@ -343,6 +876,19 @@
         {
             "source": {
                 "id": null,
+                "name": "Daily Beast"
+            },
+            "author": "Eboni Boykin-Patterson",
+            "title": "MAGA-Curious Rapper’s Show Axed After Vile Rant - The Daily Beast",
+            "description": "She was scheduled to perform at New York’s Sony Hall on Monday night.",
+            "url": "https://www.thedailybeast.com/obsessed/azaelia-banks-concert-canceled-after-vile-rant-about-subway-murder-victim-liang-jie-cai",
+            "urlToImage": "https://media.thedailybeast.com/resizer/v2/6MBOV3T6DJBQHHPEGHI477JM2M.jpg?auth=b09033fb3c92c0f7364f1e95c809a21675510a1a3d2cf5dbd10192fb704f17ce&width=1200&height=630&focal=2369%2C1332",
+            "publishedAt": "2026-12-14T17:22:14Z",
+            "content": "Rapper Azaelia Banks has one less show on her schedule after her social media comments about murder victim Liang Jie Cai.The development follows a letter written by Julie Menin, speaker of the New Yo… [+2083 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Hollywood Reporter"
             },
             "author": "Alex Weprin",
@@ -365,6 +911,19 @@
             "urlToImage": "https://assets.vogue.com/photos/6b201289c4a1f737769bbd57/16:9/w_1280,c_limit/ernestocasillas_1797262815_4052055557287025503_198605677.jpg",
             "publishedAt": "2026-12-14T15:43:52Z",
             "content": "For their latest feat, Roach enlisted the help of Matthew Yokobosky, the Brooklyn Museums senior curator of fashion and material culture. Fashion wizard Law Roach got in touch with me and Iriss offic… [+918 chars]"
+        },
+        {
+            "source": {
+                "id": "cbs-news",
+                "name": "CBS News"
+            },
+            "author": null,
+            "title": "Atlanta pastor apologizes after viral sermon clip shows him asking for $20,000 donations - CBS News",
+            "description": "Atlanta pastor and gospel singer William Murphy III apologized in a Dec. 8 Instagram video after a clip from a March sermon resurfaced showing him asking seven people to give $20,000 each and urging congregants to apply for credit cards to donate.",
+            "url": "https://www.cbsnews.com/atlanta/news/atlanta-pastor-apologizes-after-viral-sermon-clip-shows-him-asking-for-20000-donations/",
+            "urlToImage": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/14/83e115ee-51af-47bd-81b3-01fab3f7f4c6/thumbnail/1200x630/ef22f0d883f0e855a862935ca00e01a8/gettyimages-2257086260.jpg",
+            "publishedAt": "2026-12-14T15:41:39Z",
+            "content": "Atlanta pastor and gospel singer William Murphy III is apologizing after a clip from a March sermon resurfaced showing him asking seven people to give $20,000 each and urging congregants to apply for… [+1022 chars]"
         },
         {
             "source": {
@@ -456,6 +1015,19 @@
             "urlToImage": "https://variety.com/wp-content/uploads/2026/12/Terrell-Owens-Rumer-Willis-Taye-Diggs.jpg?w=1000&h=563&crop=1",
             "publishedAt": "2026-12-14T13:45:00Z",
             "content": "NBC has unveiled the cast of “The Voice: Celebrity,” as well as a premiere date: Monday, Feb. 1, at 8 p.m. ET, streaming the next day on Peacock. The list of celebrity contestants is a wide mix from … [+3164 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Deadline"
+            },
+            "author": "Armando Tinoco",
+            "title": "'The Voice: Celebrity' Season 1 Cast Photos: All The Singers From NBC Competition - Deadline",
+            "description": "NBC has unveiled the cast of famous singers set to take part in the inaugural season of The Voice: Celebrity, which premieres on February 1 at 8 p.m. ET/PT.",
+            "url": "https://deadline.com/gallery/the-voice-celebrity-season-1-cast-photos-nbc/",
+            "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/the-voice-celebrity-season-1-cast-photos-nbc.jpg?w=1024",
+            "publishedAt": "2026-12-14T13:45:00Z",
+            "content": "NBC has unveiled the cast of famous singers set to take part in the inaugural season of The Voice: Celebrity, which premieres on February 1 at 8 p.m. ET/PT.\r\nReality TV show stars from The Real House… [+4065 chars]"
         },
         {
             "source": {
@@ -3615,799 +4187,6 @@
             "urlToImage": "https://dims.apnews.com/dims4/default/b4454e8/2147483647/strip/true/crop/3000x2000+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F6b%2F33%2Fb57fb2470bd6aa503503f833c087%2F14a44f00ec7c4b3baa05c78513ac3caf",
             "publishedAt": "2026-12-09T21:00:00Z",
             "content": "NEW YORK (AP) A decade after the failed Fyre Festival launched a million memes, left attendees stranded in the Bahamas and inspired two dueling documentaries, the music event is planning to return.\r\n… [+5987 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Rolling Stone"
-            },
-            "author": "Brian Hiatt",
-            "title": "Comics Legend Grant Morrison Explains How Frank Miller Changed Pop Culture - Rolling Stone",
-            "description": "In the wake of Frank Miller's death, comics legend Grant Morrison goes deep on his impact and why his Batman was a \"self-made monster of America.\"",
-            "url": "http://www.rollingstone.com/tv-movies/tv-movie-features/frank-miller-death-grant-morrison-interview-batman-1235672997/",
-            "urlToImage": "https://www.rollingstone.com/wp-content/uploads/2026/12/Grant-Morrison-on-Frank-Miller.jpg?crop=0px%2C0px%2C1800px%2C1014px&resize=1600%2C900",
-            "publishedAt": "2026-12-09T20:56:39Z",
-            "content": "Paradoxically enough, some of the most radical, personal, visionary works of pop culture of the past 40 years arrived from the world of corporate comic books. Writer-artist Frank Miller, who died yes… [+24958 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Abcnews.com"
-            },
-            "author": "ABC News - Breaking News, Latest News and Videos",
-            "title": "Comedian Des Bishop mourns brother who was fatally struck by train in New York - ABC News - Breaking News, Latest News and Videos",
-            "description": null,
-            "url": "https://abcnews.com/GMA/Culture/comedian-des-bishop-mourns-brother-fatally-struck-train/story?id\\\\u003d138791464",
-            "urlToImage": null,
-            "publishedAt": "2026-12-09T20:41:53Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Haaretz"
-            },
-            "author": "Arno Rosenfeld",
-            "title": "At 'NAZA' screening on the Hill, policymakers reckon with U.S. inaction on Gaza - Haaretz",
-            "description": "Watching 'NAZA' in the seat of American power was an unsettling experience for some audience members, who suggested the U.S. could have done more to restrain Israel",
-            "url": "https://www.haaretz.com/us-news/2026-12-09/ty-article-magazine/.premium/at-naza-screening-on-the-hill-policymakers-confront-u-s-policy-on-gaza-war/000001a2-5c6b-dae2-a9af-7c6b83800000",
-            "urlToImage": "https://img.haarets.co.il/bs/000001a2-5c6b-dae2-a9af-7c6b83800000/60/a8/20f19eb94720ac855ffb41ee3fe5/340210.jpg?precrop=2324,1351,x38,y0&width=1200&height=630&cmsprod",
-            "publishedAt": "2026-12-09T20:38:00Z",
-            "content": "The \"NAZA\" screening in the Senate basement on Tuesday drew a packed crowd of progressive lawmakers and congressional staff who mingled and ate Middle Eastern hors d'oeuvres while Yuval Abraham and R… [+127 chars]"
-        },
-        {
-            "source": {
-                "id": "google-news",
-                "name": "Google News"
-            },
-            "author": "TODAY.com",
-            "title": "I’m a Jane Austen Professor. This Is What I Really Think of the New ‘Pride and Prejudice’ - TODAY.com",
-            "description": null,
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdFFzRUp6ZF82ME9LbG95TUw3dmc4aUVnVWJ5UDVMQ21ELWt2TWI2SmUyZHVURkJpN0pjNVNsMDdXeVFrS0cxdUtnai1SM0JqSDRmellEMmY0TDR5V053c0FnNkJKdEd5d2FOamZQVlBNSmViNVE2ZUJUSXdmZGxQM3ZYeDB4MjFaOHNtdmlzcGpIdzZ2T3dERTNnZw?oc=5",
-            "urlToImage": null,
-            "publishedAt": "2026-12-09T20:27:46Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "New York Post"
-            },
-            "author": "Emily Fu",
-            "title": "Pink quietly bought a $21.5M NYC townhouse months before filing for divorce for 1 big reason - New York Post",
-            "description": "The estranged couple reportedly purchased separate homes just blocks apart in Greenwich Village.",
-            "url": "https://nypost.com/2026/12/09/real-estate/pink-bought-21-5m-nyc-townhouse-months-before-divorce/",
-            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/151536597.jpg?quality=75&strip=all&w=1200",
-            "publishedAt": "2026-12-09T20:13:00Z",
-            "content": "Pink was laying the groundwork for her next chapter in New York City months before officially ending her nearly 21-year marriage to Carey Hart.\r\nThe Grammy-winning singer purchased a historic Greenwi… [+3965 chars]"
-        },
-        {
-            "source": {
-                "id": "the-washington-post",
-                "name": "The Washington Post"
-            },
-            "author": "Victoria Craw",
-            "title": "All the books, movies and songs Barack Obama loved this year - The Washington Post",
-            "description": "The former president’s annual list includes “Kin” by Tayari Jones and “Cool Machine” by Colson Whitehead.",
-            "url": "https://www.washingtonpost.com/books/2026/12/09/all-books-movies-songs-barack-obama-loved-this-year/",
-            "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/S42Y4QZCUVHRWE7LYU33XLNPWE_size-normalized.jpg&w=1440",
-            "publishedAt": "2026-12-09T20:08:54Z",
-            "content": "Former president Barack Obama has shared his annual list of his favorite books, movies and songs ahead of the holidays. \r\nObama has gained a reputation as a cultural critic with his regular recommend… [+188 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "GMA"
-            },
-            "author": "Yi-Jin Yu",
-            "title": "Princess Diana's 'revenge dress' sells for 24 times its estimated price - Good Morning America",
-            "description": "Princess Diana's iconic \"revenge dress\" was sold at auction this week for approximately $7.2 million, \"24 times its pre-sale high estimate,\" according to Sotheby's.",
-            "url": "https://www.goodmorningamerica.com/culture/story/princess-dianas-revenge-dress-auction-138762014",
-            "urlToImage": "https://i.abcnewsfe.com/a/181006cc-6d3b-4fb6-b353-ce2363cf118e/princess-diana-6-gty-jef-261007_1791400382825_2_16x9.jpg?w=992",
-            "publishedAt": "2026-12-09T20:08:05Z",
-            "content": "Princess Diana's iconic \"revenge dress\" has sold at auction.\r\nSotheby's, which held the auction, said the dress was sold to \"an institution who will preserve its historical heritage\" on Wednesday for… [+3772 chars]"
-        },
-        {
-            "source": {
-                "id": "google-news",
-                "name": "Google News"
-            },
-            "author": "Los Angeles Times",
-            "title": "SoCal girl escapes mountain lion encounter unharmed. ‘I don’t think ... I looked very tasty’ - Los Angeles Times",
-            "description": null,
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ3g3OUJBZ19VWUlSWHNpNjlZb3dfZHQ0RE03YjVFclM4TzdyLUpBWC1SODhUM2xINGhJa2xxOEhZcTR6cjhKZG5LeThLQkxsQjRvWUEyOU5rMFJvQVFBR1BnMkNlLVB1ajdDOGhuM01oR2VTbVRlOW8wLU5ZdWxFQ2JEaU04bk9oZ3RTZVEzWUwzNnVab1VjdS1UcHBKS1JGNXBxeDVYeGNDdGxNTlBSOF9yUEI4OEJLM0taa0ZtY19qSWVlT0dtSkxuOC1LVFB4b2c?oc=5",
-            "urlToImage": null,
-            "publishedAt": "2026-12-09T19:59:40Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Page Six"
-            },
-            "author": "Riley Cardoza",
-            "title": "Jennifer Lopez makes rare comment on her twins’ feelings about Ben Affleck divorce - Page Six",
-            "description": "The “Let’s Get Loud” hitmaker, who split from Affleck in 2024, appeared on Michelle Obama and Craig Robinson’s “IMO” podcast Wednesday.",
-            "url": "https://pagesix.com/2026/12/09/parents/jennifer-lopez-makes-rare-comment-on-her-twins-feelings-about-ben-affleck-divorce/",
-            "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/jlo-2.jpg?quality=75&strip=all&w=1200",
-            "publishedAt": "2026-12-09T19:49:00Z",
-            "content": "Jennifer Lopez’s divorce from Ben Affleck left her twins “sobbing and crying,” she revealed Wednesday.\r\nThe singer shared 18-year-old Max and Oskar‘s reactions to the 2024 breakup on the latest episo… [+3735 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "savingcountrymusic.com"
-            },
-            "author": "Trigger",
-            "title": "An Honest Review of “Alan Jackson: The Last Show” TV Special - - Saving Country Music",
-            "description": "“Alan Jackson: The Last Show” was a well-produced, good-sounding, quality television special that aired on NBC on December 8th during that season when TV specials like this are part of the network television diet.",
-            "url": "https://savingcountrymusic.com/an-honest-review-of-alan-jackson-the-last-show-tv-special/",
-            "urlToImage": "https://savingcountrymusic.com/wp-content/uploads/2026/11/alan-jackson-1200x628.jpg",
-            "publishedAt": "2026-12-09T19:37:31Z",
-            "content": "There are many reasons Alan Jackson is one of the most beloved and revered country artists of all time. It’s the songs, including many of which he wrote himself. It’s the genuineness. It’s the way he… [+7671 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Nystagereview.com"
-            },
-            "author": "Michael Sommers",
-            "title": "Imitation of Life: Mothers and Daughters and Waffles and Music - New York Stage Review",
-            "description": "★★☆☆☆ Old-fashioned musical tearjerker by Lynn Nottage and John Legend leaves the eye dry",
-            "url": "https://nystagereview.com/2026/12/09/imitation-of-life-mothers-and-daughters-and-waffles-and-music/",
-            "urlToImage": "https://nystagereview.com/wp-content/uploads/2026/12/76_Imitation_of_Life_sizedNBT_The_Shed_Production_Photos_2026_HR_Final_Credit_Marc_J_Franklin.jpg",
-            "publishedAt": "2026-12-09T19:28:01Z",
-            "content": "A sorrowful Off Broadway enterprise, Imitation of Life is an ambitious new musical drama that strives to illuminate major cultural themes such as single motherhood, racial identity, and women struggl… [+4964 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Nystagereview.com"
-            },
-            "author": "Frank Scheck",
-            "title": "Imitation of Life: Musical Melodrama Suffers from Excess - New York Stage Review",
-            "description": "★★★☆☆ Adrienne Warren and Jessica Vosk star in Lynn Nottage's adaptation of the novel and classic films, with music by John Legend.",
-            "url": "https://nystagereview.com/2026/12/09/imitation-of-life-musical-melodrama-suffers-from-excess/",
-            "urlToImage": "https://i0.wp.com/nystagereview.com/wp-content/uploads/2026/12/23_Imitation_of_Life_NBT_The_Shed_Production_Photos_2026_HR_Final_Credit_Marc_J_Franklin.jpg?fit=1200%2C800&ssl=1",
-            "publishedAt": "2026-12-09T19:28:01Z",
-            "content": "Adrienne Warren in Imitation of Life. Photo credit: Marc J. Franklin\r\nYou get the feeling that everyone involved in the new musical Imitation of Life was trying too hard. To start with, the idea of a… [+4461 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Entertainment Weekly"
-            },
-            "author": "https://www.facebook.com/entertainmentweekly",
-            "title": "Jesse Eisenberg says he sleeps in a ‘tiny closet’ while his wife gets their bed: ‘I’m not joking’ - Entertainment Weekly",
-            "description": "Jesse Eisenberg reveals he voluntarily chooses to sleep in a ‘tiny closet’ in his bedroom while his wife, Anna Strout, sleeps in their bed.",
-            "url": "https://ew.com/jesse-eisenberg-sleeps-in-closet-while-wife-gets-bed-12360846",
-            "urlToImage": "https://ew.com/thmb/pb5IGqS5b-4-_Th514_YnZwTloo=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Jesse-Eisenberg-Anna-Strout-072826-f1a4da94b9ef49cda8d5afb78e31b61f.jpg",
-            "publishedAt": "2026-12-09T19:19:19Z",
-            "content": "Jesse Eisenberg and his wife Anna Strout have a very unique sleeping arrangement. \r\nDuring a recent visit to Jimmy Kimmel Live, the Debut filmmaker revealed that he voluntarily chooses to sleep in a … [+2279 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Deadline"
-            },
-            "author": "Erik Pedersen",
-            "title": "‘Spaceballs: The New One’ Teaser & First-Look Photos: May The Farce Be With You Again - Deadline",
-            "description": "Watch the first teaser trailer and see the first-look photos for 'Spaceballs: The New One,' the long-awaited sequel to Mel Brooks' 1987 'Star Wars' parody.",
-            "url": "http://deadline.com/2026/12/spaceballs-the-new-one-trailer-photos-1237245837/",
-            "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/SPBL_2027_UT_01400_R.jpg?w=1024",
-            "publishedAt": "2026-12-09T19:14:00Z",
-            "content": "A long time ago (yeah, the Reagan Era) in a galaxy far, far away (1987 Hollywood), a film emerged that would change the course of intergalactic history…\r\nOK, not really, but Spaceballs arrived nearly… [+2275 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Empire"
-            },
-            "author": "Jordan King",
-            "title": "Twin Peaks is returning, with the full cast, in a whole new form — and it looks a Lynchian dream - Empire",
-            "description": "Twin Peaks is returning in a new video game, set between Season 2 and 3, approved by David Lynch's estate. Watch the trailer at Empire.",
-            "url": "https://www.empireonline.com/tv/news/twin-peaks-the-game-on-its-way-with-full-series-cast-returning-set-between-seasons-2-and-3/",
-            "urlToImage": "https://images.bauerhosting.com/digital-publishing/sites/42/2026/12/Twin-Peaks-The-Game.png?ar=16%3A9&fit=crop&crop=top&auto=format&w=undefined&q=80",
-            "publishedAt": "2026-12-09T19:11:40Z",
-            "content": "Now here's some unexpected news that'll go down like a damn fine cup of coffee with David Lynch fans this bracing Wednesday eve. In a surprising development, a Twin Peaks video game is in development… [+2770 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "The Daily Camera"
-            },
-            "author": "Abigail Ankeney",
-            "title": "Mountain lion surprises Boulder resident in apartment stairwell - Boulder Daily Camera",
-            "description": "“It knows who I am now,” Patricia Tait said, adding that it looked her in the eyes. “I would’ve been dead had it been aggressive at all.”",
-            "url": "https://www.dailycamera.com/2026/12/09/mountain-lion-boulder-apartments/",
-            "urlToImage": "https://www.dailycamera.com/wp-content/uploads/2026/12/DCC-L-MTNLIONAPTS-1210-01.jpg?w=1150&h=920",
-            "publishedAt": "2026-12-09T18:44:22Z",
-            "content": "Discover Active Senior Life at Premier Senior Communities LongmontLongmont, Colorado, is renowned for its welcoming atmosphere and vibrant natural surroundings. Boasting approximately 360 days of ann… [+25 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Deadline"
-            },
-            "author": "Armando Tinoco",
-            "title": "‘Dune: Part Three’ UK Premiere Photos: Zendaya, Timothée Chalamet, Robert Pattinson & More - Deadline",
-            "description": "Dune: Part Three continues its world tour promoting its release, and its latest stop is London.",
-            "url": "https://deadline.com/gallery/dune-part-three-uk-londo-premiere-photos-warner-bros/",
-            "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/dune-part-three-red-carpet-london-photos.jpg?w=1024",
-            "publishedAt": "2026-12-09T18:37:00Z",
-            "content": "Dune: Part Three continues its world tour promoting its release, and its latest stop is London.\r\nZendaya, Timothée Chalamet, Robert Pattinson, Anya Taylor-Joy and Florence Pugh star in the Denis Vill… [+12059 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Newsday"
-            },
-            "author": "Maureen Mullarkey and Michael Sicoli",
-            "title": "North Shore High School teacher, coach Mike Bishop killed by LIRR train while trying to cross tracks during morning run, MTA says - Newsday",
-            "description": "Mike Bishop crossed the tracks after a train had passed in the eastbound direction but was struck by a westbound train, the MTA said.",
-            "url": "https://www.newsday.com/long-island/transportation/lirr-fatal-glen-head-cdwcb03g",
-            "urlToImage": "https://cdn.newsday.com/ace/c:NTUwYjk5ZjAtNDdjZS00:YWRlNDA2Y2YtZWRmZS00/landscape/1280",
-            "publishedAt": "2026-12-09T18:21:58Z",
-            "content": "A longtime North Shore High School teacher and coach killed early Tuesday was attempting to jog across the railroad tracks when he was struck by an LIRR train.\r\nMike Bishop, an English teacher and a … [+3334 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Deadline"
-            },
-            "author": "Lynette Rice",
-            "title": "‘General Hospital’ Brings Back Scott Clifton To Reprise Role As Dillon Quartermaine - Deadline",
-            "description": "Scott Clifton is going home. He's set to reprise his role as Dillon Quartermaine on ABC's General Hospital, a role he first originated in 2003.",
-            "url": "http://deadline.com/2026/12/general-hospital-scott-clifton-returns-dillon-quartermaine-1237245120/",
-            "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2241279327.jpg?w=1024",
-            "publishedAt": "2026-12-09T18:00:00Z",
-            "content": "EXCLUSIVE: Scott Clifton is going home. \r\nThe Emmy-winning soap star — who has spent the last 17 years playing Liam on CBS’ The Bold &amp; the Beautiful — is set to reprise his role as Dillon Quarter… [+1423 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Variety"
-            },
-            "author": "Michael Schneider",
-            "title": "‘Marshals’ Is Fall’s No. 1 Show as CBS Leads 35-Day Viewership; ABC’s ‘Abbott Elementary’ Is Tops With Adults 18-49 - Variety",
-            "description": "The first month of the fall 2026 live+35 day ratings are in, and CBS dominates the ratings, led by 'Marshals'; ABC's 'Abbott Elementary' tops 18-49.",
-            "url": "https://variety.com/2026/tv/news/fall-tv-ratings-marshals-cbs-abbott-elementary-streaming-1236969660/",
-            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/Marshals-Abbott-Elementary.jpg?w=1000&h=563&crop=1",
-            "publishedAt": "2026-12-09T18:00:00Z",
-            "content": "The 35-day multiplatform ratings are in for the first month of the 2026-2027 TV season, and broadcast has a good story to tell — especially CBS. \r\nAccording to Nielsen data from the Sept. 13 to Oct. … [+11806 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "TMZ"
-            },
-            "author": "TMZ Staff",
-            "title": "Taylor Swift Changes Clothing Sizes, Hair Routine Amid Baby Buzz: Report - TMZ",
-            "description": "Taylor Swift's pregnancy rumors are picking up even more steam ... and now it's reportedly not just her fans dissecting her wardrobe ... her stylist and hair colorist are adding fuel to the speculation.",
-            "url": "https://www.tmz.com/2026/12/09/taylor-swift-pregnancy-speculation-new-clues/",
-            "urlToImage": "https://imagez.tmz.com/image/ba/16by9/2026/12/09/ba14f97ff13647ddb7aa79b7eaa53ae5_xl.jpg",
-            "publishedAt": "2026-12-09T17:35:58Z",
-            "content": "Taylor Swift's pregnancy rumors are picking up even more steam ... and now it's reportedly not just her fans dissecting her wardrobe ... her stylist and hair colorist are adding fuel to the speculati… [+1346 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Gameinformer.com"
-            },
-            "author": "Charles Harte",
-            "title": "Twin Peaks The Game Is In Development, With Assistance From David Lynch's Estate - Game Informer",
-            "description": "A retro take on the surreal series is in the works. - Game Informer",
-            "url": "https://gameinformer.com/2026/12/09/twin-peaks-the-game-is-in-development-with-assistance-from-david-lynchs-estate",
-            "urlToImage": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/07/24fc7a61/screenshot_02_intro.jpg.webp",
-            "publishedAt": "2026-12-09T17:31:00Z",
-            "content": "During today's Day of the Devs stream, developer Observer Interactive unveiled an upcoming project: Twin Peaks: The Game. It's a surprising move, given that the last season of Twin Peaks concluded ni… [+1872 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Deadline"
-            },
-            "author": "Justin Kroll",
-            "title": "Leonardo DiCaprio’s Appian Way Signs First Look Deal With Paramount Pictures - Deadline",
-            "description": "Appian Way has signed a first look deal with Paramount Pictures",
-            "url": "http://deadline.com/2026/12/leonardo-dicaprio-appian-paramount-pictures-1237245638/",
-            "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/Title-Appian-Way-Paramount-Pictures-.jpg?w=1024",
-            "publishedAt": "2026-12-09T17:30:00Z",
-            "content": "Paramount Pictures is signing Leonardo DiCaprio his Appian Way banner to a first look deal with plans to move their offices to the Paramount lot.. The deal extends a longtime partnership includes Aca… [+1576 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Variety"
-            },
-            "author": "Matt Donnelly",
-            "title": "Sundance Lineup 2027: Connor Storrie, Amanda Seyfried Head to Boulder - Variety",
-            "description": "The 2027 Sundance Film Festival unveils the lineup for its first year in Boulder, Colorado.",
-            "url": "https://variety.com/2026/film/news/sundance-lineup-2027-connor-storrie-amanda-seyfried-boulder-1236969654/",
-            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/sundance-lineup.jpg?w=1000&h=563&crop=1",
-            "publishedAt": "2026-12-09T17:00:00Z",
-            "content": "Who’s heading to Boulder?\r\nThe Sundance Film Festival unveiled its 2027 programmatic lineup on Wednesday, and with it a list of stars who will grace the event’s first year in its new home in Boulder,… [+14365 chars]"
-        },
-        {
-            "source": {
-                "id": "google-news",
-                "name": "Google News"
-            },
-            "author": "IndieWire",
-            "title": "Sundance 2027 Lineup Includes New Films from Lin-Manuel Miranda, Werner Herzog, India Donaldson, Emily Mortimer, and More - IndieWire",
-            "description": null,
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM2ZpQ1pDTUx1ZkxjOVhwU1A1OFFvRUR5b085eFNmRlRha0cxcXk4RjRpc05hRkFXaGgxblJWVHJneFN2MHpHekg1bEVpWFpjSTdZWVM1WjFnWHVSTTFNNGJENUVGZVpHV3RtUXZZdi1hOXdFNmNUVm1lLUJ0cTZoOGpKS19hOGtZRG1lNzZrVUxnMEtoYjNBM19WZG5xWEJ0eTVCVW8yYXg?oc=5",
-            "urlToImage": null,
-            "publishedAt": "2026-12-09T17:00:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "TODAY"
-            },
-            "author": "Rachel Paula Abrahamson",
-            "title": "Nicky Hilton’s Nanny Ordered the $55 Lobster Salad. Etiquette Experts Are Split on Who Was Rude - TODAY.com",
-            "description": "Nicky Hilton says her former nanny was rude to order a lobster salad from the Ivy. Etiquette experts weigh in on who’s really in the wrong.",
-            "url": "https://www.today.com/food/trends/nicky-hilton-lobster-salad-nanny-etiquette-rcna613679",
-            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/rockcms/2026-12/nicky-hilton-ivy-lobster-salad-2x1-eb-261209-c2319c.jpg",
-            "publishedAt": "2026-12-09T16:51:55Z",
-            "content": "Shake hands, make eye contact, skip the gum. And when Nicky Hilton is buying, maybe skip the lobster.\r\nHilton, 43, laid out those rules on the Nov. 30 episode of The Bossticks, the podcast hosted by … [+6513 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Broadway.com"
-            },
-            "author": "Sophia Rubino",
-            "title": "Dreamgirls Sets October 2027 Opening for New Broadway Revival - Broadway Shows",
-            "description": "The previously announced&nbsp;new Broadway revival of Dreamgirls, directed and choreographed by Camille A. Brown, has dates and a theater. The musical, which features a …",
-            "url": "https://www.broadway.com/buzz/208084/dreamgirls-sets-october-2027-opening-for-new-broadway-revival/",
-            "urlToImage": "https://imaging.broadway.com/images/widescreen-169/w1280/144705-15.png",
-            "publishedAt": "2026-12-09T16:51:32Z",
-            "content": "The previously announced new Broadway revival of Dreamgirls, directed and choreographed by Camille A. Brown, has dates and a theater. The musical, which features a book and lyrics by Tom Eyen and mus… [+1099 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Page Six"
-            },
-            "author": "Jane Herz",
-            "title": "Thomas Markle released from Florida jail ahead of child pornography trial in California - Page Six",
-            "description": "Markle, 82, was released into the custody of the U.S. Marshals in the early hours of Wednesday.",
-            "url": "https://pagesix.com/2026/12/09/celebrity-news/thomas-markle-released-from-florida-jail-ahead-of-child-pornography-trial-in-california/",
-            "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/151543097.jpg?quality=75&strip=all&w=1200",
-            "publishedAt": "2026-12-09T16:49:00Z",
-            "content": "Thomas Markle has been released from the Florida jail where he was being held in the wake of his child pornography charges, Page Six can confirm.\r\nThe 82-year-old was released into U.S. Marshals cust… [+4057 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Page Six"
-            },
-            "author": "Amanda Rubio",
-            "title": "Rita Moreno reveals health struggles, admits she's already planned her funeral - Page Six",
-            "description": "The “West Side Story” actress is set to celebrate her 95th birthday on Friday.",
-            "url": "https://pagesix.com/2026/12/09/celebrity-news/rita-moreno-reveals-health-struggles-admits-shes-already-planned-her-funeral/",
-            "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/151532759_2f4235.jpg?quality=75&strip=all&w=1200",
-            "publishedAt": "2026-12-09T16:38:00Z",
-            "content": "As she approaches her 95th birthday, Rita Moreno isn’t afraid to get candid about the realities of aging.\r\nIn an interview with People published Wednesday, the 94-year-old actress admitted that her k… [+3194 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Page Six"
-            },
-            "author": "Riley Cardoza",
-            "title": "Gwyneth Paltrow admits she made out with Robert Downey Jr. after he ‘won her attention’ from A-lister - Page Six",
-            "description": "The “Avengers: Doomsday” star appeared on Wednesday’s episode of Paltrow’s podcast, leading with the story about them once “sliding lips.”",
-            "url": "https://pagesix.com/2026/12/09/celebrity-news/gwyneth-paltrow-made-out-with-robert-downey-jr-after-he-won-her-attention-from-a-lister/",
-            "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/gwen.jpg?quality=75&strip=all&w=1200",
-            "publishedAt": "2026-12-09T16:35:00Z",
-            "content": "Gwyneth Paltrow and Robert Downey Jr.’s onscreen kiss for the Marvel Cinematic Universe wasn’t their first.\r\nWhen the former co-stars shared their “perfect origin story” on Wednesday’s episode of Pal… [+3821 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Variety"
-            },
-            "author": "Marc Malkin",
-            "title": "Julianne Moore Won’t Perform Her ‘Debut’ Song at Oscars if It’s Nominated: ‘I Cannot Imagine Singing Live Ever’ - Variety",
-            "description": "\"This City May Have Chewed Me Up,\" a song performed by Julianne Moore in \"The Debut,\" is a favorite to receive an Oscar nomination.",
-            "url": "https://variety.com/2026/film/awards/julianne-moore-wont-perform-debut-song-oscars-1236969746/",
-            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/The-Debut-Los-Angeles-Special-Screening-Arrivals-1000.jpg?w=1000&h=563&crop=1",
-            "publishedAt": "2026-12-09T16:15:00Z",
-            "content": "Julianne Moore may sing “This City May Have Chewed Me Up (But It Hasn’t Spit Me Out)” in “The Debut,” but that doesn’t mean she’s jumping at the chance to perform the song at the Oscars if it gets no… [+2113 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "KABC-TV"
-            },
-            "author": null,
-            "title": "Celeste Rivas Hernandez's family files to dismiss wrongful death lawsuit against singer D4vd - ABC7 Los Angeles",
-            "description": "The family of Celeste Rivas Hernandez has filed paperwork to dismiss its wrongful death lawsuit against the singer D4vd.",
-            "url": "https://abc7.com/post/celeste-rivas-hernandezs-family-files-dismiss-wrongful-death-lawsuit-singer-d4vd/20137342/",
-            "urlToImage": "https://cdn.abcotvs.com/dip/images/18936719_042126-kabc-celeste-family-statement-tn-img.jpg?w=1600",
-            "publishedAt": "2026-12-09T16:07:30Z",
-            "content": "LOS ANGELES (KABC) -- The family of Celeste Rivas Hernandez has filed paperwork to dismiss its wrongful death lawsuit against the singer D4vd, who remains in custody and is awaiting trial in connecti… [+2115 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Billboard"
-            },
-            "author": "Hannah Dailey",
-            "title": "Taylor Swift Surprises Academy Women’s Luncheon Guests With Unannounced Appearance: Photos - Billboard",
-            "description": "Taylor Swift unexpectedly attended the Academy Women's Luncheon in Hollywood on Tuesday (Dec. 8). See photos of the star at the event.",
-            "url": "http://www.billboard.com/music/music-news/taylor-swift-unexpected-academy-womens-luncheon-photos-1236400075/",
-            "urlToImage": "https://www.billboard.com/wp-content/uploads/2026/12/taylor-swift-academy-womens-luncheon-2026-billboard-1800.jpg?w=1024",
-            "publishedAt": "2026-12-09T16:00:58Z",
-            "content": "Taylor Swift showed up in style at the Academy Women’s Luncheon in Los Angeles on Tuesday (Dec. 8), making a surprise appearance to mingle with fellow powerful ladies in Hollywood and celebrate the s… [+1833 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Yahoo Entertainment"
-            },
-            "author": "Tom Parfitt",
-            "title": "Justin Timberlake revisits his history with Britney Spears and Janet Jackson in new documentary. Here's what to expect. - Yahoo",
-            "description": "The four-part Apple TV series also explores the singer's rise to fame with NSync, his marriage to Jessica Biel and his 2024 arrest.",
-            "url": "https://www.yahoo.com/entertainment/tv/article/justin-timberlake-revisits-his-history-with-britney-spears-and-janet-jackson-in-new-documentary-heres-what-to-expect-152832537.html",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/3e161356efa8bc0e157e4131640dbe09c261e509839ca11c5d7a91f5f7c8ffbf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-justin-timberlake-doc-2_9651.jpg",
-            "publishedAt": "2026-12-09T16:00:11Z",
-            "content": "Justin Timberlake is the latest pop star to get the documentary treatment, and he's looking back on more than three decades in the spotlight.\r\nIn a new four-part series for Apple TV, the \"SexyBack\" s… [+4095 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Forbes"
-            },
-            "author": "Forbes",
-            "title": "Netflix’s Best New Movie Has A 96% Rotten Tomatoes Audience Score, With A Catch - Forbes",
-            "description": null,
-            "url": "https://www.forbes.com/sites/paultassi/2026/12/09/netflixs-best-new-movie-has-a-96-rotten-tomatoes-audience-score-with-a-catch/",
-            "urlToImage": null,
-            "publishedAt": "2026-12-09T15:53:26Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "InStyle"
-            },
-            "author": "https://www.facebook.com/InStyle",
-            "title": "Travis Kelce Reveals What Gets Taylor Swift So Riled Up That She Drops the F-Bomb - InStyle",
-            "description": "Travis Kelce said during the December 9 episode of his podcast “New Heights,” that Taylor Swift will drop f-bombs over bad referee calls while watching football. Swift didn’t know anything about the sport when she and Travis started dating in 2023.",
-            "url": "https://www.instyle.com/travis-kelce-taylor-swift-f-bombs-football-12360301",
-            "urlToImage": "https://www.instyle.com/thmb/linqldjy-AYX2YZA05LGMPGFink=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/TravisTaylorSocial-ed981fd5f3c0416592d73d56ac693b7d.jpg",
-            "publishedAt": "2026-12-09T15:43:00Z",
-            "content": "Taylor Swift, admittedly, knew pretty much nothing about football before she met and fell in love with now-husband Travis Kelce, who plays tight end for the Kansas City Chiefs. Now, Kelce said on the… [+3039 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "WDSU New Orleans"
-            },
-            "author": "Erin Lowrey",
-            "title": "New Orleans leaders announce new festival following Essence Fest departure - WDSU",
-            "description": "ONYX Festival New Orleans is expected to focus on keeping Black excellence, music and culture in the national spotlight while showcasing New Orleans residents, traditions and talent.",
-            "url": "https://www.wdsu.com/article/new-orleans-essence-festival-replacement-announcement/74652104",
-            "urlToImage": "https://kubrick.htvapps.com/htv-prod/images/3784d2fd-4f08-448b-97be-782e5049b2cd.jpg?crop=1.00xw%3A0.842xh%3B0%2C0&resize=1200%3A*",
-            "publishedAt": "2026-12-09T15:36:00Z",
-            "content": "New Orleans city leaders announced a new festival for the Fourth of July weekend in 2027. \r\nONYX Festival New Orleans is expected to focus on keeping Black excellence, music and culture in the nation… [+5289 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "The Ringer"
-            },
-            "author": null,
-            "title": "The Best Albums of 2026 - The Ringer",
-            "description": "Lots of music was worth celebrating this year—even if it didn’t spend 30 weeks atop the Hot 100",
-            "url": "https://www.theringer.com/2026/12/09/music/best-albums-2026-top-10-charli-xcx-phoebe-bridgers-tinashe",
-            "urlToImage": "https://wp.theringer.com/wp-content/uploads/2026/12/cropped-BestMusic2026_Getty-Ringer-scaled-1.jpg",
-            "publishedAt": "2026-12-09T15:12:14Z",
-            "content": "At just 30 minutes, Charli xcxs eighth studio album and shortest LP to date is over in a flash. Makes sense for a work of art whose guiding ethos is nothings gonna last foreverespecially not art. The… [+2482 chars]"
-        },
-        {
-            "source": {
-                "id": "fox-news",
-                "name": "Fox News"
-            },
-            "author": null,
-            "title": "Presley Gerber boasted of 'last hurrah' in chilling video hours before suspected overdose death - Fox News",
-            "description": "Presley Gerber's final hours appear in a self-recorded video showing him under the influence just before his death at a Santa Monica sober living facility.",
-            "url": "https://www.foxnews.com/entertainment/presley-gerber-boasted-last-hurrah-chilling-video-hours-before-suspected-overdose-death",
-            "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/09/presley-walker-gerber-infinite-icon-visual-memoir.jpg",
-            "publishedAt": "2026-12-09T15:08:10Z",
-            "content": "Presley Gerber's last night at a sober living facility in Santa Monica has been revealed in \"TMZ Investigates: Presley Gerber: Final Hours, Last Words.\"\r\nTMZ executive producers Harvey Levin and Char… [+4272 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Variety"
-            },
-            "author": "Jennifer Maas",
-            "title": "Ben Affleck, Matt Damon’s Artists Equity to Produce Dunkin’ Donuts Series on Food Network (EXCLUSIVE) - Variety",
-            "description": "Ben Affleck and Matt Damon are producing a new Food Network TV series that goes behind the scenes at one of their favorite brands: Dunkin'.",
-            "url": "https://variety.com/2026/tv/news/dunkin-donuts-tv-show-ben-affleck-matt-damon-food-network-1236969335/",
-            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/Dunkin-Donuts-Dan-the-Donut-Man.jpg?w=1000&h=563&crop=1",
-            "publishedAt": "2026-12-09T15:00:00Z",
-            "content": "Ben Affleck and Matt Damon‘s company is producing a new Food Network TV series that goes behind the scenes at one of their favorite brands: Dunkin’.\r\nProduced by the Massachusetts natives’ Artists Eq… [+2428 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Page Six"
-            },
-            "author": "Ian Mohr",
-            "title": "Alex Cooper ‘seething’ over Sofia Franklyn’s Netflix deal — that has power agent caught in the middle: sources - Page Six",
-            "description": "After Sofia Franklyn sold her book, “Daddy Issues” to Netflix, sources tell Page Six Hollywood that Cooper and her CEO hubby Matt Kaplan were “losing their minds over the deal&#82…",
-            "url": "https://pagesix.com/2026/12/09/hollywood/sofia-franklyns-big-money-netflix-deal-has-alex-cooper-seething-and-top-power-agent-caught-in-the-middle/",
-            "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/newspress-collage-8q7zziah6-1796822675067.jpg?quality=75&strip=all&1796804731&w=1200",
-            "publishedAt": "2026-12-09T14:45:00Z",
-            "content": "Is Alex Cooper “unwell” over Sofia Franklyn‘s upcoming movie deal about their breakup? Depends who you ask! \r\nAfter Franklyn sold her book, “Daddy Issues” a tell-all about her former podcasting partn… [+5092 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "MusicRadar"
-            },
-            "author": "Ben Rogerson",
-            "title": "Michael McDonald went from banning his son from playing the original Grand Theft Auto to making a song with him and Justice for GTA VI: “It turned out that he was right” - MusicRadar",
-            "description": "“He was always trying to get me to get further involved,” says McDonald senior",
-            "url": "https://www.musicradar.com/artists/michael-mcdonald-went-from-banning-his-son-from-playing-the-original-grand-theft-auto-to-making-a-song-with-him-and-justice-for-gta-vi-it-turned-out-that-he-was-right",
-            "urlToImage": "https://cdn.mos.cms.futurecdn.net/rC9RLXKWr4aU6cLvV2rUuk-1200-80.jpg",
-            "publishedAt": "2026-12-09T14:42:36Z",
-            "content": "Thanks to Starting From Zero, his collaboration with Justice, Michael McDonald has become one of the faces of Grand Theft Auto 6s soundtrack. The game didnt always figure so positively in his life, t… [+5167 chars]"
-        },
-        {
-            "source": {
-                "id": "google-news",
-                "name": "Google News"
-            },
-            "author": "Denver7",
-            "title": "Mountain lion spotted in Boulder apartment stairwell one day after CPW warned of increased activity - Denver7",
-            "description": null,
-            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd3B5WHhOSFJtMktFNlJlN1A5LTMxZlA2RE9pdXdVRHJBU0IzRVMxNVA1Y3dTbjRRekZtS2l1dlZTYnoxdTVob1RDdDl3alZhaUdzVlFRWHhRbGtnM2p4WUV4TkRpdU12cTN3TE8wRFVWLVlaUk9ZaXNtMGt2aE1ObE1mcmRUT2w3M2h2aUpFSTBWRDI1UFVYallJVFhQc0l4enF1Tlh6dWc2bDBicjNaYlEzT0RHLWtUWlF4MHF1QW1GbzYyYUxDNzY0UG03ZTZf?oc=5",
-            "urlToImage": null,
-            "publishedAt": "2026-12-09T14:39:13Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Fox Business"
-            },
-            "author": "Bradford Betz",
-            "title": "Music video network Vevo shutting down in 2027 as Sony, Universal take ad sales in-house - Fox Business",
-            "description": "Vevo will execute a phased wind-down through the first quarter of 2027 as co-owners Sony Music Group and Universal Music Group bring its advertising sales and video operations in-house.",
-            "url": "https://www.foxbusiness.com/media/vevo-shutting-down-2027-sony-universal-ad-sales",
-            "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/vevo-10-year-anniversary.jpg?ve=1&tl=1",
-            "publishedAt": "2026-12-09T14:33:00Z",
-            "content": "Music video network Vevo is shutting down after 17 years in business, with record labels Sony Music and Universal Music Group preparing to take over its video operations and sales early next year.\r\nI… [+2068 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Page Six"
-            },
-            "author": "Jolie Zenna",
-            "title": "Jessica Biel makes raunchy sex life confession about her and Justin Timberlake’s early dating days - Page Six",
-            "description": "“We had a lot of fun,” Biel gushed of her and the singer’s early days.",
-            "url": "https://pagesix.com/2026/12/09/entertainment/jessica-biel-makes-raunchy-sex-life-confession-about-her-and-justin-timberlakes-early-dating-days/",
-            "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/151525604.jpg?quality=75&strip=all&w=1200",
-            "publishedAt": "2026-12-09T14:28:00Z",
-            "content": "Get your sexy on. \r\nJessica Biel expected only a sexual relationship with Justin Timberlake when they first met in the early 2000s.\r\n“At the time, I was not thinking about, ‘Oh look, I’m a grounding … [+4576 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Hollywood Reporter"
-            },
-            "author": "David Rooney, Jon Frosch, Richard Lawson, Sheri Linden",
-            "title": "The Hollywood Reporter Critics Pick the Best Films of 2026 - The Hollywood Reporter",
-            "description": "A powerful New York crime thriller, an intimate epic about an experimental elder-care facility and the mighty return of a marauding monster are among THR film reviewers’ favorites of the year.",
-            "url": "http://www.hollywoodreporter.com/lists/best-movies-2026/",
-            "urlToImage": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/23rev_bestof26_film_online-SPLASH-2026.jpg?w=1440&h=810&crop=1",
-            "publishedAt": "2026-12-09T14:15:00Z",
-            "content": "At pretty much any point over the past year, there has been hand-wringing about the future of cinema nowhere more so than in Hollywood, where the pain of watching two legacy studios, Paramount and Wa… [+13287 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Vulture"
-            },
-            "author": "Anthony Jeselnik",
-            "title": "The Best Novels of 2026, According to Anthony Jeselnik - Vulture",
-            "description": "Comedian Anthony Jeselnik reads a lot of novels every year. Here are his picks for the ten best of 2026 — the year he became a ‘full-blown reading influencer.’",
-            "url": "http://www.vulture.com/article/anthony-jeselnik-best-novels-2026.html",
-            "urlToImage": "https://pyxis.nymag.com/v1/imgs/582/50b/a538398cdcbebb04e364f408f9d4338494-YIC-lede-2026-anthonys-novels-04.1x.rsocial.w1200.jpg",
-            "publishedAt": "2026-12-09T14:06:42Z",
-            "content": "Since publishing my first top-ten-novels-of-the-year list with Vulture in December 2025, Ive become a hot-shit full-blown reading influencer. I started Jeselnik Book Club in January with the goal of … [+14386 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Variety"
-            },
-            "author": "Jordan Moreau",
-            "title": "‘Sonic the Hedgehog 4’ Trailer: Amy Rose Joins the Team as They Travel Through Time and Fight Metal Sonic - Variety",
-            "description": "The 'Sonic the Hedgehog 4' trailer introduces Amy Rose and Metal Sonic as they travel through time with Sonic, Shadow, Knuckles and Tails.",
-            "url": "https://variety.com/2026/film/news/sonic-hedgehog-4-trailer-amy-rose-metal-sonic-time-travel-1236968688/",
-            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/sonic.jpg?w=1000&h=563&crop=1",
-            "publishedAt": "2026-12-09T14:06:00Z",
-            "content": "Sonic the Hedgehog is speeding back into the theaters with the first trailer for the video game franchise’s fourth movie, which introduces a key character from the games.\r\nKristen Bell joins “Sonic t… [+1725 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Variety"
-            },
-            "author": "Daniel D'Addario",
-            "title": "‘Blue Is the Warmest Colour’ Reunion: How Léa Seydoux and Adèle Exarchopoulos Overcame the Director’s ‘Psychological Harassment’ and the Campaign to Silence Them - Variety",
-            "description": "'Blue Is the Warmest Color' stars Léa Seydoux and Adèle Exarchopoulos reunite to discuss how they survived on-set harassment from their director.",
-            "url": "https://variety.com/2026/film/features/lea-seydoux-adele-exarchopoulos-blue-is-the-warmest-colour-harassment-1236966506/",
-            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/Lea-Seydoux-Adele-Exarchopoulos-Actors-on-Actors.jpg?crop=0px%2C99px%2C1200px%2C676px&resize=1000%2C563",
-            "publishedAt": "2026-12-09T14:00:00Z",
-            "content": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel, starting at 4 p.m. ET.\r\n… [+12220 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Rogerebert.com"
-            },
-            "author": null,
-            "title": "The Ten Best Films of 2026 - Roger Ebert",
-            "description": "From Marys to Maddies to Minions, 2026 was an incredible year for movies.",
-            "url": "https://www.rogerebert.com/features/the-ten-best-films-of-2026",
-            "urlToImage": "https://www.rogerebert.com/wp-content/uploads/2026/12/Untitled-Design.png",
-            "publishedAt": "2026-12-09T14:00:00Z",
-            "content": "To say that 2026 was a surprising year for movies would be the understatement of the decade. In a decade so far plagued by the pandemic’s knock-on effects on multiplexes (theater closures, rising tic… [+18436 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Playbill.com"
-            },
-            "author": "",
-            "title": "Long-Awaited Dreamgirls Broadway Revival Will Arrive at the Broadhurst in 2027 - Playbill",
-            "description": "Camille A. Brown will direct and choreograph the revival of the groundbreaking musical following a Black girl group.",
-            "url": "https://playbill.com/article/long-awaited-dreamgirls-broadway-revival-will-arrive-at-the-broadhurst-in-2027",
-            "urlToImage": "https://assets.playbill.com/editorial/_facebookOpenGraph/DSC_5906.jpg",
-            "publishedAt": "2026-12-09T13:59:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Rolling Stone"
-            },
-            "author": "Andy Greene",
-            "title": "Michael McDonald Can't Believe He's Part of 'GTA VI': 'Closest Thing to a Hit I've Had in a While' - Rolling Stone",
-            "description": "Michael McDonald breaks down his collaboration with Justice for 'Starting From Zero' from the soundtrack to 'Grand Theft Auto VI.'",
-            "url": "http://www.rollingstone.com/music/music-features/michael-mcdonald-interview-song-in-grand-theft-auto-game-1235672177/",
-            "urlToImage": "https://www.rollingstone.com/wp-content/uploads/2026/12/michael-mcdonald-on-GTA-VI.jpg?w=1600&h=900&crop=1",
-            "publishedAt": "2026-12-09T13:30:00Z",
-            "content": "Michael McDonald is a man of many talents, but he’s almost completely hopeless when it comes to video games. “I remember when [the James Bond game] 007 came out on whatever format that was,” he tells… [+16259 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "/FILM"
-            },
-            "author": "Jeremy Smith",
-            "title": "Official Avengers: Doomsday Clip Offers A New Look At Gambit, Beast, And More X-Men - SlashFilm",
-            "description": "The latest official clip from Avengers: Doomsday shows us some of our heroes hanging out together in a digital wasteland.",
-            "url": "https://www.slashfilm.com/2340585/avengers-doomsday-clip-gambit-beast-x-men/",
-            "urlToImage": "https://www.slashfilm.com/img/gallery/avengers-doomsdays-second-official-clip-offers-a-new-look-at-gambit-beast-and-more-x-men/l-intro-1796821355.jpg",
-            "publishedAt": "2026-12-09T13:21:38Z",
-            "content": "The opening composition of Nightcrawler (Alan Cumming), Cyclops (James Marsden), Gambit (Channing Tatum), Beast (Kelsey Grammer) and Mystique (Rebecca Romijn) is slop (not, per Kevin Feige, of the AI… [+933 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Rolling Stone"
-            },
-            "author": "Rolling Stone",
-            "title": "The 25 Best Country and Americana Albums of 2026 - Rolling Stone",
-            "description": "The 25 best country and Americana albums of 2026, including Billy Strings, Miranda Lambert, Ella Langley, Kacey Musgraves, Ashley Monroe, and more.",
-            "url": "http://www.rollingstone.com/music/music-country-lists/best-country-albums-of-2026-1235657585/",
-            "urlToImage": "https://www.rollingstone.com/wp-content/uploads/2026/11/Best-Country.jpg?w=1600&h=900&crop=1",
-            "publishedAt": "2026-12-09T13:00:00Z",
-            "content": "It seems like weve been saying it for years, but 2026 was truly the year country music reigned supreme. It took over the national conversation and the pop charts via a little song about a jealous nig… [+20470 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "PEOPLE"
-            },
-            "author": "Julie Mazziotta",
-            "title": "Kylie Kelce Pushes Back After Jason Kelce Tells Her to ‘Take Off’ a Piece of Clothing for His Podcast - Yahoo",
-            "description": "The miscommunication between the married couple of eight years can be blamed on the Cleveland Browns",
-            "url": "https://people.com/kylie-kelce-pushes-back-after-jason-kelce-tells-her-take-off-clothing-for-podcast-12359830",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/5ebba7acc3b50e140d710178f6819df72a0560f75bd2045e9c10e698b7343d26/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F95df33948bb517f9b5de7c4e4b33cc46.jpg",
-            "publishedAt": "2026-12-09T12:58:56Z",
-            "content": "NEED TO KNOW\r\n<ul><li>Jason Kelce called wife Kylie Kelce during New Heights to request a video involving a cardboard cutout gag\r\n</li><li>Kylie corrected Jason's awkward phrasing, leading to laughte… [+3124 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "The A.V. Club"
-            },
-            "author": null,
-            "title": "Minor royals: Only Murders In The Building guest-star power rankings, week 1 - A.V. Club",
-            "description": "Minor royals: Only Murders In The Building guest-star power rankings, week 1",
-            "url": "https://www.avclub.com/only-murders-in-the-building-season-6-guest-star-power-rankings",
-            "urlToImage": "https://www.avclub.com/wp-content/uploads/2026/12/08/MixCollage-08-Dec-2026-04-26-PM-2384.jpg",
-            "publishedAt": "2026-12-09T12:00:00Z",
-            "content": "Season six of Only Murders In The Buildingshakes the comedic whodunit up by ditching a critical piece of the show: The building the murders happen in. Instead of solving a crime on their turf, this t… [+5037 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Pitchfork"
-            },
-            "author": "Jazz Monroe",
-            "title": "Barack Obama’s Songs of 2026: Tinashe, Ratboys, Kelela - Pitchfork",
-            "description": "D’Angelo, Rostam, and the Strokes also get the seal of approval",
-            "url": "https://pitchfork.com/story/barack-obamas-songs-of-2026-tinashe-ratboys-kelela/",
-            "urlToImage": "https://media.pitchfork.com/photos/6b193e895a20114930159b02/16:9/w_1280,c_limit/obama-2026-playlist.jpg",
-            "publishedAt": "2026-12-09T11:56:24Z",
-            "content": "Cratedigger-in-chief Barack Obama has reaffirmed his policy to like a bit of everything, really, with a best-of-26 music list that includes perennial 44 favorites Mitski and Bruce Springsteen, as wel… [+1691 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Yahoo Entertainment"
-            },
-            "author": "Jasmine Andersson",
-            "title": "Girl, 11, walks right past a mountain lion without realizing it: 'I was thinking about Pokémon cards' - Yahoo",
-            "description": "Security footage shows the big cat watching the schoolgirl from behind a neighbor's bushes, prompting a city safety alert.",
-            "url": "https://www.yahoo.com/news/us/article/girl-11-walks-right-past-a-mountain-lion-without-realizing-it-i-was-thinking-about-pokemon-cards-115327695.html",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/4c017a949fd88189813959e636b8367fb3af58d62c07c66de04b522730d1bac1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Ftasia-roberts-mountain-lion-lead_8257.jpg",
-            "publishedAt": "2026-12-09T11:53:27Z",
-            "content": "A video has captured the nail-biting moment when a mountain lion was just feet away from a schoolgirl in the California suburbs without the 11-year-old noticing.\r\nThe student, named Eden, was walking… [+1791 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Variety"
-            },
-            "author": "Rebecca Rubin",
-            "title": "‘The Avengers,’ ‘9 to 5’ and ‘Finding Nemo’ Among 25 Movies Added to National Film Registry for Preservation - Variety",
-            "description": "Marvel's \"The Avengers,\" Dolly Parton's \"9 to 5,\" Pixar's \"Finding Nemo\" and \"Batman\" are among the 25 films selected for the National Film Registry.",
-            "url": "https://variety.com/2026/film/news/national-film-registry-avengers-finding-nemo-1236969039/",
-            "urlToImage": "https://variety.com/wp-content/uploads/2026/12/MCDAVEN_EC045.jpg?w=1000&h=563&crop=1",
-            "publishedAt": "2026-12-09T10:00:00Z",
-            "content": "Marvel’s original team-up adventure “The Avengers,” Dolly Parton, Jane Fonda and Lily Tomlin’s workplace comedy “9 to 5” and Pixar’s animated “Finding Nemo” are among this year’s group of 25 films se… [+2886 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "ARTnews"
-            },
-            "author": "Alex Greenberger",
-            "title": "Netflix’s Basquiat Documentary Doesn’t Want You to Know the Full Truth - ARTnews.com",
-            "description": "A new Netflix documentary about Basquiat, 'Jean-Michel,' has an estate-approved narrative.",
-            "url": "https://www.artnews.com/art-news/reviews/netflix-basquiat-documentary-jean-michel-review-1234809894/",
-            "urlToImage": "https://www.artnews.com/wp-content/uploads/2026/12/AAAAQQzIDGCf6yIt38iMAwVaJJQSj8_zhhqhNqgPfeTzV2vhKjWMZqZbxbREQgSzYguPTBbnwBJA5XL6JVJvQtvDkAl5BvuE5aXqkfWiJ-3sp1HrtNkt21ooVo35DdrMTC9YANJrLNCmHuegpR_r46vOlVSz.jpg?w=1024",
-            "publishedAt": "2026-12-09T10:00:00Z",
-            "content": "A retrospective at the Whitney Museum would typically be a cause for celebration for any artist. But in 1991, as the Whitney prepared to open a survey for Jean-Michel Basquiat, the artist’s father, G… [+7930 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "The-independent.com"
-            },
-            "author": "Lauren Morris",
-            "title": "Netflix’s Pride and Prejudice has torn fans apart with Mrs Bennet and her new ending - The Independent",
-            "description": "Mrs Bennet gets a hero’s rewrite in Netflix’s new ‘Pride and Prejudice’ adaptation – but is it long-awaited literary justice or an insult to Austen? Lauren Morris looks at Olivia Colman’s star turn as the controversial character",
-            "url": "https://www.the-independent.com/arts-entertainment/tv/features/pride-and-prejudice-mrs-bennet-new-ending-b3099382.html",
-            "urlToImage": "https://static.the-independent.com/2026/12/02/11/41/7133827-library.jpg?trim=0,53,0,473&width=1200&height=800&crop=1200:800",
-            "publishedAt": "2026-12-09T09:25:00Z",
-            "content": "There are few things that divide the British public like a Pride and Prejudice adaptation. Jane Austen purists raged about how Keira Knightley and Matthew Macfadyens 2005 film deviated from the sourc… [+7371 chars]"
         }
     ]
 }
