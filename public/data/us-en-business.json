@@ -1,7 +1,683 @@
 {
     "status": "ok",
-    "totalResults": 331,
+    "totalResults": 346,
     "articles": [
+        {
+            "source": {
+                "id": "cnn",
+                "name": "CNN"
+            },
+            "author": "Hanna Park, Karina Tsui",
+            "title": "Tails of two planes collide at JFK airport, officials say - CNN",
+            "description": "The tails of two aircraft collided on a taxiway at New York’s John F. Kennedy International Airport overnight, leaving three people with minor injuries, authorities said early Tuesday.",
+            "url": "https://www.cnn.com/2026/12/15/us/jfk-airport-plane-collision-hnk",
+            "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/still-23244658-7501-478999999999-thumb-20261215081201619.jpg?c=16x9&q=w_800,c_fill",
+            "publishedAt": "2026-12-15T07:04:59Z",
+            "content": "The tails of two aircraft collided on a taxiway at New Yorks John F. Kennedy International Airport overnight, leaving three people with minor injuries, authorities said early Tuesday.\r\nPort Authority… [+2276 chars]"
+        },
+        {
+            "source": {
+                "id": "associated-press",
+                "name": "Associated Press"
+            },
+            "author": "Charlotte Graham-McLay",
+            "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores - AP News",
+            "description": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company’s effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of…",
+            "url": "https://apnews.com/article/woolworths-cyberattack-bunnings-australia-customer-data-hackers-40cfabe0729ebd9aa6aef460ac64d43b",
+            "urlToImage": "https://dims.apnews.com/dims4/default/10d84f9/2147483647/strip/true/crop/6448x4299+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fcd%2Fc4%2F0146e9370be4404cfc5e3e5902bb%2Fd5f08bca7cc04034a5895896b91d95b3",
+            "publishedAt": "2026-12-15T05:31:00Z",
+            "content": "WELLINGTON, New Zealand (AP) Australian shoppers are facing empty shelves at the countrys biggest grocery store chain a week after cyberattacks targeting Woolworths exposed customer data and wrought … [+3973 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Financial Times"
+            },
+            "author": null,
+            "title": "State Street explores deals for UBS businesses - Financial Times",
+            "description": "US lender weighs making approach as Swiss bank considers options to reduce its exposure to tougher capital rules",
+            "url": "https://www.ft.com/content/304ef6b2-c945-471b-87a0-f7ad7a916e64?syn-25a6b1a6\\\\u003d1",
+            "urlToImage": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F088c5a57-9a85-492a-a77a-714609e22b5c.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
+            "publishedAt": "2026-12-15T05:06:19Z",
+            "content": "Then $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial."
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": "CNBC",
+            "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO - CNBC",
+            "description": null,
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RNnpEMmd5RHpzNTFsRDVoZHg4ZEJDRjJ0MWhNX0cxSlBUQkVJOEJnYUNHNVFLRDB2WU13NVQ2bXZ1MlJjaGZCREZsMWRlTDVKUmZvektXNkFySkhoYWNYYmpPOWNaWm9hRHZQN1Z0MFVnNGxvMlhyTtIBfkFVX3lxTE5jQ2hGa0tvdFU0ek9oa1RIWUdKQ2RSbEVwUy1UTFlLRVRHNVpjSmtQaXgtSWdTQm9HWndwc0d1VDlNWXpxTEF0X3c0cVVlS3pkX0dNc3NKUmgxNWRrX05qSVFqaWEtdGRWMTRaRTN6YjFzUmJ3TFZQU1g0R3Fqdw?oc=5",
+            "urlToImage": null,
+            "publishedAt": "2026-12-15T04:29:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": "associated-press",
+                "name": "Associated Press"
+            },
+            "author": "Josh Funk",
+            "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ - AP News",
+            "description": "Warren Buffett’s will spells out that his wife will receive $100 million and his three kids will each get $20 million, but the billionaire also set aside money for all the longtime employees at Berkshire Hathaway headquarters. Buffett’s assistant Debbie Bosan…",
+            "url": "https://apnews.com/article/warren-buffett-berkshire-hathaway-will-inheritance-philanthropy-5d71aa2f48b47100e920600e673c1eae",
+            "urlToImage": "https://dims.apnews.com/dims4/default/6fda36f/2147483647/strip/true/crop/4854x3236+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F29%2F05%2Facfa3bd40b14fe7a60ba558bf2e8%2Fa381d8433e26409c94438df635489f9e",
+            "publishedAt": "2026-12-15T03:19:00Z",
+            "content": "OMAHA, Neb. (AP) Warren Buffett s will spells out that his wife will receive $100 million and his three kids will each get $20 million, but the billionaire also set aside money for all the longtime e… [+7896 chars]"
+        },
+        {
+            "source": {
+                "id": "bloomberg",
+                "name": "Bloomberg"
+            },
+            "author": "Nasteho Said",
+            "title": "RBA Sold About 36 Tons of Gold, a Bit Under Half of Holdings - Bloomberg",
+            "description": "Australia’s central bank offloaded about 36 metric tons of gold in recent months, a little under half of its holdings, marking its first sale in almost 30 years.",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings",
+            "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ir7zr06Xh7cA/v0/1200x800.jpg",
+            "publishedAt": "2026-12-15T03:11:00Z",
+            "content": "Australias central bank offloaded about 36 metric tons of gold in recent months, a little under half of its holdings, marking its first sale in almost 30 years.\r\nThe Reserve Bank allocated the sale p… [+378 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "BBC News"
+            },
+            "author": null,
+            "title": "First major redesign of Euro banknotes revealed - BBC",
+            "description": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
+            "url": "https://www.bbc.com/news/articles/cxdd1v8p9844o",
+            "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/1f52/live/5c6293a0-f812-11f1-8073-15395a926516.jpg",
+            "publishedAt": "2026-12-15T02:21:05Z",
+            "content": "It flows down a waterfall on the 10 and makes its way through a valley, plain and wetland. Water arrives at a coastline and runs into the sea on the 200, where it is evaporated into a cloud to contin… [+139 chars]"
+        },
+        {
+            "source": {
+                "id": "the-wall-street-journal",
+                "name": "The Wall Street Journal"
+            },
+            "author": "Marcus Weisgerber",
+            "title": "Exclusive | General Atomics to Reopen Reaper Drone Production After U.S. Losses in Iran War - WSJ",
+            "description": "The defense and tech company plans a $600 million investment, betting on new Pentagon orders",
+            "url": "https://www.wsj.com/politics/national-security/general-atomics-to-reopen-reaper-drone-production-after-u-s-losses-in-iran-war-35a4ea2e",
+            "urlToImage": "https://images.wsj.net/im-80436857/social",
+            "publishedAt": "2026-12-15T01:32:00Z",
+            "content": "General Atomics has quietly taken steps to reopen its dormant MQ-9 Reaper production line in San Diego, as the company bets on a flurry of new military orders to repair and replace dozens of the \r\ndr… [+669 chars]"
+        },
+        {
+            "source": {
+                "id": "business-insider",
+                "name": "Business Insider"
+            },
+            "author": "Charles Rollet",
+            "title": "Surge AI is winding down its sales to Chinese companies - Business Insider",
+            "description": "Amid national security concerns from Congress, Surge AI and Mercor are curbing their business in supplying training data to Chinese AI companies.",
+            "url": "https://www.businessinsider.com/surge-ai-scales-back-china-work-us-data-backlash-2026-12#article",
+            "urlToImage": "https://i.insider.com/6b2086462c53415359496975?width=1200&format=jpeg",
+            "publishedAt": "2026-12-15T01:03:00Z",
+            "content": "Surge AI is winding down its sales to the China market, a spokesperson told Business Insider.\r\nThe AI training startup was one of the US tech startups under scrutiny by lawmakers for selling data to … [+2737 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Atlanta Journal Constitution"
+            },
+            "author": "Amy Wenk",
+            "title": "Georgia agriculture department says it will not enforce federal hemp ban - The Atlanta Journal-Constitution",
+            "description": "The Georgia Department of Agriculture said it will continue to administer and enforce its less restrictive state hemp laws after federal ban goes into effect.",
+            "url": "https://www.ajc.com/business/2026/12/georgia-agriculture-dept-not-enforcing-federal-hemp-ban/",
+            "urlToImage": "https://images.ajc.com/resizer/v2/25YH4FVI7BC2ZEDK6IVSUGN4FI.JPG?auth=87a8dd6721c36fdfce04c0783f930d5719b7b1c66ac2736e89dee17c34472070&width=1200&height=630&smart=true",
+            "publishedAt": "2026-12-15T00:31:23Z",
+            "content": "On Friday, new federal restrictions took effect that essentially banned hemp-derived THC and many CBD products, such as drinks and gummies, which have become a big business in Georgia and popular wit… [+5363 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Stocktwits.com"
+            },
+            "author": "Anan Ashraf",
+            "title": "ORCL Pares Some After-Hours Gains On Heavy Capex, Rising Debt: CFO Warns Margins Will Face Near-Term Pressure Despite Strong Demand - Yahoo Finance",
+            "description": "The debt-fueled hyperscaler company’s operating cash flow rose 210% to $6.4 billion in the quarter, but free cash flow was negative $24.4 billion after CapEx of roughly $31 billion.",
+            "url": "https://stocktwits.com/news-articles/markets/equity/orcl-pares-some-after-hours-gains-on-heavy-capex-rising-debt-cfo-warns-margins-will-face-near-term-pressure-despite-strong-demand/cN5UjhWRaGG",
+            "urlToImage": "https://news.stocktwits-cdn.com/large_Getty_Images_2234666246_5f7b2bda7e.jpg",
+            "publishedAt": "2026-12-15T00:07:00Z",
+            "content": "Shares of Oracle (ORCL) rose as much as 3% in after-hours trading on Monday before paring gains after the company reported fiscal second-quarter results that beat expectations on revenue and adjusted… [+4596 chars]"
+        },
+        {
+            "source": {
+                "id": "wired",
+                "name": "Wired"
+            },
+            "author": "Kate Taylor",
+            "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It - WIRED",
+            "description": "After weeks of outrage, Chipotle has ditched a new clamshell grill design that has been an uncontroversial staple of McDonald’s, Chili’s, and other fast-food restaurants for years.",
+            "url": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/",
+            "urlToImage": "https://media.wired.com/photos/6b2060bcccf851cd388bb2ef/191:100/w_1280,c_limit/Chipotle-Has-New-Grills-Business-173671209.jpg",
+            "publishedAt": "2026-12-14T23:36:00Z",
+            "content": "Then, in the comments, an allegation emerged that would propel the new grills to viral infamy.\r\nYou glossed over the actual worst part, niqoflous wrote. Teflon.\r\nTo keep chicken from sticking to the … [+2845 chars]"
+        },
+        {
+            "source": {
+                "id": "bloomberg",
+                "name": "Bloomberg"
+            },
+            "author": "Ruth Carson, Masaki Kondo, Faseeh Mangi",
+            "title": "AI Boom Turns the US Currency Into 'Technodollar' With New Risks - Bloomberg",
+            "description": "Asia’s AI riches are creating a modern-day equivalent of the petrodollar — and a potential source of trouble for the US currency.",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-14/ai-boom-turns-the-us-currency-into-technodollar-with-new-risks",
+            "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ir81hWF1Bka0/v1/1200x800.jpg",
+            "publishedAt": "2026-12-14T23:30:00Z",
+            "content": "Asias AI riches are creating a modern-day equivalent of the petrodollar and a potential source of trouble for the US currency.\r\nJust as Gulf oil wealth helped cement the dollars global dominance in t… [+155 chars]"
+        },
+        {
+            "source": {
+                "id": "associated-press",
+                "name": "Associated Press"
+            },
+            "author": "Bernard Condon",
+            "title": "Trump’s media firm shifts focus again, this time to nuclear fusion, after huge drop in stock - AP News",
+            "description": "President Donald Trump's media company has won shareholder approval for a deal to diversify into yet another business — nuclear fusion. The vote to merge Trump Media & Technology with TAE Technologies follows several other ventures to lift the stock of the pa…",
+            "url": "https://apnews.com/article/truth-social-trump-tae-nuclear-fusion-merger-cee2f3967c775527dfe54506ab1c34a2",
+            "urlToImage": "https://dims.apnews.com/dims4/default/874172c/2147483647/strip/true/crop/3335x2223+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F92%2Fd1%2Fc98e9baef389046da4c8dc5f4162%2F59b9c2af4bad420eacd4c3db8eba1e23",
+            "publishedAt": "2026-12-14T23:27:00Z",
+            "content": "NEW YORK (AP) President Donald Trumps media company has tried its hand at a half dozen businesses after floundering as a rival to Facebook and X. Its about to pull off another makeover, this time as … [+2448 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "NPR"
+            },
+            "author": "Wailin Wong",
+            "title": "What does CVS breakup say about the state of U.S. healthcare? - NPR",
+            "description": "After spending billions of dollars to become a healthcare empire, CVS now wants to split its retail pharmacy from its health insurance side. What does it say about the state of U.S. healthcare?",
+            "url": "https://www.npr.org/2026/12/14/nx-s1-6068140-e1/what-does-cvs-breakup-say-about-the-state-of-u-s-healthcare",
+            "urlToImage": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+            "publishedAt": "2026-12-14T22:40:56Z",
+            "content": "TranscriptSCOTT DETROW, HOST: \r\n CVS wants to break itself up. It spent billions of dollars turning itself into a healthcare empire. Now it plans on splitting its retail pharmacy from its health insu… [+4205 chars]"
+        },
+        {
+            "source": {
+                "id": "cnn",
+                "name": "CNN"
+            },
+            "author": "Marshall Cohen",
+            "title": "12 Republican states join Trump critics to sue administration over prediction markets - CNN",
+            "description": "A dozen Republican-run states teamed up with staunch critics of President Donald Trump to sue his administration on Monday, claiming that new federal regulations for prediction markets “unlawfully” permit sports-betting on the platforms.",
+            "url": "https://www.cnn.com/2026/12/14/politics/trump-prediction-markets-republicans",
+            "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2290645805.jpg?c=16x9&q=w_800,c_fill",
+            "publishedAt": "2026-12-14T22:23:21Z",
+            "content": "A dozen Republican-run states teamed up with staunch critics of President Donald Trump to sue his administration on Monday, claiming that new federal regulationsfor prediction markets unlawfully perm… [+4531 chars]"
+        },
+        {
+            "source": {
+                "id": "the-verge",
+                "name": "The Verge"
+            },
+            "author": "Andrew J. Hawkins",
+            "title": "Kodiak launches daily driverless freight runs in Texas - The Verge",
+            "description": "Kodiak AI has removed human safety drivers from its semitrucks, launching daily driverless freight operations for Ikea between Dallas and Houston, Texas.",
+            "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+            "publishedAt": "2026-12-14T22:00:00Z",
+            "content": "<ul><li></li><li></li><li></li></ul>\r\nAfter four years of supervised testing, the autonomous trucking startup has pulled human safety drivers from overnight semitruck routes between Dallas and Housto… [+4722 chars]"
+        },
+        {
+            "source": {
+                "id": "bloomberg",
+                "name": "Bloomberg"
+            },
+            "author": "Jennifer A Dlouhy",
+            "title": "Nvidia’s Huang Invited to Trump G20 Dinner But Won’t Attend - Bloomberg",
+            "description": "Nvidia Corp. Chief Executive Officer Jensen Huang will not attend a Monday dinner at the Group of 20 summit in Florida with President Donald Trump, though he was invited to the event, according to people familiar with the matter.",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-14/nvidia-s-huang-will-not-attend-dinner-with-trump-at-g20-summit",
+            "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i7MOJ75Rx_XU/v1/1200x800.jpg",
+            "publishedAt": "2026-12-14T21:59:55Z",
+            "content": "Nvidia Corp. Chief Executive Officer Jensen Huang will not attend a Monday dinner at the Group of 20 summit in Florida with President Donald Trump, though he was invited to the event, according to pe… [+168 chars]"
+        },
+        {
+            "source": {
+                "id": "the-wall-street-journal",
+                "name": "The Wall Street Journal"
+            },
+            "author": "Katherine Hamilton",
+            "title": "Stellantis to Idle Nine Plants to Realign North American Inventory - WSJ",
+            "description": "The maker of Chrysler, Jeep and Maserati vehicles said the goal of its moves is to reduce inventories and improve efficiency",
+            "url": "https://www.wsj.com/business/stellantis-will-idle-nine-plants-to-realign-north-american-inventory-b55e2b1a",
+            "urlToImage": "https://images.wsj.net/im-31524878/social",
+            "publishedAt": "2026-12-14T21:46:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": "bloomberg",
+                "name": "Bloomberg"
+            },
+            "author": "Elena Eisenstadt",
+            "title": "Cloudflare Signs $8.6 Billion Computing Deal With Top AI Lab - Bloomberg",
+            "description": "Cloudflare Inc. said it signed a seven-year deal worth more than $8.6 billion with a leading US-based AI company for computing infrastructure, marking its first agreement to dedicate hardware capacity to a single customer.",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
+            "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ikthX29HLixA/v0/1200x800.jpg",
+            "publishedAt": "2026-12-14T21:24:29Z",
+            "content": "Cloudflare Inc. said it signed a seven-year deal worth more than $8.6 billion with a leading US-based AI company for computing infrastructure, marking its first agreement to dedicate hardware capacit… [+382 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Grace O'Donnell",
+            "title": "Stock market today: Dow, S&P 500, Nasdaq retreat as tech slides, with Oracle earnings in focus - Yahoo Finance",
+            "description": "Stocks enter the last full week of trading before the Christmas holiday season with the AI trade in focus.",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/12c875a1865f784aa7701f320d8830e0b79af55661c67072d66485a8348402ef/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F67d7ec58-a229-4e6a-a1b7-59c1275432bf",
+            "publishedAt": "2026-12-14T21:23:38Z",
+            "content": "The market is pricing in a worst-case scenario for the AI trade amid Nvidia's recent troubles and growing scrutiny of data centers and chip export restrictions, but Yorkville's Dan Ives says investor… [+1022 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Investor's Business Daily"
+            },
+            "author": null,
+            "title": "Oruka Scores A Whale Of A 'Home Run;' Is AbbVie Drenched? - Investor's Business Daily",
+            "description": "Oruka Therapeutics stock surged Monday, nearing a buy point, after scoring a \"home run\" with its yearly psoriasis treatment.",
+            "url": "https://www.investors.com/news/technology/oruka-therapeutics-plaque-psoriasis-treatment-abbvie-skyrizi/",
+            "urlToImage": "https://www.investors.com/wp-content/uploads/2018/02/Stock-drugs-02-adobe.jpg",
+            "publishedAt": "2026-12-14T21:18:00Z",
+            "content": "Information in Investors Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, solicitation, or rating to buy or sell securities. … [+1064 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Racketmn.com"
+            },
+            "author": "Jay Boller",
+            "title": "Viral, MN-Made Bucket to Make Life Worthwhile? An Interview With MultiPail Inventor Carter Nelson. - Racket",
+            "description": "At just 26, the Watertown-based businessman attempted to reinvent the bucket. Bluesky can't get enough.",
+            "url": "https://racketmn.com/viral-mn-made-bucket-to-make-life-worthwhile-an-interview-with-multipail-inventor-carter-nelson",
+            "urlToImage": "https://lede-admin.racketmn.com/wp-content/uploads/sites/37/2026/12/Green-Your-DIY-Items-Youtube-Channel-Art-copy.png",
+            "publishedAt": "2026-12-14T20:23:03Z",
+            "content": "I don't understand why the bucket is going viral. \r\nCarter Nelson, the 26-year-old inventor of MultiPail, isn't sure, either.\r\nBut, after the algorithmic alchemy of Bluesky did its thing, the bucket … [+9572 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "24/7 Wall St."
+            },
+            "author": "David Moadel",
+            "title": "'Tesla Makes Great Cars,' Says Elon Musk. The Stock Just Climbed 4%, but It's Still Down 11% in a Week After the SpaceX Merger Talks Collapsed - 24/7 Wall St.",
+            "description": "Elon Musk is selling Tesla's quality while the stock fights to recover from a brutal week. With merger talks dead, a bearish valuation call looming, and rivals moving the other way, who is really driving this rebound?",
+            "url": "https://247wallst.com/investing/2026/12/14/tesla-makes-great-cars-says-elon-musk-the-stock-just-climbed-4-but-its-still-down-11-in-a-week-after-the-spacex-merger-talks-collapsed/",
+            "urlToImage": "https://247wallst.com/wp-content/uploads/2026/08/shutterstock_2640843479.jpg",
+            "publishedAt": "2026-12-14T20:02:00Z",
+            "content": "Tesla (NASDAQ:TSLA | TSLA Price Prediction) is getting a sales pitch from its own chief executive as the stock claws back part of a rough week. On X, Tesla CEO Elon Musk shared a post claiming the co… [+4367 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "WFSB"
+            },
+            "author": "Zoe Strothers",
+            "title": "Connecticut shuts down unemployment system after suspicious activity; some claimant data may be exposed - WFSB",
+            "description": "Connecticut’s unemployment system, ReEmployCT, has been shut down after suspicious activity over the weekend, the state Department of Labor said Monday.",
+            "url": "https://www.wfsb.com/2026/12/14/connecticut-shuts-down-unemployment-system-after-suspicious-activity-some-claimant-data-may-be-exposed/",
+            "urlToImage": "https://gray-wfsb-prod.gtv-cdn.com/resizer/v2/L2R3KMVATFA3ZG2IHYQTNJQT5Q.jpg?auth=6cae10e678158eac0ad7229901b76d617195a29ad766e1ecdcf81fab7f35f813&width=1200&height=600&smart=true",
+            "publishedAt": "2026-12-14T19:28:00Z",
+            "content": "WETHERSFIELD, Conn. (WFSB) - Connecticuts unemployment system, ReEmployCT, has been shut down after suspicious activity over the weekend, the state Department of Labor said Monday.\r\nThe department is… [+962 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "KTLA Los Angeles"
+            },
+            "author": "Iman Palm",
+            "title": "Luxury tea company moving to California after Jacky Liang’s death - KTLA",
+            "description": "A luxury tea company has announced plans to relocate its headquarters from New York City to California next year. The move is intended to show solidarity with Jacky Liang and his family following his death. Royal Cathay announced Saturday that it will relocat…",
+            "url": "https://ktla.com/news/california/royal-cathay-headquarters-irvine-california/",
+            "urlToImage": "https://ktla.com/wp-content/uploads/sites/4/2026/12/chinese-chef-jacky-liang.jpg?w=1280",
+            "publishedAt": "2026-12-14T19:02:20Z",
+            "content": "A luxury tea company has announced plans to relocate its headquarters from New York City to California next year. The move is intended to show solidarity with Jacky Liang and his family following his… [+1729 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Abcnews.com"
+            },
+            "author": "ABC News - Breaking News, Latest News and Videos",
+            "title": "White House holds hearing on Fed Governor Lisa Cook as Trump seeks to fire her - ABC News - Breaking News, Latest News and Videos",
+            "description": null,
+            "url": "https://abcnews.com/Politics/white-house-holds-hearing-fed-governor-lisa-cook/story?id\\\\u003d138906359",
+            "urlToImage": null,
+            "publishedAt": "2026-12-14T18:49:27Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "KOMO News"
+            },
+            "author": "KOMO News Staff",
+            "title": "Boeing provides details on layoffs; 800+ Washington workers losing jobs - KOMO",
+            "description": "Boeing has provided details on its plan to permanently lay off about 835 employees at its Washington state locations, the latest update in a series of ongoing restructuring dismissals.",
+            "url": "https://komonews.com/news/local/boeing-announces-another-round-of-layoffs-800-washington-workers-losing-jobs-union-economy-airplane-factory-jobs-employment-strike-financial-loss-washington-renton-seattle",
+            "urlToImage": "https://komonews.com/resources/media2/16x9/1659/1320/344x1/90/cf7781a5-6613-4c6e-a9b7-122ac84af7ad-AP19137041360920.jpg",
+            "publishedAt": "2026-12-14T18:31:53Z",
+            "content": "EVERETT, Wash. Boeing has provided details on its plan to permanently lay off about 835 employees at its Washington state locations, the latest update in a series of ongoing restructuring dismissals.… [+1191 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Alison Durkee",
+            "title": "Billionaire Gwynne Shotwell Gives SpaceX Shares To Trump Accounts—Here’s How Much It’s Worth - Forbes",
+            "description": "The funds have now received more than $10 billion in contributions as billionaires start giving over shares.",
+            "url": "https://www.forbes.com/sites/alisondurkee/2026/12/14/spacex-president-gwynne-shotwells-donation-hits-trump-accounts-as-more-billionaires-give-money/",
+            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/6b20334ca91d9ba19a3f51a9/0x0.jpg?format=jpg&crop=2527,1422,x0,y71,safe&height=900&width=1600&fit=bounds",
+            "publishedAt": "2026-12-14T18:26:25Z",
+            "content": "SpaceX President and COO Gwynne Shotwells promised donation to the Trump administrations Trump Accounts\r\n went through and were deposited into childrens accounts on Monday, the Treasury Department an… [+4734 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "NBC10 Boston"
+            },
+            "author": "Marc Fortier",
+            "title": "The state's highest court just blocked sports betting on Kalshi in Mass. - NBC Boston",
+            "description": "Massachusetts Supreme Judicial Court upheld an injunction barring Kalshi from taking online sports wagers while the AG’s lawsuit moves forward.",
+            "url": "https://www.nbcboston.com/news/local/the-states-highest-court-just-blocked-sports-betting-on-kalshi-in-mass/4063952/",
+            "urlToImage": "https://media.nbcboston.com/2026/03/KALSHI-APP.jpg?quality=85&strip=all&resize=1200%2C675",
+            "publishedAt": "2026-12-14T17:11:16Z",
+            "content": "The Massachusetts Supreme Judicial Court issued a ruling Monday affirming the Superior Court's preliminary injunction preventing the prediction market Kalshi from accepting online sports wagers.\r\nMas… [+2246 chars]"
+        },
+        {
+            "source": {
+                "id": "wired",
+                "name": "Wired"
+            },
+            "author": "Reece Rogers",
+            "title": "Google Takes on Meta’s Muse With Gemini Agent - WIRED",
+            "description": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+            "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+            "urlToImage": "https://media.wired.com/photos/6b200a5bf54a8d59471f1e84/191:100/w_1280,c_limit/GettyImages-2266464544.jpg",
+            "publishedAt": "2026-12-14T17:01:00Z",
+            "content": "Meta didnt originate the proactive digital assistant, nor was it the first to marketsmaller startups like Instinct and Poke had already won over loyal early adopters. Still, Meta popularized the form… [+2470 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "TheTravel"
+            },
+            "author": "Alessandro Passalalpi",
+            "title": "FAA Halts Flights At Miami International Airport And 2 Other Major Hubs As U.S. Airlines Hit Triple-Digit Cancellations - TheTravel",
+            "description": "The Federal Aviation Administration halted several flights in Florida due to severe weather concerns.",
+            "url": "https://www.thetravel.com/faa-halts-miami-international-airport-flights-cancellations-hit-triple-digits-us-airlines/",
+            "urlToImage": "https://static0.thetravelimages.com/wordpress/wp-content/uploads/2026/12/gemini_generated_image_2tgvkq2tgvkq2tgv.jpeg?w=1200&h=675&fit=crop",
+            "publishedAt": "2026-12-14T17:00:21Z",
+            "content": "On December 14, the Federal Aviation Administration (FAA) halted hundreds of flights in Florida due to severe weather. As a result, major U.S. airlines, including Southwest Airlines and JetBlue, have… [+5525 chars]"
+        },
+        {
+            "source": {
+                "id": "the-wall-street-journal",
+                "name": "The Wall Street Journal"
+            },
+            "author": "Connor Hart",
+            "title": "Boeing 777X Faces Another Setback as GE9X Engine Fix Fails Testing - WSJ",
+            "description": "Boeing is continuing 777-9 certification flight testing with existing protocols, including recurring engine inspections",
+            "url": "https://www.wsj.com/business/airlines/boeing-777x-faces-another-setback-as-ge9x-engine-fix-fails-testing-2173435a",
+            "urlToImage": "https://images.wsj.net/im-37228313/social",
+            "publishedAt": "2026-12-14T16:36:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "KSAT San Antonio"
+            },
+            "author": "Dillon Collier, Joshua Saunders",
+            "title": "CDC, FDA warnings on injectable glutathione tied to Bexar County lawsuit - KSAT",
+            "description": "More than seven years after federal health officials first warned compounding pharmacies about the dangers of turning a dietary supplement into an injectable drug, patients in multiple states have become ill after receiving injections containing glutathione.",
+            "url": "https://www.ksat.com/news/ksat-investigates/2026/12/14/cdc-fda-warnings-on-injectable-glutathione-tied-to-bexar-county-lawsuit/",
+            "urlToImage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/video/ksat/59b49b80-38e8-418d-9f90-1920f06aed6f/image.jpg?api_key=ksat_9a37fc89631abedf",
+            "publishedAt": "2026-12-14T16:00:16Z",
+            "content": "SAN ANTONIO More than seven years after federal health officials first warned compounding pharmacies about the dangers of turning a dietary supplement into an injectable drug, patients in multiple st… [+6582 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Rani Molla",
+            "title": "Anthropic stock rises ahead of lockup release as OpenAI closes the gap - Yahoo Finance",
+            "description": "Anthropic (ANT) shares fell 3.5% in premarket trading Monday as investors braced for hundreds of millions of shares to become eligible for sale.",
+            "url": "https://finance.yahoo.com/technology/article/anthropic-stock-rises-ahead-of-lockup-release-as-openai-closes-the-gap-151358335.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/03dab6712ab598b5ae0f9a5a9783c104e3bdc696db1a5fdba4747e1bd88d4551/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F604ce5ea-e384-4d3d-babc-89c544aceb7e",
+            "publishedAt": "2026-12-14T15:13:58Z",
+            "content": "Anthropic (ANT) pared premarket losses on Monday as investors brace for hundreds of millions of shares to become eligible for sale. Anthropic stock was up about 3% in early trade.\r\nStarting at 6 a.m.… [+1500 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Forbes"
+            },
+            "author": "Forbes",
+            "title": "More Major Companies Report Retirement-Plan Blackouts After Principal Financial Hack - Forbes",
+            "description": null,
+            "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/14/more-major-companies-report-retirement-plan-blackouts-after-principal-financial-hack/",
+            "urlToImage": null,
+            "publishedAt": "2026-12-14T15:10:32Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": "The New York Times",
+            "title": "The Deepening Challenges Facing A.I. Data Center Companies - The New York Times",
+            "description": null,
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSzY1Uncwc0JucXhIZDIyQ09HZFNXdjNUaHJvalhwU1dJOERBQ1M4T1JkS2IwQU5VMkZ1aGdjVFZrdXJpTlc3YkFILS1MRmQxYjF6cHF0LUJQVE5vai1ZSm9EMjhBTTdKZ2FPYm85N3liMkNxNkZsNmh4TVg5YVVYWHdXaW9tbmZwXzh1c0J3?oc=5",
+            "urlToImage": null,
+            "publishedAt": "2026-12-14T14:32:20Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": "the-washington-post",
+                "name": "The Washington Post"
+            },
+            "author": "Steve Thompson",
+            "title": "Trump drops Jamie Dimon from JPMorgan suit, accuses bank of defamation - The Washington Post",
+            "description": "President Donald Trump’s lawyers filed a revised lawsuit against JPMorgan that no longer names CEO Jamie Dimon. The lawsuit says the bank improperly closed Trump’s accounts after the Jan. 6 attack.",
+            "url": "https://www.washingtonpost.com/business/2026/12/14/trump-drops-jamie-dimon-jpmorgan-lawsuit-over-post-jan-6-debanking/",
+            "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/YRJ653O5GJAPPCAIW73ZJCX5EE.jpg&w=1440",
+            "publishedAt": "2026-12-14T14:28:43Z",
+            "content": "President Donald Trump has dropped JPMorgan Chase chief executive Jamie Dimon from a lawsuit over closing Trumps accounts after the Jan. 6, 2021, attack on the U.S. Capitol.\r\nThe presidents personal … [+123 chars]"
+        },
+        {
+            "source": {
+                "id": "fortune",
+                "name": "Fortune"
+            },
+            "author": "Jay Ganglani",
+            "title": "China summons GM after CEO Mary Barra backs U.S. ban on Chinese cars - Fortune",
+            "description": "China’s Commerce Ministry summoned General Motors over the Connected Vehicle Security Act, which would ban Chinese cars from the U.S. until 2042.",
+            "url": "https://fortune.com/2026/12/14/china-summons-gm-mary-barra-us-chinese-car-ban/",
+            "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2288579913-e1797257557519.jpg?resize=1200,600",
+            "publishedAt": "2026-12-14T14:28:00Z",
+            "content": "China has summoned General Motors and other U.S. automakers over proposed legislation that would bar vehicles from China, Russia, Iran, and North Korea from being imported, sold, or manufactured in t… [+3756 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Investor's Business Daily"
+            },
+            "author": null,
+            "title": "Bristol Myers Crashes 7% On A 'Stunning' Failure - Investor's Business Daily",
+            "description": "Bristol Myers Squibb reported a \"stunning\" failure on Monday. Its stroke prevention drug, milvexian, missed expectations.",
+            "url": "https://www.investors.com/news/technology/bristol-myers-squibb-stock-milvexian-secondary-stroke-prevention/",
+            "urlToImage": "https://www.investors.com/wp-content/uploads/2020/03/stock-Bristol-Myers-Squibb-09-shutter.jpg",
+            "publishedAt": "2026-12-14T14:11:00Z",
+            "content": "Information in Investors Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, solicitation, or rating to buy or sell securities. … [+1064 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "FierceBiotech"
+            },
+            "author": "James Waldron",
+            "title": "Cabaletta’s stock sinks as autoimmune CAR-T program paused after patient death - Fierce Biotech",
+            "description": "Cabaletta Bio has paused all trials | Cabaletta Bio has paused all trials of its autoimmune CAR-T candidate while it investigates the death of a patient in a myositis study.",
+            "url": "https://www.fiercebiotech.com/biotech/cabalettas-stock-sinks-autoimmune-car-t-program-paused-after-patient-death",
+            "urlToImage": "https://qtxasset.com/quartz/qcloud5/media/image/GettyImages-2154328358.jpg?VersionId=H9lZraf1sYLx5YCRV281WLyVvJkB_zAm",
+            "publishedAt": "2026-12-14T14:10:02Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "RoadandTrack.com"
+            },
+            "author": "Will Sabel Courtney",
+            "title": "Infiniti’s Version of the New Nissan Skyline Is Dubbed ‘Q50S,’ Comes With RWD and a 6-Speed Stick - Road & Track",
+            "description": "Infiniti has announced it will bring out a new Q50S sport sedan with choice of 9-speed automatic or 6-speed manual gearbox in 2027.",
+            "url": "https://www.roadandtrack.com/news/a74666532/infiniti-q50s-nissan-skyline-rwd-6-speed-manual/",
+            "urlToImage": "https://hips.hearstapps.com/hmg-prod/images/5b068667-b429-4d1b-88ae-84921e94e0bc.jpg?crop=1xw:0.5xh;0xw,0.297xh&resize=1200:*",
+            "publishedAt": "2026-12-14T14:00:00Z",
+            "content": "Nissan fanatics around the globe have been giddy with anticipation as of late, as the Japanese carmaker prepares to unleash an all-new generation of the Skyline. Of course, here in America, we never … [+1837 chars]"
+        },
+        {
+            "source": {
+                "id": "business-insider",
+                "name": "Business Insider"
+            },
+            "author": "Georgia Hennessy",
+            "title": "Dario Amodei talks to his horse. He's not the first CEO to seek advice from a pet. - Business Insider",
+            "description": "Dario Amodei talks to his horse, but he's not alone in loving his pets. \"It sounds crazy, but it's surprisingly effective,\" he said.",
+            "url": "https://www.businessinsider.com/dario-amodei-horse-pets-advice-tech-bosses-ceos-jensen-huang-2026-12#article",
+            "urlToImage": "https://i.insider.com/6b1fe50aefeedefff8b7c102?width=1200&format=jpeg",
+            "publishedAt": "2026-12-14T13:45:56Z",
+            "content": "Dario Amodei gets business advice straight from the horse's mouth. Literally.\r\nAfter being named Person of the Year, the Anthropic CEO told Time that he talks through big decisions with his horse, Ca… [+4548 chars]"
+        },
+        {
+            "source": {
+                "id": "cbs-news",
+                "name": "CBS News"
+            },
+            "author": "Aimee  Picchi",
+            "title": "Meta and Microsoft hit with Instagram, Facebook, Azure outages - CBS News",
+            "description": "Microsoft users are reporting problems accessing Azure and other 365 apps, while another outage affected Meta's Instagram and Facebook platforms.",
+            "url": "https://www.cbsnews.com/news/meta-microsoft-365-azure-outages-instagram-facebook/",
+            "urlToImage": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/01/12668fd5-a8e4-49df-8b5e-90876d2afd63/thumbnail/1200x630/046482b59c21172b591044ed81e75238/gettyimages-2254127946.jpg",
+            "publishedAt": "2026-12-14T13:28:00Z",
+            "content": "Technology outages hit Meta Platforms products such as Instagram and Facebook, as well as Microsoft services including its Azure cloud platform and Microsoft 365, according to users reporting problem… [+2650 chars]"
+        },
+        {
+            "source": {
+                "id": "bloomberg",
+                "name": "Bloomberg"
+            },
+            "author": "Prashant Gopal, Dina Katgara, Michael Sasso",
+            "title": "A Housing Recession Is Taking Hold Across the US, Hurting Both Buyers and Sellers - Bloomberg",
+            "description": "High mortgage rates and economic strains threaten to last into next year, further chilling an already moribund market.",
+            "url": "https://www.bloomberg.com/news/features/2026-12-14/high-mortgage-rates-puts-us-homebuyers-sellers-under-pressure",
+            "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i.l2eXuaix7E/v1/1200x800.jpg",
+            "publishedAt": "2026-12-14T11:00:14Z",
+            "content": "The extent of the US housing markets downturn is becoming apparent for sellers such as Lior Rozhansky, a suburban Boston builder who has half a dozen multimillion-dollar homes in need of buyers. \r\nIn… [+352 chars]"
+        },
+        {
+            "source": {
+                "id": "wired",
+                "name": "Wired"
+            },
+            "author": "Garrett M. Graff",
+            "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump - WIRED",
+            "description": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
+            "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+            "urlToImage": "https://media.wired.com/photos/6b1c84d83149b552e5f66d5c/191:100/w_1280,c_limit/JensenFeature-1214-v7.jpg",
+            "publishedAt": "2026-12-14T11:00:00Z",
+            "content": "Its clear from recent days that the political blast radius of the Nvidia Chips for China scandal extends well beyond reinstalled CEO Jensen Huang himself. Apart from the potential criminal and civil … [+3445 chars]"
+        },
+        {
+            "source": {
+                "id": "politico",
+                "name": "Politico"
+            },
+            "author": "Brendan Bordelon, Cheyenne Haslett, Dan Bloom, Clea Caulcutt, Mickey Djuric, Daniella Cheslow",
+            "title": "The world stops waiting for a US-China AI deal - Politico",
+            "description": "With no agreement expected between Washington and Beijing, the G20’s \"middle powers\" are meeting with top AI executives in Florida and looking to the U.K. for leadership.",
+            "url": "https://www.politico.com/news/2026/12/14/us-china-ai-g20-florida-01209156",
+            "urlToImage": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2F0b%2Fcc%2Fa83b83d24daeb27a4732db549bdb%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F2305672524",
+            "publishedAt": "2026-12-14T11:00:00Z",
+            "content": "The U.S. and China are coming to the table at the G20 but are poised to once again punt on an agreement that would rein in AIs escalating risks and the rest of the world is done waiting around.\r\nFore… [+1374 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "WMUR Manchester"
+            },
+            "author": "Damali Ramirez",
+            "title": "Nearly 269,400 toy-related injuries were treated in emergency departments last year - WMUR",
+            "description": "Nearly 269,400 toy injuries sent people to U.S. emergency rooms last year, with children 14 and under making up most of the cases.",
+            "url": "https://www.wmur.com/article/toy-related-injuries-annual/74631898",
+            "urlToImage": "https://kubrick.htvapps.com/htv-prod/images/de974791-0f13-419f-a7e3-cec053b0c4a8.png?crop=1.00xw%3A1.00xh%3B0%2C0&resize=1200%3A*",
+            "publishedAt": "2026-12-14T11:00:00Z",
+            "content": "WASHINGTONNearly 269,400 toy-related injuries were treated in U.S. emergency departments last year, according to the latest estimates from the U.S. Consumer Product Safety Commission. \r\nThe latest re… [+2243 chars]"
+        },
+        {
+            "source": {
+                "id": "axios",
+                "name": "Axios"
+            },
+            "author": "Sam Sabin",
+            "title": "NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks - Axios",
+            "description": "Experts worry the secrecy narrows the window for U.S. firms to prepare for foreign rivals.",
+            "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
+            "urlToImage": "https://images.axios.com/iCLhIcqQHyc-YAjlur3iU4KVo1w=/0x0:1920x1080/1366x768/2026/09/25/1790369095386.jpeg",
+            "publishedAt": "2026-12-14T10:04:34Z",
+            "content": "The U.S. government's involvement in OpenAI's and Anthropic's encryption discoveries delayed the companies' ability to brief the industry on their findings by roughly six weeks, according to a person… [+5608 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Motley Fool"
+            },
+            "author": "Adam Spatacco",
+            "title": "The Stock Market Sounds an Alarm for the First Time in Nearly 27 Years. Here Is Where History Says the S&P 500 Is Headed Next. - The Motley Fool",
+            "description": "The Shiller CAPE ratio is hovering near levels reminiscent of the dot-com bubble.",
+            "url": "https://www.fool.com/investing/2026/12/14/the-stock-market-sounds-an-alarm-for-the-first-time-in-nearly-27-years-here-is-where-history-says-the-s-and-p-500-is-headed-next/",
+            "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe20edaced3db63b8ee5dfa413536223b0f982558-1280x834.jpg&w=1200&op=resize",
+            "publishedAt": "2026-12-14T10:00:02Z",
+            "content": "The Shiller CAPE ratio is hovering near levels reminiscent of the dot-com bubble.\r\nByAdam SpataccoDec 14, 2026 at 5:00AM EST\r\nKey Points\r\n<ul><li>The Shiller CAPE ratio is currently more than twice i… [+5917 chars]"
+        },
+        {
+            "source": {
+                "id": "politico",
+                "name": "Politico"
+            },
+            "author": "Hassan Ali Kanu",
+            "title": "‘Project Vellum’: Inside Meta’s effort to train AI on millions of books — without paying the authors - Politico",
+            "description": "Newly unsealed documents reveal details of Meta’s secretive book-scanning project.",
+            "url": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors",
+            "urlToImage": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2Fa6%2F63a2fe119b44a0%2F9380189e48a6fbb4-4000x2667.jpg",
+            "publishedAt": "2026-12-14T10:00:00Z",
+            "content": "When a judge ruled last summer that downloading droves of pirated books and feeding them into AI models was probably illegal, executives at Meta made a low-tech pivot: They developed a strategy to ma… [+1006 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "CNBC"
+            },
+            "author": "Sam Meredith",
+            "title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years - CNBC",
+            "description": "The deal comes ahead of BP’s Strategy Day, where investors will look for clues on how CEO Meg O’Neill plans to invest the company’s Iran war windfall.",
+            "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+            "urlToImage": "https://image.cnbcfm.com/api/v1/image/103272744-North_sea.jpg?v=1776234386&w=1920&h=1080",
+            "publishedAt": "2026-12-14T08:51:26Z",
+            "content": "A customer fills up a vehicle with fuel at a BP Plc petrol station in London, UK, on Monday, Aug. 4, 2025.\r\nBritish energy major BP has announced a $3.6 billion deal to sell its remaining assets in t… [+3503 chars]"
+        },
         {
             "source": {
                 "id": null,
@@ -27,6 +703,19 @@
             "urlToImage": "https://s.yimg.com/lo/mysterio/api/85012ebc3ac17506509024a3437d11c008556ead23f2edae8a47dec1bb72cd62/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F45f02278a6f50c48d82a9afbb1bade1f.jpg",
             "publishedAt": "2026-12-14T07:50:00Z",
             "content": "<ul><li>Analysts expect Oracle to report a 33% rise in Q2 sales; commentary around the OpenAI contract will be closely watched.\r\n</li><li>They expect Micron's Q1 revenue to rise 354%, making it the t… [+2719 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Stocktwits.com"
+            },
+            "author": "Yuvraj Malik",
+            "title": "Anthropic CEO Dario Amodei Says US Absolutely Has To ‘Stay Ahead Of China’ In AI Race — Warns Of Encryption Risks - Yahoo Finance",
+            "description": "Anthropic shares fell over 3% overnight ahead of Monday, weighed by the upcoming expiry of certain IPO lockup restrictions.",
+            "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-ceo-dario-amodei-says-us-absolutely-has-to-stay-ahead-of-china-in-ai-race-warns-of-encryption-risks/cN5vVsER9Cm",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/0e45de3b507a7267768412983a6feffd223dda3ad098a819b65c087e993253e8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F74273be8318651add9111e27324c3733.jpg",
+            "publishedAt": "2026-12-14T07:19:00Z",
+            "content": "<ul><li>Amodei said the U.S. must stay ahead of China in AI, warning that authoritarian governments could misuse the technology for cyberattacks.\r\n</li><li>AI could help break encryption but said it … [+4462 chars]"
         },
         {
             "source": {
@@ -3810,500 +4499,6 @@
             "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iWrlklngwP.c/v0/1200x800.jpg",
             "publishedAt": "2026-12-09T09:24:42Z",
             "content": "Nscale Plc is dropping a $1.65 billion deal for software startup Anyscale to help alleviate a cash crunch after the British data center startup hit delays in a crucial credit backstop with Nvidia Cor… [+382 chars]"
-        },
-        {
-            "source": {
-                "id": "fortune",
-                "name": "Fortune"
-            },
-            "author": "Sasha Rogelberg",
-            "title": "U.S. lawmakers crack down on smuggled chips, but China already has a loophole to use Nvidia hardware through data centers on American soil - Fortune",
-            "description": "U.S. lawmakers are cracking down on smuggled chips, but China already has a loophole to use Nvidia hardware through data centers on American soil.",
-            "url": "https://fortune.com/2026/12/09/us-lawmakers-crack-down-on-smuggled-chips-china-remote-access-loophole-american-data-centers/",
-            "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2308300472-e1796762981444.jpg?resize=1200,600",
-            "publishedAt": "2026-12-09T08:00:00Z",
-            "content": "China gets most of its remote access to American AI chips by renting them in other countries. About 13% comes from data centers in the U.S., and the Commerce Departments new remote-access rule doesnt… [+6899 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Financial Times"
-            },
-            "author": null,
-            "title": "Polymarket’s $1bn fundraise hits snag as investors balk at association with Trump - Financial Times",
-            "description": "The prediction market operator has fallen behind rival Kalshi while US Democrats have promised to crack down on the sector",
-            "url": "https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6\\\\u003d1",
-            "urlToImage": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff935773c-13d4-4ca7-96b2-cff766ff5ee1.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
-            "publishedAt": "2026-12-09T05:00:06Z",
-            "content": "Then $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial."
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Livenowfox.com"
-            },
-            "author": "Nick Viviani, Rey Llerena, FOX 5 Atlanta Digital Team",
-            "title": "Popeyes worker killed in extra-sauce argument after customers got free food, Georgia police say - LiveNOW from FOX",
-            "description": "A drive-through worker at a Popeyes Chicken in Georgia died over the weekend after an argument over food orders and sauce escalated into gunfire.",
-            "url": "https://www.livenowfox.com/news/popeyes-worker-killed-extra-sauce-argument-after-customers-got-free-food-georgia-police-say",
-            "urlToImage": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1200/630/fatal-popeyes-shooting_00.00.00.jpg?ve=1&tl=1",
-            "publishedAt": "2026-12-09T04:03:02Z",
-            "content": "A drive-through worker at a Popeyes Chicken in Georgia died over the weekend after an argument over food orders and sauce escalated into gunfire.\r\nWhat we know:\r\nThe Saturday night shooting in Stone … [+2055 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Fox Business"
-            },
-            "author": "Landon Mion",
-            "title": "Ford recalls more than 56,000 vehicles due to a risk of engine fires - Fox Business",
-            "description": "Ford is recalling 56,384 Explorer and Transit vehicles over a connecting rod defect that NHTSA says can leak oil onto hot surfaces and spark an engine fire.",
-            "url": "https://www.foxbusiness.com/economy/ford-recalls-more-than-56000-vehicles-due-risk-engine-fires",
-            "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/ford-explorer-recall-effort.png?ve=1&tl=1",
-            "publishedAt": "2026-12-09T03:22:00Z",
-            "content": "Ford is recalling more than 56,000 vehicles over a defect that could cause a fire under the hood or increase the risk of a crash, according to federal regulators.\r\nThe automaker issued the recall for… [+2820 chars]"
-        },
-        {
-            "source": {
-                "id": "cbs-news",
-                "name": "CBS News"
-            },
-            "author": "Jacob  Rosen, Josh  Boswell, Isabel  Vincent, Sara  Cook",
-            "title": "Executive who worked with Megaspeed charged with diverting Nvidia tech to China - CBS News",
-            "description": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China.",
-            "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
-            "urlToImage": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/08/e4690d63-3f81-4942-846f-7ca474dffbf1/thumbnail/1200x630/eaae449d97e850b4455907c9a46d29eb/gettyimages-2306216352.jpg",
-            "publishedAt": "2026-12-09T02:07:56Z",
-            "content": "A Chinese electronics executive who works with Megaspeed allegedly conspired to divert high-tech computer servers with Nvidia chips to China in violation of U.S. export control laws, the Justice Depa… [+7478 chars]"
-        },
-        {
-            "source": {
-                "id": "bloomberg",
-                "name": "Bloomberg"
-            },
-            "author": "Nicola M White",
-            "title": "Nvidia Rushes to File 10-Q With Key Fundraising Tool at Risk - Bloomberg.com",
-            "description": "Nvidia Corp. is rushing to complete its quarterly financials by end of day Wednesday as it runs up against a deadline with more than just investor confidence on the line.",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-rushes-to-file-10-q-with-key-fundraising-tool-at-risk",
-            "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/isf7FR.5ppxU/v1/1200x800.jpg",
-            "publishedAt": "2026-12-09T01:22:00Z",
-            "content": "Nvidia Corp. is rushing to complete its quarterly financials by end of day Wednesday as it runs up against a deadline with more than just investor confidence on the line.\r\nThe worlds largest chipmake… [+168 chars]"
-        },
-        {
-            "source": {
-                "id": "google-news",
-                "name": "Google News"
-            },
-            "author": "CNBC",
-            "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed rate verdict - CNBC",
-            "description": null,
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xLTExUmRTbHVfc28yanpybFFzUnFlLXQteHlzbDVsSVBvZGZpRV9JdzhfbW84a0hPQXdWTkNjTTZrS3VMR1hOM3o5dWU0T0owR2ZRUTVNTlJMNUFCUGM4YW9lMi1sM0ZGdXRCQlRnWW9KcHhKaHfSAXtBVV95cUxPSi12SGxtYTdDVldjR2xUcy1LUzFJVDEydE5DUUNVd2VBR2o2bC1Gc0JWd1Jwb2Ntang0ZFFBWkk2UHIydkM0M25hY2o2U0xuc0xqSE4tc0FTencyVDBpMGdXTExDeW8tNDkxdHNyMC1jMDVxY0xfeTJ4NzA?oc=5",
-            "urlToImage": null,
-            "publishedAt": "2026-12-09T01:04:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": "associated-press",
-                "name": "Associated Press"
-            },
-            "author": "Josh Funk",
-            "title": "Unsecure landing gear on Mötley Crüe singer’s jet went undetected before fatal crash, report says - AP News",
-            "description": "Federal investigators confirm a Learjet owned by Mötley Crue’s frontman crashed in 2025 due to landing gear failure. The crash in Scottsdale, Arizona, killed the pilot and injured others. The National Transportation Safety Board found poor record-keeping like…",
-            "url": "https://apnews.com/article/learjet-motley-crue-landing-gear-report-neil-ab48e10c9be8d9c9cf4a19b373880c2d",
-            "urlToImage": "https://dims.apnews.com/dims4/default/52c6dad/2147483647/strip/true/crop/4200x2800+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fac%2F27%2F61af204d8335bf101ae01dd2af5b%2F313a7c9736f645d58b96ec9f93347141",
-            "publishedAt": "2026-12-09T00:33:00Z",
-            "content": "A Learjet owned by Mötley Crues frontman crashed after touching down in 2025 because its landing gear collapsed and fell off, federal investigators confirmed Tuesday. The final report reveals that po… [+3244 chars]"
-        },
-        {
-            "source": {
-                "id": "nbc-news",
-                "name": "NBC News"
-            },
-            "author": "Steve Kopack",
-            "title": "The Federal Reserve is poised to hike interest rates for the second time this year - NBC News",
-            "description": "President Donald Trump wants a “giant” interest rate cut from the Federal Reserve.",
-            "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367",
-            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261207-kevin-warsh-vl-431p-5a2946.jpg",
-            "publishedAt": "2026-12-09T00:00:00Z",
-            "content": "President Donald Trump wants a giant interest rate cut from the Federal Reserve. Odds are the central bank will disappoint him this week. \r\nWall Street thinks its all but certain about 95% certain, a… [+4445 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Urbanmilwaukee.com"
-            },
-            "author": "Jeramey Jannene",
-            "title": "Racine Company Planning Move to Milwaukee Sold for $14.5 Billion - Urban Milwaukee",
-            "description": "Samsung to acquire Modexus Solutions, which is still expected to move to Milwaukee.",
-            "url": "https://urbanmilwaukee.com/2026/12/08/before-moving-to-milwaukee-former-racine-company-sells-for-14-5-billion/",
-            "urlToImage": "https://urbanmilwaukee.com/wp-content/uploads/2026/08/052_5-1024x768.jpg",
-            "publishedAt": "2026-12-08T23:50:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "OregonLive"
-            },
-            "author": "OregonLive.com",
-            "title": "Lululemon to eliminate 53 jobs, many in Portland, as it exits footwear business - OregonLive.com",
-            "description": null,
-            "url": "https://www.oregonlive.com/business/2026/12/lululemon-to-eliminate-53-jobs-many-in-portland-as-it-exits-footwear-business.html",
-            "urlToImage": null,
-            "publishedAt": "2026-12-08T23:19:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CNBC"
-            },
-            "author": "Michael Wayland",
-            "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave - CNBC",
-            "description": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
-            "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
-            "urlToImage": "https://image.cnbcfm.com/api/v1/image/108442717-1792602818533-gettyimages-2300741308-AFP_D3Z83CV.jpeg?v=1792612420&w=1920&h=1080",
-            "publishedAt": "2026-12-08T23:18:37Z",
-            "content": "DETROIT General Motors CEO and Chair Mary Barra on Tuesday downplayed the idea she could be retiring soon from the Detroit automaker.\r\nBarra said she hasn't given \"a tremendous amount of thought to\" … [+3173 chars]"
-        },
-        {
-            "source": {
-                "id": "techcrunch",
-                "name": "TechCrunch"
-            },
-            "author": "Julie Bort",
-            "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers - TechCrunch",
-            "description": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-            "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-            "urlToImage": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907",
-            "publishedAt": "2026-12-08T23:06:51Z",
-            "content": "Microsoft on Tuesday said the time has come to regulate AI labs working on the most dangerous models. \r\n“AI safety cant wait,” Microsoft CEO Satya Nadella wrote in a post on X “Place legal limits on … [+3440 chars]"
-        },
-        {
-            "source": {
-                "id": "bloomberg",
-                "name": "Bloomberg"
-            },
-            "author": "Winnie Hsu, Yoolim Lee, Vlad Savov",
-            "title": "Cracks Emerge in Memory Supercycle After Threats to AI Demand - Bloomberg.com",
-            "description": "The AI-fueled memory supercycle that was supposed to extend into the next decade is starting to fray.",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-08/cracks-emerge-in-memory-supercycle-after-threats-to-ai-demand",
-            "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ie9PEgjsmD1E/v0/1200x800.jpg",
-            "publishedAt": "2026-12-08T22:30:00Z",
-            "content": "The AI-fueled memory supercycle that was supposed to extend into the next decade is starting to fray.\r\nLast month, the contract price of a commodity chip used to store data in smartphones fell for th… [+299 chars]"
-        },
-        {
-            "source": {
-                "id": "politico",
-                "name": "Politico"
-            },
-            "author": "Oliver Ward",
-            "title": "Chinese vehicle ban hits rocks with key Senate holdout - Politico",
-            "description": "Sen. Rand Paul (R-Ky.) remains unsatisfied with the bill, dimming its prospects, despite entreaties from auto dealers in his state.",
-            "url": "https://www.politico.com/live-updates/2026/12/08/congress/bill-banning-chinese-cars-hits-rocks-01199483",
-            "urlToImage": "https://www.politico.com/dims4/default/cf05b7f/2147483647/resize/1200x/quality/90/?url=https%3A%2F%2Fstatic.politico.com%2F9e%2Fa1%2F5432a5db4dbba3e37ffe76eb3767%2Fu-s-congress-4-548.jpg",
-            "publishedAt": "2026-12-08T22:05:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CNBC"
-            },
-            "author": "Lim Hui Jie, Davis Giangiulio",
-            "title": "Stock futures slip as traders await Fed interest rate decision: Live updates - CNBC",
-            "description": "Traders looked ahead to the Federal Reserve's rate policy decision, due on Wednesday afternoon.",
-            "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-            "urlToImage": "https://image.cnbcfm.com/api/v1/image/108316787-1780584405108-gettyimages-2279812242-mms18712_aqiscxbg.jpeg?v=1780584477&w=1920&h=1080",
-            "publishedAt": "2026-12-08T21:35:31Z",
-            "content": "U.S. equity futures slipped on Tuesday night as traders look to what the Federal Reserve will do regarding interest rates in its last meeting for the year on Wednesday. \r\nFutures tied to the Dow Jone… [+2197 chars]"
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Emma Roth",
-            "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption - The Verge",
-            "description": "Anthropic has announced safeguards that prevent users from using Claude to find new ways to break cryptography — the backbone of internet security.",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-            "publishedAt": "2026-12-08T21:31:00Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nThe safeguards prevent people from using Claude to find new ways to break cryptography.\r\nThe safeguards prevent people from using Claude to find new ways to brea… [+2722 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Barron's"
-            },
-            "author": "Al Root",
-            "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead - Barron's",
-            "description": "Tesla shares face a difficult couple of weeks now that a potential merger with SpaceX won’t happen anytime soon. One analyst says it’s time to sell the stock.",
-            "url": "https://www.barrons.com/articles/tesla-stock-price-spacex-deal-0bdc1d6d",
-            "urlToImage": "https://images.barrons.com/im-70201123/social",
-            "publishedAt": "2026-12-08T21:10:00Z",
-            "content": "The chip design firm counts hyperscalers like Amazon, Google, Microsoft, and Meta among its customers."
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Foxweather.com"
-            },
-            "author": null,
-            "title": "Cars sent tumbling as torrential rain, flooding cause parking lot collapse at Atlanta apartment complex - FOX Weather",
-            "description": "Residents in Atlanta endured serious storms over the weekend as torrential rain and flooding caused a parking lot's pavement to collapse on Sunday.",
-            "url": "https://www.foxweather.com/weather-news/video-parking-lot-apartment-complex-atlanta-collapse-flooding",
-            "urlToImage": "https://images.foxweather.com/static.foxweather.com/www.foxweather.com/content/uploads/2026/12/1024/512/screenshot-2026-12-08-143344.png?ve=1&tl=1",
-            "publishedAt": "2026-12-08T20:31:00Z",
-            "content": "ATLANTA – Torrential rain and flooding caused a section of an Atlanta parking lot to collapse Sunday, sending several vehicles tumbling into the opening as powerful storms swept through Georgia over … [+1544 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Deadline"
-            },
-            "author": "Anthony D'Alessandro",
-            "title": "Skydance co-CEOs David Ellison, Ynon Kreiz Ding & Praise Warner Bros Slate - Deadline",
-            "description": "After throwing shade on the purchased Warner Bros theatrical slate during November's Q3 Skydance earnings call, co-CEOs David Ellison and Ynon Kreiz continued to be thankful, and not thankful at a UBS Global Media and Communications Conference in New York Cit…",
-            "url": "http://deadline.com/2026/12/skydance-david-ellison-ynon-kreiz-warner-bros-slate-bomb-1237244431/",
-            "urlToImage": "https://deadline.com/wp-content/uploads/2026/10/skydance-david-ellison-ynon-Kreiz.jpg?w=1024",
-            "publishedAt": "2026-12-08T20:19:00Z",
-            "content": "After throwing shade on the purchased Warner Bros theatrical slate during November’s Q3 Skydance earnings call, co-CEOs David Ellison and Ynon Kreiz continued to be thankful, and not thankful at a UB… [+4348 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Newser"
-            },
-            "author": "John Johnson",
-            "title": "Eli Lilly's 'Godzilla' Drug Outperforms Zepbound - Newser",
-            "description": "Retatrutide may be the company's next-generation weight-loss injection",
-            "url": "https://www.newser.com/story/401267/eli-lillys-godzilla-drug-outperforms-zepbound.html",
-            "urlToImage": "https://cdn.newser.com/image/1729179-12-20261208143903.jpeg",
-            "publishedAt": "2026-12-08T20:09:00Z",
-            "content": "A not-yet-approved obesity drug appears to be muscling past the current heavyweights. Eli Lilly says its experimental injection retatrutide—nicknamed \"Godzilla\" or \"Triple G\" for the three hormones i… [+306 chars]"
-        },
-        {
-            "source": {
-                "id": "politico",
-                "name": "Politico"
-            },
-            "author": "Chris Marquette",
-            "title": "Democrats want to hear from Todd Blanche on Nvidia - Politico",
-            "description": "Senators poised to get gavels next year have their eyes on the attorney general.",
-            "url": "https://www.politico.com/news/2026/12/08/democrats-todd-blanche-nvidia-01199306",
-            "urlToImage": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2Fd0%2F5f%2Ff9ac7066445aaebc0b856e12f43e%2Fu-s-congress-23283.jpg",
-            "publishedAt": "2026-12-08T20:07:00Z",
-            "content": "Senate Democrats on tap to run key committees in the next Congress say Attorney General Todd Blanche needs to answer for whats motivating his full-throated endorsement of Nvidia including his comment… [+921 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Forbes"
-            },
-            "author": "Conor Murray",
-            "title": "Made Up AI Language ‘Neuralese’ Becoming Increasing Threat, Microsoft President Says - Forbes",
-            "description": "Microsoft’s president and vice chairman Brad Smith warned AI agents are beginning to communicate in a language humans don’t understand called “neuralese”—which could make them harder to monitor.",
-            "url": "https://www.forbes.com/sites/conormurray/2026/12/08/microsoft-president-warns-ai-agents-are-using-neuralese-a-language-humans-cant-understand/",
-            "urlToImage": "https://imageio.forbes.com/specials-images/imageserve/6b185d5f48c5ec7a0d42166a/0x0.jpg?format=jpg&crop=1638,921,x73,y76,safe&height=900&width=1600&fit=bounds",
-            "publishedAt": "2026-12-08T19:47:46Z",
-            "content": "In a blog post warning that AI is slipping beyond our control, Microsofts president and vice chairman Brad Smith said AI agents are beginning to communicate in neuralese, a language humans dont under… [+4017 chars]"
-        },
-        {
-            "source": {
-                "id": "ars-technica",
-                "name": "Ars Technica"
-            },
-            "author": "Ashley Belanger",
-            "title": "New York Times sues SpaceX to stop Grok from stealing news in real time - Ars Technica",
-            "description": "NYT wants all Grok models trained on its articles destroyed.",
-            "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-            "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
-            "publishedAt": "2026-12-08T19:22:29Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": "newsweek",
-                "name": "Newsweek"
-            },
-            "author": "Tom Sanders",
-            "title": "IRS Issues Tax Warning to Americans Ahead of 2027 Deadline - Newsweek",
-            "description": "The IRS has urged Americans to start preparing for the upcoming tax season in order to avoid stress and last-minute errors.",
-            "url": "https://www.newsweek.com/irs-issues-tax-warning-americans-2027-deadline-12805625",
-            "urlToImage": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2141341697.jpg?w=1200&crop=1",
-            "publishedAt": "2026-12-08T19:00:00Z",
-            "content": "The Internal Revenue Service is urging Americans to get ready now ahead of the 2027 filing season.\r\nIn its second \"Get Ready\" reminder, issued on December 7, the agency reminded taxpayers to prepare … [+4201 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Foxweather.com"
-            },
-            "author": null,
-            "title": "Alaska Airlines flight forced to return to Seattle-Tacoma International Airport following lightning strike - FOX Weather",
-            "description": "An Alaska Airlines flight out of Seattle headed to Philadelphia returned to SeaTac airport after getting struck by lightning",
-            "url": "https://www.foxweather.com/extreme-weather/alaska-airlines-flight-struck-lightning-airport-seattle",
-            "urlToImage": "https://images.foxweather.com/static.foxweather.com/www.foxweather.com/content/uploads/2026/12/1024/512/gettyimages-1946043247-scaled.jpg?ve=1&tl=1",
-            "publishedAt": "2026-12-08T18:58:58Z",
-            "content": "SEATTLE– An Alaska Airlines flight out of Seattle headed to Philadelphia returned to SeaTac airport after getting struck by lightning. \r\nAlaska Airline flight 442 departed Seattle-Tacoma Internationa… [+1694 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Yahoo Entertainment"
-            },
-            "author": "Jared Blikre",
-            "title": "How 23-hour stock trading works, and what Wall Street is learning from the rollout - Yahoo Finance",
-            "description": "Here's how 23-hour trading works, which brokers offer it, and what the rollout has shown so far.",
-            "url": "https://finance.yahoo.com/markets/article/how-23-hour-stock-trading-works-and-what-wall-street-is-learning-from-the-rollout-182647809.html",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/4248f9c376b925b4a2d79e8ae8478e38724e4221344485385177af5bfc654550/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F1d6c5151-a41f-4424-be39-89aecf767e31",
-            "publishedAt": "2026-12-08T18:26:47Z",
-            "content": "The stock market now stays open while most Americans sleep. So far, the night shift has cost more to trade and drawn the kind of investors who like to use borrowed money.\r\nFive exchanges, led by Nasd… [+2660 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Investor's Business Daily"
-            },
-            "author": null,
-            "title": "Biotech's 46% Run Wiped Clean By An Eleventh-Hour Setback - Investor's Business Daily",
-            "description": "Cogent Biosciences shares plummeted Tuesday on a surprise delay for the company's rare blood cancer treatment.",
-            "url": "https://www.investors.com/news/technology/cogent-biosciences-nonadvanced-systemic-mastocytosis-delay/",
-            "urlToImage": "https://www.investors.com/wp-content/uploads/2018/01/Stock-drugs-10-adobe.jpg",
-            "publishedAt": "2026-12-08T17:24:00Z",
-            "content": "Information in Investors Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, solicitation, or rating to buy or sell securities. … [+1064 chars]"
-        },
-        {
-            "source": {
-                "id": "axios",
-                "name": "Axios"
-            },
-            "author": "Avery Lotz",
-            "title": "NSA says it's collaborating with AI labs against foreign threats - Axios",
-            "description": "\"Foreign intelligence services are actively targeting\" AI companies, per the NSA.",
-            "url": "https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats",
-            "urlToImage": "https://images.axios.com/H3fwACAT8uO_K4c7yQhVvdP0OTs=/1366x768/smart/2020/07/14/221817-1594765097189.jpg",
-            "publishedAt": "2026-12-08T17:09:47Z",
-            "content": "The U.S. National Security Agency says it's collaborating with artificial intelligence labs to defend against foreign intelligence threats that \"are actively targeting their models, research, and peo… [+1801 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Investor's Business Daily"
-            },
-            "author": null,
-            "title": "AT&T Chief Executive Stankey Predicts Industry M&A. Could Comcast Be In Play? - Investor's Business Daily",
-            "description": "Investors in telecom stocks should keep an eye out for more industry consolidation, says AT&T Chief Executive John Stankey.",
-            "url": "https://www.investors.com/news/technology/telecom-stocks-industry-consolidation-mergers-att-stankey/",
-            "urlToImage": "https://www.investors.com/wp-content/uploads/2022/04/Stock-attbuilding-01-shutt.jpg",
-            "publishedAt": "2026-12-08T16:22:00Z",
-            "content": "Information in Investors Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, solicitation, or rating to buy or sell securities. … [+1064 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "WLKY Louisville"
-            },
-            "author": "Sarah Venti",
-            "title": "Holiday shopping scams can put your money and your family at risk - WLKY",
-            "description": "From phony deals to toy lookalikes, here are the gift traps to watch for this holiday season.",
-            "url": "https://www.wlky.com/article/holiday-gift-traps-how-to-spot-fake-deals-copycat-websites-and-unsafe-toys/74630441",
-            "urlToImage": "https://kubrick.htvapps.com/htv-prod/images/271d390d-cfab-4364-8a29-a59173b3eeb3.png?crop=0.973xw%3A1.00xh%3B0.0144xw%2C0&resize=1200%3A*",
-            "publishedAt": "2026-12-08T15:46:00Z",
-            "content": "Holiday shoppers looking for a bargain may encounter more than a disappointing deal. Its easy to see a familiar brand, spot a big discount, and hit \"Buy Now\" and scammers are counting on you to fall … [+3223 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "WLWT Cincinnati"
-            },
-            "author": "Sarah Venti",
-            "title": "Holiday shopping scams can put your money and your family at risk - WLWT",
-            "description": "From phony deals to toy lookalikes, here are the gift traps to watch for this holiday season.",
-            "url": "https://www.wlwt.com/article/holiday-gift-traps-how-to-spot-fake-deals-copycat-websites-and-unsafe-toys/74630441",
-            "urlToImage": "https://kubrick.htvapps.com/htv-prod/images/271d390d-cfab-4364-8a29-a59173b3eeb3.png?crop=0.973xw%3A1.00xh%3B0.0144xw%2C0&resize=1200%3A*",
-            "publishedAt": "2026-12-08T15:46:00Z",
-            "content": "Holiday shoppers looking for a bargain may encounter more than a disappointing deal. Its easy to see a familiar brand, spot a big discount, and hit \"Buy Now\" and scammers are counting on you to fall … [+3223 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "KTLA Los Angeles"
-            },
-            "author": "KTLA",
-            "title": "Post recalls 22 cereals from major grocery stores over potential choking hazard - KTLA",
-            "description": null,
-            "url": "https://ktla.com/news/post-recalls-22-cereals-potential-choking-hazard/",
-            "urlToImage": null,
-            "publishedAt": "2026-12-08T15:40:22Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "FierceBiotech"
-            },
-            "author": "Angus Liu",
-            "title": "Opposition mounts as Treasury weighs sweeping US investment crackdown on China-linked drugs - Fierce Biotech",
-            "description": "Lawmakers, patient advocates, venture investors, free-market groups, America’s largest drugmakers and biopharma industry organizations are pushing back against the U.S. | Lawmakers, patient advocates, venture investors, free-market groups, America’s largest d…",
-            "url": "https://www.fiercebiotech.com/biotech/opposition-mounts-treasury-weighs-sweeping-us-investment-crackdown-china-linked-drugs",
-            "urlToImage": "https://qtxasset.com/quartz/qcloud5/media/image/Featured%20Images%20-%20Fierce%20Healthcare%20-%202025-02-04T145304.268.jpg?VersionId=OWk.wJqdBEyaQ6WC59lOqImBp73acMHG",
-            "publishedAt": "2026-12-08T15:30:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": "fortune",
-                "name": "Fortune"
-            },
-            "author": "Nick Lichtenberg",
-            "title": "‘The godmother of AI’ is 3 weeks into a chip job at AMD. She says the U.S. still can’t check the frontier labs’ work - Fortune",
-            "description": "Weeks into her job as AMD’s chief scientist after an $8.2 billion deal, Fei-Fei Li says the U.S. still lacks the public compute to check frontier labs.",
-            "url": "https://fortune.com/2026/12/08/fei-fei-li-amd-godmother-of-ai-nairr-recursive-self-improvement-nvidia-brainstorm-ai/",
-            "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/fei-fei-li-brainstorm-ai-2026.jpg?resize=1200,600",
-            "publishedAt": "2026-12-08T15:26:00Z",
-            "content": "Fei-Fei Li has been called the godmother of AI for so long that the nickname gets read into the record before she reaches the stage. Since mid-November, she has also been something new: an executive … [+6411 chars]"
-        },
-        {
-            "source": {
-                "id": "axios",
-                "name": "Axios"
-            },
-            "author": "Dan Primack",
-            "title": "Nvidia's secret deal with China - Axios",
-            "description": "China might have understood the implications better than did Nvidia.",
-            "url": "https://www.axios.com/2026/12/08/nvidia-china-mellanox-deepseek-jensen",
-            "urlToImage": "https://images.axios.com/2pYkv0g4CKVKGn0P_0kXnw6tY_g=/0x0:1920x1080/1366x768/2026/12/07/1796683237099.jpeg",
-            "publishedAt": "2026-12-08T15:18:53Z",
-            "content": "Zoom in: Teter disclosed that Nvidia agreed to secret terms with Chinese regulators to gain approval to buy Mellanox, which also had received a takeover bid from Intel.\r\n<ul><li>One was that Nvidia p… [+1717 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "SDxCentral"
-            },
-            "author": null,
-            "title": "Nvidia CEO defends Mellanox deal, denying ‘secret’ onshoring agreement with China - SDxCentral",
-            "description": "Israeli engineering hub back in the spotlight amid Senate scrutiny over China ties",
-            "url": "https://www.sdxcentral.com/news/nvidia-ceo-defends-mellanox-deal-denying-secret-onshoring-agreement-with-china/",
-            "urlToImage": "https://media.datacenterdynamics.com/media/images/Nvidia_CEO_Jensen_Huang_is_tired.253bae14.fill-1200x630.png",
-            "publishedAt": "2026-12-08T15:00:06Z",
-            "content": "Fallout from Nvidia CEO Jensen Huangs grilling before the Senate Banking Committee continues as the executive faced questions about an allegedly secret deal between Nvidia and the Chinese government … [+1991 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Yahoo Entertainment"
-            },
-            "author": "Reuters",
-            "title": "US third-quarter worker productivity revised sharply higher - Yahoo Finance",
-            "description": "WASHINGTON, Dec 8 (Reuters) - US worker productivity grew much faster than initially thought in the third quarter, leading to a decline in labor costs.",
-            "url": "https://finance.yahoo.com/economy/articles/us-third-quarter-worker-productivity-135024729.html",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/a534b1dacf9e808ec4f5ce53807262920ca7b0d3e0a52502ea524b819cdfe745/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fdfb570762e4f630dfe3b2d5859f251fa.jpg_up.jpg",
-            "publishedAt": "2026-12-08T14:25:55Z",
-            "content": "WASHINGTON, Dec 8 (Reuters) - US worker productivity grew much faster than initially thought in the third quarter, leading to a decline in labor costs.\r\nNonfarm productivity, which measures hourly ou… [+1719 chars]"
         }
     ]
 }
