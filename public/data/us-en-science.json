@@ -1,7 +1,85 @@
 {
     "status": "ok",
-    "totalResults": 166,
+    "totalResults": 170,
     "articles": [
+        {
+            "source": {
+                "id": null,
+                "name": "Space.com"
+            },
+            "author": "Robert Lea",
+            "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life - Space",
+            "description": "While the spacecraft is no longer operational, there's a 25-year back catalog that could include evidence of hotspots on Mars.",
+            "url": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life",
+            "urlToImage": "https://cdn.mos.cms.futurecdn.net/eUojHP2y5Qd8ycHnxj8dsh-1600-80.png",
+            "publishedAt": "2026-12-15T22:00:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "ZME Science"
+            },
+            "author": "Mihai Andrei",
+            "title": "This Slime Mold Has No Brain but Can Solve Mathematical Problems. Scientists May Finally Know Why - ZME Science",
+            "description": "What if intelligence is just physics?",
+            "url": "https://www.zmescience.com/science/news-science/this-slime-mold-has-no-brain-but-can-solve-mathematical-problems-scientists-may-finally-know-why/",
+            "urlToImage": "https://cdn.zmescience.com/wp-content/uploads/2026/11/Physarum_polycephalum.jpg",
+            "publishedAt": "2026-12-15T20:58:47Z",
+            "content": "Physarum polycephalum. Image via Wiki Commons.\r\nIt’s yellow, slimy, and surprisingly good at mathematics. The slime mold Physarum polycephalum can solve mazes, find efficient routes between resources… [+6850 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "World Atlas"
+            },
+            "author": "James Burton",
+            "title": "The Oldest Forest In The United States - WorldAtlas",
+            "description": "Four defensible answers, six orders of magnitude apart. The literal one is a 385-million-year-old quarry floor in the Catskills.",
+            "url": "https://www.worldatlas.com/forests/the-oldest-forest-in-the-united-states.html",
+            "urlToImage": "https://www.worldatlas.com/r/w1200-q80/upload/28/ca/29/shutterstock-2624111873-s3cdn.jpg",
+            "publishedAt": "2026-12-15T20:45:00Z",
+            "content": "This question has four honest answers and they are not close to each other. One is 385 million years old and consists entirely of roots. One is a stand of living trees that were already ancient when … [+9703 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Phys.Org"
+            },
+            "author": null,
+            "title": "First new land mammal from the US in eight decades discovered in Colorado's mountains - Phys.org",
+            "description": "For the first time in more than eight decades, scientists have discovered a novel species of land mammal in the United States based on newly collected specimens. It's a tiny shrew that scurries around in the southwestern Colorado mountains.",
+            "url": "https://phys.org/news/2026-12-mammal-decades-colorado-mountains.html",
+            "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/cu-scientists-discover.jpg",
+            "publishedAt": "2026-12-15T20:40:01Z",
+            "content": "For the first time in more than eight decades, scientists have discovered a novel species of land mammal in the United States based on newly collected specimens. It's a tiny shrew that scurries aroun… [+4580 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Phys.Org"
+            },
+            "author": null,
+            "title": "Desktop gyroscope brings Einstein's special relativity into the engineering classroom - Phys.org",
+            "description": "More than 120 years after Albert Einstein published his first theory of relativity, Flinders University engineering students are getting new insights into this complex concept with a specially designed gyroscope.",
+            "url": "https://phys.org/news/2026-12-desktop-gyroscope-einstein-special-classroom.html",
+            "urlToImage": "https://scx2.b-cdn.net/gfx/news/2026/new-spin-on-einsteins.jpg",
+            "publishedAt": "2026-12-15T19:20:10Z",
+            "content": "More than 120 years after Albert Einstein published his first theory of relativity, Flinders University engineering students are getting new insights into this complex concept with a specially design… [+3818 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Space.com"
+            },
+            "author": "Elizabeth Howell",
+            "title": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos - Space",
+            "description": "The telescope was designed to last five years in space, but has used so little propellant that mission teams expect it could persist for at least 20.",
+            "url": "https://www.space.com/astronomy/nasas-next-generation-roman-space-telescope-arrives-at-its-orbital-parking-spot-to-start-unveiling-the-cosmos",
+            "urlToImage": "https://cdn.mos.cms.futurecdn.net/RF7snvEnebMoLnr4CBnKE9-1920-80.jpg",
+            "publishedAt": "2026-12-15T18:00:00Z",
+            "content": null
+        },
         {
             "source": {
                 "id": "ars-technica",
@@ -13,6 +91,32 @@
             "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
             "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-1152x648.jpg",
             "publishedAt": "2026-12-15T17:03:32Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "A-z-animals.com"
+            },
+            "author": "Jeremy Phillips",
+            "title": "Scientists found giant eggs covering an undersea volcano. Then a camera caught who was laying them - A-Z Animals",
+            "description": "The camera caught a Pacific white skate, a deep-sea relative of sharks and rays whose females climb nearly a mile of volcano to lay eggs that can be longer than a ruler.",
+            "url": "https://a-z-animals.com/articles/skate-eggs-undersea-volcano-nursery/",
+            "urlToImage": "https://a-z-animals.com/media/2022/12/Thornback-Ray-2.jpg",
+            "publishedAt": "2026-12-15T15:19:00Z",
+            "content": "<ul><li>Nobody counted these eggs, they estimated them, and the margin of error is wilder than the number itself.</li><li>A volcano's heat may shave years off an embryo's wait, but the payoff for mot… [+5165 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Space.com"
+            },
+            "author": "Chelsea Gohd",
+            "title": "Two asteroids snuggle close together photo of the day for Dec. 15, 2026 - Space",
+            "description": "Space friends staying close together.",
+            "url": "https://www.space.com/space-exploration/asteroid-comet-missions/two-asteroids-snuggle-close-together-space-photo-of-the-day-for-dec-15-2026",
+            "urlToImage": "https://cdn.mos.cms.futurecdn.net/zTKoytuAPNqeHrNMwhdnY5-1920-80.png",
+            "publishedAt": "2026-12-15T15:00:00Z",
             "content": null
         },
         {
@@ -44,6 +148,19 @@
         {
             "source": {
                 "id": null,
+                "name": "The Conversation Africa"
+            },
+            "author": "Briana Pobiner, Ryan McRae",
+            "title": "Dentistry, violence, proteins and species interbreeding – here are 2026’s biggest discoveries in human evolution - The Conversation",
+            "description": "Two human evolution researchers highlight the most exciting finds in their field from the past year.",
+            "url": "https://theconversation.com/dentistry-violence-proteins-and-species-interbreeding-here-are-2026s-biggest-discoveries-in-human-evolution-295613",
+            "urlToImage": "https://images.theconversation.com/files/773677/original/file-20261123-62-81hv1d.jpg?ixlib=rb-4.1.1&rect=0%2C93%2C2346%2C1173&q=45&auto=format&w=1356&h=668&fit=crop",
+            "publishedAt": "2026-12-15T13:40:30Z",
+            "content": "Picture a group of Neanderthals in the foothills of whats now known as northern Iraq. One readies a spear and throws. It travels through another Neanderthals chest and out the back of their shoulder.… [+9446 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Phys.Org"
             },
             "author": "Shreejaya Karantha",
@@ -53,6 +170,19 @@
             "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/a-massive-galaxy-clust.jpg",
             "publishedAt": "2026-12-15T13:00:04Z",
             "content": "The study of galaxy clusters reveals how large structures formed in the universe. Massive galaxies in the cores of local galaxy clusters are mostly \"quiet\" because they don't make new stars so often.… [+4356 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Earth.com"
+            },
+            "author": null,
+            "title": "In the Gulf of Mexico, sharks have found an unexpected way to feed without hunting and their behavior is worrying scientists - Earth.com",
+            "description": "NOAA Fisheries reports that shark depredation in the Gulf of Mexico has roughly tripled over 20 years, with sharks targeting hooked fish.",
+            "url": "https://www.earth.com/animals/in-the-gulf-of-mexico-sharks-have-found-an-unexpected-way-to-feed-without-hunting-and-their-behavior-is-worrying-scientists/",
+            "urlToImage": "https://www.earth.com/img/16x9/1920/media-2026/2026/12/14063705/Great-white-shark-swimming-underwater-%C2%A9-Martin-Heyn.jpg",
+            "publishedAt": "2026-12-15T12:00:00Z",
+            "content": "NOAA Fisheries reports that shark depredation in the Gulf of Mexico has roughly tripled over 20 years, with sharks targeting hooked fish.In the Gulf of Mexico, sharks are increasingly skipping the ch… [+5198 chars]"
         },
         {
             "source": {
@@ -105,6 +235,19 @@
             "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/an-illustration-of-the-3.jpg",
             "publishedAt": "2026-12-15T09:33:58Z",
             "content": "For the first time, astronomers have detected the prebiotic molecule methanimine in the atmosphere of Titan using the Atacama Large Millimeter/submillimeter Array (ALMA). The results have been publis… [+6280 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Big Think"
+            },
+            "author": "Ethan Siegel",
+            "title": "3 cosmic records to watch from new supermassive black hole pair - Big Think",
+            "description": "We found two supermassive black holes separated by just 570 light-years only 2 billion years after the Big Bang. The best is yet to come.",
+            "url": "https://bigthink.com/starts-with-a-bang/3-cosmic-records-supermassive-black-hole-pair/",
+            "urlToImage": "https://bigthink.com/wp-content/uploads/2026/12/doubleagn.jpg?w=864&h=486&crop=1",
+            "publishedAt": "2026-12-15T07:00:00Z",
+            "content": null
         },
         {
             "source": {
@@ -200,6 +343,19 @@
         {
             "source": {
                 "id": null,
+                "name": "A-z-animals.com"
+            },
+            "author": "Jeremy Phillips",
+            "title": "A great white shark pup filmed about 1,300 feet off a California beach may be the first newborn ever seen alive - Yahoo",
+            "description": "A milk-white shark about 5 feet long, filmed by drone off Carpinteria, California, in 2023, was possibly a great white pup days or even hours old, or a shark...",
+            "url": "https://a-z-animals.com/articles/great-white-shark-pup-filmed-california-first-newborn/",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/1096410267f6c075479f1b12e810d79ba27b7c5f5ceaa6b65c0069cf76dcc60e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fa_z_animals_articles_598%2F8507e415a72e4fb08afc2d21ffb5335a.jpg",
+            "publishedAt": "2026-12-14T20:40:00Z",
+            "content": "Quick Take\r\n<ul><li>A strange white coating was peeling off this shark, and the authors offer two very different explanations for it.\r\n</li><li>A prominent shark expert looked at the footage and call… [+5449 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Space.com"
             },
             "author": "Mike Wall",
@@ -235,6 +391,19 @@
             "urlToImage": "https://cdn.sci.news/images/2026/12/image_15264f-Vividavenatrix-pandonyx.jpg",
             "publishedAt": "2026-12-14T20:00:10Z",
             "content": "Tyrannosaurus rex may be the most famous dinosaur with undersized arms, but it was far from the only one. Paleontologists at Johns Hopkins University have identified a new species of troodontid dinos… [+3858 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Phys.Org"
+            },
+            "author": null,
+            "title": "More than a modern trend, seasonal eating might be part of our evolution - Phys.org",
+            "description": "Eating seasonally isn't just a trend. Ancient human ancestors did it too, and their dietary flexibility may have helped them survive, new research from the University of Oregon suggests.",
+            "url": "https://phys.org/news/2026-12-modern-trend-seasonal-evolution.html",
+            "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/more-than-a-modern-tre.jpg",
+            "publishedAt": "2026-12-14T20:00:08Z",
+            "content": "Eating seasonally isn't just a trend. Ancient human ancestors did it too, and their dietary flexibility may have helped them survive, new research from the University of Oregon suggests.\r\nThe study e… [+4540 chars]"
         },
         {
             "source": {
@@ -352,6 +521,19 @@
             "urlToImage": "https://cdn.mos.cms.futurecdn.net/juQnevnfHqrvouUNSLJeed-1920-80.jpg",
             "publishedAt": "2026-12-14T17:00:00Z",
             "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Aps.org"
+            },
+            "author": null,
+            "title": "The Dawn of Nuclear Timekeeping - American Physical Society",
+            "description": "This year, three teams have demonstrated the first working nuclear clocks, establishing a new platform for precision timekeeping and tests of fundamental physics.",
+            "url": "https://physics.aps.org/articles/v19/172",
+            "urlToImage": "https://physics.aps.org/assets/32b60a94-9d26-41b4-b048-a24d2ac65a1b/e172_2_thumb.png",
+            "publishedAt": "2026-12-14T16:25:14Z",
+            "content": "Figure 1: Three groups have built operating nuclear clocks [2–4]. Each team fired a vacuum-ultraviolet laser through a crystal containing embedded thorium-229 atoms and detected the transmitted light… [+9549 chars]"
         },
         {
             "source": {
@@ -534,6 +716,19 @@
             "urlToImage": "https://www.sciencealert.com/images/2026/12/HoleonMars-1200x675.png",
             "publishedAt": "2026-12-14T08:03:07Z",
             "content": "Even without liquid water on its surface, Mars is a land of many moods.\r\nFrom the frozen polar wastes to the rumbling volcanic plains, the red planet is home to strange geology and eerie vistas that … [+3972 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Akersfuneralhome.com"
+            },
+            "author": "Akers Funeral Home Inc. and Cremation Services",
+            "title": "Obituary for Timmy Lynn Valentine - Akers Funeral Home",
+            "description": "Timmy Lynn Valentine death notice and obituary, Monday December 14, 2026. Akers Funeral Home Inc. and Cremation Services Everett, PA 15537",
+            "url": "https://www.akersfuneralhome.com/obituary/Timmy-Valentine",
+            "urlToImage": "https://s3.amazonaws.com/CFSV2/obituaries/stock/stockdove-v2-sm.png",
+            "publishedAt": "2026-12-14T08:00:00Z",
+            "content": "Coping with Grief\r\nWe would like to offer our sincere support to anyone coping with grief. Enter\r\n your email below for our complimentary daily grief messages. Messages run for up to one year and you… [+74 chars]"
         },
         {
             "source": {
@@ -2016,149 +2211,6 @@
             "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/smithsonian-scientists-3.jpg",
             "publishedAt": "2026-12-10T06:00:01Z",
             "content": "Scientists at the Smithsonian's National Museum of Natural History have discovered the earliest evidence of airborne hearing among land animals while examining the fossilized skull of a lizard-like r… [+6481 chars]"
-        },
-        {
-            "source": {
-                "id": "google-news",
-                "name": "Google News"
-            },
-            "author": "Spaceflight Now",
-            "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office - Spaceflight Now",
-            "description": null,
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSWM0NUxWM3RXcU1WWnRud2QxSEdSNDlwa0ZDTVFUeUxIektCR1pRd1N5eDJBUGFUT1VrLXZaR2JJR1VRVGZXZDFweFB0LWJBalhXdTdBakdDN2t6Q0ota0hoZms1TXNkSEVHNVZHYl81QV9mQkFzSG8zU0l4V2FQMEVsS2tOdTBpVmtpbnBxTWpRd3ZJQWZfUUhWWlk5Rk9FcTBNN3hSWWdncElUMGtkemg0R3Rvb1paYjNKTmxlakVlOUVybERMNQ?oc=5",
-            "urlToImage": null,
-            "publishedAt": "2026-12-10T02:03:43Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Sci.news"
-            },
-            "author": "Enrico de Lazaro",
-            "title": "Neanderthals Rubbed Red Ochre into Animal Hides, Archaeologists Find - Sci.News",
-            "description": "Red ochre, an iron-rich earth material, has long fascinated archaeologists studying Neanderthals, who used it at least 250,000 years ago.",
-            "url": "https://www.sci.news/archaeology/neanderthal-red-ochre-15252.html",
-            "urlToImage": "https://cdn.sci.news/images/2013/10/image_1475f-Neanderthal.jpg",
-            "publishedAt": "2026-12-10T00:04:19Z",
-            "content": "Red ochre, an iron-rich earth material, has long fascinated archaeologists studying Neanderthals, who used it at least 250,000 years ago. But what they actually did with it has been a matter of specu… [+4698 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Phys.Org"
-            },
-            "author": null,
-            "title": "Stacked nanosheets produce laser-like emission at ultralow power - Phys.org",
-            "description": "An advanced material developed by UCLA researchers produced continuous, laser-like emission at room temperature. The basis for the material, a semiconductor called molybdenum disulfide, interacts strongly with light when formed into an atomically thin sheet. …",
-            "url": "https://phys.org/news/2026-12-stacked-nanosheets-laser-emission-ultralow.html",
-            "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/ucla-scientists-turn-a.jpg",
-            "publishedAt": "2026-12-09T23:40:01Z",
-            "content": "An advanced material developed by UCLA researchers produced continuous, laser-like emission at room temperature. The basis for the material, a semiconductor called molybdenum disulfide, interacts str… [+3527 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Phys.Org"
-            },
-            "author": null,
-            "title": "Antarctica's highest mountains traced to Texas - Phys.org",
-            "description": "Long before they were covered in ice, Antarctica's highest mountains were connected to Texas. A team of geologists from The University of Texas at Austin has uncovered evidence that the Ellsworth Mountains of West Antarctica, the highest on the continent, and…",
-            "url": "https://phys.org/news/2026-12-antarctica-highest-mountains-texas.html",
-            "urlToImage": "https://scx2.b-cdn.net/gfx/news/2026/antarcticas-highest-mo.jpg",
-            "publishedAt": "2026-12-09T23:20:04Z",
-            "content": "Long before they were covered in ice, Antarctica's highest mountains were connected to Texas. A team of geologists from The University of Texas at Austin has uncovered evidence that the Ellsworth Mou… [+5304 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Phys.Org"
-            },
-            "author": null,
-            "title": "Chandra confirms record-breaking black hole pair - Phys.org",
-            "description": "Astronomers found direct evidence for the closest confirmed pair of supermassive black holes in the young universe using NASA's Chandra X-ray Observatory, according to newly published research. These cosmic giants appear to be only 570 light-years apart, the …",
-            "url": "https://phys.org/news/2026-12-chandra-black-hole-pair.html",
-            "urlToImage": "https://scx2.b-cdn.net/gfx/news/2026/illustration-of-mg-b20.jpg",
-            "publishedAt": "2026-12-09T23:00:11Z",
-            "content": "Astronomers found direct evidence for the closest confirmed pair of supermassive black holes in the young universe using NASA's Chandra X-ray Observatory, according to newly published research. These… [+5629 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Nature.com"
-            },
-            "author": null,
-            "title": "Electric and magnetic multipoles in g -wave altermagnet CrSb - Nature",
-            "description": "An integrated approach is used to directly observe electric and magnetic multipoles in the canonical g-wave altermagnet chromium antimonide (CrSb), providing a real-space fingerprint of altermagnetism.",
-            "url": "https://www.nature.com/articles/s41586-026-11344-3",
-            "urlToImage": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11344-3/MediaObjects/41586_2026_11344_Fig1_HTML.png",
-            "publishedAt": "2026-12-09T21:58:07Z",
-            "content": "<li>mejkal, L., González-Hernández, R., Jungwirth, T. &amp; Sinova, J. Crystal time-reversal symmetry breaking and spontaneous Hall effect in collinear antiferromagnets. Sci. Adv.6, eaaz8809 (2020).\r… [+12120 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Nature.com"
-            },
-            "author": null,
-            "title": "Superbubble breakout shapes the Milky Way and the Radcliffe Wave - Nature",
-            "description": "A three-dimensional dust map shows that stellar feedback has fragmented the Milky Way into superbubbles, explaining local gas structures, including the Radcliffe Wave.",
-            "url": "https://www.nature.com/articles/s41586-026-11364-z",
-            "urlToImage": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11364-z/MediaObjects/41586_2026_11364_Fig1_HTML.png",
-            "publishedAt": "2026-12-09T21:58:04Z",
-            "content": "<li>Lin, C. &amp; Shu, F. H. On the spiral structure of disk galaxies. Astrophys. J.140, 646655 (1964).\r\nArticle \r\n MathSciNet \r\nGoogle Scholar \r\n</li><li>Shu, F. H. Six decades of spiral density wav… [+13793 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Nature.com"
-            },
-            "author": null,
-            "title": "Diffusion-limited redox catalysis in covalently constrained protein interfaces - Nature",
-            "description": "A minimal design strategy is used to construct two disulfide-linked, dimeric copper proteins in which the placement of histidine-rich motifs relative to the disulfide controls the coordination geometry and conformational strain of interfacial copper centres, …",
-            "url": "https://www.nature.com/articles/s41586-026-11414-6",
-            "urlToImage": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11414-6/MediaObjects/41586_2026_11414_Fig1_HTML.png",
-            "publishedAt": "2026-12-09T21:58:03Z",
-            "content": "<li>Rotilio, G., Bray, R. C. &amp; Fielden, E. M. A pulse radiolysis study of superoxide dismutase. Biochim. Biophys. Acta, Enzymol.268, 605609 (1972).\r\nArticle \r\n CAS \r\nGoogle Scholar \r\n</li><li>Sil… [+19214 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "WKBN.com"
-            },
-            "author": "WKBN.com",
-            "title": "Strongest meteor shower of 2026 peaks this weekend - WKBN.com",
-            "description": null,
-            "url": "https://www.wkbn.com/weather/strongest-meteor-shower-of-2026-peaks-this-weekend/",
-            "urlToImage": null,
-            "publishedAt": "2026-12-09T21:49:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Live Science"
-            },
-            "author": "Elizabeth Howell",
-            "title": "James Webb telescope may have just discovered the first 3 moons outside of our solar system - Live Science",
-            "description": "The James Webb telescope may have discovered three little worlds circling a flaring planet in the Orion Nebula. These could be the best 'exomoon' candidates ever seen.",
-            "url": "https://www.livescience.com/space/james-webb-telescope-discovers-3-possible-moons-outside-of-our-solar-system-for-the-first-time-ever",
-            "urlToImage": "https://cdn.mos.cms.futurecdn.net/ugx22pSzvs7dDkBsHkDJwn-1920-80.jpg",
-            "publishedAt": "2026-12-09T21:42:38Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "PetaPixel"
-            },
-            "author": "Jeremy Gray",
-            "title": "See How NASA’s Roman Space Telescope Stacks Up Against Hubble, Webb, and Euclid - PetaPixel",
-            "description": "See how NASA's Nancy Grace Roman Space Telescope compares to Hubble, Webb, and Euclid with multi-gigapixel views of Carina, Orion, Abell 3128, and the Milky Way.",
-            "url": "https://petapixel.com/2026/12/09/see-how-nasas-roman-space-telescope-stacks-up-against-hubble-webb-and-euclid/",
-            "urlToImage": "https://petapixel.com/assets/uploads/2026/12/roman-comparison-featured-hubble-overlay.jpg",
-            "publishedAt": "2026-12-09T21:37:41Z",
-            "content": "NASA shared the incredible first photos from its cutting-edge, $4.3 billion Nancy Grace Roman Space Telescope this week. In many ways, Roman picks up the mantle from the Hubble Space Telescope. Those… [+9664 chars]"
         }
     ]
 }
