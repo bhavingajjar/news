@@ -1,7 +1,410 @@
 {
     "status": "ok",
-    "totalResults": 414,
+    "totalResults": 411,
     "articles": [
+        {
+            "source": {
+                "id": "nbc-news",
+                "name": "NBC News"
+            },
+            "author": "Steve Kopack",
+            "title": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China - NBC News",
+            "description": "U.S. stocks surged Thursday after testimony from Commerce Secretary Howard Lutnick appeared to lessen some of the pressure on Nvidia and the scandal surrounding its CEO, Jensen Huang.",
+            "url": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198",
+            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261217-New-York-Stock-Exchange-ew-134p-33a843.jpg",
+            "publishedAt": "2026-12-17T18:50:11Z",
+            "content": "U.S. stocks surged Thursday after testimony from Commerce Secretary Howard Lutnick appeared to lessen some of the pressure on Nvidia and the scandal surrounding its CEO, Jensen Huang.\r\nThe Nasdaq 100… [+4198 chars]"
+        },
+        {
+            "source": {
+                "id": "nbc-news",
+                "name": "NBC News"
+            },
+            "author": "Bethany Samuda",
+            "title": "Check your bread: Dave’s Killer Bread, Nature’s Own and more recalled over possible metal pieces - NBC News",
+            "description": "Dave’s Killer Bread, Nature’s Own and other loaves sold in 12 states may contain aluminum. See the 36 recalled products and how to get a refund.",
+            "url": "https://www.nbcnews.com/select/shopping/flowers-foods-bread-recall-2026-rcna615192",
+            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261217-bread-recall-oo-main-ac5015.jpg",
+            "publishedAt": "2026-12-17T18:25:54Z",
+            "content": "Before you make your next sandwich, check the bag your bread came in. On December 14, Flowers Foods voluntarily recalled 36 bread products because they may contain pieces of aluminum. The recall cove… [+6310 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": "The New York Times",
+            "title": "Inside Google’s Decision to Roll Out A.I. for Kids - The New York Times",
+            "description": null,
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdG1KdDdLVE1wMVJrOHhZaEdJZXBSLS13Vmh6UlN1Y2lVOENSS2Faa01pb3ZrNnVRLS1WNmxTYTZHZm9zTkVPVkNCRkVLRlo4V1Jhb3Q2bXV2SjBFTWZyRWJWNGVZV3I3eG5WdHN5MUlrU0dXUmNscEZaWFZKMGNybg?oc=5",
+            "urlToImage": null,
+            "publishedAt": "2026-12-17T18:03:34Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Khac Phu Nguyen",
+            "title": "Micron Stocks Rise 2.01% Ahead of $61.5 Billion Quarter Test Tonight - Yahoo Finance",
+            "description": "Fresh off an $8.5 billion Apple supply deal, the memory maker reports after the bell with expectations set above guidance.",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-rise-2-01-175825902.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/4df573c116ea59dcf00046375eb0247e50cbb5dc3db453cff091faa4b076e6ab/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fuserupload.gurufocus.com%2F2133592450982428672.png",
+            "publishedAt": "2026-12-17T17:58:25Z",
+            "content": "This article first appeared on GuruFocus.\r\nMicron Technology (NASDAQ:MU) shares rose 2.01% to $817.95 at 9:50 a.m. ET on December 17 in regular trading, as investors positioned for fiscal first-quart… [+1063 chars]"
+        },
+        {
+            "source": {
+                "id": "the-washington-post",
+                "name": "The Washington Post"
+            },
+            "author": "Molly Hennessy-Fiske",
+            "title": "Talarico meets Pope Leo following controversial comments about Jesus and ICE - The Washington Post",
+            "description": "The newly elected senator from Texas sparked pushback recently when he said U.S. immigration agents would have detained Jesus and his parents.",
+            "url": "https://www.washingtonpost.com/politics/2026/12/17/talarico-meets-pope-leo-following-controversial-comments-about-jesus-ice/",
+            "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2FWYFOOH32GEJZLTVZMAJZVOLSM4_size-normalized.JPG&w=1200",
+            "publishedAt": "2026-12-17T17:56:27Z",
+            "content": "Former vice president Kamala Harris cautioned Democrats on Thursday against overconfidence after their sweeping victory over Republicans last month in the midterm elections.\r\nI know people have calle… [+1344 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Seeking Alpha"
+            },
+            "author": "Max Gottlich",
+            "title": "JPMorgan's list of top growth stock picks for 2027 looks well beyond AI (VUG) - Seeking Alpha",
+            "description": "JPMorgan names 2027 growth picks across biotech, AI infrastructure, security software and natural gas, looking beyond the AI boom.",
+            "url": "https://seekingalpha.com/news/4683998-jpmorgans-list-of-top-growth-stock-picks-for-2027-looks-well-beyond-ai",
+            "urlToImage": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2223715503/image_2223715503.jpg?io=getty-c-og",
+            "publishedAt": "2026-12-17T17:31:33Z",
+            "content": "AlexSecret\r\nJPMorgan is telling investors to look past the AI boom and hunt for bargains across battered growth stocks in 2027.\r\nIn its 2027 U.S. equity outlook, the bank adopted a constructive yet s… [+65 chars]"
+        },
+        {
+            "source": {
+                "id": "wired",
+                "name": "Wired"
+            },
+            "author": "Emily Mullin",
+            "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help - WIRED",
+            "description": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
+            "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+            "urlToImage": "https://media.wired.com/photos/6b232912d60349f58b10bea0/191:100/w_1280,c_limit/science_anthropic_ai_biology.jpg",
+            "publishedAt": "2026-12-17T17:00:00Z",
+            "content": "Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists. The company is inviting … [+2490 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "CNBC"
+            },
+            "author": "Sean Conlon, Tanaya Macheel",
+            "title": "Dow surges 1,000 points, S&P 500 gains 3% as tech rally accelerates: Live updates - CNBC",
+            "description": "Traders are weighing the tech-led rebound while concerns about rate hikes and cybersecurity continue to weigh on sentiment.",
+            "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+            "urlToImage": "https://image.cnbcfm.com/api/v1/image/108567417-17968365122026-12-09t170952z_371798144_rc2d4pazdatp_rtrmadp_0_usa-stocks.jpeg?v=1796836552&w=1920&h=1080",
+            "publishedAt": "2026-12-17T16:58:33Z",
+            "content": "U.S. equities jumped for a second day as buyers stepped in after steep losses in the past month that nearly wiped out the S&amp;P 500's gains for 2026.\r\nThe Nasdaq Composite gained about 3.9%, with b… [+1901 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "CNBC"
+            },
+            "author": "Michael Wayland",
+            "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise - CNBC",
+            "description": "Stellantis said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\"",
+            "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
+            "urlToImage": "https://image.cnbcfm.com/api/v1/image/108236700-17648675632025-12-04t160441z_1876970717_rc2o3iaf0cbg_rtrmadp_0_autos-stellantis-filosa.jpeg?v=1768424783&w=1920&h=1080",
+            "publishedAt": "2026-12-17T16:47:41Z",
+            "content": "DETROIT Stellantis on Thursday contested \"press reports and market speculation\" about a potential capital raise and deferrals of payments to suppliers amid a major decline in shares of the transatlan… [+1649 chars]"
+        },
+        {
+            "source": {
+                "id": "nbc-news",
+                "name": "NBC News"
+            },
+            "author": "Rebecca Cohen, Meriam Bouarrouj",
+            "title": "Khloé Kardashian’s brand ordered to pay $9M to employee with cancer who alleged wrongful termination - NBC News",
+            "description": "Good American, the clothing brand co-founded by Khloé Kardashian, was ordered to pay a former employee $9 million after she said she was wrongfully fired following a cancer diagnosis.",
+            "url": "https://www.nbcnews.com/pop-culture/celebrity/khloe-kardashians-brand-pay-9-million-wrongful-termination-cancer-rcna615149",
+            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261217-khloe-2-rs-9dd477.jpg",
+            "publishedAt": "2026-12-17T16:40:35Z",
+            "content": "Good American, the clothing brand co-founded by Khloé Kardashian, was ordered to pay a former employee $9 million after she said she was wrongfully fired following a cancer diagnosis.\r\nThe employee, … [+2800 chars]"
+        },
+        {
+            "source": {
+                "id": "fortune",
+                "name": "Fortune"
+            },
+            "author": "Fernanda Tronco",
+            "title": "Mark Zuckerberg passes Larry Page to become the world's third-richest person, worth $232.7 billion - Fortune",
+            "description": "Meta's Muse agent drew 10 million users in six weeks, while Alphabet's $51.4 billion quarterly AI spend pushed its free cash flow into the red.",
+            "url": "https://fortune.com/2026/12/17/mark-zuckerberg-third-richest-larry-page-meta-ai/",
+            "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2208170826.jpg?resize=1200,600",
+            "publishedAt": "2026-12-17T16:37:00Z",
+            "content": "Mark Zuckerberg has climbed to become the worlds third-richest person, overtaking Google co-founder Larry Page as Meta shares rallied this month.The jump comes as Meta expands its artificial intellig… [+3990 chars]"
+        },
+        {
+            "source": {
+                "id": "business-insider",
+                "name": "Business Insider"
+            },
+            "author": "Joe Ciolli, Dan DeFrancesco, Charlie Floyd",
+            "title": "Why Autonomous Robots Might Save Tesla - Business Insider",
+            "description": "What's next for Tesla after its merger talks with SpaceX ended?",
+            "url": "https://www.businessinsider.com/why-autonomous-robots-might-save-tesla-first-trade-2026-12#article",
+            "urlToImage": "https://i.insider.com/6b23ff7fbcb528b2c13f7bd5?width=1200&format=jpeg",
+            "publishedAt": "2026-12-17T16:13:16Z",
+            "content": "Presented by InvescoWhat's next for Tesla after its merger talks with SpaceX ended? On this episode of \"First Trade,\" Business Insider's Joe Ciolli and Dan DeFrancesco ask whether Tesla's driver-assi… [+470 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": "Investor's Business Daily",
+            "title": "Thinkorswim Trading Outage Linked To Suspicious Activity, Schwab Says - Investor's Business Daily",
+            "description": null,
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcVN3WHhUWDVDekdZZnJqN2RJSmVpbDBuVXBmbzR4ZkRJZF8zWUF6MEZjOW5aN2RFZ0FQVkR6RHpYTWxjbTF0RlNLa3ZZa1RON3Nmb01QWWpQd2ZJcERaQS1BdnBFNEhCMjN2c2l2cHVUbUZFZktoUzFSNkdDaW54RWNVbWJ6RzRNdU5aMHkyVUJHYTdwT1RvMw?oc=5",
+            "urlToImage": null,
+            "publishedAt": "2026-12-17T15:57:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Cpsc.gov"
+            },
+            "author": null,
+            "title": "Black & Decker Recalls Over One Million of Certain DEWALT 10” Circular Saw Blades Due to Risk of Serious Injury from Puncture and Laceration Hazards | CPSC.gov - CPSC.gov",
+            "description": "Consumers should stop using the recalled saw blades immediately and call or email Black & Decker for a prepaid shipping label to return the recalled product for a full refund. Consumers will be asked to provide their full name, email address, mailing address,…",
+            "url": "https://www.cpsc.gov/Recalls/2027/Black-Decker-Recalls-Over-One-Million-of-Certain-DEWALT-10-Circular-Saw-Blades-Due-to-Risk-of-Serious-Injury-from-Puncture-and-Laceration-Hazards",
+            "urlToImage": "https://www.cpsc.gov/s3fs-public/Black1.jpg?VersionId=vtkGYlkS4U8GtmATs.42XlYHkPuL2q5r",
+            "publishedAt": "2026-12-17T15:29:12Z",
+            "content": "This recall involves DWA11060 and DWA11080 10 diameter circular saw blades manufactured on or before September 16, 2026. The recalled blades are used on table saws and miter saws. The DWA11080 model … [+1011 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Realtor.com News"
+            },
+            "author": "Snejana Farberov",
+            "title": "Pending Home Sales Fall to a Record Row for Third Straight Month - Realtor.com",
+            "description": "Pending home sales fell 0.6% last month compared to October and were down 18.8% compared to a year ago.",
+            "url": "https://www.realtor.com/news/trends/pending-home-sales-fall-november-2026-housing-update/",
+            "urlToImage": "https://na.rdcpix.com/8c0e55b834136c67d557d596e197cd13w-c3264732081srd_w1200_q80.jpg",
+            "publishedAt": "2026-12-17T15:10:06Z",
+            "content": "Pending home sales plunged to yet another all-time low in November as homebuyer activity remained sluggish heading into the holidays due to high mortgage rates and persistent affordability hurdles.\r\n… [+3821 chars]"
+        },
+        {
+            "source": {
+                "id": "google-news",
+                "name": "Google News"
+            },
+            "author": "WLTX",
+            "title": "Scout Motors to build Audi vehicles in Blythewood, adding 800 jobs in $800 million expansion - WLTX",
+            "description": null,
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPS1U2aXo1bWhmRzJiTkF6UERRSDZGSVVWaUxlS2ROVE8yVzZqMzNGUHEzd1ZwaGdGbTdSR184b09ULXk1dkVfMk9JOVczdHh4TjVObkN5eUltNURzZ210ZVIzNDhZMnJvclRvTEZGMkZSWlJyeXJmQXZiRDdlTDI1d0otdzNlckgzSTBBU2JwREd4amoxVS1GMERFOEJQTHpyblcyd1Q3U2JLeWJIRTB2MzAzVUZheU9sS1JhZ1EyZzZLTF9JTGZ5dUM5TnBYc1JwazFENFJlal9Tc3U5dmoxYUJR?oc=5",
+            "urlToImage": null,
+            "publishedAt": "2026-12-17T14:58:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": "the-wall-street-journal",
+                "name": "The Wall Street Journal"
+            },
+            "author": "WSJ",
+            "title": "Why Europe’s Central Banks Are Cooling on Rate Hikes - WSJ",
+            "description": null,
+            "url": "https://www.wsj.com/economy/central-banking/bank-of-england-holds-rates-steady-32fbd08c",
+            "urlToImage": null,
+            "publishedAt": "2026-12-17T14:52:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "CNBC"
+            },
+            "author": "Kate Dore, CFP®, EA, Jessica Dickler",
+            "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says - CNBC",
+            "description": "Trump Account holders are expected to receive SpaceX shares next week, CEO Elon Musk said in a post on X late Wednesday.",
+            "url": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
+            "urlToImage": "https://image.cnbcfm.com/api/v1/image/108437814-1792509978035-gettyimages-2297775036-1r5_3021_gdulgt9a.jpeg?v=1792537393&w=1920&h=1080",
+            "publishedAt": "2026-12-17T14:25:44Z",
+            "content": "Trump Account holders are expected to start receiving SpaceX shares next week as part of a previous pledge, CEO Elon Musk said late Wednesday. \r\nMusk announced the timing of the SpaceX gift via an X … [+3006 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "CNBC"
+            },
+            "author": "Jeff Cox",
+            "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat - CNBC",
+            "description": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+            "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+            "urlToImage": "https://image.cnbcfm.com/api/v1/image/101553159-162837481.jpg?v=1396552445&w=1920&h=1080",
+            "publishedAt": "2026-12-17T14:24:51Z",
+            "content": "Chicago Federal Reserve President Austan Goolsbee warned Thursday that inflationary pressures from artificial intelligence are becoming embedded in the U.S. economy.\r\nIn a CNBC interview, the policym… [+2000 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Nauman Khan",
+            "title": "MSFT: Billionaire Bill Ackman Says Stocks Are 'Stupid Cheap' as S&P 500 Trades at 17 Times ... - Yahoo Finance",
+            "description": "Bill Ackman Says Only 15% of S&P 500 Companies Are Truly Great Businesses",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/msft-billionaire-bill-ackman-says-141652616.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+            "publishedAt": "2026-12-17T14:16:52Z",
+            "content": "This article first appeared on GuruFocus.\r\nBillionaire investor Bill Ackman (Trades, Portfolio) believes the stock market is offering compelling opportunities, with valuations across several business… [+1061 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "WSYR"
+            },
+            "author": "WSYR",
+            "title": "Micron announces plans to build $25 billion facility in Oneida County on top of $100 billion project in Onondaga County - WSYR",
+            "description": null,
+            "url": "https://www.localsyr.com/news/micron-in-ny/micron-announces-plans-to-build-25-billion-facility-in-oneida-county-on-top-of-100-billion-project-in-onondaga-county/",
+            "urlToImage": null,
+            "publishedAt": "2026-12-17T14:01:06Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "The Information"
+            },
+            "author": "Stephanie Palazzolo, Jemima McEvoy",
+            "title": "As OpenAI Device Timeline Slips, Company Looks for Corporate Uses - The Information",
+            "description": "OpenAI leaders Sam Altman and Greg Brockman are trying to stem delays for the company’s long-awaited first hardware device. They also need to figure out how it fits into the ChatGPT maker’s shifting business strategy. The timing for launching the device—expec…",
+            "url": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses",
+            "urlToImage": "https://tii.imgix.net/production/articles/18393/29d9cf9f-f41b-4521-9b40-8763df3b6c8a.png?fm=jpg&auto=compress&w=1200&frame=0",
+            "publishedAt": "2026-12-17T14:01:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Motley Fool"
+            },
+            "author": "John Bromels",
+            "title": "Here's What $1,257 Invested in Nvidia Today Could Be Worth by 2031 - The Motley Fool",
+            "description": "The stock offers a lot of upside ... and unanswered questions.",
+            "url": "https://www.fool.com/investing/2026/12/17/what-usd1257-invested-nvidia-today-worth-by-2031/",
+            "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5129cc85e67acf9267c99f604e89668cf96e455d-1290x860.jpg&w=1200&op=resize",
+            "publishedAt": "2026-12-17T14:00:02Z",
+            "content": "The stock offers a lot of upside ... and unanswered questions. \r\nByJohn BromelsDec 17, 2026 at 9:00AM EST\r\nNvidia(NVDA+11.73%) shares closed at $125.57 on Dec. 10. That's only about half its intraday… [+4424 chars]"
+        },
+        {
+            "source": {
+                "id": "techcrunch",
+                "name": "TechCrunch"
+            },
+            "author": "Zack Whittaker",
+            "title": "Cybersecurity leaders are not alright - TechCrunch",
+            "description": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+            "url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
+            "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819",
+            "publishedAt": "2026-12-17T13:45:00Z",
+            "content": "Eight months ago, there were early warnings of an AI cybersecurity apocalypse on the horizon. Today, the first wave of hacks has already started, and next year the attacks are expected to get worse. … [+10475 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Hollywood Reporter"
+            },
+            "author": "Alex Weprin",
+            "title": "Cable Giant Optimum Files for Chapter 11 Bankruptcy - The Hollywood Reporter",
+            "description": "Billionaire telecom mogul Patrick Drahi will lose control of the company in the restructuring, which will erase most of its debt while keeping it operational.",
+            "url": "http://www.hollywoodreporter.com/business/business-news/cable-company-optimum-files-chapter-11-bankruptcy-1236779216/",
+            "urlToImage": "https://www.hollywoodreporter.com/wp-content/uploads/2025/11/Optimum-LIC-Signage_10.jpg?crop=0px%2C500px%2C7008px%2C3921px&resize=1440%2C810",
+            "publishedAt": "2026-12-17T13:38:18Z",
+            "content": "The cable giant Optimum filed for Chapter 11 bankruptcy protection early Thursday morning, in a restructuring that will erase most of its debt and see the billionaire telecom mogul Patrick Drahi lose… [+2482 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "New York Post"
+            },
+            "author": "Ariel Zilber",
+            "title": "Amazon CEO Andy Jassy says Mamdani-backed delivery bill makes doing business in NYC ‘untenable’ - Yahoo Finance",
+            "description": "The CEO said NYC’s delivery bill could raise costs, cut jobs and push Amazon operations outside the city.",
+            "url": "https://nypost.com/2026/12/17/business/amazon-ceo-andy-jassy-says-mamdani-backed-delivery-bill-makes-doing-business-in-nyc-untenable/",
+            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152458825.jpg?quality=75&strip=all&w=1200",
+            "publishedAt": "2026-12-17T13:17:55Z",
+            "content": "Amazon CEO Andy Jassy warned that a controversial labor bill backed by Mayor Zohran Mamdani would make it untenable for the e-commerce giant to operate its delivery network in New York City all but f… [+4443 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "WSVN 7News | Miami News, Weather, Sports | Fort Lauderdale"
+            },
+            "author": "Faith Graham",
+            "title": "Bicyclist stops Tesla Cybercab that drove onto busy Miami Beach Beachwalk; no injuries reported - WSVN",
+            "description": "MIAMI BEACH, FLA. (WSVN) - A bicyclist stepped in front of a driverless Tesla Cybercab that rolled onto a walkway in Miami Beach and was<a class=\"excerpt-read-more\" href=\"https://wsvn.com/news/local/miami-dade/tesla-cybercab-miami-beach-walkway/\">Read More</a>",
+            "url": "https://wsvn.com/news/local/miami-dade/tesla-cybercab-miami-beach-walkway/",
+            "urlToImage": "https://wsvn.com/wp-content/uploads/sites/2/2026/12/121726-bicyclist-stops-cybercab-miami-beach.png",
+            "publishedAt": "2026-12-17T13:14:37Z",
+            "content": "MIAMI BEACH, FLA. (WSVN) - A bicyclist stepped in front of a driverless Tesla Cybercab that rolled onto a walkway in Miami Beach and was able to stop it.\r\nAccording to Miami Beach Police, the inciden… [+1915 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Yahoo Entertainment"
+            },
+            "author": "Brian Sozzi",
+            "title": "AI's biggest bottleneck may be a $1.8 trillion financing gap - Yahoo Finance",
+            "description": "The chip boom will need a lot of financing in the years ahead.",
+            "url": "https://finance.yahoo.com/markets/article/ais-biggest-bottleneck-may-be-a-18-trillion-financing-gap-125858704.html",
+            "urlToImage": "https://s.yimg.com/lo/mysterio/api/60ef39916062eacd28fd4542d8ed956a3a3c8f0f369c87840463786402113313/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F878ca354-f3a1-4399-b1c9-b46a256d37c4",
+            "publishedAt": "2026-12-17T12:58:58Z",
+            "content": "The AI arms race is about to get a lot more expensive.\r\nBuilding the infrastructure behind the AI boom in America will require an extraordinary amount of capital in the years ahead, and traditional f… [+2473 chars]"
+        },
+        {
+            "source": {
+                "id": "the-wall-street-journal",
+                "name": "The Wall Street Journal"
+            },
+            "author": "Kelly Cloonan",
+            "title": "CarMax Profit Gains as Turnaround Continues - WSJ",
+            "description": "Total net revenues rose 15% to $6.68 billion",
+            "url": "https://www.wsj.com/business/retail/carmax-profit-gains-as-turnaround-continues-3d23baf7",
+            "urlToImage": "https://images.wsj.net/im-74527813/social",
+            "publishedAt": "2026-12-17T12:42:00Z",
+            "content": "CarMaxKMX13.50%increase; up pointing triangle\r\nposted higher profit and revenue in the third quarter as it continues to work through its turnaround strategy.\r\nThe used car retailer on Thursday posted… [+228 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "The Texas Tribune"
+            },
+            "author": "Alejandra Martinez, Alex Ford, Jacob Lujan",
+            "title": "Power generation is driving up water use for data centers - The Texas Tribune",
+            "description": "Data center developers say “closed-loop” technology will fix their water problems. But that system can use more electricity, and power generation is one of the leading ways data centers consume water.",
+            "url": "https://www.texastribune.org/2026/12/17/texas-data-center-water-use-power-closed-loop-cooling-caldwell/",
+            "urlToImage": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/TT_Groundwater-V2.jpg?fit=2560%2C1707&ssl=1&quality=100&w=1200&h=630",
+            "publishedAt": "2026-12-17T11:14:52Z",
+            "content": "Texas is changing, but our commitment to pursuing the truth is not. Support independent reporting that keeps Texans informed.Make your year-end gift today.\r\n<ul><li>More than half of Texas operating … [+24644 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Financebuzz.com"
+            },
+            "author": "Calista Headrick",
+            "title": "Warren Buffett Said Retirees Should Never Waste Money on These 5 Things - AOL.com",
+            "description": "Warren Buffett built a huge fortune while avoiding a handful of costly habits. See how his frugal money lessons apply to retirees living on a fixed income.",
+            "url": "https://financebuzz.com/warren-buffett-retirees-wasteful-things",
+            "urlToImage": "https://hermes.media.static.aol.com/media/2026/12/17/683c5bc8-1951-34dd-8d8d-adad26f6b071/ac55a610-8ab1-4476-88e8-8a952161e727.jpg",
+            "publishedAt": "2026-12-17T11:08:00Z",
+            "content": "Warren Buffett died on December 1, 2026, at his home in Omaha, Nebraska, at age\r\n96. Berkshire Hathaway confirmed his death, and tributes from business leaders\r\nand former President Obama followed wi… [+5410 chars]"
+        },
         {
             "source": {
                 "id": null,
@@ -18,6 +421,19 @@
         {
             "source": {
                 "id": null,
+                "name": "CNBC"
+            },
+            "author": "Sean Conlon, Natalie Feary",
+            "title": "Treasury yields rise for a second day as stocks recover and oil climbs - CNBC",
+            "description": "Treasury yields continued to push higher on Thursday as investors weighed a rise in U.S. equity prices and oil prices.",
+            "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
+            "urlToImage": "https://image.cnbcfm.com/api/v1/image/108572255-1797438238152-gettyimages-2310181264-mms18078_9m7gtegk.jpeg?v=1797438334&w=1920&h=1080",
+            "publishedAt": "2026-12-17T09:59:56Z",
+            "content": "Treasury yields continued to push higher on Thursday, rising for a second day, as investors weighed a rebound in U.S. equity prices and oil prices.\r\nThe yield on the 10-year Treasury note the benchma… [+2466 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "Yahoo Entertainment"
             },
             "author": "Daniel Howley",
@@ -27,6 +443,32 @@
             "urlToImage": "https://s.yimg.com/lo/mysterio/api/c10464e2889ad346248b6381e03d51f09c1feb7e00edfeaaf02213cf5c159052/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fe164face-7a6a-497d-b8db-7735ad9bb72e",
             "publishedAt": "2026-12-17T09:38:17Z",
             "content": "Anthropic is reportedly in talks to purchase some $17 billion worth of Nvidia chips. \r\nAccording to Bloomberg, the AI lab is working with Apollo Global Management, Goldman Sachs, and Blackstone to ra… [+860 chars]"
+        },
+        {
+            "source": {
+                "id": "fortune",
+                "name": "Fortune"
+            },
+            "author": "Orianna Rosa Royle",
+            "title": "Anthropic cofounder says ‘get some sleep over Christmas’ because 2027 will be 10 times harder - Fortune",
+            "description": "If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropic’s cofounder Jack Clark says it’s about to get 10X worse.",
+            "url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/",
+            "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2300241752-e1797439574313.jpg?resize=1200,600",
+            "publishedAt": "2026-12-17T08:02:00Z",
+            "content": "If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropics billionaire cofounder Jack Clark is telling everyone to rest up over the holidays because next year will… [+4237 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Internet"
+            },
+            "author": "The Hacker News",
+            "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools - The Hacker News",
+            "description": "Hackers breached a U.S. Justice Department emergency alert system, copying files believed to contain employee phone numbers and text communications.",
+            "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+            "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg",
+            "publishedAt": "2026-12-17T08:01:00Z",
+            "content": null
         },
         {
             "source": {
@@ -108,6 +550,19 @@
         },
         {
             "source": {
+                "id": "techcrunch",
+                "name": "TechCrunch"
+            },
+            "author": "Rebecca Bellan",
+            "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive - TechCrunch",
+            "description": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+            "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+            "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
+            "publishedAt": "2026-12-17T00:21:58Z",
+            "content": "Eight days before Anthropic launched Claude Opus 4 in May 2025, the AI company allegedly loosened its own security requirements. At rival OpenAI, safety researchers say they were told to put a positi… [+9002 chars]"
+        },
+        {
+            "source": {
                 "id": "the-hill",
                 "name": "The Hill"
             },
@@ -157,6 +612,19 @@
             "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe38b3cff0e79d336365cecd29c15c7849e463929-2119x1414.jpg&w=1200&op=resize",
             "publishedAt": "2026-12-17T00:00:00Z",
             "content": "Pricey stocks and sticky inflation don't bode well for the market.\r\nByJohn BromelsDec 16, 2026 at 7:00PM EST\r\nKey Points\r\n<ul><li>Stocks are near their priciest level in decades while inflation stays… [+4171 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "KCCI Des Moines"
+            },
+            "author": "Amanda Rooker",
+            "title": "Food Bank of Iowa receives record $3.25M donation from billionaire MacKenzie Scott - KCCI",
+            "description": "The Food Bank of Iowa has received a $3.25 million donation from billionaire philanthropist MacKenzie Scott — the largest single donation in the organization's history.",
+            "url": "https://www.kcci.com/article/food-bank-of-iowa-receives-record-3-million-donation-from-billionaire-mackenzie-scott/74724885",
+            "urlToImage": "https://kubrick.htvapps.com/htv-prod/images/823da31e-5bff-4db6-a128-b2aac81a006f.jpg?crop=1.00xw%3A1.00xh%3B0%2C0&resize=1200%3A*",
+            "publishedAt": "2026-12-16T23:41:00Z",
+            "content": "DES MOINES, IowaThe Food Bank of Iowa has received a $3.25 million donation from billionaire philanthropist MacKenzie Scott the largest single donation in the organization's history.\r\nThe money comes… [+2558 chars]"
         },
         {
             "source": {
@@ -248,6 +716,19 @@
             "urlToImage": "https://image.cnbcfm.com/api/v1/image/108550519-17945172422026-11-12t205340z_1943274483_rc2kmoapsktf_rtrmadp_0_usa-justice-fentanyl.jpeg?v=1796579812&w=1920&h=1080",
             "publishedAt": "2026-12-16T21:58:51Z",
             "content": "A hacker or hackers broke into an emergency alert system at the Justice Department, part of an AI-powered hacking wave that exploited vulnerable Microsoft systems at several government agencies, acco… [+1767 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "The Points Guy"
+            },
+            "author": "Sean Cudahy",
+            "title": "American hikes AAdvantage elite status requirements, reveals new ‘Silverbird’ beginner tier - The Points Guy",
+            "description": "American Airlines raised the requirements for high-level AAdvantage elite status. The carrier also introduced a new entry-level tier called \"Silverbird.\"",
+            "url": "https://thepointsguy.com/news/american-airlines-aadvantage-status-changes-2027",
+            "urlToImage": "https://media.thepointsguy.com/images/msjy4xtu/production/a5bf3fbfc2528f090b1af65ebbbb433e60e52e68-1600x1067.jpg?w=2048&fm=webp&q=75&fit=max",
+            "publishedAt": "2026-12-16T21:50:29Z",
+            "content": "American Airlines is planning big changes for its AAdvantage loyalty program in 2027. And the news is a mixed bag, depending on who you are.\r\nThe airline on Wednesday announced it's raising the quali… [+7319 chars]"
         },
         {
             "source": {
@@ -417,6 +898,19 @@
             "urlToImage": null,
             "publishedAt": "2026-12-16T20:55:06Z",
             "content": null
+        },
+        {
+            "source": {
+                "id": "politico",
+                "name": "Politico"
+            },
+            "author": "Jordain Carney",
+            "title": "Jim Banks is the Republican to watch as the tide turns against AI - Politico",
+            "description": "The Indiana senator has tough questions for Howard Lutnick at this week’s Banking Committee hearing.",
+            "url": "https://www.politico.com/news/2026/12/16/jim-banks-nvidia-howard-lutnick-01216097",
+            "urlToImage": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2F44%2F8f%2Fbc26f76e49e3904643ddaa6fbf38%2Fu-s-congress-48920.jpg",
+            "publishedAt": "2026-12-16T20:46:00Z",
+            "content": "Jim Banks was not among the senators lampooned in a recent Saturday Night Live sendup of the blockbuster Jensen Huang hearing. But his sharp questioning of the Nvidia CEO certainly got noticed on Cap… [+855 chars]"
         },
         {
             "source": {
@@ -694,6 +1188,19 @@
         {
             "source": {
                 "id": null,
+                "name": "Motley Fool"
+            },
+            "author": "Adam Levy",
+            "title": "Broadcom CEO Hock Tan Just Shared Bad News for Nvidia and AMD Shareholders - The Motley Fool",
+            "description": "The roadmap for Broadcom's AI accelerators could eat into GPU sales growth.",
+            "url": "https://www.fool.com/investing/2026/12/16/broadcom-ceo-hock-tan-just-shared-bad-news-for-nvidia-and-amd-shareholders/",
+            "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb7ae7bbf922b3f3e44b89cb8ef934574d1b01998-1290x860.jpg&w=1200&op=resize",
+            "publishedAt": "2026-12-16T16:22:01Z",
+            "content": "The roadmap for Broadcom's AI accelerators could eat into GPU sales growth.\r\nByAdam LevyDec 16, 2026 at 11:22AM EST\r\nKey Points\r\n<ul><li>Broadcom reported XPU sales growth of 270% last quarter.\r\n</li… [+6127 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "The Dallas Morning News"
             },
             "author": "Jordan Parker",
@@ -941,19 +1448,6 @@
         {
             "source": {
                 "id": null,
-                "name": "The Points Guy"
-            },
-            "author": "Sean Cudahy",
-            "title": "American hikes AAdvantage elite status requirements, reveals new ‘Silverbird’ beginner tier - The Points Guy",
-            "description": "American Airlines raised the requirements for high-level AAdvantage elite status. The carrier also introduced a new entry-level tier called \"Silverbird.\"",
-            "url": "https://thepointsguy.com/news/american-airlines-aadvantage-status-changes-2027",
-            "urlToImage": "https://media.thepointsguy.com/images/msjy4xtu/production/a5bf3fbfc2528f090b1af65ebbbb433e60e52e68-1600x1067.jpg?w=2048&fm=webp&q=75&fit=max",
-            "publishedAt": "2026-12-16T14:05:23Z",
-            "content": "American Airlines is planning big changes for its AAdvantage loyalty program in 2027. And the news is a mixed bag, depending on who you are.\r\nThe airline on Wednesday announced it's raising the quali… [+7319 chars]"
-        },
-        {
-            "source": {
-                "id": null,
                 "name": "Fox Business"
             },
             "author": "Edward Lawrence",
@@ -1002,6 +1496,19 @@
             "urlToImage": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2F45%2F92%2F081037754a8fb05eb75be5e9fb76%2Ffacebook-meta-ftc-82634.jpg",
             "publishedAt": "2026-12-16T13:30:00Z",
             "content": "Meta is implementing several changes to its platforms for users under 18, following a landmark $17 billion settlement with dozens of states in August.\r\nStarting Wednesday, users below that age will s… [+724 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "GMA"
+            },
+            "author": "Elizabeth Schulze, Shafiq Najib",
+            "title": "Meta makes changes designed to help teens stop scrolling endlessly - Good Morning America",
+            "description": "The changes give parents more control over how teens use the apps.",
+            "url": "https://www.goodmorningamerica.com/news/story/instagram-facebook-add-new-safety-features-teens-138954276",
+            "urlToImage": "https://i.abcnewsfe.com/a/25875ec9-2238-4132-b143-7bc51c59d9bf/meta-ap-er-261215_1797371916761_hpMain_16x9.jpg?w=992",
+            "publishedAt": "2026-12-16T13:19:00Z",
+            "content": "Meta is rolling out major new protections for teens on Instagram and Facebook\r\n \r\nas part of a landmark legal settlement -- and the tech giant is calling on other social media platforms to make chang… [+3259 chars]"
         },
         {
             "source": {
@@ -4837,552 +5344,6 @@
             "urlToImage": null,
             "publishedAt": "2026-12-11T22:00:00Z",
             "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CNBC"
-            },
-            "author": "Annika Kim Constantino",
-            "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity - CNBC",
-            "description": "The agency first cleared Foundayo for weight management in April.",
-            "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-            "urlToImage": "https://image.cnbcfm.com/api/v1/image/108345367-1785944365993-gettyimages-2275860755-64393_48_mso6316.jpeg?v=1797022642&w=1920&h=1080",
-            "publishedAt": "2026-12-11T21:43:06Z",
-            "content": "The Food and Drug Administration on Friday approved Eli Lilly's GLP-1 pill, Foundayo, for Type 2 diabetes a move that will expand the drug's reach in the U.S. \r\nThe agency first cleared Foundayo for … [+2755 chars]"
-        },
-        {
-            "source": {
-                "id": "cbs-news",
-                "name": "CBS News"
-            },
-            "author": "Megan  Cerullo",
-            "title": "Principal Financial 401(k)s remain inaccessible for 9th straight day. Some customers are suing. - CBS News",
-            "description": "Customers have been locked out of their 401(k)s since Dec. 2 amid suspicious activity, with some alleging it has cost them financially.",
-            "url": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/",
-            "urlToImage": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/69c739c8-b547-40ae-85ed-e4bccd461b68/thumbnail/1200x630/daff4209fd2dc7c2e7553692400b8c77/gettyimages-2278533438.jpg",
-            "publishedAt": "2026-12-11T21:35:00Z",
-            "content": "Millions of Americans with retirement accounts at Principal Financial Group are fretting over the security of their savings as an outage remains unresolved for a ninth consecutive day, locking them o… [+3437 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Awealthofcommonsense.com"
-            },
-            "author": "Ben Carlson",
-            "title": "5 Questions About The Economy & The Fed - A Wealth of Common Sense",
-            "description": "Is the Fed going to cause and economic slowdown?",
-            "url": "https://awealthofcommonsense.com/2026/12/5-questions-about-the-economy-the-fed/",
-            "urlToImage": "https://awealthofcommonsense.com/wp-content/uploads/2026/12/BOJ_rate_vs_Nikkei_1985_1992_dual_axis-1024x570.png",
-            "publishedAt": "2026-12-11T21:30:14Z",
-            "content": "The Fed raised interest rates this week.\r\nPolicymakers also signaled they may hike rates 2-3 times in 2027.\r\nThere is obviously a lot of worry out there about AI spending and inflation.\r\nHere are som… [+6852 chars]"
-        },
-        {
-            "source": {
-                "id": "business-insider",
-                "name": "Business Insider"
-            },
-            "author": "Geoff Weiss",
-            "title": "Nvidia is giving newer hires extra stock after its shares plunged - Business Insider",
-            "description": "Amid probes into CEO Jensen Huang, Nvidia is giving new hire stock grants, highlighting how it's using equity awards to retain talent.",
-            "url": "https://www.businessinsider.com/nvidia-gives-newer-hires-extra-stock-jensen-huang-probe-2026-12#article",
-            "urlToImage": "https://i.insider.com/6b1c457ab54e5809c74e122d?width=1200&format=jpeg",
-            "publishedAt": "2026-12-11T21:29:00Z",
-            "content": "Nvidia is doling out additional stock grants to newer employees as it continues to weather a scandal that has pummeled its shares.\r\nThe chip giant is giving out new hire make-up grants stock awards t… [+2526 chars]"
-        },
-        {
-            "source": {
-                "id": "bloomberg",
-                "name": "Bloomberg"
-            },
-            "author": "Ye Xie, Vildana Hajric",
-            "title": "Wall Street’s Great Money Machine Cracks as Fed Turns the Screws - Bloomberg",
-            "description": "The exuberance that carried Wall Street through much of 2026 is giving way to something darker.",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-11/wall-street-s-great-money-machine-cracks-as-fed-turns-the-screws",
-            "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/isqk1SVrxvJo/v0/1200x800.jpg",
-            "publishedAt": "2026-12-11T21:12:01Z",
-            "content": "The exuberance that carried Wall Street through much of 2026 is giving way to something darker.\r\nTrillions of dollars in stock-market wealth have evaporated as doubts about the returns on the artific… [+193 chars]"
-        },
-        {
-            "source": {
-                "id": "the-wall-street-journal",
-                "name": "The Wall Street Journal"
-            },
-            "author": "Alex Janin, Elias Schisgall",
-            "title": "Eli Lilly’s GLP-1 Pill Wins Approval for Type 2 Diabetes - WSJ",
-            "description": "Two of the three top U.S. pharmacy benefit managers will cover the pill following the FDA approval, the company said",
-            "url": "https://www.wsj.com/health/pharma/eli-lillys-glp-1-pill-wins-approval-for-type-2-diabetes-22c14117",
-            "urlToImage": "https://images.wsj.net/im-87013928/social",
-            "publishedAt": "2026-12-11T21:08:00Z",
-            "content": "Eli LillysLLY0.36%increase; up pointing triangle\r\nGLP-1 pill, Foundayo, received approval from the Food and Drug Administration to improve blood sugar in adults with Type 2 diabetes.\r\nThe FDAs approv… [+345 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Tipranks.com"
-            },
-            "author": "Joel Baglole",
-            "title": "Wall Street Closes Out Losing Week for Stocks - TipRanks",
-            "description": "December is off to a bad start for investors.",
-            "url": "https://www.tipranks.com/news/wall-street-closes-out-losing-week-for-stocks",
-            "urlToImage": "https://blog.tipranks.com/cdn-cgi/image/width=1200,height=675,fit=cover/wp-content/uploads/2026/12/aaa-68.jpg",
-            "publishedAt": "2026-12-11T21:02:36Z",
-            "content": "The U.S. market ended mixed on Dec. 11 to close out what proved to be a losing week for Wall Street. The technology-heavy Nasdaq Composite index rose 1.09%, while the benchmark S&amp;P 500 added 0.28… [+1911 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Newsnationnow.com"
-            },
-            "author": "Damita Menezes",
-            "title": "Experimental hair-loss pill could be first new oral treatment in 30 years - NewsNation",
-            "description": "Men taking the experimental pill continued growing thicker hair after a full year.",
-            "url": "https://www.newsnationnow.com/health/new-oral-hair-loss-pill-trials-veradermics/",
-            "urlToImage": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/GettyImages-2166588243.jpg?w=1280",
-            "publishedAt": "2026-12-11T21:00:06Z",
-            "content": "(NewsNation) Veradermics, a New Haven, Connecticut, biotech, says its experimental hair-loss pill kept growing hair in men through a full year of treatment. That puts the company a step closer to see… [+3397 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Robb Report"
-            },
-            "author": "Tori Latham",
-            "title": "Mark Wahlberg Linked to the Record-Breaking $59.5 Million Sale of a James Bond–Inspired Florida Estate - Robb Report",
-            "description": "Mark Wahlberg reportedly spent a record $59.5 million on Villa Skyfall, a James Bond–inspired mansion in Florida's Stone Creek Ranch community.",
-            "url": "http://robbreport.com/shelter/celebrity-homes/mark-wahlberg-villa-skyfall-james-bond-1238904773/",
-            "urlToImage": "https://robbreport.com/wp-content/uploads/2026/12/Villa-Skyfall_Lead.jpg?w=681&h=383&crop=1",
-            "publishedAt": "2026-12-11T21:00:00Z",
-            "content": "Robert Pattinson may be the new James Bond, but Mark Wahlberg seems to be getting into the 007 spirit, as well.\r\nThe rapper-turned-actor-and-producer is reportedly the buyer in a record-setting deal … [+2408 chars]"
-        },
-        {
-            "source": {
-                "id": "techcrunch",
-                "name": "TechCrunch"
-            },
-            "author": "Tim De Chant",
-            "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints? - TechCrunch",
-            "description": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-            "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-            "urlToImage": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
-            "publishedAt": "2026-12-11T20:57:05Z",
-            "content": "Good walls make good neighbors, the saying goes. Does it also hold for data centers?\r\nSpaceX plans to build a six-story wall around the Southaven, Mississippi, power plant that feeds its Colossus dat… [+2106 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Futurism"
-            },
-            "author": "Frank Landymore",
-            "title": "Dario Amodei Says He Consults With His Horse to Make Important Decisions for Anthropic - Futurism",
-            "description": "Anthropic CEO Dario Amodei revealed that one of his trusted advisers is his horse at his Italy vacation home, Calypso.",
-            "url": "https://futurism.com/artificial-intelligence/dario-amodei-horse-advice",
-            "urlToImage": "https://futurism.com/wp-content/uploads/2026/12/dario-amodei-consults-horse.jpg?w=1200",
-            "publishedAt": "2026-12-11T20:57:00Z",
-            "content": "Can’t-miss innovations from the bleeding edge of science and tech\r\nAnthropic CEO Dario Amodei, the man constantly pontificating about how the AI he’s building could destroy us all, has a secret advis… [+2720 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "WHAS11.com"
-            },
-            "author": "WHAS11",
-            "title": "Beshear signs executive order negating federal hemp ban for state of Kentucky - WHAS11",
-            "description": null,
-            "url": "https://www.whas11.com/article/news/politics/beshear-signs-executive-order-negating-federal-hemp-ban-for-state-of-kentucky/417-284855e3-2eeb-45c2-b8b1-f27bddc41551",
-            "urlToImage": null,
-            "publishedAt": "2026-12-11T20:54:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": "fox-news",
-                "name": "Fox News"
-            },
-            "author": null,
-            "title": "Alcohol crackdown ahead of rowdy SantaCon event announced: See the photos - Fox News",
-            "description": "A temporary alcohol ban is in place for SantaCon on certain transit lines for two weekends as thousands of costumed revelers head to the event in New York City and Hoboken.",
-            "url": "https://www.foxnews.com/travel/alcohol-crackdown-ahead-rowdy-santacon-event-announced-see-photos",
-            "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/santacon-bar-crawl-new-york-city-fox-news_.jpg",
-            "publishedAt": "2026-12-11T20:46:25Z",
-            "content": "Holiday drinkers hoping to pregame their way to SantaCon will have to keep their beverages carefully packed away until they reach the bar.\r\nNew Jersey Transit, for one, is instituting a temporary alc… [+4813 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "New York Post"
-            },
-            "author": "Martha Brennan",
-            "title": "Iconic fast-food chain to abandon California headquarters, 100 stores face imminent closure - New York Post",
-            "description": "Around 100 burger and taco shops could shut as one SoCal company deals with over a billion dollars of debt.",
-            "url": "https://nypost.com/2026/12/11/business/jack-in-the-box-ditching-san-diego-headquarters/",
-            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-pnola0u38-1797025631869.jpg?quality=75&strip=all&1797007770&w=1200",
-            "publishedAt": "2026-12-11T20:42:00Z",
-            "content": "Catch you on the flip side.\r\nIt seems that San Diegos beach-bum vibe can grow old on anyone, even Jack in the Box.\r\nThe classic California fast-food chain will move its corporate headquarters from Sa… [+3353 chars]"
-        },
-        {
-            "source": {
-                "id": "the-wall-street-journal",
-                "name": "The Wall Street Journal"
-            },
-            "author": "WSJ",
-            "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ",
-            "description": null,
-            "url": "https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9",
-            "urlToImage": null,
-            "publishedAt": "2026-12-11T20:20:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Gothamist"
-            },
-            "author": "https://gothamist.com/staff/stephen-nessen",
-            "title": "We hardly knew Z: MTA announces big changes to J train service - Gothamist",
-            "description": "The Z train will be retired entirely, and the J express is being eliminated, joining the 9 train in the great trainyard in the sky.",
-            "url": "https://gothamist.com/news/we-hardly-knew-z-mta-announces-big-changes-to-j-train-service",
-            "urlToImage": "https://api-prod.gothamist.com/images/362852/fill-1200x650|format-webp|webpquality-85/",
-            "publishedAt": "2026-12-11T19:53:00Z",
-            "content": "J train riders had better start getting their steps in theyll soon be doing their own version of the G train shuffle.\r\nStarting next spring, the MTA will begin running some shorter J trains at night … [+3432 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Newser"
-            },
-            "author": "John Johnson",
-            "title": "Maryland Declares Emergency in Cyber Attack - Newser",
-            "description": "Governor makes move after state's unemployment portal was hit",
-            "url": "https://www.newser.com/story/401539/maryland-declares-emergency-in-cyber-attack.html",
-            "urlToImage": "https://cdn.newser.com/image/1729972-12-20261211140632.jpeg",
-            "publishedAt": "2026-12-11T19:52:00Z",
-            "content": "Moore's order puts the Maryland Department of Emergency Management in charge of a \"whole-of-government\" response, directs the state IT department to lead the technical fix, and activates the Maryland… [+269 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Yahoo Entertainment"
-            },
-            "author": "Kim Lyons",
-            "title": "Cyberattacks knocked state payroll systems offline. Here's what we know so far. - Yahoo Tech",
-            "description": "Some state employees may see their paychecks delayed.",
-            "url": "https://tech.yahoo.com/cybersecurity/breaking-news/article/cyberattacks-knocked-state-payroll-systems-offline-heres-what-we-know-so-far-140221860.html",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/c802839210423cf7a4da4e9159269140fd75ff09e5e364fc07f33197c3a62c9e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fcd1b8e3c-a7e4-4ad3-a14e-606dbac9af6d",
-            "publishedAt": "2026-12-11T19:40:25Z",
-            "content": "The federal government is investigating cyberattacks affecting state government payroll systems, which officials say could affect state workers' next paychecks.\r\nThe Associated Press also reported th… [+3456 chars]"
-        },
-        {
-            "source": {
-                "id": "cbs-news",
-                "name": "CBS News"
-            },
-            "author": "Mary  Cunningham",
-            "title": "5 reasons investors are freaking out about AI and fleeing stocks - CBS News",
-            "description": "\"It's truly like a perfect storm, like a Category Five hurricane,\" one noted Wall Street analyst said of this week's stock market turmoil.",
-            "url": "https://www.cbsnews.com/news/ai-data-center-financing-fears-fed-rates-nscale/",
-            "urlToImage": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/11/4f893cbd-949b-42a7-9ac5-91e1d8fc9cfc/thumbnail/1200x630/0be9f1476b81e7cae116e8f733405233/gettyimages-1978657912.jpg",
-            "publishedAt": "2026-12-11T19:28:00Z",
-            "content": "Another nosedive in stocks this week is reigniting fears that the AI and data center construction boom that has powered robust investor gains in recent years may be stalling. \r\nThe sell-off, which ca… [+5264 chars]"
-        },
-        {
-            "source": {
-                "id": "bloomberg",
-                "name": "Bloomberg"
-            },
-            "author": "Denitsa Tsekova",
-            "title": "Jim Chanos Says He’s Short ‘A Lot of’ Private Equity Companies - Bloomberg",
-            "description": "Famed short seller Jim Chanos said he’s short private equity firms, citing weak performance and concerns about valuations in the private credit markets.",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-11/jim-chanos-says-he-s-short-a-lot-of-private-equity-companies",
-            "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iT9DnQG84ikM/v0/1200x800.jpg",
-            "publishedAt": "2026-12-11T19:25:34Z",
-            "content": "Famed short seller Jim Chanos said hes short private equity firms, citing weak performance and concerns about valuations in the private credit markets. \r\nPrivate equity fund returns are becoming belo… [+161 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "VentureBeat"
-            },
-            "author": "Carl Franzen",
-            "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode - VentureBeat",
-            "description": "GPT-6.3 Astra looks like a formidable course correction—combining native audio-video understanding, 24-hour Persistent mode, tripled subscriber usage, and a sharp leap in per-task economics.",
-            "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
-            "urlToImage": "https://images.ctfassets.net/jdtwqhzvc2n1/15KzHgEpg5K6OdWZsUIQZ3/9646a5fd7d2a3bb62e710e2d405c7f17/Emerald_Command_Bridge_Under_Stellar_Watch.png?w=800&q=75",
-            "publishedAt": "2026-12-11T19:04:00Z",
-            "content": "OpenAI announced the release of GPT-6.3 Astra today, rolling out a major flagship upgrade across ChatGPT, Codex, and the OpenAI application programming interface (API) barely three weeks after its pr… [+28607 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Utilitydive.com"
-            },
-            "author": "Robert Walton",
-            "title": "Most data centers planned in Texas ‘have no end-use customer under contract’ - Utility Dive",
-            "description": "The Texas grid operator’s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
-            "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
-            "urlToImage": "https://imgproxy.divecdn.com/8Gu2WjUDky2zx88NtcNlkPfv5ZNECRzPTnCrfkZ-G_w/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aGlzYWJpbGVuZS1zdGlsbDQuanBnX2NvcHkucG5n.webp",
-            "publishedAt": "2026-12-11T18:19:55Z",
-            "content": "Dive Brief:\r\n<ul><li>Most data centers planned in Texas have no end-use customer under contract and plan to source their electricity primarily from the grid, according to a pair of highly anticipated… [+4129 chars]"
-        },
-        {
-            "source": {
-                "id": "google-news",
-                "name": "Google News"
-            },
-            "author": "The Motley Fool",
-            "title": "The Federal Reserve Just Crushed the Stock Market. Here's Why I'm Not Worried About 2027 - The Motley Fool",
-            "description": null,
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYTdmNDV6TFhKUWlzYVV0clhLTUtFY2pQSnI0Y2ZndDh2S09aRnRXLXNNVzU1Q18xTlcyN2dMX3dENVV2ZUpFWThuUUw2MXJRcU1NSWhsekJMQU1Zc2toeU4zZkZYR3RLaU5UVWhJYTdmR3oxdnFnZEJLZUhCY1BRYUFLUjFXcGhETXFSN0FjMFN1X0o1OVZMeEZTckpOdE9YVk5BUlNQUVhEblQ5T0ptbXVSekVvME92UXliWUlmbXBJS2ZCY2NLV1F3?oc=5",
-            "urlToImage": null,
-            "publishedAt": "2026-12-11T18:00:01Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "404media.co"
-            },
-            "author": "Matthew Gault",
-            "title": "Arizona County Approved Elon Musk’s $50 Billion Data Center After 9 Hour Meeting - 404 Media",
-            "description": "The Cochise County board removed the YouTube video of its meeting where it approved a permit for the SpaceX data center.",
-            "url": "https://www.404media.co/arizona-county-approved-elon-musks-50-billion-data-center-after-9-hour-meeting/",
-            "urlToImage": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/Willcox_Playa_From_Cochise_Arizona_2014.JPG",
-            "publishedAt": "2026-12-11T17:58:17Z",
-            "content": "Cochise County in southeastern Arizona approved a land-use permit for the construction of a $50 billion SpaceX data center project after a grueling nine hour community meeting on Wednesday night. Whe… [+3863 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Tipranks.com"
-            },
-            "author": "William White",
-            "title": "Why Is Penny Stock Cable One (CABO) Up 136% Today? - TipRanks",
-            "description": "Cable One stock was up more than 136% on Friday following an SEC filing that provided Q4 and debt updates.",
-            "url": "https://www.tipranks.com/news/why-is-penny-stock-cable-one-cabo-up-136-today",
-            "urlToImage": "https://blog.tipranks.com/cdn-cgi/image/width=1200,height=675,fit=cover/wp-content/uploads/2026/12/cabostock.jpg",
-            "publishedAt": "2026-12-11T17:57:16Z",
-            "content": "Cable One (CABO) stock underwent a massive rally on Friday after the data, video, and voice communication services company provided investors with a business update. A Form 8-K filing with the U.S. S… [+2041 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Wheresyoured.at"
-            },
-            "author": "Ed Zitron",
-            "title": "Premium: Did SoftBank Work With Alice Huang? - Ed Zitron's Where's Your Ed At",
-            "description": "Soundtrack: Muse - Hush (Ft. Ellie Goulding)\n\nIn this week’s premium, I’m digging into one of the strangest stories I’ve ever run across, and sharing the results of endless investigations, pulls of both national and international public filings, and what I le…",
-            "url": "https://www.wheresyoured.at/premium-did-softbank-work-with-alice-huang/",
-            "urlToImage": "https://storage.ghost.io/c/24/d8/24d8fcec-dfba-4f40-a467-823d2941ae46/content/images/2024/01/wyea--1.jpeg",
-            "publishedAt": "2026-12-11T17:44:06Z",
-            "content": "Soundtrack: Muse - Hush (Ft. Ellie Goulding)\r\nIn this weeks premium, Im digging into one of the strangest stories Ive ever run across, and sharing the results of endless investigations, pulls of both… [+12774 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "DatacenterDynamics"
-            },
-            "author": null,
-            "title": "Nvidia to stop selling GPUs to some \"regional cloud providers,\" will instead supply \"integrated computer systems\" - Data Center Dynamics",
-            "description": "Hopes the efforts will prevent chips illegally being sold on to China",
-            "url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/",
-            "urlToImage": "https://media.datacenterdynamics.com/media/images/Nvidia_Jensen_Huang_spotlight.2e16d0ba.fill-1200x630.jpg",
-            "publishedAt": "2026-12-11T16:36:16Z",
-            "content": "Nvidia will no longer sell its latest GPUs to some cloud providers.\r\nSpeaking on Thursday to the US House Permanent Select Committee on Intelligence, Nvidia's CEO Jensen Huang said that the company w… [+2895 chars]"
-        },
-        {
-            "source": {
-                "id": "bloomberg",
-                "name": "Bloomberg"
-            },
-            "author": "Yiqin Shen",
-            "title": "Four Takeaways From All-Night Stock Market’s First Week - Bloomberg.com",
-            "description": "The launch of overnight trading by major US stock exchanges proceeded without any fireworks or frenzied trading — and market experts say that’s just fine.",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-11/four-takeaways-from-23-5-overnight-stock-trading-s-first-week",
-            "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iPpTxWVgG3cM/v0/1200x764.jpg",
-            "publishedAt": "2026-12-11T16:29:45Z",
-            "content": "The launch of overnight trading by major US stock exchanges proceeded without any fireworks or frenzied trading and market experts say thats just fine.\r\nThe New York Stock Exchanges Arca, Nasdaq and … [+193 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Motley Fool"
-            },
-            "author": "Patrick Sanders, The Motley Fool",
-            "title": "Nvidia-Backed Data Center Player Nscale Pauses Construction Due To Financing Issues - Yahoo Finance",
-            "description": "Demand for AI computing isn't the question. Paying for it is.",
-            "url": "https://www.fool.com/investing/2026/12/11/nvidia-backed-data-center-player-nscale-pauses-construction-due-to-financing-issues/",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/31bbe0e5bcb1b0fa5d980017c4a4c459a44163bffe98258c4577706dade1ece6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2F267eff28de8fb3df74adbf49c51757fd.jpg",
-            "publishedAt": "2026-12-11T16:13:47Z",
-            "content": "As if Nvidia (NASDAQ:NVDA) investors didn't have enough to worry about this week, now there's a problem with the construction of a massive artificial intelligence (AI) data center in West Virginia.\r\n… [+5182 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CNBC"
-            },
-            "author": "Jeff Cox",
-            "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse' - CNBC",
-            "description": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-            "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-            "urlToImage": "https://image.cnbcfm.com/api/v1/image/108269130-1771945561289-gettyimages-2262828778-nabe_022426_johnson_011.jpeg?v=1771945592&w=1920&h=1080",
-            "publishedAt": "2026-12-11T16:11:23Z",
-            "content": "Chicago Federal Reserve President Austan Goolsbee said Friday he's worried that inflation could be getting worse in some critical areas. Similarly, Fed Governor Christopher Waller advocated vigilance… [+3309 chars]"
-        },
-        {
-            "source": {
-                "id": "techcrunch",
-                "name": "TechCrunch"
-            },
-            "author": "Russell Brandom",
-            "title": "Jensen Huang had another bad day in Congress - TechCrunch",
-            "description": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-            "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-            "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
-            "publishedAt": "2026-12-11T15:59:27Z",
-            "content": "Yesterday, Nvidia CEO Jensen Huang appeared before U.S. lawmakers once again, this time in a classified hearing with the House Intelligence Committee. Because it’s classified, we don’t know exactly w… [+1391 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Forbes"
-            },
-            "author": "Forbes",
-            "title": "Anthropic’s Tom Brown Gifts Company Stock To 20 Million Kids’ Trump Accounts - Forbes",
-            "description": null,
-            "url": "https://www.forbes.com/sites/saradorn/2026/12/11/anthropics-tom-brown-gifts-company-stock-to-20-million-kids-trump-accounts/",
-            "urlToImage": null,
-            "publishedAt": "2026-12-11T15:56:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Investor's Business Daily"
-            },
-            "author": null,
-            "title": "Costco Stock Falls As Investors Digest Earnings Beat, Surging Sales - Investor's Business Daily",
-            "description": "Investors looked under the hood of the Costco earnings and sales beat.",
-            "url": "https://www.investors.com/news/costco-earnings-q1-costco-stock-surging-sales-rising-rates/",
-            "urlToImage": "https://www.investors.com/wp-content/uploads/2017/10/stock-costco-01-shutter.jpg",
-            "publishedAt": "2026-12-11T15:24:00Z",
-            "content": "Information in Investors Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, solicitation, or rating to buy or sell securities. … [+1064 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Fox Business"
-            },
-            "author": "Eric Revell",
-            "title": "Free market groups warn credit card interest rate cap would end rewards and cut credit access - Fox Business",
-            "description": "Free market groups warn a Senate proposal to cap credit card interest rates at 10% would cut credit access and threaten cashback, travel points and rewards.",
-            "url": "https://www.foxbusiness.com/politics/free-market-groups-warn-credit-card-interest-rate-cap-would-end-rewards-cut-credit-access",
-            "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2021/12/0/0/credit-cards.jpg?ve=1&tl=1",
-            "publishedAt": "2026-12-11T14:18:00Z",
-            "content": "A coalition of 37 free market groups on Friday sent a letter to members of Congress urging opposition to a Senate proposal that would implement interest rate caps on credit cards that they say would … [+3535 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Yahoo Entertainment"
-            },
-            "author": "Rani Molla",
-            "title": "Broadcom's mystery AI chip customer could be SpaceX, analysts say - Yahoo Finance",
-            "description": "Wall Street is taking another guess at Broadcom's (AVGO) mystery fifth AI chip customer. Analysts at Susquehanna and JPMorgan are pointing to xAI, the AI div...",
-            "url": "https://finance.yahoo.com/technology/article/broadcoms-mystery-ai-chip-customer-could-be-spacex-analysts-say-134736880.html",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/0b26f5e5eb2df54394fc29d8c23f5746b2a216a467938e0ebe576a73b1a41c6d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fcc73d1ed-9d73-440b-84e4-935d3d425f17_1782feba00f386f8a52fd261b921efe487fd86178f925258e3e6a0e9aa3d072c.jpg",
-            "publishedAt": "2026-12-11T13:47:36Z",
-            "content": "Wall Street is taking another guess at Broadcom's (AVGO) mystery fifth AI chip customer. Analysts at Susquehanna and JPMorgan are pointing to xAI, the AI division of SpaceX (SPCX).\r\nOn Broadcom's ear… [+1837 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Tipranks.com"
-            },
-            "author": "Shalu Saraf",
-            "title": "Micron Price Forecast: Options Traders Brace for a Big Swing in MU Stock After December 17 Earnings - TipRanks",
-            "description": "Memory chip company Micron Technology ($MU) is scheduled to announce its fiscal first-quarter earnings on December 17. Wall Street expects Micron to report Q1 FY27 earnings per share (EPS) of",
-            "url": "https://www.tipranks.com/news/micron-price-forecast-options-traders-brace-for-a-big-swing-in-mu-stock-after-december-17-earnings",
-            "urlToImage": "https://blog.tipranks.com/cdn-cgi/image/width=1200,height=675,fit=cover/wp-content/uploads/2026/08/shutterstock_2319921377.jpg",
-            "publishedAt": "2026-12-11T13:40:16Z",
-            "content": "Memory chip company Micron Technology (MU) is scheduled to announce its fiscal first-quarter earnings on December 17. Wall Street expects Micron to report Q1 FY27 earnings per share (EPS) of $38.29, … [+2955 chars]"
-        },
-        {
-            "source": {
-                "id": "business-insider",
-                "name": "Business Insider"
-            },
-            "author": "Georgia Hennessy",
-            "title": "Bill Gates says his nightmare AI scenario is one that's already happening — and he expects it to get worse in 2027 - Business Insider",
-            "description": "\"There'll be something happening every week,\" Bill Gates said in an interview after being asked about his \"nightmare\" scenario for AI.",
-            "url": "https://www.businessinsider.com/bill-gates-warns-ai-nightmare-scenario-rising-cyberattacks-2026-12#article",
-            "urlToImage": "https://i.insider.com/6b1bfa3cefeedefff8b7ba25?width=1200&format=jpeg",
-            "publishedAt": "2026-12-11T13:33:00Z",
-            "content": "Bill Gates' near-term nightmare for AI is a steady stream of cyberattacks that shut down businesses, expose information, and disrupt customers.\r\nAsked in a CNBC interview what a realistic worst-case … [+2042 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Yahoo Entertainment"
-            },
-            "author": "Brian Sozzi",
-            "title": "Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. - Yahoo Finance",
-            "description": "A brutal stretch is underway for bank stocks.",
-            "url": "https://finance.yahoo.com/markets/article/bank-stocks-are-crashing-8-of-americas-biggest-banks-are-now-in-a-bear-market-142551050.html",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/23fdfdcd6c8904feefe79233de6701868e7f2d0c4d66802ddacd2308633d3c1d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F599773bf-1fc1-4137-b640-fb216a1803df",
-            "publishedAt": "2026-12-11T13:26:53Z",
-            "content": "Investors are pulling money out of bank stocks hand over fist.\r\nEight of the 10 largest banks in America have now fallen into bear-market territory. A bear market is typically defined as a stock losi… [+1550 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Top Gear"
-            },
-            "author": "Top Gear",
-            "title": "What does Maserati’s new Tridente gullwing GT tell us about the Italian brand’s future? - Top Gear",
-            "description": "Maserati is back! Again! Here’s why it promises not to all end in disappointment (again)",
-            "url": "https://www.topgear.com/car-news/concept/what-does-maseratis-new-tridente-gullwing-gt-tell-us-about-italian-brands-future",
-            "urlToImage": "https://www.topgear.com/sites/default/files/images/news-article/2026/12/a83af277820e7196ed287fdd31208493/MaseratiTridente--7.jpg?w=1280&h=720",
-            "publishedAt": "2026-12-11T13:26:32Z",
-            "content": "ConceptMaserati is back! Again! Heres why it promises not to all end in disappointment (again)\r\nThe Maserati Tridente is a concept car. Of course it is it ticks all the boxes. Lacking proper headligh… [+3711 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Barron's"
-            },
-            "author": "Adam Clark",
-            "title": "Nvidia Stock Has Almost Erased Its Huang Bump. What Happens Next. - Barron's",
-            "description": "Nvidia stock is testing new 52-week lows but there's still hope for a turnaround.",
-            "url": "https://www.barrons.com/articles/nvidia-stock-price-huang-65e6a024",
-            "urlToImage": "https://images.barrons.com/im-66474472/social",
-            "publishedAt": "2026-12-11T13:21:00Z",
-            "content": "The Jensen Huang rally is nearly over.Nvidiastock was rebounding after briefly falling below where it traded before his reinstatement as CEO of the chip maker, but that doesnt mean all hope of a turn… [+114 chars]"
-        },
-        {
-            "source": {
-                "id": "the-wall-street-journal",
-                "name": "The Wall Street Journal"
-            },
-            "author": "Jennifer Hiller, Collin Eaton",
-            "title": "Here’s One Place Where Data Centers Are Lowering Residents’ Electric Bills - WSJ",
-            "description": "Trump administration hopes plan in Indiana to cut electric rates for consumers will serve as model for rest of country",
-            "url": "https://www.wsj.com/business/energy-oil/heres-one-place-where-data-centers-are-lowering-residents-electric-bills-8ea28754",
-            "urlToImage": "https://images.wsj.net/im-55145929/social",
-            "publishedAt": "2026-12-11T13:01:08Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": "the-verge",
-                "name": "The Verge"
-            },
-            "author": "Lauren Feiner",
-            "title": "Elizabeth Warren is sharpening her knives for the AI industry - The Verge",
-            "description": "Sen. Elizabeth Warren (D-MA) laid out her AI priorities in a speech before the Council on Foreign Relations, and said jail time should be on the table.",
-            "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-            "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-            "publishedAt": "2026-12-11T13:00:00Z",
-            "content": "<ul><li></li><li></li><li></li></ul>\r\nThe incoming Banking Committee chair has AI regulation and an Nvidia investigation at the top of her agenda.\r\nThe incoming Banking Committee chair has AI regulat… [+6203 chars]"
         }
     ]
 }
