@@ -1,7 +1,85 @@
 {
     "status": "ok",
-    "totalResults": 243,
+    "totalResults": 250,
     "articles": [
+        {
+            "source": {
+                "id": null,
+                "name": "Colorado Public Radio"
+            },
+            "author": "John Daley",
+            "title": "UC Health hospital braces for more patients with flu, COVID-19 - Colorado Public Radio",
+            "description": "A lot of people are hospitalized. Medical providers hope simple precautions will prevent more from coming.",
+            "url": "https://www.cpr.org/2026/12/18/flu-hospitalizations-rise-colorado-hospital/",
+            "urlToImage": "https://www.cpr.org/cdn-cgi/image/width=1200,height=630,fit=crop,gravity=auto,quality=75,format=auto/https://wp-cpr.s3.amazonaws.com/uploads/2026/12/261216-UC-HEALTH-AUNSCHUTZ-AURORA-HEALTH-FLU-SEASON-MCKENZIELANGE-06.jpg",
+            "publishedAt": "2026-12-18T19:42:56Z",
+            "content": "Walk into UCHealth University of Colorado Hospital in Aurora, there are plenty of dispensers with free masks and signs encouraging people to wear them. Infectious disease Dr. Michelle Barron is weari… [+3000 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "KTLA Los Angeles"
+            },
+            "author": "Jocelyn Fiset",
+            "title": "Respiratory virus is circulating in Southern California this holiday season. What to know - KTLA",
+            "description": "A virus that can cause “mild to severe respiratory illness” is circulating in California this holiday season, according to wastewater testing data. WastewaterSCAN reports that the state had a high concentration of enterovirus D68 (EV-D68) overall as of Dec. 1…",
+            "url": "https://ktla.com/news/california/ev-d68-virus-california-symptoms/",
+            "urlToImage": "https://ktla.com/wp-content/uploads/sites/4/2026/12/girl-coughing-getty.jpg?w=1280",
+            "publishedAt": "2026-12-18T19:08:21Z",
+            "content": "A virus that can cause “mild to severe respiratory illness” is circulating in California this holiday season, according to wastewater testing data.\r\nWastewaterSCAN reports that the state had a high c… [+3607 chars]"
+        },
+        {
+            "source": {
+                "id": "fox-news",
+                "name": "Fox News"
+            },
+            "author": null,
+            "title": "Simple diet shift before cancer surgery may improve patients’ outcomes - Fox News",
+            "description": "University of Chicago Medicine researchers say a high-fiber, low-fat pre-surgery diet altered harmful gut bacteria in 15 colorectal cancer patients.",
+            "url": "https://www.foxnews.com/health/simple-diet-shift-before-cancer-surgery-may-improve-patients-outcomes",
+            "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/high-fiber-meal.png",
+            "publishedAt": "2026-12-18T19:04:51Z",
+            "content": "Colorectal cancer patients preparing for surgery could experience better outcomes if they adhere to a specific diet, researchers say.\r\nA pilot trial led by University of Chicago Medicine included 15 … [+3452 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Slate Magazine"
+            },
+            "author": "Jamilah Lemieux",
+            "title": "My 7-Year-Old Told His Little Brother a Lie About Santa’s Expectations. It Had Seriously Messy Consequences. - Slate",
+            "description": "This is too far.",
+            "url": "https://slate.com/advice/2026/12/parenting-advice-santa-lie-consequence.html",
+            "urlToImage": "https://compote.slate.com/images/20e80455-3d90-4a64-8a47-742509e8274d.jpeg?crop=1560%2C1040%2Cx0%2Cy0&width=1560",
+            "publishedAt": "2026-12-18T18:05:00Z",
+            "content": "Care and Feeding is Slates parenting advice column. Have a question for Care and Feeding? Submit it here.\r\nDear Care and Feeding,\r\nMy wife, Maribelle, and I have two kids, Oliver, 4, and Patrick, 7. … [+7068 chars]"
+        },
+        {
+            "source": {
+                "id": "usa-today",
+                "name": "USA Today"
+            },
+            "author": "Sara Moniuszko",
+            "title": "After 2 surgeries failed, this woman finally found relief for this condition - USA Today",
+            "description": "For more than 20 years, she dealt with a frequent urge to urinate. Now, after two failed surgeries, she finally found a solution.",
+            "url": "https://www.usatoday.com/story/life/health-wellness/2026/12/18/urinary-incontinence-relief-after-failed-surgeries/93174165007/",
+            "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/15/USAT/93252017007-dv-09684.JPG?crop=7949,4471,x1,y0&width=3200&height=1800&format=pjpg&auto=webp",
+            "publishedAt": "2026-12-18T17:53:00Z",
+            "content": "Sandra Watt struggled for more than 20 years with a frequent urge to pee before she finally found a solution that worked for her. Courtesy Of Sandra Watt\r\nAs a U.S. Navy lieutenant and operating room… [+7076 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Pittsburgh Post-Gazette"
+            },
+            "author": "Michael D. Sallah, Jimmy Cloutier",
+            "title": "How RFK Jr. fueled a national vaccine movement one message at a time - Pittsburgh Post-Gazette",
+            "description": "The Post-Gazette and Northwestern University’s Medill Investigative Lab analyzed nearly 22,000 messages from Robert F. Kennedy Jr. and Children’s Health Defense.",
+            "url": "https://www.post-gazette.com/health/rfk-jr-vaccine-social-media-Q4FQBDKCJBAQRMQBOGHZU3KQWU/",
+            "urlToImage": "https://www.post-gazette.com/resizer/v2/63D2WGKEBIM5ONIQAXLGCPP6NI.jpg?auth=803559a80b527b4f537519a433442e0796e44e21d7b61f2fedef46156b75f334&width=1280&height=720&smart=true&quality=85",
+            "publishedAt": "2026-12-18T15:00:00Z",
+            "content": "Years before the nations deadliest measles outbreak in decades erupted in Pennsylvania, the nonprofit led by Robert F. Kennedy Jr. fired off a message on Twitter that questioned the safety of a vacci… [+14556 chars]"
+        },
         {
             "source": {
                 "id": "usa-today",
@@ -31,6 +109,45 @@
         {
             "source": {
                 "id": null,
+                "name": "Science Daily"
+            },
+            "author": null,
+            "title": "AI could spot early signs of Alzheimer’s in under a minute - Science Daily",
+            "description": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak. The technology could detect subtle cognitive changes in under a minute, potentially years before c…",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+            "urlToImage": "https://www.sciencedaily.com/images/1920/brain-scan-glitch-disease.webp",
+            "publishedAt": "2026-12-18T12:54:01Z",
+            "content": "More than 7 million Americans aged 65 and older are living with Alzheimer's disease, according to a 2025 report from the Alzheimer's Association. Identifying the disease earlier could help reduce the… [+6228 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Prevention.com"
+            },
+            "author": "Kayla Blanton",
+            "title": "Over 50? This 1 Habit Could Triple Your Chances of Getting Infected With the Flu - Prevention",
+            "description": "A new study links smoking to higher flu risk in adults over 50. Experts explain why it may weaken defenses and how to protect yourself.",
+            "url": "https://www.prevention.com/health/a74708919/smoking-flu-risk-study/",
+            "urlToImage": "https://hips.hearstapps.com/hmg-prod/images/a89618e3-0d6e-4b1f-a4bb-95f22cab12e9.jpeg?crop=1xw:0.75xh;0xw,0.095xh&resize=1200:*",
+            "publishedAt": "2026-12-18T12:51:27Z",
+            "content": "Cold and flu season\r\n is already in full swing, and were all looking for ways to ward off the nasty viruses and stay healthy. The first line of defense is, of course, getting vaccinatedbut there are … [+5421 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "HuffPost"
+            },
+            "author": null,
+            "title": "The 3 Flu Symptoms Doctors REALLY Don’t Want You To Ignore - HuffPost",
+            "description": "Certain flu symptoms can signal a severe infection. Here’s what doctors want you to watch for.",
+            "url": "https://www.huffpost.com/entry/severe-flu-symptoms-hospital_l_6b132220e4b0a5ac15f9e419",
+            "urlToImage": "https://img.huffingtonpost.com/asset/6b1995581800004d5fd9aa92.jpeg?cache=6VQFHt4dSD&ops=500_281%2Cscalefit_1200_630",
+            "publishedAt": "2026-12-18T12:00:17Z",
+            "content": "The flu is a serious illness that sickens millions of people in the United States each year, and its particularly dangerous in certain populations who are at higher risk of severe disease. All of thi… [+5502 chars]"
+        },
+        {
+            "source": {
+                "id": null,
                 "name": "ProPublica"
             },
             "author": "Duaa Eldeib",
@@ -40,6 +157,19 @@
             "urlToImage": "https://www.propublica.org/wp-content/uploads/2026/12/GettyImages-2287226630-SOCIAL_maxHeight_3000_maxWidth_3000.jpg?w=1200",
             "publishedAt": "2026-12-18T11:30:00Z",
             "content": "The Centers for Disease Control and Prevention has taken steps to gather some data around the uptake of vitamin K for newborns. But two lawmakers said the effort falls far short of whats needed, with… [+5814 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Captimes.com"
+            },
+            "author": "Erin McGroarty",
+            "title": "Wisconsin leads the nation in measles cases. Are you immune? - The Capital Times",
+            "description": "The Cap Times spoke with a UW Health immunization expert to answer your vaccine questions.",
+            "url": "https://captimes.com/news/health/wisconsin-leads-the-nation-in-measles-cases-are-you-immune/article_51fb9966-5f1d-48bb-b068-b7f10a9550a3.html",
+            "urlToImage": "https://bloximages.chicago2.vip.townnews.com/captimes.com/content/tncms/assets/v3/editorial/3/3f/33f67ac6-fe4c-4857-bbff-77db7d01cfdb/6b173b2e749f3.image.jpg?crop=1763%2C926%2C0%2C125&resize=1200%2C630&order=crop%2Cresize",
+            "publishedAt": "2026-12-18T11:00:00Z",
+            "content": "The Cap Times is an independent newsroom serving Madison and Wisconsin. Sign up for the Morning Update to receive news in your inbox each morning.\r\nWisconsin now leads the nation in measles cases as … [+6431 chars]"
         },
         {
             "source": {
@@ -255,6 +385,19 @@
                 "name": "Science.org"
             },
             "author": null,
+            "title": "Mutant IDH silences GSX2 to reprogram neural progenitor cell fate and promote gliomagenesis - Science | AAAS",
+            "description": "Isocitrate dehydrogenase (IDH) mutations arise early in gliomas and are associated with a defined neurodevelopmental cancer cell hierarchy. However, how mutant IDH contributes to this hierarchy and whether this interaction promotes gliomagenesis remain ...",
+            "url": "https://www.science.org/doi/10.1126/science.aeb4238",
+            "urlToImage": "https://www.science.org/cms/asset/2a4526b9-dbad-4283-a436-8e9f7953d495/science.aeb4238-keyimage.gif",
+            "publishedAt": "2026-12-17T19:23:16Z",
+            "content": "eLetters is a forum for ongoing peer review. eLetters are not edited, proofread, or indexed, but they are screened. eLetters should provide substantive and scholarly commentary on the article. Neithe… [+506 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Science.org"
+            },
+            "author": null,
             "title": "Extracellular matrix regulates lineage plasticity in prostate cancer through YAP/TEAD - Science | AAAS",
             "description": "Treatment-related neuroendocrine prostate cancer (NEPC) is an increasingly frequent mechanism of resistance to androgen receptor (AR) pathway inhibition in prostate adenocarcinoma (PRAD). We identify extracellular matrix–integrin–YAP1/TEAD signaling as a ...",
             "url": "https://www.science.org/doi/10.1126/science.aee0783",
@@ -287,6 +430,19 @@
             "urlToImage": null,
             "publishedAt": "2026-12-17T18:45:18Z",
             "content": null
+        },
+        {
+            "source": {
+                "id": "fox-news",
+                "name": "Fox News"
+            },
+            "author": "Fox News",
+            "title": "Early Alzheimer’s warning signs may differ between men and women: study - New York Post",
+            "description": "Published online Nov. 18 in the Journal of Alzheimer’s Disease, the study suggests that uniform evaluations can miss early decline in one group while flagging it in the other.",
+            "url": "https://www.foxnews.com/health/early-alzheimers-signs-differ-between-men-women-new-study-finds",
+            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152479331.jpg?quality=75&strip=all&w=1200",
+            "publishedAt": "2026-12-17T18:23:00Z",
+            "content": "The warning signs that mild memory loss is progressing to Alzheimers disease may differ by sex, according to new University of Montreal research.\r\nPublished online Nov. 18 in the Journal of Alzheimer… [+5416 chars]"
         },
         {
             "source": {
@@ -394,6 +550,19 @@
         },
         {
             "source": {
+                "id": null,
+                "name": "OregonLive"
+            },
+            "author": "OregonLive.com",
+            "title": "Dear Doctor: I’d love to skip my next colonoscopy. Are the easier at-home cancer tests good enough? - OregonLive.com",
+            "description": null,
+            "url": "https://www.oregonlive.com/advice/2026/12/dear-doctor-id-love-to-skip-my-next-colonoscopy-are-the-easier-cancer-tests-good-enough.html",
+            "urlToImage": null,
+            "publishedAt": "2026-12-17T16:00:00Z",
+            "content": null
+        },
+        {
+            "source": {
                 "id": "usa-today",
                 "name": "USA Today"
             },
@@ -498,19 +667,6 @@
         },
         {
             "source": {
-                "id": "fox-news",
-                "name": "Fox News"
-            },
-            "author": null,
-            "title": "Early Alzheimer’s signs differ between men and women, new study finds - Fox News",
-            "description": "A University of Montreal study links Alzheimer's risk signs to sex, with early verbal memory shifts in women and executive function declines in men.",
-            "url": "https://www.foxnews.com/health/early-alzheimers-signs-differ-between-men-women-new-study-finds",
-            "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2025/05/vitamin-2.jpg",
-            "publishedAt": "2026-12-17T12:00:53Z",
-            "content": "The warning signs that mild memory loss is progressing to Alzheimers disease may differ by sex, according to new University of Montreal research.\r\nPublished online Nov. 18 in the Journal of Alzheimer… [+5281 chars]"
-        },
-        {
-            "source": {
                 "id": null,
                 "name": "Nature.com"
             },
@@ -534,6 +690,19 @@
             "urlToImage": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/measles-ohio-69603e8cab2fc.png?crop=1.00xw%3A0.918xh%3B0%2C0&resize=1200%3A*",
             "publishedAt": "2026-12-17T11:28:02Z",
             "content": "Measles has been detected in Greater Cincinnati.\r\nThere are now 17 confirmed cases in southeast Indiana.\r\n11 of the cases are in Switzerland County, with the rest in Franklin, Ohio and Ripley countie… [+903 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "The BMJ"
+            },
+            "author": null,
+            "title": "Tamiflu does not improve survival in patients critically ill with flu, study finds - The BMJ",
+            "description": "Oseltamivir—an antiviral sold as Tamiflu widely used to treat influenza—does not improve survival in critically ill patients compared with no treatment, a randomised controlled trial has found.1\n\nThe findings come from Remap-Cap, a trial evaluating interventi…",
+            "url": "https://www.bmj.com/content/395/bmj-2026-101774",
+            "urlToImage": "https://www.bmj.com/sites/default/files/highwire/bmj/395/8503.cover-source.jpg",
+            "publishedAt": "2026-12-17T11:07:11Z",
+            "content": "Oseltamiviran antiviral sold as Tamiflu widely used to treat influenzadoes not improve survival in critically ill patients compared with no treatment, a randomised controlled trial has found.1\r\nThe f… [+713 chars]"
         },
         {
             "source": {
@@ -716,6 +885,19 @@
             "urlToImage": "https://www.cidrap.umn.edu/sites/default/files/styles/layout_large/public/2026-12/Washing%20lettuce%20over%20a%20metal%20sink.jpg?itok=30JGJDpb",
             "publishedAt": "2026-12-16T21:55:38Z",
             "content": "Youre running late for an appointment, but youre hungry. You fling open the fridge, grab an apple, and fly out the door. Youre about to take your first bite when you remember: you didnt wash it. You … [+10868 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "New York Post"
+            },
+            "author": "Rachel Sacks",
+            "title": "Beware the ‘fiber fart curve’ — and why you shouldn’t let a load of gas ruin your diet goals - New York Post",
+            "description": "If you’re feeling a bit more blustery when you start adding more fiber to your diet, the silly-named phenomenon explains why.",
+            "url": "https://nypost.com/2026/12/16/health/beware-the-fiber-fart-curve-but-dont-let-a-load-of-gas-ruin-your-diet/",
+            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42644015.jpg?quality=75&strip=all&w=1200",
+            "publishedAt": "2026-12-16T21:55:00Z",
+            "content": "It’s a gas attack.\r\nFiber has been getting a lot of buzz lately, with more and more people loading up on leafy greens, berries and, yes, beans in an effort to “fibermax.”\r\nBut if trying to hit your o… [+3494 chars]"
         },
         {
             "source": {
@@ -970,6 +1152,19 @@
                 "name": "Nature.com"
             },
             "author": null,
+            "title": "From neuron morphology and projection maps to whole-brain circuit neuroscience - Nature",
+            "description": "Integration of large-scale connectivity, transcriptomic and single-neuron reconstruction datasets have revealed cellular foundations of mouse brain circuitry and refined maps of circuit organization, and establish a framework for future whole-brain mapping.",
+            "url": "https://www.nature.com/articles/s41586-026-11366-x",
+            "urlToImage": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11366-x/MediaObjects/41586_2026_11366_Fig1_HTML.png",
+            "publishedAt": "2026-12-16T16:18:49Z",
+            "content": "<li>White, J. Of worms and men. J. Neurogenet.34, 255258 (2020).\r\nArticle \r\n PubMed \r\nGoogle Scholar \r\n</li><li>Marx, V. Method of the year: EM connectomics. Nat. Methods22, 24702475 (2025).\r\nArticle… [+20277 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Nature.com"
+            },
+            "author": null,
             "title": "The neuronal circuit architecture of mouse brains - Nature",
             "description": "The Brain Initiative Cell Census Network maps the entire mouse brain, including projection mapping, reconstructions of single axons and dendrites, and distributions of somata, all with cell type specificity.",
             "url": "https://www.nature.com/articles/s41586-026-11381-y",
@@ -1106,6 +1301,19 @@
             "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/lung-scans.png",
             "publishedAt": "2026-12-16T12:00:07Z",
             "content": "A simple breath test could spot some early-stage lung cancers faster, a new study suggests.\r\nWhile a biopsy remains the gold standard for diagnosing lung cancer, the experimental breath test could co… [+5807 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Nature.com"
+            },
+            "author": null,
+            "title": "Dietary polyunsaturated fatty acids programme dendritic cell function through NRF2-dependent regulation of ferroptosis - Nature",
+            "description": "Dietary polyunsaturated fatty acid composition is a modifiable determinant of dendritic cell redox homeostasis and function, thereby shaping antitumour responses to dendritic cell-based immunotherapy and immune checkpoint blockade.",
+            "url": "https://www.nature.com/articles/s42255-026-01674-x",
+            "urlToImage": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs42255-026-01674-x/MediaObjects/42255_2026_1674_Fig1_HTML.png",
+            "publishedAt": "2026-12-16T11:54:51Z",
+            "content": "Mouse studies and diets\r\nFemale and male C57BL/6J mice, as well as OT-I (C57BL/6-Tg(TcraTcrb)1100Mjb/J), OT-II (B6.Cg-Tg(TcraTcrb)425Cbn/J), Nfe2l2-knockout (B6.129X1-Nfe2l2tm1Ywk/J) and B6 CD45.1 (B… [+24392 chars]"
         },
         {
             "source": {
@@ -3043,123 +3251,6 @@
             "urlToImage": "https://substackcdn.com/image/fetch/$s_!pQcV!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faf7b6d1f-b69f-4121-9296-5b3dbbf75e00_1220x472.png",
             "publishedAt": "2026-12-12T21:30:39Z",
             "content": "The effect of mobile phones and social media on children is a huge issue, and concern about its negative effects has led to calls for a ban on the use for under-16s. I set out to write my Times colum… [+6621 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Neurosciencenews.com"
-            },
-            "author": "Neuroscience News",
-            "title": "Psilocybin Boosts Mitochondrial Energy to Fuel Neural Rewiring - Neuroscience News",
-            "description": "Psilocybin temporarily boosts mitochondrial energy in the prefrontal cortex and raises GDF15 to fuel brain rewiring.",
-            "url": "https://neurosciencenews.com/psilocybin-mitochondria-neurons-32486/",
-            "urlToImage": "https://neurosciencenews.com/files/2026/12/psilocybin-mitochondria-neuroscience.jpg",
-            "publishedAt": "2026-12-12T20:01:34Z",
-            "content": "Summary:\r\nPsilocybin temporarily supercharges cellular energy production inside the brain’s prefrontal cortex, providing the metabolic fuel needed to remodel neural circuits, according to new researc… [+8168 chars]"
-        },
-        {
-            "source": {
-                "id": "fox-news",
-                "name": "Fox News"
-            },
-            "author": null,
-            "title": "Drinking for two specific reasons carries major addiction risks across adulthood - Fox News",
-            "description": "A new Netherlands study of 908 drinkers finds coping motives and chasing a buzz predict alcohol severity across nearly the entire adult lifespan.",
-            "url": "https://www.foxnews.com/health/drinking-two-specific-reasons-carries-major-addiction-risks-across-adulthood",
-            "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/man-woman-toasting.png",
-            "publishedAt": "2026-12-12T19:43:00Z",
-            "content": "People drink for different reasons at different stages of life, and some of those motives carry higher risks than others.\r\nA new study, published in the journal Alcohol: Clinical and Experimental Res… [+3311 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "New York Post"
-            },
-            "author": "Allie Yang",
-            "title": "People who live to 100 have a gut trait in common: study - New York Post",
-            "description": "This trait could lead to improved sleep, sugar regulation, fat burning and inflammation.",
-            "url": "https://nypost.com/2026/12/12/health/people-who-live-to-100-have-a-gut-trait-in-common-study/",
-            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-mektddk6w-1797103796804.jpg?quality=75&strip=all&1797085819&w=1200",
-            "publishedAt": "2026-12-12T19:30:00Z",
-            "content": "Do you have the guts to live to 100?\r\nResearchers found that centenarians and very young people share a unique chemical signature in their digestive system that elderly (aged 85-89) people don’t have… [+3541 chars]"
-        },
-        {
-            "source": {
-                "id": "the-hill",
-                "name": "The Hill"
-            },
-            "author": "Ford McCracken",
-            "title": "Shapiro jabs at CDC, Kennedy on acknowledgement of measles deaths - The Hill",
-            "description": "Pennsylvania Gov. Josh Shapiro (D) again took shots at Health Secretary Robert F. Kennedy Jr. after the Centers for Disease Control and Prevention (CDC) updated the number of measles deaths nationwide, something Shapiro has criticized the agency for not doing…",
-            "url": "https://thehill.com/policy/healthcare/6276790-shapiro-criticizes-kennedy-cdc-measles/",
-            "urlToImage": "https://thehill.com/wp-content/uploads/sites/2/2025/09/68c9e829d1f735.26381967-e1794671463129.jpeg?w=1280",
-            "publishedAt": "2026-12-12T18:21:00Z",
-            "content": "Skip to content\r\nPennsylvania Gov. Josh Shapiro (D) again took shots at Health Secretary Robert F. Kennedy Jr. after the Centers for Disease Control and Prevention (CDC) updated the number of measles… [+2424 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "KELOLAND.com"
-            },
-            "author": "Asher Deinken",
-            "title": "‘Highly pathogenic’ bird flu detected in South Dakota - KELOLAND.com",
-            "description": "SIOUX FALLS, S.D. (KELO) – The South Dakota Health Alert Network (SD-HAN) says highly pathogenic avian influenza A has been detected in poultry flocks in Edmunds and McPherson counties. The South Dakota Department of Health (SD-DOH) is asking medical provider…",
-            "url": "https://www.keloland.com/news/local-news/highly-pathogenic-bird-flu-detected-in-south-dakota/",
-            "urlToImage": "https://www.keloland.com/wp-content/uploads/sites/103/2022/11/AP22331630993598.jpg?w=1280",
-            "publishedAt": "2026-12-12T18:08:48Z",
-            "content": "SIOUX FALLS, S.D. (KELO) – The South Dakota Health Alert Network (SD-HAN) says highly pathogenic avian influenza A has been detected in poultry flocks in Edmunds and McPherson counties.\r\nThe South Da… [+1072 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "New York Post"
-            },
-            "author": "Allie Yang",
-            "title": "New pill turns booze into salt in the stomach — and could sober people up and fight hangovers - New York Post",
-            "description": "The pill bypasses alcohol metabolism by the liver, avoiding damage to the brain and other organs, as well as a toxic byproduct associated with hangovers.",
-            "url": "https://nypost.com/2026/12/12/health/new-pill-turns-booze-to-salt-in-stomach/",
-            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/BOOZE-PILL-UPDATE.jpg?quality=75&strip=all&w=1200",
-            "publishedAt": "2026-12-12T18:05:00Z",
-            "content": "Your liver could have a new drinking buddy.\r\nAn experimental new pill could avoid many of alcohol’s harmful effects, helping even the gentlest lightweights handle their liquor.\r\nWhat researchers are … [+4087 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "PEOPLE"
-            },
-            "author": "Nicholas Rice",
-            "title": "8-Year-Old Girl’s Ruptured Appendix Reveals an Extremely Rare Pancreatic Tumor: It ‘More Than Likely Saved Her Life’ (Exclusive) - Yahoo",
-            "description": "Kenzley Jo Rose was diagnosed with a pre-cancerous solid pseudopapillary tumor after she woke up one morning in July with excruciating abdominal pain",
-            "url": "https://people.com/8-year-old-girl-s-ruptured-appendix-reveals-extremely-rare-pancreatic-tumor-exclusive-12367622",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/857435fdd2f32ff526366c6649e71dd94baf1e125df7761bfcde395915c79c5d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fd4680e49299bc580100ac39f61f6107b.jpg",
-            "publishedAt": "2026-12-12T17:30:00Z",
-            "content": "NEED TO KNOW\r\n<ul><li>After an 8-year-old girl's appendix ruptured, it was discovered that she had an extremely rare pancreatic tumor\r\n</li><li>Kenzley Jo Rose was diagnosed with a pre-cancerous soli… [+3934 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "WUSA9.com"
-            },
-            "author": "WUSA9",
-            "title": "What to know about Perijove, the new COVID-19 variant driving cases across the U.S. - WUSA9",
-            "description": null,
-            "url": "https://www.wusa9.com/article/news/nation-world/what-to-know-about-perijove-covid-19-variant/507-66777bcc-a4e2-4832-96f1-e8f87523031c",
-            "urlToImage": null,
-            "publishedAt": "2026-12-12T17:28:00Z",
-            "content": null
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Slate Magazine"
-            },
-            "author": "Rich Juzwiak",
-            "title": "I Could Never Find Someone Who Enjoyed the Same Thing In Bed as Me. When I Finally Did, All Hell Broke Loose. - Slate",
-            "description": "The worst kind of man gave me borderline PTSD.",
-            "url": "https://slate.com/advice/2026/12/sex-advice-avoidant-attachment-breakup-husband-open-marriage.html",
-            "urlToImage": "https://compote.slate.com/images/4489f2c4-1e52-4c69-8189-c68a45df655d.gif?crop=1560%2C1040%2Cx0%2Cy0&width=1560",
-            "publishedAt": "2026-12-12T17:00:00Z",
-            "content": "Sign up for the Slatest to get the most insightful analysis, criticism, and advice out there, delivered to your inbox daily.\r\nHow to Do It is Slates sex advice column. Have a question? Send it to Sto… [+6848 chars]"
         }
     ]
 }
