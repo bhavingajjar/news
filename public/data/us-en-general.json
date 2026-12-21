@@ -1,7 +1,267 @@
 {
     "status": "ok",
-    "totalResults": 434,
+    "totalResults": 440,
     "articles": [
+        {
+            "source": {
+                "id": null,
+                "name": "Rochester Democrat and Chronicle"
+            },
+            "author": "Democrat and Chronicle",
+            "title": "Bills vs. Bears updates: Buffalo pouring it on in fourth quarter - Democrat and Chronicle",
+            "description": null,
+            "url": "https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/19/bills-bears-score-updates-highlights-stats-nfl-week-15--live/93276627007/",
+            "urlToImage": null,
+            "publishedAt": "2026-12-20T04:38:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Newsnationnow.com"
+            },
+            "author": "Zinnia Maldonado",
+            "title": "Amazon warns NYC delivery law could cost 5,000 jobs, add $5 per order - NewsNation",
+            "description": "Supporters say the law improves worker safety and corporate accountability, while Amazon warns that the changes could add up to $5 per order.",
+            "url": "https://www.newsnationnow.com/business/nyc-delivery-protection-act-law-amazon-ups/",
+            "urlToImage": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2025/12/AP25038635172066-e1764891658741.jpg?w=1280",
+            "publishedAt": "2026-12-20T03:27:49Z",
+            "content": "(NewsNation) New York City lawmakers approved legislation that would require companies such as Amazon to obtain city licenses, provide safety training and change how they use subcontracted drivers to… [+1289 chars]"
+        },
+        {
+            "source": {
+                "id": "al-jazeera-english",
+                "name": "Al Jazeera English"
+            },
+            "author": "Al Jazeera Staff",
+            "title": "Thousands join Israel’s biggest protest yet against new government - Al Jazeera",
+            "description": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
+            "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+            "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26354012916098-1797727494.jpg?resize=1920%2C1440",
+            "publishedAt": "2026-12-20T02:20:17Z",
+            "content": "Thousands of Israelis have gathered in Tel Aviv for the largest protest yet against the government of Prime Minister Gadi Eisenkot since he took office earlier this month, lighting bonfires and block… [+3313 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "NBCSports.com"
+            },
+            "author": "Mike Florio",
+            "title": "Arch Manning, Texas make easy work of Boise State in CFP - NBC Sports",
+            "description": "Arch Manning has a decision to make, sooner than later.",
+            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/arch-manning-texas-make-easy-work-of-boise-state-in-cfp",
+            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/f91a077/2147483647/strip/true/crop/3857x2170+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F62%2F50%2F1809e9f94514a89c6be0e96fa218%2F2310758452.jpg",
+            "publishedAt": "2026-12-20T02:16:22Z",
+            "content": "Arch Manning has a decision to make, sooner than later. His performance in the College Football Playoff could make that decision easier.\r\nManning has another year of eligibility; he could stay at Tex… [+1185 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Bleeding Green Nation"
+            },
+            "author": "Brandon Lee Gowton",
+            "title": "Eagles-Seahawks final score: Philadelphia eliminated from playoff contention in elegant tank loss - Bleeding Green Nation",
+            "description": "The Birds are 4-10.",
+            "url": "https://www.bleedinggreennation.com/philadelphia-eagles-scores-results/194225/eagles-vs-seahawks-live-score-updates-highlights-injury-news",
+            "urlToImage": "https://platform.bleedinggreennation.com/wp-content/uploads/sites/36/2026/12/gettyimages-2310755619.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "publishedAt": "2026-12-20T01:23:00Z",
+            "content": "The Philadelphia Eagles are 4-10 after losing to the Seattle Seahawks on Saturday evening. Final score: 25 to 17.\r\nThe Eagles have now been mathematically eliminated from the NFC playoff picture. The… [+12930 chars]"
+        },
+        {
+            "source": {
+                "id": "al-jazeera-english",
+                "name": "Al Jazeera English"
+            },
+            "author": "Al Jazeera Staff",
+            "title": "Jordan to execute three men for deadly church attack, state media say - Al Jazeera",
+            "description": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+            "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say",
+            "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b27181e24-1797724190.jpg?resize=1920%2C1440",
+            "publishedAt": "2026-12-20T00:59:01Z",
+            "content": "Jordans communications minister has announced that three men convicted of carrying out a deadly church attack in October have been executed.\r\nState-owned Al-Mamlaka TV quoted Communications Minister … [+1770 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Foxweather.com"
+            },
+            "author": null,
+            "title": "Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding - FOX Weather",
+            "description": "A powerful Christmas week storm could complicate holiday travel across the U.S., bringing snow to the Plains and Midwest, back-to-back days of severe weather to the South and widespread rain to the East Coast ahead of Christmas Day.",
+            "url": "https://www.foxweather.com/weather-news/powerful-christmas-week-storm-threatens-travel-across-35-states",
+            "urlToImage": "https://images.foxweather.com/static.foxweather.com/www.foxweather.com/content/uploads/2023/03/1024/512/b-override-6.jpg?ve=1&tl=1",
+            "publishedAt": "2026-12-20T00:26:00Z",
+            "content": "THE TAKEAWAY\r\n<ul><li>A disturbance moving into the Pacific Northwest this weekend could bring Seattle its first December snowfall since 2022 before fueling a powerful Christmas week storm.</li><li>S… [+5360 chars]"
+        },
+        {
+            "source": {
+                "id": "cbs-news",
+                "name": "CBS News"
+            },
+            "author": "Camilo  Montoya-Galvez",
+            "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive - CBS News",
+            "description": "ICE has asked officials at U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be targeted for arrest and deportation under a directive issued by Secretary of State Marco Rubio.",
+            "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
+            "urlToImage": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/8aea84d5-a6fe-4b52-a445-7ddda13b005f/thumbnail/1200x630/8ef03aa02d3995d7b8ebd07ad78d68b9/gettyimages-2278429002.jpg",
+            "publishedAt": "2026-12-19T23:45:00Z",
+            "content": "U.S. Immigration and Customs Enforcement has already begun preparations to arrest Somali refugees who entered the country legally but who the Trump administration is seeking to expel under an unprece… [+3401 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Entertainment Weekly"
+            },
+            "author": "https://www.facebook.com/entertainmentweekly",
+            "title": "Alyssa Milano celebrates 54th birthday with ‘no makeup, no filter’ selfie - Entertainment Weekly",
+            "description": "Alyssa Milano celebrated her 54th birthday on Dec. 19 by posting an all-natural photo of herself to her Instagram page.",
+            "url": "https://ew.com/alyssa-milano-celebrates-54th-birthday-no-makeup-no-filter-selfie-12397467",
+            "urlToImage": "https://ew.com/thmb/l6s0_4E6RMT21kWJnERt3ha19Rs=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Alyssa-Milano-121926-50db38dcc9b14743963178ee15ea2508.jpg",
+            "publishedAt": "2026-12-19T23:35:47Z",
+            "content": "Alyssa Milano went all natural for her 54th birthday.\r\nShe shared a makeup-free selfie on Saturday to commemorate her latest trip around the sun, posing with her hair down and wearing a white shirt.\r… [+1690 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "WRAL.com"
+            },
+            "author": "Delaney Tarpley, WRAL reporter",
+            "title": "The Streets at Southpoint crowded with last-minute holiday shoppers on Super Saturday - WRAL",
+            "description": "Super Saturday, the Saturday before Christmas when shoppers rush to buy last-minute gifts, brought crowds to The Streets at Southpoint.",
+            "url": "https://www.wral.com/news/local/super-saturday-shopping-streets-at-southpoint-dec-2026/",
+            "urlToImage": "https://images.wral.com/dc4c0cae-fa6d-5124-b9d3-da15e2722662?w=1200&h=630&height=630",
+            "publishedAt": "2026-12-19T22:25:17Z",
+            "content": "Crowds of people were rushing around The Streets at Southpoint in Durham Saturday, all searching for last-minute holiday gifts.\r\n\"I still have to do holiday shopping myself,\" Danny Ambriz said. \"And … [+2397 chars]"
+        },
+        {
+            "source": {
+                "id": "the-hill",
+                "name": "The Hill"
+            },
+            "author": "Suryatapa Chakraborty",
+            "title": "Supreme Court ups ante in battle with DOJ over Dobbs leak: NYT - The Hill",
+            "description": "The Supreme Court is reportedly in a battle with the Justice Department to limit the scope of its investigation into who leaked the draft opinion for the 2022 overturning of Roe v. Wade. The court sent a memo to prosecutors in October, The New York Times repo…",
+            "url": "https://thehill.com/regulation/court-battles/6292814-supreme-court-doj-dobbs-leak/",
+            "urlToImage": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP23175687021755-e1797718683763.jpg?w=1280",
+            "publishedAt": "2026-12-19T22:18:00Z",
+            "content": "Skip to content\r\nThe Supreme Court is reportedly in a battle with the Justice Department to limit the scope of its investigation into who leaked the draft opinion for the 2022 overturning of Roe v. W… [+1839 chars]"
+        },
+        {
+            "source": {
+                "id": "the-washington-post",
+                "name": "The Washington Post"
+            },
+            "author": "Katie Mettler",
+            "title": "France deploys 70,000 police to stanch protests over high costs - The Washington Post",
+            "description": "An estimated 73,000 protestors participated nationwide and about 650 people were arrested, but no major incidents of violence were reported.",
+            "url": "https://www.washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/",
+            "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2F6T5LOGBDAE7PQ7NLSUF2FUMVEE_size-normalized.jpg&w=1200",
+            "publishedAt": "2026-12-19T22:10:34Z",
+            "content": "TEL AVIV Crowds protested Saturday night against Prime Minister Gadi Eisenkots new government for the second weekend in a row, after several demonstrations over the past week turned violent against P… [+1764 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "InStyle"
+            },
+            "author": "https://www.facebook.com/InStyle",
+            "title": "Kim Kardashian Mixes Leather and Fur for an Edgy Holiday Party Outfit - InStyle",
+            "description": "Kim Kardashian turned heads in a faux-fur jacket and lace-up leather skirt at the Skims holiday party in Los Angeles on December 18. Rocking her new cashmere brown hair, the Skims founder put an edgy twist on her holiday wardrobe with a plunging top and point…",
+            "url": "https://www.instyle.com/kim-kardashian-black-leather-skirt-fur-coat-skims-holiday-party-12397079",
+            "urlToImage": "https://www.instyle.com/thmb/CmOaamc1rP9iZ5zNGoQW75yWJn4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Kim1-49af051a7eb2418c8cb273b5c242e3e1.jpg",
+            "publishedAt": "2026-12-19T22:01:57Z",
+            "content": "Kim Kardashian broke holiday tradition in an edgy yet festive ensemble while attending the Skims holiday party in Los Angeles on December 18. In place of the traditional reds, greens, and shimmering … [+1817 chars]"
+        },
+        {
+            "source": {
+                "id": "the-washington-post",
+                "name": "The Washington Post"
+            },
+            "author": "Noah Robertson, John Hudson, Joshua Keating",
+            "title": "Trump officials approve $6B arms sale to Israel over Democratic objections - The Washington Post",
+            "description": "The military sales were approved despite Democratic efforts to pause them over concerns about Israel’s military operations in Gaza and elsewhere.",
+            "url": "https://www.washingtonpost.com/politics/2026/12/19/trump-officials-approve-6b-arms-sale-israel-over-democratic-objections/",
+            "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/AYCRTXJZ2CFKMN2MBRJP2TX5GQ.jpg&w=1440",
+            "publishedAt": "2026-12-19T22:00:00Z",
+            "content": "The Trump administration is approving the sale of about $6 billion in weapons to Israel despite the objections of House and Senate Democrats who had sought to halt the purchases.\r\nThe military sales … [+156 chars]"
+        },
+        {
+            "source": {
+                "id": "cbs-news",
+                "name": "CBS News"
+            },
+            "author": "Josh  Boswell",
+            "title": "Diplomats sounded alarms months before Commerce added suspect firm to official chip smuggling blacklist - CBS News",
+            "description": "The Commerce Department added Long Wins Ltd. to its so-called Entity List the day after Secretary Howard Lutnick was grilled about the agency's failure to blacklist companies accused of helping China obtain pivotal AI technology.",
+            "url": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
+            "urlToImage": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/7d067058-7016-47b4-934d-070c9c5a1045/thumbnail/1200x630/8f27648922814ec32b30a5d7b0deee25/gettyimages-2278029370.jpg",
+            "publishedAt": "2026-12-19T21:52:31Z",
+            "content": "A Taiwanese company that the U.S. Department of Commerce added to its trade blacklist on Friday had been identified six months ago in a State Department cable as the hub of an alleged $200 million Nv… [+6731 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "TMZ"
+            },
+            "author": "Tim McGovern, Deven Rall",
+            "title": "Rae Sremmurd's DJ Jay Sremm Shot Outside Waffle House - TMZ",
+            "description": "Jay Sremm -- the DJ for hip-hop duo Rae Sremmurd -- was the victim of a shooting outside a Waffle House ... TMZ has learned.",
+            "url": "https://www.tmz.com/2026/12/19/jay-sremm-shot-waffle-house/",
+            "urlToImage": "https://imagez.tmz.com/image/b8/16by9/2026/12/19/b8cfd629994c4ef6a27b26ea657861fd_xl.jpg",
+            "publishedAt": "2026-12-19T21:24:30Z",
+            "content": "Jay Sremm -- the DJ for hip-hop duo Rae Sremmurd -- was the victim of a shooting outside a Waffle House ... TMZ has learned.\r\nJay's management tells TMZ ... Jay -- real name Jermarcus Jackson -- was … [+519 chars]"
+        },
+        {
+            "source": {
+                "id": "al-jazeera-english",
+                "name": "Al Jazeera English"
+            },
+            "author": "Al Jazeera Staff",
+            "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise - Al Jazeera",
+            "description": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
+            "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise",
+            "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26e7e09975-1797711840.jpg?resize=1920%2C1440",
+            "publishedAt": "2026-12-19T20:59:12Z",
+            "content": "Cubas president has warned there would be hell on earth if the Caribbean island is attacked, as tensions between Havana and Washington continue to rise.\r\nMiguel Diaz-Canel said that Cuba did not seek… [+1608 chars]"
+        },
+        {
+            "source": {
+                "id": "the-wall-street-journal",
+                "name": "The Wall Street Journal"
+            },
+            "author": "WSJ",
+            "title": "New York Subway Killing Case Puts Spotlight on Youth Offender Laws - WSJ",
+            "description": null,
+            "url": "https://www.wsj.com/us-news/law/new-york-subway-killing-case-puts-spotlight-on-youth-offender-laws-c967f4af",
+            "urlToImage": null,
+            "publishedAt": "2026-12-19T20:02:00Z",
+            "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Phys.Org"
+            },
+            "author": null,
+            "title": "First images from Roman telescope foretell bright future - Phys.org",
+            "description": "The first images from NASA's new flagship observatory, the Nancy Grace Roman Space Telescope, demonstrate how productive the telescope is going to be, according to a Cornell researcher who is leading part of the project.",
+            "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
+            "urlToImage": "https://scx2.b-cdn.net/gfx/news/hires/2026/carina-nebula-image-fr-1.jpg",
+            "publishedAt": "2026-12-19T20:00:02Z",
+            "content": "The first images from NASA's new flagship observatory, the Nancy Grace Roman Space Telescope, demonstrate how productive the telescope is going to be, according to a Cornell researcher who is leading… [+4280 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Gizmodo.com"
+            },
+            "author": "Justin Carter",
+            "title": "James Bond Will Return In a ‘007 First Light’ Sequel - Gizmodo",
+            "description": "Less than a year after launch, IO Interactive's '007 First Light' already has a sequel guaranteed.",
+            "url": "https://gizmodo.com/james-bond-will-return-in-a-007-first-light-sequel-2000854418",
+            "urlToImage": "https://gizmodo.com/app/uploads/2025/09/007-bondgame-hed-1200x675.jpg",
+            "publishedAt": "2026-12-19T19:50:50Z",
+            "content": "Before we learned Robert Pattinson would be our next James Bond on the big screen, IO Interactive’s 007 First Light launched. And even before the game credits confirmed the super spy’s return, the st… [+1511 chars]"
+        },
         {
             "source": {
                 "id": "google-news",
@@ -14,6 +274,32 @@
             "urlToImage": null,
             "publishedAt": "2026-12-19T19:41:15Z",
             "content": null
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "New York Post"
+            },
+            "author": "Allie Yang",
+            "title": "Jenny McCarthy says she ‘almost died’ after wellness treatment caused ‘severe diarrhea’ - New York Post",
+            "description": "The actress and host swears by a treatment many other celebs adore for its purported anti-aging properties. She’s learned the hard way what not to do.",
+            "url": "https://nypost.com/2026/12/19/health/jenny-mccarthy-says-she-almost-died-after-wellness-treatment/",
+            "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-1ganictfw-1797708372802.jpg?quality=75&strip=all&1797690413&w=1200",
+            "publishedAt": "2026-12-19T19:30:00Z",
+            "content": "Jenny McCarthy swears by a treatment many other celebs adore for its purported anti-aging properties.\r\n“I take it Monday through Friday,” she told guest Dr. Terry Dubrow of “Botched” fame on her podc… [+3933 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "A-z-animals.com"
+            },
+            "author": "Michael Gurtzweiler",
+            "title": "Ohio school staff found 72 dead black vultures on the baseball fields. Tests confirmed bird flu, and scientists studying other die-offs watched black vultures eat their dead flockmates - A-Z Animals",
+            "description": "The birds lay on the pitcher's mound and in a dugout from Monday to Friday before the state collected them. Lab results on two of them have since confirmed bird flu, and a University of Georgia study points to how the species' own eating habits may keep the v…",
+            "url": "https://a-z-animals.com/articles/ohio-school-black-vultures-bird-flu/",
+            "urlToImage": "https://a-z-animals.com/media/2026/08/shutterstock-2641534931-medium-licensed.jpg",
+            "publishedAt": "2026-12-19T19:28:02Z",
+            "content": "<ul><li>Staff at St. Bernadette School in Pierce Township, Ohio, came back from Thanksgiving break in 2025 and found 72 dead black vultures on the baseball fields.</li><li>Two of the birds were teste… [+5810 chars]"
         },
         {
             "source": {
@@ -40,6 +326,19 @@
             "urlToImage": "https://s.yimg.com/lo/mysterio/api/fbecf7d61c04cb4b22d446e703f15a21a4c56f1b38357e2cde8fa6d3808146fe/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7bc63817-62f6-4fef-a859-03ac05d04101",
             "publishedAt": "2026-12-19T18:47:55Z",
             "content": "The College Football Playoff is finally here. BYU and Indiana got things started on Friday night in Provo and the Cougars didn't disappoint in the opener of the 12-team playoff with a 31-21 win over … [+5164 chars]"
+        },
+        {
+            "source": {
+                "id": "nbc-news",
+                "name": "NBC News"
+            },
+            "author": "David K. Li",
+            "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting - NBC News",
+            "description": "The woman fatally shot by another motorist in San Francisco had been involved in several previous road rage incidents, and at least one witness heard her “screaming that she was going to kill” the man who shot her moments later, police said Friday.",
+            "url": "https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470",
+            "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261216-Olivia-Kim-Quinn-ch-1303-7ff461.jpg",
+            "publishedAt": "2026-12-19T18:44:25Z",
+            "content": "The woman fatally shot by another motorist in San Francisco had been involved in several previous road rage incidents, and at least one witness heard her screaming that she was going to kill the man … [+5625 chars]"
         },
         {
             "source": {
@@ -147,6 +446,19 @@
         },
         {
             "source": {
+                "id": "the-hill",
+                "name": "The Hill"
+            },
+            "author": "Sarah Davis",
+            "title": "CDC reports sharp increase in 2026 measles-related cases, deaths - The Hill",
+            "description": "An ongoing measles outbreak is driving up cases and deaths across the country tied to the highly contagious virus, according to new data shared by the Centers for Disease Control and Prevention (CDC) on Friday.  As of Thursday, the CDC has recorded 9,210 conf…",
+            "url": "https://thehill.com/policy/healthcare/6292665-cdc-reports-measles-outbreak-deaths/",
+            "urlToImage": "https://thehill.com/wp-content/uploads/sites/2/2026/10/Utah_050726_Choi_Getty_Sean-Rayford.jpg?w=1280",
+            "publishedAt": "2026-12-19T16:27:00Z",
+            "content": "Skip to content\r\nAn ongoing measles outbreak is driving up cases and deaths across the country tied to the highly contagious virus, according to new data shared by the Centers for Disease Control and… [+2529 chars]"
+        },
+        {
+            "source": {
                 "id": "associated-press",
                 "name": "Associated Press"
             },
@@ -183,6 +495,19 @@
             "urlToImage": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/astartes2wallpapers-dec19-2-share-plckppmbd5.jpg",
             "publishedAt": "2026-12-19T15:57:31Z",
             "content": "© Copyright Games Workshop Limited 2026. GW, Games Workshop, Citadel, White Dwarf, Space Marine, 40K, Warhammer, Warhammer 40,000, the Aquila Double-headed Eagle logo, Warhammer Age of Sigmar, Battle… [+1391 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Motley Fool"
+            },
+            "author": "Geoffrey Seiler",
+            "title": "The Top Stocks to Double Up on for 2027 - The Motley Fool",
+            "description": "AMD and Marvell are two 2027 winning stocks to double up on right now.",
+            "url": "https://www.fool.com/investing/2026/12/19/the-top-stocks-to-double-up-on-for-2027-amd-mrvl/",
+            "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F921b7b3d464cb345a2dd449fef6247475b7013b3-4739x2666.jpg&w=1200&op=resize",
+            "publishedAt": "2026-12-19T15:50:01Z",
+            "content": "AMD and Marvell are two 2027 winning stocks to double up on right now. \r\nByGeoffrey SeilerDec 19, 2026 at 10:50AM EST\r\nThe best stocks to buy heading into the new year are often found among last year… [+4578 chars]"
         },
         {
             "source": {
@@ -235,6 +560,19 @@
             "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b269795-1797691285.jpg?resize=1920%2C1440",
             "publishedAt": "2026-12-19T15:14:06Z",
             "content": "A US soldier accused of using his knowledge of secret plans to abduct Venezuelas then President Nicolas Maduro to win more than $400,000 on Polymarket has been convicted of wire fraud, but acquitted … [+4084 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Space.com"
+            },
+            "author": "Mike Wall",
+            "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos) - Space",
+            "description": "SpaceX has now launched four missions to help assemble the Amazon Leo constellation, with nine more to go.",
+            "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
+            "urlToImage": "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-2560-80.jpg",
+            "publishedAt": "2026-12-19T15:07:51Z",
+            "content": null
         },
         {
             "source": {
@@ -602,6 +940,19 @@
         },
         {
             "source": {
+                "id": "msnbc",
+                "name": "MS Now"
+            },
+            "author": "Mychael Schnell, Ebony Davis",
+            "title": "New details emerge about Trump administration’s role in Nvidia CEO’s reinstatement - MS NOW",
+            "description": "A letter obtained by MS NOW reveals that Vice President JD Vance’s national security adviser told Nvidia’s board representatives that Jensen Huang’s return posed no national security risk.",
+            "url": "https://www.ms.now/news/nvidia-letter-new-details-trump-administrations-role-jensen-huang-reinstatement",
+            "urlToImage": "https://www.ms.now/wp-content/uploads/2026/12/261218-jensen-huang-nvidia-ceo-tech-technology-chips-ai-artificial-intelligence-es.webp?crop=165px,36px,1257px,660px&w=1200&h=630",
+            "publishedAt": "2026-12-19T02:57:49Z",
+            "content": "Nvidia consulted senior Trump administration officials before reinstating Jensen Huang as chief executive last month, according to a company attorneys letter obtained by MS NOW.\r\nAmong those official… [+3178 chars]"
+        },
+        {
+            "source": {
                 "id": "cbs-news",
                 "name": "CBS News"
             },
@@ -950,6 +1301,19 @@
             "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/Trey-Parker-Matt-stone-and-Kendrick-Lamar-and-Dave-Free.jpg?w=1024",
             "publishedAt": "2026-12-18T20:00:00Z",
             "content": "EXCLUSIVE: The upcoming untitled film from Matt Stone, Trey Parker and Kendrick Lamar has hit another bump in the road as sources tell Deadline Kendrick Lamar and Dave Free’s production banner pgLang… [+964 chars]"
+        },
+        {
+            "source": {
+                "id": "associated-press",
+                "name": "Associated Press"
+            },
+            "author": null,
+            "title": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation - AP News",
+            "description": "President Donald Trump’s administration has designated an extremist group called the Maniac Murder Cult as a foreign terrorist organization. The move freezes assets the Maniac Murder Cult may have in U.S. jurisdictions and bans Americans from all transactions…",
+            "url": "https://apnews.com/article/maniac-murder-cult-foreign-terrorist-organization-designation-312a8d7023eac2ba8007aa45344f9567",
+            "urlToImage": "https://dims.apnews.com/dims4/default/a160c12/2147483647/strip/true/crop/4452x2732+0+0/resize/1200x736!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F07%2F25%2F6cb0ba97b3a9b8a65c5cc26e749f%2Fdafd83d64ccd4fc99cd20f7534f02ff3",
+            "publishedAt": "2026-12-18T19:46:00Z",
+            "content": "WASHINGTON (AP) President Donald Trumps administration has designated an online extremist nihilist group called the Maniac Murder Cult as a foreign terrorist organization. \r\nThe move freezes any asse… [+1370 chars]"
         },
         {
             "source": {
@@ -1366,6 +1730,19 @@
             "urlToImage": "https://static.www.nfl.com/image/upload/t_editorial_landscape_12_desktop/league/mdtkj5vgki04eovw44cn",
             "publishedAt": "2026-12-18T13:17:17Z",
             "content": "Purdy isnt the only one stacking numbers. Christian McCaffrey generated 113 receiving yards Thursday evening, including a 50-yard receiving touchdown to open the scoring -- his third 50-plus yard rec… [+1667 chars]"
+        },
+        {
+            "source": {
+                "id": null,
+                "name": "Science Daily"
+            },
+            "author": null,
+            "title": "Scientists reveal the hidden cost of losing weight too quickly - Science Daily",
+            "description": "Losing weight too quickly could mean sacrificing more than just unwanted fat. Researchers discovered that protein accounted for more than twice the proportion of early weight loss in men following a severely calorie-restricted diet compared with a more modera…",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+            "urlToImage": "https://www.sciencedaily.com/images/1920/human-nutrition-male-muscle-body-biochemistry.webp",
+            "publishedAt": "2026-12-18T13:09:58Z",
+            "content": "Losing weight too quickly may come at an unexpected cost. Researchers from Curtin University and the University of Aberdeen's Rowett Institute have discovered that drastically cutting calories can in… [+5390 chars]"
         },
         {
             "source": {
@@ -5344,305 +5721,6 @@
             "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1f4bf129ac-1797213169.jpg?resize=1200%2C675",
             "publishedAt": "2026-12-14T05:40:45Z",
             "content": "Leaders from the worlds top economies and rising powers are flocking to Florida for the annual Group of 20 (G20) summit hosted by United States President Donald Trump, with talks expected to focus on… [+6678 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "NBCSports.com"
-            },
-            "author": "Myles Simmons",
-            "title": "Sunday Night Football: Bills storm back to defeat Packers, 40-37 - NBC Sports",
-            "description": "The Bills scored touchdowns on each of their final five possessions to defeat the Packers and keep hold of the AFC's No. 1 seed.",
-            "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-bills-storm-back-to-defeat-packers-40-37",
-            "urlToImage": "https://nbcsports.brightspotcdn.com/dims4/default/45e87ae/2147483647/strip/true/crop/7629x4291+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2Fce%2Fd094b9d5428eb5605f08bbefd4a1%2F2026-12-14t044656z-157892061-mt1usatoday30587224-rtrmadp-3-nfl-buffalo-bills-at-green-bay-packers.jpg",
-            "publishedAt": "2026-12-14T04:59:47Z",
-            "content": "Once again, Josh Allen put the Bills on his back. \r\nAnd once again, the Packers have collapsed. \r\nAfter a lackluster first half, Buffalo stormed back at Lambeau Field to erase a 17-point deficit and … [+2392 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "KSAT San Antonio"
-            },
-            "author": "Dillon Collier, Joshua Saunders",
-            "title": "From wellness to ICU: Two South Texas women nearly die after receiving IV drips - KSAT",
-            "description": "Amber Christensen and Veronica Sauceda, best friends and co-workers, were looking to feel rejuvenated when they received intravenous treatments from IV NutriDrip, a San Antonio-based mobile wellness company, in late July. Less than an hour later, both women b…",
-            "url": "https://www.ksat.com/news/local/2026/12/14/from-wellness-to-icu-two-south-texas-women-nearly-die-after-receiving-iv-drips/",
-            "urlToImage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/video/ksat/0d1ffce1-eeb5-4a83-9d8c-c77b54710d5a/image.jpg?api_key=ksat_9a37fc89631abedf",
-            "publishedAt": "2026-12-14T04:36:58Z",
-            "content": "SAN ANTONIO What was supposed to be a quick energy boost turned into a fight for survival for two South Texas women who said an IV wellness treatment left them critically ill. \r\nAmber Christensen and… [+9032 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Financial Times"
-            },
-            "author": null,
-            "title": "Stocks rise as traders hold out hope for ‘Santa rally’ - Financial Times",
-            "description": "Asian equities are in positive territory and Wall Street is poised to gain at start of last full trading week of 2026",
-            "url": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6\\\\u003d1",
-            "urlToImage": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdda3757f-3174-4fde-9c80-3fc570b463fd.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
-            "publishedAt": "2026-12-14T04:20:40Z",
-            "content": "Then $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial."
-        },
-        {
-            "source": {
-                "id": "the-washington-post",
-                "name": "The Washington Post"
-            },
-            "author": "Lior Soroka",
-            "title": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader - The Washington Post",
-            "description": "“We’ve only just begun,” Benjamin Netanyahu wrote on X, after a demonstration organized by far-right activists turned violent in Tel Aviv on Saturday.",
-            "url": "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/",
-            "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/COYW3PSRY27ZRVP6K3DKSMRJWI_size-normalized.jpg&w=1440",
-            "publishedAt": "2026-12-14T04:00:00Z",
-            "content": "Former Israeli prime minister Benjamin Netanyahu, who left office last week, is urging his supporters to protest his successor, Gadi Eisenkot, after a demonstration in Tel Aviv turned violent Saturda… [+7 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Android Authority"
-            },
-            "author": null,
-            "title": "Exclusive: Google is giving Pixel's Now Playing a major upgrade, and we've got an early look - Android Authority",
-            "description": "Google is preparing a new Deep Dive feature for Pixel’s Now Playing app, giving users more insights into their favorite songs and artists.",
-            "url": "https://www.androidauthority.com/google-pixel-now-playing-upgrade-3745876/",
-            "urlToImage": "https://www.androidauthority.com/wp-content/uploads/2026/03/google-pixel-now-playing-app-hero-2-scaled.jpg",
-            "publishedAt": "2026-12-14T03:24:00Z",
-            "content": "<ul><li>Google is preparing a new Deep Dive feature for Pixels Now Playing app.</li><li>It will offer song details, artist biographies, upcoming concerts, albums, and popular tracks.</li><li>A new st… [+3969 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "SFGate"
-            },
-            "author": "Amanda Bartlett",
-            "title": "Bay Area to have unusually clear skies for biggest meteor shower of the year - SFGATE",
-            "description": "The most active meteor shower of the year is about to reach its peak, sending hundreds of streaks of light across the Bay Area night sky.",
-            "url": "https://www.sfgate.com/local/article/bay-area-geminids-22579672.php",
-            "urlToImage": "https://s.hdnux.com/photos/01/70/15/13/31511236/3/rawImage.jpg",
-            "publishedAt": "2026-12-14T03:00:08Z",
-            "content": "FILE - A view shows the Geminids meteor shower streaking across the night sky as stargazers gather at the Valley View of Yosemite National Park in California on December 14, 2025. \r\nAnadolu/Anadolu v… [+1735 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Yahoo Entertainment"
-            },
-            "author": "Jori Epstein",
-            "title": "How meaningful was Bengals’ victory over Patrick Mahomes, Chiefs? Joe Burrow: ‘Everybody loves to be really dramatic’ - Yahoo Sports",
-            "description": "Burrow now leads 4-2 in matchups against Mahomes, including playoffs, but the Bengals are more concerned about the bigger picture and a postseason push.",
-            "url": "https://sports.yahoo.com/nfl/article/how-meaningful-was-bengals-victory-over-patrick-mahomes-chiefs-joe-burrow-everybody-loves-to-be-really-dramatic-025202703.html",
-            "urlToImage": "https://s.yimg.com/lo/mysterio/api/342c2863c268cf5d8a2ca1608d8f5f6ec8639ccb36f50d654b07f0abb6ac4ace/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fac491946-e98d-4072-b48a-ddf29f30d253",
-            "publishedAt": "2026-12-14T02:52:00Z",
-            "content": "Joe Burrow wasn't buying it. \r\nThe Cincinnati Bengals quarterback wasn't conceding that his club's 30-20 win over the Kansas City Chiefs was necessary to prove the Bengals are contenders.\r\n\"I don't k… [+7606 chars]"
-        },
-        {
-            "source": {
-                "id": "espn",
-                "name": "ESPN"
-            },
-            "author": "Nick Wagoner",
-            "title": "49ers clinch NFC West, earliest they've wrapped up division since 2011 - ESPN",
-            "description": "The 49ers clinched the NFC West with their win Sunday against the Rams, the earliest they've wrapped up the division since 2011.",
-            "url": "https://www.espn.com/nfl/story/_/id/50776812/49ers-beat-rams-clinch-nfc-west-4-games-left",
-            "urlToImage": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1214%2Fr1759760_1296x729_16%2D9.jpg",
-            "publishedAt": "2026-12-14T02:42:00Z",
-            "content": "SANTA CLARA, Calif. -- Entering the 2026 season, the San Francisco 49ers heard all about how the Los Angeles Rams and Seattle Seahawks would battle for the NFC West crown as they jockeyed for playoff… [+4443 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Windows Central"
-            },
-            "author": "Jez Corden",
-            "title": "Xbox is banning users for dumb reasons again — this time a GTA 6 achievement - Windows Central",
-            "description": "Have you got the GTA 6 achievement \"Tits Ass Drug Money\" on Xbox? Well, I regret to inform you you could get banned for this thanks to Microsoft AI.",
-            "url": "https://www.windowscentral.com/gaming/xbox/xbox-is-banning-users-for-no-reason-this-time-for-a-gta-6-achievement-update",
-            "urlToImage": "https://cdn.mos.cms.futurecdn.net/B9dgfkTqYUeQovUx6XybE4-1176-80.jpg",
-            "publishedAt": "2026-12-14T02:38:54Z",
-            "content": "UPDATE (3.30 AM, CEST, Dec 14, 2026): A Microsoft spokesperson confirms the bans were in error, and are being reversed now. \"Some XBOX accounts were incorrectly suspended by our systems after achieve… [+4629 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "SciTechDaily"
-            },
-            "author": null,
-            "title": "NASA’s Roman Space Telescope Blocks 99.9999% of a Star’s Light To Reveal Hidden Worlds - SciTechDaily",
-            "description": "NASA’s Roman Space Telescope has effectively “turned off” a star, opening an extraordinary new window into hidden planetary worlds and bringing the search for alien life a step closer.",
-            "url": "https://scitechdaily.com/nasas-roman-space-telescope-blocks-99-9999-of-a-stars-light-to-reveal-hidden-worlds/",
-            "urlToImage": null,
-            "publishedAt": "2026-12-14T01:56:22Z",
-            "content": "This image from NASAs Nancy Grace Roman Space Telescope demonstrates the missions starlight-suppressing prowess, a skill it will ultimately use to reveal planets and dusty disks around nearby stars. … [+8977 chars]"
-        },
-        {
-            "source": {
-                "id": "the-washington-post",
-                "name": "The Washington Post"
-            },
-            "author": "Maegan Vazquez",
-            "title": "Milwaukee Islamic center shooting survivor felt ‘excruciating pain’ after being shot - The Washington Post",
-            "description": "A 19-year-old man fatally shot 21-year-old David Alston, who was on his first day of volunteer security-guard duty, and injured Antonio McGee at the Islamic Da’wa Center in what police called a targeted attack on the Muslim community.",
-            "url": "https://www.washingtonpost.com/nation/2026/12/13/milwaukee-islamic-center-shooting-survivor-felt-excruciating-pain-after-being-shot/",
-            "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/JEICEJROACK2UEOSIODN7BL4CA_size-normalized.jpg&w=1440",
-            "publishedAt": "2026-12-14T01:32:31Z",
-            "content": "Antonio McGee, the man who was injured during Fridays shooting at a Milwaukee Islamic center, told reporters that he was left in excruciating pain after being shot in the arm. \r\nA 19-year-old man fat… [+352 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "CBS Sports"
-            },
-            "author": "John Breech",
-            "title": "NFL Week 14 grades for every team: Giants fail in showdown with Seahawks, Browns earn 'A-' for big win - CBS Sports",
-            "description": "Based on the early slate's grades, the Cleveland Browns look like they have new life as a frisky wild-card threat.",
-            "url": "https://www.cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate/",
-            "urlToImage": "https://sportshub.cbsistatic.com/i/r/2026/12/14/54a3e989-7f59-4437-abea-c82db6a774d1/thumbnail/1200x675/09b5f88aa2f87604d4c16a8e72620667/browns-o.jpg",
-            "publishedAt": "2026-12-14T01:28:00Z",
-            "content": "Welcome to the Week 14 grades!\r\nWhen it comes to games with big playoff implications, there weren't many huge matchups this week, but the NFL more than made up for it with major drama on Sunday. Thre… [+2033 chars]"
-        },
-        {
-            "source": {
-                "id": "bloomberg",
-                "name": "Bloomberg"
-            },
-            "author": "Micah Barkley",
-            "title": "Anthropic CEO Says None of Its Models Too Dangerous to Release - Bloomberg.com",
-            "description": "Anthropic PBC Chief Executive Officer Dario Amodei said the artificial intelligence company has no models that it considers too dangerous or unpredictable to release, as it continues to assess the risks posed by increasingly powerful AI systems.",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
-            "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iIvszVp9RW38/v0/1200x800.jpg",
-            "publishedAt": "2026-12-14T01:24:00Z",
-            "content": "Anthropic PBC Chief Executive Officer Dario Amodei said the artificial intelligence company has no models that it considers too dangerous or unpredictable to release, as it continues to assess the ri… [+176 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "InStyle"
-            },
-            "author": "https://www.facebook.com/InStyle",
-            "title": "Taylor Swift Shows Off Golden Shoulder-Length Curls in Sweet Throwback Photo While Celebrating 37th Birthday - InStyle",
-            "description": "Taylor Swift shared a childhood photo of herself while celebrating her 37th birthday on December 13. The throwback picture, posted to Instagram, featured the pop star smiling as a child and showing off her short, curly blonde hair. See the sweet photo of Swif…",
-            "url": "https://www.instyle.com/taylor-swift-celebrates-37th-birthday-throwback-childhood-photo-12376412",
-            "urlToImage": "https://www.instyle.com/thmb/xMoQar6UE04lI1LXedrG-N2-HQU=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Taylor1-0e0005ea419a4591ae5506df8ae3c0f5.jpg",
-            "publishedAt": "2026-12-14T01:02:38Z",
-            "content": "Taylor Swift had a sweet message for fans on her 37th birthday. On December 13, the Never Grow Up singer shared a childhood photo to her Instagram Stories while celebrating her big day. Thank you so … [+1903 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "WLS-TV"
-            },
-            "author": "ABC7 Chicago Digital Team",
-            "title": "College Mall shooting in Bloomington, Indiana kills 1 at Foot Locker at 2894 E. 3rd St. near Indiana University; shooter at large - ABC7 Chicago",
-            "description": "Police are searching for the shooter who killed a 19-year-old at a mall near Indiana University on Sunday afternoon.",
-            "url": "https://abc7chicago.com/post/bloomington-shooting-today-police-responding-college-mall-active-shooter-incident-2894-east-3rd-street/20158690/",
-            "urlToImage": "https://cdn.abcotvs.com/dip/images/20159195_5cdaf358-6aba-419e-b04a-7700e4631ad9.jpg?w=1600",
-            "publishedAt": "2026-12-14T00:48:05Z",
-            "content": "BLOOMINGTON, Ind. (WLS) -- Police are searching for the shooter who killed a 19-year-old at a mall near Indiana University on Sunday afternoon.\r\nBloomington police said 911 calls reporting shots fire… [+2268 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Hollywood Reporter"
-            },
-            "author": "Carly Thomas",
-            "title": "Deen Castronovo, Longtime Journey Drummer, Dies at 62 - The Hollywood Reporter",
-            "description": "Castronovo served as the rock band's drummer across two stints, from 1998 to 2015 and 2021 to December 2026.",
-            "url": "http://www.hollywoodreporter.com/music/music-news/deen-castronovo-dead-journey-drummer-1236775631/",
-            "urlToImage": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Deen-Castronovo-obit-temp-getty-H-2026.png?w=1296&h=730&crop=1",
-            "publishedAt": "2026-12-14T00:14:25Z",
-            "content": "Deen Castronovo, the drummer for the rock band Journey for roughly 22 years, died on Saturday. He was 62.\r\nHis family confirmed his death on social media, writing, “It is with profoundly heavy hearts… [+3370 chars]"
-        },
-        {
-            "source": {
-                "id": "associated-press",
-                "name": "Associated Press"
-            },
-            "author": "Charlotte Graham-McLay",
-            "title": "Australia marks first Hanukkah attack anniversary as fear and trauma linger for Jews - AP News",
-            "description": "On the first anniversary of a shooting massacre during a Hanukkah celebration at Sydney's Bondi Beach, memorial events were scheduled to unfold Monday under armed police guard. The 15 people killed by two gunmen allegedly inspired by the Islamic State group w…",
-            "url": "https://apnews.com/article/australia-bondi-beach-shooting-hanukkah-attack-jewish-1e00367e488287f66246493a0c4ef631",
-            "urlToImage": "https://dims.apnews.com/dims4/default/0a7591e/2147483647/strip/true/crop/5616x3744+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fcc%2F80%2Fe39ac4977556d676f14e74935a14%2F9c2994b2065e410580f00922d2236b38",
-            "publishedAt": "2026-12-13T23:38:00Z",
-            "content": "WELLINGTON, New Zealand (AP) When gunfire erupted during a Hanukkah celebration at Sydneys Bondi Beach last December, it followed an appeal to police from Jewish leaders to secure the event from what… [+5860 chars]"
-        },
-        {
-            "source": {
-                "id": "politico",
-                "name": "Politico"
-            },
-            "author": "Daniella Cheslow",
-            "title": "Russia pitches joint fund for Ukraine rebuild with US - Politico",
-            "description": "On the sidelines of the G20, Russian envoy Kirill Dmitriev says his country plans to work jointly with the U.S. on a reconstruction fund for “post-conflict in Ukraine.”",
-            "url": "https://www.politico.com/news/2026/12/13/russia-joint-fund-ukraine-rebuild-us-01209118",
-            "urlToImage": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2Fbd%2F1d%2Fe7f0a16c44a0848ea474ebaacd87%2Frussia-us-66146.jpg",
-            "publishedAt": "2026-12-13T23:29:00Z",
-            "content": "Kirill Dmitriev, an envoy of Russian President Vladimir Putin and head of the nations sovereign wealth fund, said Sunday that he is working with American partners on a joint fund for reconstruction o… [+1122 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "WLWT Cincinnati"
-            },
-            "author": "Kurt Knue",
-            "title": "Ohio teenager dies of measles, marking first state virus death in decades - WLWT",
-            "description": "Ohio state health officials reported the first measles-related death in several decades over the weekend.",
-            "url": "https://www.wlwt.com/article/ohio-teenager-dies-of-measles/74688660",
-            "urlToImage": "https://kubrick.htvapps.com/htv-prod/images/1e6548d9-6c2b-41e8-abb9-7157732cd6ba.png?crop=1.00xw%3A1.00xh%3B0%2C0&resize=1200%3A*",
-            "publishedAt": "2026-12-13T22:46:48Z",
-            "content": "WAYNE COUNTY, OhioOhio state health officials reported the first measles-related death in several decades over the weekend.\r\nThe death was reported in a 17-year-old Wayne County resident on Sunday.\r\n… [+2018 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Stereogum"
-            },
-            "author": "Margaret Farrell",
-            "title": "Azealia Banks’ NYC Concert “Postponed” Over Comments About Subway Attack Victim - Stereogum",
-            "description": "On November 25, Jacky Liang was assaulted on a New York City subway platform. He later died in the hospital from his injuries on December 4. Liang, a Chinese immigrant and chef, had been on his way home from work when he was attacked by three minors. His deat…",
-            "url": "https://stereogum.com/2539636/azealia-banks-nyc-concert-postponed-over-comments-about-subway-attack-victim/news",
-            "urlToImage": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/Screenshot-2026-12-13-at-10.31.12-PM.png",
-            "publishedAt": "2026-12-13T22:46:00Z",
-            "content": "On November 25, Jacky Liang was assaulted on a New York City subway platform. He later died in the hospital from his injuries on December 4. Liang, a Chinese immigrant and chef, had been on his way h… [+3214 chars]"
-        },
-        {
-            "source": {
-                "id": "the-washington-post",
-                "name": "The Washington Post"
-            },
-            "author": "Taz Ali",
-            "title": "Putin will join G-20 on Zoom, Trump says - The Washington Post",
-            "description": "The president said Ukraine’s Volodymyr Zelensky couldn’t participate because he’s not in the G-20, even though at least 17 nonmember states were invited.",
-            "url": "https://www.washingtonpost.com/politics/2026/12/13/putin-will-join-g-20-zoom-trump-says/",
-            "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/NOVWH5KRCF3TF6HBVBPFPUVLEU_size-normalized.jpg&w=1440",
-            "publishedAt": "2026-12-13T22:30:00Z",
-            "content": "Russias Vladimir Putin will join the G-20 summit this week remotely, President Donald Trump said Saturday, while the Ukrainian leader, Volodymyr Zelensky, has been left off the guest list. \r\nWorld le… [+140 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "NPR"
-            },
-            "author": "Chandelis Duster",
-            "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured - NPR",
-            "description": "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.",
-            "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
-            "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1125+0+174/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F14%2Fac%2F09005e9a44cd81d4f00dfcfa0a94%2Fap26343334856124.jpg",
-            "publishedAt": "2026-12-13T22:28:54Z",
-            "content": "An escaped tiger in India was caught Sunday after being on the loose for eight days, evading traps and trackers, according to local officials.\r\nRescuers tranquilized and captured the 12-year-old male… [+1406 chars]"
-        },
-        {
-            "source": {
-                "id": null,
-                "name": "Phys.Org"
-            },
-            "author": null,
-            "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud - Phys.org",
-            "description": "More than 10 million tangerine stars light up the night like so many fireflies in a new image from NASA's Nancy Grace Roman Space Telescope. It centers on the \"bar\" of stars offset from the middle of the Large Magellanic Cloud, or LMC—a dwarf galaxy caught in…",
-            "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
-            "urlToImage": "https://scx2.b-cdn.net/gfx/news/2026/nasas-roman-captures-o.jpg",
-            "publishedAt": "2026-12-13T22:00:04Z",
-            "content": "More than 10 million tangerine stars light up the night like so many fireflies in a new image from NASA's Nancy Grace Roman Space Telescope. It centers on the \"bar\" of stars offset from the middle of… [+9466 chars]"
         }
     ]
 }
